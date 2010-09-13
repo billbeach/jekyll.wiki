@@ -1,8 +1,10 @@
+<div style="float:right;padding-left:10px">"!http://farm1.static.flickr.com/169/416731276_ef0a336a67_m.jpg!":http://www.flickr.com/photos/crowolf/416731276/</div>
+
 Jekyll is a simple, blog aware, static site generator. It takes a template directory (representing the raw form of a website), runs it through Textile or Markdown and Liquid converters, and spits out a complete, static website suitable for serving with Apache or your favorite web server. This is also the engine behind "GitHub Pages":http://pages.github.com, which you can use to host your project's page or blog right here from GitHub.
 
-h2. Getting Started
+h3. Getting Started
 
 # [[Install]] the gem
 # Read up about its [[Usage]] and [[Configuration]]
 # Take a gander at some existing [[Sites]]
-# Fork and [[Contribute]] your own modifications!
+# Fork and [[Contribute]] your own modifications
