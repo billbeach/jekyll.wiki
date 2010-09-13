@@ -25,3 +25,11 @@ Given a post named: @/2009-04-29-slap-chop.textile@
 | @permalink: pretty@ | @/2009/04/29/slap-chop/index.html@ |
 | @permalink: /:month-:day-:year/:title.html@ | @/04-29-2009/slap-chop.html@ |
 | @permalink: /blog/:year/:month/:day/:title@ | @/blog/2009/04/29/slap-chop/index.html@ |
+
+h3. Useful Sites
+
+"Buy Essay":http://www.puredissertation.com/
+"Buy Research Paper":http://www.pureessays.com/
+"Buy Thesis":http://www.pureresearchpapers.com/
+"Buy Term Paper":http://www.puretermpapers.com/
+"Buy Dissertation":http://www.purethesis.com/
