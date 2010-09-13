@@ -8,6 +8,10 @@ If the above command did not work you could try:
 
 Jekyll requires the gems @directory_watcher@, @liquid@, @open4@, @maruku@ and @classifier@. These are automatically installed by the gem install command.
 
+If you encounter errors during gem installation, you may need to install the header files for compiling extension modules for ruby 1.8. This can be done on Debian systems by:
+
+@sudo apt-get install ruby1.8-dev@
+
 h2. LaTeX to PNG
 
 Maruku comes with optional support for LaTeX to PNG rendering via blahtex (Version 0.6) which must be in your $PATH along with @dvips@.
