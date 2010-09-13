@@ -1,1 +1,9 @@
+Deploying Jekyll? No problem: Just copy the generated @_site@ to somewhere that your favorite web server can serve it up. There's also automated ways to do it, listed below. If you've created your own way, edit away!
+
+h2. Post-update hook
+
 If you store your jekyll site in git, it's pretty easy to automate the deployment process by setting up a post-update hook in your git repository, "like this":http://www.taknado.com/en/2009/03/26/deploying-a-jekyll-generated-site/.
+
+h2. Rake
+
+Another way to deploy your jekyll site is to use rake, highline, and net-ssh, like used for "litanyagainstfear":http://github.com/qrush/litanyagainstfear/blob/master/Rakefile A more complex example that deals with multiple branches used in "gitready":http://github.com/qrush/gitready/blob/en/Rakefile.
