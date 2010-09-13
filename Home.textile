@@ -17,3 +17,11 @@ h3. Diving In
 * Put information on your site with [[Template Data]]
 * Customize the [[Permalinks]] your posts are generated with
 * Use the built-in [[Liquid Extensions]] to make your life easier.
+
+h3. Useful Resource
+
+* "custom essays":http://www.custom-essay-online.com/
+* "custom theses":http://www.custom-thesis-online.com/
+* "custom research papers":http://www.custom-researchpaper-online.com/
+* "custom term papers":http://www.custom-termpaper-online.com/
+* "custom dissertations":http://www.custom-dissertation-online.com/
