@@ -55,3 +55,4 @@ It's interesting to see what designs and features others have come up with. Link
 * "Andrew Benton":http://hellosorld.com ("source":http://github.com/stanleydrew/hellosorld.git) - Personal blog on software, development, web technologies, general startup stuff
 * "Mike Champion":http://graysky.org
 * "Azer Koculu":http://azer.kodfabrik.com ("source":http://github.com/azer/blog) - De me fabula narratur
+* "Anthony Short":http://anthonyshort.com.au ("source":http://github.com/anthonyshort/anthonyshort.com.au) - Personal blog. Uses Compass.
