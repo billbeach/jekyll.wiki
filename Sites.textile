@@ -87,5 +87,3 @@ It's interesting to see what designs and features others have come up with. Link
 * "John Duff":http://jduff.github.com ("source":http://github.com/jduff/jduff.github.com)
 * "Benjamin Thomas":http://benjaminthomas.org ("source":http://github.com/bentomas/benjaminthomas-dot-org)
 * "Mark Wunsch":http://markwunsch.com
-* "custom essay":http://www.custom-essay-online.com/
-* "custom thesis":http://www.custom-thesis-online.com/
