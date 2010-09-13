@@ -83,3 +83,4 @@ It's interesting to see what designs and features others have come up with. Link
 * "Arnar Birgisson":http://www.hvergi.net/arnar/ (personal web page) and small "blog":http://arnar.hvergi.net/. Trivial "Jekyll fork":http://github.com/arnar/jekyll
 * "John Duff":http://jduff.github.com ("source":http://github.com/jduff/jduff.github.com)
 * "Benjamin Thomas":http://benjaminthomas.org ("source":http://github.com/bentomas/benjaminthomas-dot-org)
+* "Mark Wunsch":http://markwunsch.com
