@@ -12,6 +12,7 @@ Jekyll at its core is a text transformation engine. The concept behind the syste
 A basic Jekyll site usually looks something like this:
 
 <pre>
+.
 |-- _config.yml
 |-- _layouts
 |   |-- default.html
