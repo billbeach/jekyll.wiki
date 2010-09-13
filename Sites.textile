@@ -61,3 +61,4 @@ It's interesting to see what designs and features others have come up with. Link
 * "ESWAT":http://eswat.ca/ ("source":http://github.com/eswat/eswat.github.com) – simple blog and stuff about me
 * "testomatic.co.uk":http://testomatic.co.uk/ ("source":http://github.com/testomatic/site) - Blog on web development and programming
 * "Bike to work":http://biketowork.org.uk/ - Site about cycle commuting
+* "sem4r":http://www.sem4r.com/ - Site about sem4r ruby library
