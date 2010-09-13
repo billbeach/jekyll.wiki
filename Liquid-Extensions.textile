@@ -1,4 +1,4 @@
-Jekyll uses "Liquid":http://www.liquidmarkup.org/ to process templates. Along with the standard liquid tags and filters, Jekyll adds a few of its own in.
+Jekyll uses "Liquid":http://www.liquidmarkup.org/ to process templates. Along with the "standard liquid tags and filters":http://code.google.com/p/liquid-markup/wiki/UsingLiquidTemplates, Jekyll adds a few of its own:
 
 h2. Filters
 
