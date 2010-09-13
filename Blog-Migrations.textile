@@ -39,11 +39,11 @@ $ ruby -r ‘./lib/jekyll/converters/textpattern’ -e ’Jekyll::TextPattern.pr
 
 The hostname defaults to localhost, all other variables are needed. You may need to adjust the code used to filter entries. Left alone, it will attempt to pull all entries that are live or sticky.
 
-h2. Markdown
+h2. Mephisto
 
 <pre>
 $ export DB=my_wpdb
 $ export USER=dbuser 
 $ export PASS=dbpass 
-$ ruby -r './lib/jekyll/converters/markdown' -e 'Jekyll::Markdown.process( "#{ENV["DB"]}", "#{ENV["USER"]}", "#{ENV["PASS"]}")’
+$ ruby -r './lib/jekyll/converters/mephisto' -e 'Jekyll::Mephisto.process( "#{ENV["DB"]}", "#{ENV["USER"]}", "#{ENV["PASS"]}")’
 </pre>
