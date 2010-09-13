@@ -213,6 +213,7 @@ It's interesting to see what designs and features others have come up with. Link
 * "Flood Magazine":http://floodmagazine.com/
 * "Bjorn Arneson":http://bjornarneson.com/ - a small personal site
 * "Brighter Planet":http://brighterplanet.com runs its blog "Safety in Numbers":http://numbers.brighterplanet.com ("source":http://github.com/brighterplanet/numbers) and its static "developer site":http://brighterplanet.github.com ("source":http://github.com/brighterplanet/brighterplanet.github.com) with Jekyll
-* "Emanuel Sprosec":http://www.emanuel-s.com/ - personal portfolio and blog
+* "Emanuel Sprosec":http://www.emanuel-s.com/ - personal portfolio 
 * "unwiredcouch.com":http://unwiredcouch.com ("source":http://github.com/mrtazz/blog)
 * "Scott Tesoriere":http://tesoriere.com ("source":http://github.com/scottkf/tesoriere.com) - tags with spaces
+* "Journal-S":http://muli.cc/ - personal blog by Emanuel-S / german
