@@ -198,3 +198,4 @@ It's interesting to see what designs and features others have come up with. Link
 * "dhatNyeng blog":http://alinux.web.id ("source":http://github.com/alinuxwebid/alinuxwebid.github.com) - personal blog of @alinuxwebid - based on Ascarter's "fork":http://github.com/ascarter/ascarter.github.com .
 * "grepthepipe":http://grepthepipe.com - personal blog of @leifg
 * "NiftySchool language school administration software blog":http://blog.niftyschool.com - blog of the NiftySchool platform, includes disqus comments
+* "Skroutz.gr Developer blog":http://team.skroutz.gr/ - Developer Blog of Skroutz.gr, the greek price comparison site.
