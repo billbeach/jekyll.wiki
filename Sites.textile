@@ -90,7 +90,7 @@ It's interesting to see what designs and features others have come up with. Link
 * "Shape Shed":http://shapeshed.com/ - Portfolio and blog for freelance web developer George Ornbo
 * "Sam Rosen":http://www.sammyrosen.com - Portfolio Website
 * "Kneatoh":http://eturk.github.com - Ethan Turkeltaub's Journal ("source":http://github.com/eturk/eturk.github.com)
-* "The Hypsometry Blog":http://blog.hypsometry.com - Blog for designer Christopher Boone
+* "The Hypsometry Blog":http://blog.hypsometry.com - Christopher Boone's design and typography blog.
 * "Domain51":http://domain51.com/ - Site for "tswicegood's":http://github.com/tswicegood/ business. ("source":http://github.com/tswicegood/domain51.com/)
 * "David Parker":http://davidwparker.com - Portfolio and Blog
 * "Mottr.am":http://mottr.am ("source":http://github.com/mottram/mottram) - a weblog with comments via Twitter hashtags.
