@@ -1,0 +1,7 @@
+The various markup engines that Jekyll uses may have some issues. This page will document them to help others who may run into the same problems.
+
+h2. Maruku
+
+If your link has characters that need to be escaped, you need to use this syntax:
+
+@![Alt text](http://yuml.me/diagram/class/[Project]->[Task])@
