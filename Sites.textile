@@ -22,3 +22,4 @@ It's interesting to see what designs and features others have come up with. Link
 * "Jens Neuhalfen":http://neuhalfen.name
 * "zegoggl.es":http://zegoggl.es ("source":http://github.com/jberkel/zegoggl.es  / "Jekyll fork":http://github.com/jberkel/jekyll/) -- based on Henrik's "fork":http://github.com/henrik/jekyll and "blog":http://henrik.nyh.se
 * "xyzzyb (blog)":http://xyzzyb.com
+* "Pencil Case Studios":http://pencilcasestudios.github.com/ ("source":http://github.com/pencilcasestudios/pencilcasestudios.github.com)
