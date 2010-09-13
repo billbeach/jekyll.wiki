@@ -115,3 +115,4 @@ Custom fork with support for LESS and Growl notifications.
 * "Drivemeup carpooling":http://drivemeup.github.com/ ("source":http://github.com/drivemeup/drivemeup.github.com)  —Drivemeup Blog (English and French) 
 * "mojobojo":http://boj.github.com/ ("source":http://github.com/boj/boj.github.com) - Simple personal blog.
 * "ridcully.info":http://ridcully.info/ - Personal blog (in German)
+* "jouire.com":http://jouire.com/ - Personal blog
