@@ -27,4 +27,4 @@ It's interesting to see what designs and features others have come up with. Link
 * "Second Drawer":http://seconddrawer.com.au/
 * "Tom Ward":http://blog.tomafro.net/ ("source":http://github.com/tomafro/tomafro.github.com) - Using a Rakefile to generate tag pages and archives
 * "koraktor":http://koraktor.github.com ("source":http://github.com/koraktor/koraktor.github.com)
-* "tychoish.com" :http://www.tychoish.com/ ("source" :http://github.com/tychoish/tychoish.com) A daily blog with 1300 entries, with jekyll-inspiration from metajack.im 
+* "tychoish":http://www.tychoish.com ("source":http://github.com/tychoish/tychoish.com) - A daily blog with 1300 entries, with jekyll-inspiration from metajack.im 
