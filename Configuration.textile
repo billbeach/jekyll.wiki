@@ -1,4 +1,4 @@
-Jekyll allows you to concoct your sites in any way you can dream up. The following is a list of the currently supported configuration options. These can all be specified by created a @_config.yml@ file in your site's root directory. There are also flags for the @jekyll@ executable which are described below next to their respective configuration options. The order of precedence for conflicting settings is this:
+Jekyll allows you to concoct your sites in any way you can dream up. The following is a list of the currently supported configuration options. These can all be specified by creating a @_config.yml@ file in your site's root directory. There are also flags for the @jekyll@ executable which are described below next to their respective configuration options. The order of precedence for conflicting settings is this:
 
 # Command-line flags
 # Configuration file settings
