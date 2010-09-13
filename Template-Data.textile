@@ -25,7 +25,7 @@ h2. Post
 | @post.date@ | The Date assigned to the Post. |
 | @post.id@ | An identifier unique to the Post (useful in RSS feeds). e.g. @/2008/12/14/my-post@ |
 | @post.categories@ | The list of categories to which this post belongs. Categories are derived from the directory structure above the _posts directory. For example, a post at @/work/code/_posts/2008-12-24-closures.textile@ would have this field set to @['work', 'code']@. These can also be specified in the [[YAML Front Matter]] |
-| @post.topics@ | The list of topics for this Post. Topics are derived from the directory structure beneath the @_posts@ directory. For example, a post at @/_posts/music/metal/2008-12-24-metalocalypse.textile@ would have this field set to @['music', 'metal'].@ |
+| @post.topics@ | The list of topics for this Post. Topics are derived from the directory structure beneath the _posts directory. For example, a post at @/_posts/music/metal/2008-12-24-metalocalypse.textile@ would have this field set to @['music', 'metal'].@ |
 | @post.content@ | The content of the Post. |
 
 h2. Paginator
