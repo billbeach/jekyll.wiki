@@ -24,7 +24,7 @@ h2. WordPress
 $ export DB=my_wpdb
 $ export USER=dbuser 
 $ export PASS=dbpass 
-$ ruby -r './lib/jekyll/converters/wordpress' -e 'Jekyll::WordPress.process( "#{ENV["DB"]}", "#{ENV["USER"]}", "#{ENV["PASS"]}")’
+$ ruby -r './lib/jekyll/converters/wordpress' -e 'Jekyll::WordPress.process( "#{ENV["DB"]}", "#{ENV["USER"]}", "#{ENV["PASS"]}")'
 </pre>
 
 h2. Movable Type
@@ -33,7 +33,7 @@ h2. Movable Type
 $ export DB=my_mtdb
 $ export USER=dbuser 
 $ export PASS=dbpass 
-$ ruby -r ‘./lib/jekyll/converters/mt’ -e ’Jekyll::MT.process( \ “#{ENV[”DB"]}", “#{ENV[”USER"]}", “#{ENV[”PASS"]}")’
+$ ruby -r './lib/jekyll/converters/mt' -e 'Jekyll::MT.process( \ “#{ENV[”DB"]}", “#{ENV[”USER"]}", “#{ENV[”PASS"]}")'
 </pre>
 
 h2. Typo 4+
@@ -42,7 +42,7 @@ h2. Typo 4+
 $ export DB=my_typo_db 
 $ export USER=dbuser 
 $ export PASS=dbpass 
-$ ruby -r ‘./lib/jekyll/converters/typo’ -e ’Jekyll::Typo.process( \ “#{ENV[”DB"]}", “#{ENV[”USER"]}", “#{ENV[”PASS"]}")’
+$ ruby -r './lib/jekyll/converters/typo' -e 'Jekyll::Typo.process( \ “#{ENV[”DB"]}", “#{ENV[”USER"]}", “#{ENV[”PASS"]}")'
 </pre>
 
 This code also has only been tested with Typo version 4+. 
@@ -50,7 +50,7 @@ This code also has only been tested with Typo version 4+.
 h2. TextPattern
 
 <pre>
-$ ruby -r ‘./lib/jekyll/converters/textpattern’ -e ’Jekyll::TextPattern.process( \ “database_name”, “username”, “password”, “hostname”)’
+$ ruby -r './lib/jekyll/converters/textpattern' -e 'Jekyll::TextPattern.process( \ “database_name”, “username”, “password”, “hostname”)'
 </pre>
 
 The hostname defaults to localhost, all other variables are needed. You may need to adjust the code used to filter entries. Left alone, it will attempt to pull all entries that are live or sticky.
@@ -61,7 +61,7 @@ h2. Mephisto
 $ export DB=my_wpdb
 $ export USER=dbuser 
 $ export PASS=dbpass 
-$ ruby -r './lib/jekyll/converters/mephisto' -e 'Jekyll::Mephisto.process( "#{ENV["DB"]}", "#{ENV["USER"]}", "#{ENV["PASS"]}")’
+$ ruby -r './lib/jekyll/converters/mephisto' -e 'Jekyll::Mephisto.process( "#{ENV["DB"]}", "#{ENV["USER"]}", "#{ENV["PASS"]}")'
 </pre>
 
 Need to import Mephisto comments too? Here's some "nice code":http://github.com/mokolabs/mokolabs.github.com/blob/master/_import/comments.rb to get you started.
