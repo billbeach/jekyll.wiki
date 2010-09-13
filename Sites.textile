@@ -163,3 +163,4 @@ It's interesting to see what designs and features others have come up with. Link
 * "Travis Jeffery":http://travisjeffery.com - Personal weblog
 * "27smiles":http://27smiles.com - Personal blog of @RichGuk ("source":http://github.com/RichGuk/27smiles and "fork":http://github.com/RichGuk/jekyll)
 * "Ryan Clough":http://becomingaweso.me ("source":http://github.com/RyanCacophony/becomingaweso.me) - Personal Website and blog of Ryan Clough (on code, linux, music, and dance)
+* "Andrew Heiss":http://www.andrewheiss.com ("source":http://github.com/andrewheiss/ah-jekyll / "Jekyll fork":http://github.com/andrewheiss/jekyll) - Custom fork that allows for custom Ruby filters in /_lib/, making tag pages simple. Also has support for caching Pygments.Uses a rakefile for deploying and building.
