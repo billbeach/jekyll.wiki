@@ -52,3 +52,4 @@ It's interesting to see what designs and features others have come up with. Link
 * "Andrew Benton":http://hellosorld.com ("source":http://github.com/stanleydrew/hellosorld.git) - Personal blog on software, development, web technologies, general startup stuff
 * "Mike Champion":http://graysky.org/
 * "Brandon Mathis":http://brandonmathis.com ("source":http://github.com/imathis/design-enthusiast/ using "Henrik's Jekyll fork":http://github.com/henrik/jekyll)
+* "80KV":http://80kv.com ("source":http://github.com/crossblaim/80kv-jekyll/tree/master) - Personal blog of Claudio Perez Gamayo, english and spanish
