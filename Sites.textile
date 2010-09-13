@@ -85,3 +85,4 @@ It's interesting to see what designs and features others have come up with. Link
 * "Benjamin Thomas":http://benjaminthomas.org ("source":http://github.com/bentomas/benjaminthomas-dot-org)
 * "Mark Wunsch":http://markwunsch.com
 * "Mark Olesen":http://olesenm.github.com/ ("source":http://github.com/olesenm/olesenm.github.com) - simple blog with links to other github project pages
+* "Shape Shed":http://shapeshed.com/ - Portfolio and blog for freelance web developer George Ornbo
