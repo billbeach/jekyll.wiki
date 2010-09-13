@@ -160,3 +160,4 @@ It's interesting to see what designs and features others have come up with. Link
 * "AudioBox.fm":http://www.audiobox.fm - Your media library in the cloud.
 * "Sideburns.eu":http://www.sideburns.eu ("source":http://github.com/julienXX/Sideburns.eu) @julienXX blog on Ruby, NoSQL and random whatnot.
 * "Study Deutsch":http://studydeutsch.com - Resources to teach yourself German
+* "Travis Jeffery":http://travisjeffery.com - Personal weblog
