@@ -35,7 +35,7 @@ maruku:
   png_url:    /images/latex
 </pre>
 
-h3.Resource
+h3. Resource
 
 "Affordable Essay":http://www.affordable-essay-online.com/
 "Affordable Research Paper":http://www.affordable-researchpaper-online.com/
