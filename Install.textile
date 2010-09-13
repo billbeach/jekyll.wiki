@@ -12,6 +12,10 @@ If you encounter errors during gem installation, you may need to install the hea
 
 @sudo apt-get install ruby1.8-dev@
 
+On "NearlyFreeSpeech":http://nearlyfreespeech.net/ you need:
+
+@RB_USER_INSTALL=true gem install jekyll@
+
 h2. LaTeX to PNG
 
 Maruku comes with optional support for LaTeX to PNG rendering via blahtex (Version 0.6) which must be in your $PATH along with @dvips@.
