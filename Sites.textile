@@ -167,4 +167,5 @@ It's interesting to see what designs and features others have come up with. Link
 * "Which Ruby CMS Should I Use?":http://whichrubycmsshouldiuse.com ("source":http://github.com/ychaker/whichrubycmsshouldiuse.com) - A project to help understand the Ruby CMS ecosystem
 * "ronin.rubyforge.org":http://ronin.rubyforge.org/ ("source":http://github.com/ronin-ruby/ronin.rubyforge.org/) - Project website for Ronin, a Ruby platform for exploit development and security research.
 * "Youssef Chaker":http://www.youhhoo.com ("source":http://github.com/ychaker/youhhoo.com) - Personal Site and Blog
-* "Essay Help":http://www.professays.com/ ("source":http://www.professays.com/) - Help with Writing Essays
+* "Essay Help":http://www.professays.com/  - Help with Writing Essays
+* "Buy Essay":http://www.hqessays.com/  - Essay Paper Writing Help
