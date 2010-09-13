@@ -13,6 +13,7 @@ server$ mkdir myrepo.git
 server$ cd myrepo.git
 server$ git --bare init
 server$ cp hooks/post-receive.sample hooks/post-receive
+server$ mkdir /var/www/myrepo
 </code></pre>
 
 Add the following lines to hooks/post-receive and be sure jekyll is installed on the server
