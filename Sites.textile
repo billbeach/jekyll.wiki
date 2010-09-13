@@ -79,3 +79,4 @@ It's interesting to see what designs and features others have come up with. Link
 * "Ben Ubois":http://benubois.com ("source":http://github.com/benubois/benubois.com)
 * "Lukas Rieder":http://overbryd.github.com/ ("source":http://github.com/Overbryd/overbryd.github.com)
 * "Claudio Baccigalupo":http://claudiob.github.com/ ("source":http://github.com/claudiob/claudiob.github.com/tree/master) - My portfolio of Github source code projects
+* "Mislav Marohnić":http://mislav.uniqpath.com/ ("source":http://github.com/mislav/mislav.github.com) - Programming blog
