@@ -8,6 +8,7 @@ h3. Getting Started
 * Read up about its [[Usage]] and [[Configuration]]
 * Take a gander at some existing [[Sites]]
 * Fork and [[Contribute]] your own modifications
+* Have questions? Post them on the "Mailing List":http://groups.google.com/group/jekyll-rb
 
 h3. Diving In
 
