@@ -36,3 +36,6 @@ Alternatively on OS X Leopard:
 
 On Ubuntu:
 @sudo apt-get install python-pygments@
+
+On Gentoo:
+@sudo emerge -av dev-python/pygments@
