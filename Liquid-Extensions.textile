@@ -6,7 +6,7 @@ h3. Date to XML Schema
 
 Convert a Time into XML Schema format.
 
-@{{ site.time | date_to_xmlschema }}@ => @2008-11-17T13:07:54-08:00@
+<code>{{ site.time | date_to_xmlschema }}</code> => @2008-11-17T13:07:54-08:00@
 
 h3. XML Escape
 
