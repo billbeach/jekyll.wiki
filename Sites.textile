@@ -73,3 +73,5 @@ It's interesting to see what designs and features others have come up with. Link
 * "AppDen":http://appden.com ("source":http://github.com/appden/appden.github.com)
 * "Guestlist":http://www.guestlistapp.com - marketing website for Guestlist, an event registration app
 * "Brandon Philips":http://ifup.org/ ("source":http://ifup.org/git/?p=ifup.git;a=summary)
+* "Kaspar Schiess":http://blog.absurd.li ("source":http://github.com/kschiess/blog.absurd.li)
+  Very minimal theme, using a haml/sass enabled fork.
