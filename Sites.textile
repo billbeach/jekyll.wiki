@@ -190,3 +190,4 @@ It's interesting to see what designs and features others have come up with. Link
 * "jain basil aliyas.":http://jainbasil.net/ ("source":http://github.com/jainbasil/jain.basil.aliyas.blog) – Jain Basil Aliyas's personal blog/website
 * "Piotr Sarnacki":http://piotrsarnacki.com -- blog of Piotr Sarnacki, "hosted on github":http://github.com/drogus/drogus.github.com
 * "Infochimps Data API":http://api.infochimps.com -- front-end and documentation for the API of @infochimps.
+* "Realized: A blog about stock portfolio management":http://blog.realized-app.com/ -- based on Henrik’s fork; blog for "realized-app.com":http://realized-app.com  
