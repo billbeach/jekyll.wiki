@@ -15,3 +15,4 @@ It's interesting to see what designs and features others have come up with. Link
 * "Bjørn Arild Mæland":http://chrononaut.net/
    I generate the pages with org-mode and then processes the entire site with Jekyll.
 * "Teddy Zetterlund":http://teddyzetterlund.com/ ("source":http://github.com/teddyzetterlund/teddyzetterlund.github.com)
+* "Basil Shkara":http://oiledmachine.com/posts -- Running Jekyll with a tag structure.
