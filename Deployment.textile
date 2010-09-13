@@ -1,4 +1,4 @@
-Deploying Jekyll? No problem: Just copy the generated @_site@ to somewhere that your favorite web server can serve it up. There's also automated ways to do it, listed below. If you've created your own way, edit away!
+Deploying Jekyll? No problem: Just copy the generated @_site@ to somewhere that your favorite web server can serve it up. There're also automated ways to do it, listed below. If you've created your own way, edit away!
 
 h2. Post-update hook
 
