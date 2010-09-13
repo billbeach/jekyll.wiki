@@ -94,6 +94,7 @@ It's interesting to see what designs and features others have come up with. Link
 * "Arnar Birgisson":http://www.hvergi.net/arnar/ (personal web page) and small "blog":http://arnar.hvergi.net/. Trivial "Jekyll fork":http://github.com/arnar/jekyll
 * "John Duff":http://jduff.github.com/ ("source":http://github.com/jduff/jduff.github.com)
 * "iruel.net":http://iruel.net/ personal site and blog, fork of John Duff’s config ("source":http://github.com/sardaukar/iruel.net)
+* "johng Blog":http://www.johng.co.uk ("source":http://github.com/john-griffin/johng.co.uk/tree/gh-pages) - based on Tom's original Jekyll with added compass+sass
 * "Benjamin Thomas":http://benjaminthomas.org/ ("source":http://github.com/bentomas/benjaminthomas-dot-org)
 * "Mark Wunsch":http://markwunsch.com/
 * "Mark Olesen":http://olesenm.github.com/ ("source":http://github.com/olesenm/olesenm.github.com) – simple blog with links to other github project pages
