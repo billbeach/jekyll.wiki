@@ -196,3 +196,4 @@ It's interesting to see what designs and features others have come up with. Link
 * "Tony Landis":http://tonylandis.com ("source":http://github.com/tony-landis/tony-landis.github.com) -- personal blog of @tony_landis based on "mojombo.github.com":http://mojombo.github.com for now.
 * "Michael Monteleone":http://michaelmonteleone.net/  ("source":http://github.com/mmonteleone/michaelmonteleone.net) --- Personal site of Michael Monteleone, standing on all kinds of shoulders of jekyll giants.
 * "dhatNyeng blog":http://alinux.web.id ("source":http://github.com/alinuxwebid/alinuxwebid.github.com) - personal blog of @alinuxwebid - based on Ascarter's "fork":http://github.com/ascarter/ascarter.github.com .
+* "grepthepipe":http:grepthepipe.com - personal blog of @leifg
