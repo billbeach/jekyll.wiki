@@ -53,7 +53,7 @@ Custom fork with support for LESS and Growl notifications.
 * "Morten Liebach":http://lieba.ch/ ("source":http://github.com/Liebach/liebach.github.com) Personal blog & website - served from a "Soekris net4801":http://soekris.com/net4801.htm with OpenBSD.
 * "Andrew Benton":http://hellosorld.com ("source":http://github.com/stanleydrew/hellosorld.git) - Personal blog on software, development, web technologies, general startup stuff
 * "Mike Champion":http://graysky.org/
-* "Brandon Mathis":http://brandonmathis.com ("source":http://github.com/imathis/design-enthusiast/ using "Henrik's Jekyll fork":http://github.com/henrik/jekyll) - Personal blog on interactive design and my work portfolio
+* "Brandon Mathis":http://brandonmathis.com ("source":http://github.com/imathis/design-enthusiast/ using "Octopress blogging framework":http://github.com/imathis/octopress) - Personal blog on interactive design and my work portfolio
 * "80KV":http://80kv.com ("source":http://github.com/crossblaim/80kv-jekyll/tree/master) - Personal blog of Claudio Perez Gamayo, english and spanish
 * "George Ornbo":http://shapeshed.github.com ("source":http://github.com/shapeshed/shapeshed.github.com/) - An experimental site for George Ornbo's open source code using HTML5, CSS3 and JSON. Integrates with Lighthouse for ticketing. 
 * "BinaryAge":http://binaryage.com - various open-source tools for web developers (uses submodules for shared content)
