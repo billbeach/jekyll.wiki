@@ -44,7 +44,7 @@ Generators are only required to implement one method:
 
 h2. Converters
 
-If you have a new markup language you'd like to include in your site, you can include it by implementing your own converter. Both the markdown and textile markup languages are implemented using this method.
+If you have a new markup language you'd like to include in your site, you can include it by implementing your own converter. Both the markdown and textile markup languages are implemented using this method. Please note that Jekyll will only convert files that also have a YAML header at the top. If there is no YAML header at the top of the file, Jekyll will ignore it and not send it through the converter.
 
 Below is a converter that will take all posts ending in .upcase and process them using the UpcaseConverter:
 
