@@ -68,9 +68,6 @@ It's interesting to see what designs and features others have come up with. Link
 * "Patrick Crosby":http://blog.patrickcrosby.com
 * "XB Labs Blog":http://blog.xblabs.com
 * "Langalot Blog":http://blog.langalot.com
-* "custom research paper":http://www.custom-researchpaper-online.com/
-* "custom term paper":http://www.custom-termpaper-online.com/
-* "custom dissertation":http://www.custom-dissertation-online.com/
 * "AppDen":http://appden.com ("source":http://github.com/appden/appden.github.com)
 * "Guestlist":http://www.guestlistapp.com - marketing website for Guestlist, an event registration app
 * "Brandon Philips":http://ifup.org/ ("source":http://ifup.org/git/?p=ifup.git;a=summary)
@@ -78,9 +75,6 @@ It's interesting to see what designs and features others have come up with. Link
   Very minimal theme, using a haml/sass enabled fork.
 * "RFelix.com":http://rfelix.com/ ("Jekyll fork":http://github.com/rfelix/jekyll)
   Custom fork that has a category iterator so category page listing is now automatic("http://rfelix.com/topics":http://rfelix.com/topics); added a shorten filter to liquid; folders under _posts are now considered categories; and added a new type of permalink that uses pretty but doesn't contain the category in the URL. All modifications come with tests.
-* "custom research paper":http://www.custom-researchpaper-online.com/
-* "custom term paper":http://www.custom-termpaper-online.com/
-* "custom dissertation":http://www.custom-dissertation-online.com/
 * "Joshua Poehls (Zduck)":http://www.zduck.com ("source":http://github.com/jpoehls/zduck-web)
 * "Ben Ubois":http://benubois.com ("source":http://github.com/benubois/benubois.com)
 * "Lukas Rieder":http://overbryd.github.com/ ("source":http://github.com/Overbryd/overbryd.github.com)
@@ -90,5 +84,3 @@ It's interesting to see what designs and features others have come up with. Link
 * "John Duff":http://jduff.github.com ("source":http://github.com/jduff/jduff.github.com)
 * "Benjamin Thomas":http://benjaminthomas.org ("source":http://github.com/bentomas/benjaminthomas-dot-org)
 * "Mark Wunsch":http://markwunsch.com
-* "custom essay":http://www.custom-essay-online.com/
-* "custom thesis":http://www.custom-thesis-online.com/
