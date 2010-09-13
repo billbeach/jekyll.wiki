@@ -9,7 +9,6 @@ It's interesting to see what designs and features others have come up with. Link
 * "überduper":http://danhixon.github.com/ ("source":http://github.com/danhixon/danhixon.github.com)
 * "The Pug Automatic":http://henrik.nyh.se ("source":http://github.com/henrik/henrik.nyh.se / "Jekyll fork":http://github.com/henrik/jekyll)
   Custom fork with Haml, Sass etc. Single page for tags with per-tag anchors. Single page archive by year/month.
-* "Atompad":http://atompad.com/ ("source":http://github.com/johnantoni/johnantoni.github.com) based on mojombo's site, slowly adding to it other stuff, ported from red91.com
 * "Paperplanes":http://www.paperplanes.de/ ("source":http://github.com/mattmatt/paperplanes / "Jekyll fork":http://github.com/mattmatt/jekyll/)
 * "Tagaholic":http://tagaholic.me ("source":http://github.com/cldwalker/cldwalker.github.com) Machine tags and js are used to organize posts and calculate related posts.
 * "Thomas Glasgow":http://www.thomasglasgow.com --- Personnal website of a french engineer and entrepreneur.
@@ -210,3 +209,4 @@ It's interesting to see what designs and features others have come up with. Link
 * "Lake Denman":http://lakedenman.com/ ("source":http://github.com/ldenman/lakedenman.com)
 * "Ben Hoskings":http://benhoskin.gs/ ("source":http://github.com/benhoskings/benhoskin.gs)
 * "Johnson Page":http://johnsonpage.org/ ("source":http://github.com/jwpage/johnsonpage-blog)
+* "Atompad":http://atompad.com/ ("source":http://github.com/johnantoni/johnantoni.github.com) based on mojombo's site, slowly adding to it other stuff, ported from red91.com
