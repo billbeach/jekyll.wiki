@@ -102,3 +102,4 @@ It's interesting to see what designs and features others have come up with. Link
 * "Mutelight":http://mutelight.org/ ("source":http://github.com/fyrerise/mutelight) — blog for engineer/developer Brandur Leach
 * "Vanity":http://vanity.labnotes.org — Experiment Driven Development framework for Rails
 * "Jordan Bracco":http://webs.ly — Personal website & blog (in French) of "webs":http://github.com/webs ("source":http://git.omgcookie.org/webs-ly.git)
+* "Overtly Open":http://overtlyopen.com/ ("source":http://bitbucket.org/longoria/overtly-open/) — Tech Editorial Cartoon
