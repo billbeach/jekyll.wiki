@@ -46,3 +46,4 @@ It's interesting to see what designs and features others have come up with. Link
 * "Superfeedr's Blog":http://superfeedr.com/ - Real-time cloudy thoughts from a super-hero
 * "Jason Toy":http://jtoy.net ("source":http://github.com/jtoy.net/jtoyblog)
 * "Paolo Dona: not (yet) entrepreneur":http://paolodona.com ("source":http://github.com/paolodona/paolodona.com)
+* "Łukasz Adamczak":http://czak.pl - Polish only, but you want to see it
