@@ -2,6 +2,21 @@ Most methods listed on this page require read access to the database to generate
 
 *Note: "There's been an issue opened to improve this process.":http://github.com/mojombo/jekyll/issues/#issue/20 If you have ideas or comments, chime in! 
 
+h2. How to use
+
+These converters are part of the Jekyll gem. There's probably a better way to do this... but, here's what I did.
+
+# Add an _import directory to your project
+# Open a terminal
+# Type gem open jekyll
+# Open lib/jekyll/converters/
+# Copy csv.rsb to _import
+# Copy your converter of choice (mephisto.rb, etc.) to _import
+# Navigate to the _import directory via terminal
+# Run the respective commands above.
+
+If you need to tweak something in the import process, just edit your local copies of the converter code.
+
 h2. WordPress 
 
 <pre>
@@ -47,20 +62,5 @@ $ export USER=dbuser
 $ export PASS=dbpass 
 $ ruby -r './lib/jekyll/converters/mephisto' -e 'Jekyll::Mephisto.process( "#{ENV["DB"]}", "#{ENV["USER"]}", "#{ENV["PASS"]}")’
 </pre>
-
-h2. How to use
-
-These converters are part of the Jekyll gem. There's probably a better way to do this... but, here's what I did.
-
-# Add an _import directory to your project
-# Open a terminal
-# Type gem open jekyll
-# Open lib/jekyll/converters/
-# Copy csv.rsb to _import
-# Copy your converter of choice (mephisto.rb, etc.) to _import
-# Navigate to the _import directory via terminal
-# Run the respective commands above.
-
-If you need to tweak something in the import process, just edit your local copies of the converter code.
 
 
