@@ -5,7 +5,7 @@ Most methods listed on this page require read access to the database to generate
 h2. WordPress 
 
 <pre>
-$ export DB=my_mtdb
+$ export DB=my_wpdb
 $ export USER=dbuser 
 $ export PASS=dbpass 
 $ ruby -r './lib/jekyll/converters/wordpress' -e 'Jekyll::WordPress.process( "#{ENV["DB"]}", "#{ENV["USER"]}", "#{ENV["PASS"]}")’
