@@ -147,3 +147,4 @@ Custom fork with support for LESS and Growl notifications.
 * "Juan Reyero":http://juanreyero.com - site and blog written in "Org-mode":http://orgmode.org.  The blog is exported to Jekyll using "Org-jekyll":http://juanreyero.com/open/org-jekyll/
 * "Greater Skies":http://greaterskies.com - multi-language educational site written in "Org-mode":http://orgmode.org.  "Source":http://github.com/juanre/Greater-Skies .
 * "Junto al camino":http://juntoalcamino.com - personal blog in Spanish. 
+* "dumb-bunny.com":http://www.dumb-bunny.com ("source":http://github.com/pui/pui.github.com) - Erica Kwan's personal blog 
