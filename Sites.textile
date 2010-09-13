@@ -24,3 +24,4 @@ It's interesting to see what designs and features others have come up with. Link
 * "xyzzyb (blog)":http://xyzzyb.com
 * "Pencil Case Studios":http://pencilcasestudios.github.com/ ("source":http://github.com/pencilcasestudios/pencilcasestudios.github.com)
 * "Crantastic Blog":http://blog.crantastic.org/ ("source":http://github.com/hadley/crantastic/tree/gh-pages)
+* "Second Drawer - blog and personal site":http://seconddrawer.com.au/
