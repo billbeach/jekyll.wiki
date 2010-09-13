@@ -8,13 +8,13 @@ Definition for this discussion: The API for jekyll is the `site` object and all 
 
 h2. jekyll with a software engineers eyes
 
-Jekyll is a great tool for programmers that want to write their blog in "a programmers way". With a rather small API jekyll still provides  sophisticated possibilities for bloggers.
+Jekyll is a great tool for programmers that want to write their blog in "a programmers way". With a rather small API jekyll still provides  sophisticated possibilities for bloggers and programmers alike.
 
- Some points of jekyll API are - in my eyes - hindering jekyll to fully unfold its potential. These issues basically fall in one of the two categories:
+Some points of jekyll API are - in my eyes - hindering jekyll to fully unfold its potential. These issues basically fall in one of the two categories:
  * Missing objects (like category, see #29)
  * Tight coupling with the filesystem (like the whole filename discussion in #30)
 
-Fixing these issues while maintaining the existing API is difficult and leaves the bad after taste of a hack. And I don't mean the "__look at this amazing thing I hacked__" kind of hack.
+Fixing these issues while maintaining the existing API is difficult at best and leaves the bad after taste of a hack. And I don't mean the "__look at this amazing thing I hacked__" kind of hack.
 
 h1.  The future: Refactoring to a strong domain model
 
@@ -23,5 +23,7 @@ Breaking the interface of an existing application should not be done with levity
 Still, I think that some changes would carry such a great benefit, that they are worth the trouble. These changes are (dear reader, please add to the list)
 
  # Making `category` a first class citizen, see issue #29 for an example
- # Decouple the domain model from the filesystem layout. See  issue #30 fo one example
+ # Decouple the domain model from the filesystem layout. See  issue #30 for one example
  # ...
+
+The idea is to discuss specific changes/improvements as issues and link to them from here.
