@@ -53,3 +53,4 @@ It's interesting to see what designs and features others have come up with. Link
 * "Mike Champion":http://graysky.org/
 * "Brandon Mathis":http://brandonmathis.com ("source":http://github.com/imathis/design-enthusiast/ using "Henrik's Jekyll fork":http://github.com/henrik/jekyll) - Personal blog on interactive design and my work portfolio
 * "80KV":http://80kv.com ("source":http://github.com/crossblaim/80kv-jekyll/tree/master) - Personal blog of Claudio Perez Gamayo, english and spanish
+* "George Ornbo":http://shapeshed.github.com ("source":http://github.com/shapeshed/shapeshed.github.com/) - An experimental site for George Ornbo's open source code using HTML5, CSS3 and JSON. Integrates with Lighthouse for ticketing. 
