@@ -6,3 +6,4 @@ It's interesting to see what designs and features others have come up with. Link
   Custom fork with support for times, archives, custom script output etc. Tags implemented with Google search.
 * "The Pug Automatic":http://henrik.nyh.se ("source":http://github.com/henrik/henrik.nyh.se / "Jekyll fork":http://github.com/henrik/jekyll)
   Custom fork with Haml, Sass etc. Single page for tags with per-tag anchors. Single page archive by year/month.
+* "Paperplanes":http://www.paperplanes.de/ ("source":http://github.com/mattmatt/paperplanes / "Jekyll fork":http://github.com/mattmatt/jekyll/)
