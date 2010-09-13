@@ -1,0 +1,126 @@
+The Jekyll plugin system hooks allow you to create custom generated content specific to your site. You can run custom code for your site without having to modify the Jekyll source itself. 
+
+h2. Installing a plugin
+
+In your site source root, make a _plugins directory. Place your plugins here. Any file ending in *.rb inside this directory will be required when Jekyll generates your site.
+
+In general, plugins you make will generally fall under three categories:
+
+1. *Generators*
+2. *Converters*
+3. *Tags*
+
+h2. Generators
+
+You can create a generator when you need Jekyll to create additional content based on your own rules. For example, a simple generator might look like this:
+
+<pre>
+module Jekyll
+  class VersionReporter < Generator
+    safe true
+    priority :low
+
+    def generate(site)
+      File.open(File.join(site.config['destination'], 'version.html'), 'w') do |f|
+        f.write(generate_report(site))
+      end
+    end
+
+    private
+
+    def generate_report(site)
+      "Site generated with Jekyll version: #{Jekyll::VERSION}"
+    end
+
+  end
+end
+</pre>
+
+In this example, our generator will create a file named 'version.html' in the root of the site directory with the body being the Jekyll version number.
+
+Generators are only required to implement one method:
+
+1. *generate*: string output of the content being generated
+
+h2. Converters
+
+If you have a new markup language you'd like to include in your site, you can include it by implementing your own generator. Both the markdown and textile markup languages are implemented using this method.
+
+Below is a converter that will take all posts ending in .upcase and process them using the UpcaseConverter:
+
+<pre>
+module Jekyll
+  class UpcaseConverter < Converter
+    safe true
+
+    priority :low
+
+    def matches(ext)
+      ext =~ /upcase/i
+    end 
+
+    def output_ext(ext)
+      ".html"
+    end
+
+    def convert(content)
+      content.upcase
+    end
+  end
+end
+</pre>
+
+Converters should implement at a minimum 3 methods:
+
+1. *matches*: Called to determine whether the specific converter will run on the page.
+2. *output_ext*: The extension of the outputted file, usually ".html"
+3. *convert*: Logic to do the content conversion
+
+In our example, UpcaseConverter#matches checks if our filename ends in the word 'upcase', and will render using the converter if it does. It will call UpcaseConverter#convert to process the content - in our simple converter we're simply capitalizing the entire content string. Finally, when it saves the page, it will do so with the .html extension.
+
+h2. Tags
+
+If you'd like to include custom liquid tags in your site, you can do so by hooking into the tagging system. Built-in examples from jekyll include the 'highlight' and the 'include' tag.
+
+As an example, here is a custom liquid tag that will output the time the page was rendered:
+
+<pre>
+module Jekyll
+  class RenderTimeTag < Liquid::Tag
+
+    def initialize(tag_name, text, tokens)
+      super
+      @text = text
+    end
+
+    def render(context)
+      "#{@text} #{Time.now}"
+    end
+  end
+end
+
+Liquid::Template.register_tag('render_time', Jekyll::RenderTimeTag)
+</pre>
+
+At a minimum, liquid tags must implement:
+
+1. *render*: Outputs the content of the tag
+
+You must also register the custom liquid tag with the Liquid templating system by calling:
+
+<code>Liquid::Template.register_tag('render_time', Jekyll::RenderTimeTag)</code>
+
+In the example above, we can place the following tag anywhere in one of our pages:
+
+<pre>{% render_time page rendered at: %}</pre>
+
+And we would get something like this on the page:
+
+<pre>page rendered at: Tue June 22 23:38:47 -0500 2010</pre>
+
+h3. Flags
+
+There are two flags to be aware of when writing a plugin:
+
+1. *safe*: boolean that allows a plugin to be safely included in jekyll core for exclusion from use with GitHub pages. In general, set this to true.
+2. *priority*: determines what order the plugin is loaded in. Valid values are: :lowest, :low, :normal, :high, :highest
