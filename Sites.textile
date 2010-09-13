@@ -36,3 +36,4 @@ It's interesting to see what designs and features others have come up with. Link
 * "iPhone Plazer Application Page":http://plazer.bits.io
 * "Tomasz 'Tomash' Stachewicz":http://tomash.wrug.eu
 * "Dan's Blog":http://caffeine.cc - regular blog, updated through Capistrano.
+* "IS Development Blog":http://isdevelopment.weblog.glam.ac.uk - Uni of Glamorgan Development blog (in development!)
