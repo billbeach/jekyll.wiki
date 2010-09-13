@@ -17,8 +17,8 @@ You'll also need "Pygments":http://pygments.org/ installed to run the features.
 Before you start, run the tests and make sure that they pass (to confirm your environment is configured properly):
 
 <pre>
-rake test
-rake features
+$ rake test
+$ rake features
 </pre>
 
 h2. Workflow
