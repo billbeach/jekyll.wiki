@@ -65,3 +65,4 @@ It's interesting to see what designs and features others have come up with. Link
 * "iZ-smart.net IRC Network":http://www.iZ-smart.net/ - Websites of the 2nd largest German IRC Network
 * "Provence Linux User Group":http://plugfr.org/ ("source":http://github.com/plug/plugfr.org/) Website of a french LUG with posts, categories, RSS feed, sitemap, Googe CSE, …  
 * "Squeryl":http://squeryl.org/  A Scala DSL for interacting with databases (Scala Query Language) "(Source)":http://github.com/max-l/Squeryl/tree/gh-pages
+* "Jeff Kreeftmeijer":http://jeffkreeftmeijer.com/  ("source":http://github.com/jeffkreeftmeijer/jeffkreeftmeijer.com)
