@@ -53,7 +53,5 @@ It's interesting to see what designs and features others have come up with. Link
 * "Joel Bradbury":http://joelbradbury.net ("source":http://github.com/joelbradbury/joelbradbury.github.com) - My personal blog, things on software and web development.
 * "morten lieba.ch":http://m.lieba.ch/ ("source":http://github.com/Liebach/liebach.github.com) — personal blog & website on "github pages":http://pages.github.com/.
 * "Andrew Benton":http://hellosorld.com ("source":http://github.com/stanleydrew/hellosorld.git) - Personal blog on software, development, web technologies, general startup stuff
-* "Mike Champion":http://graysky.org/
-
-* "Essay Help":http://www.professays.com/  - Help with Writing Essays
-* "Buy Essay":http://www.hqessays.com/  - Essay Paper Writing Help
+* "Mike Champion":http://graysky.org
+* "Azer Koculu":http://azer.kodfabrik.com ("source":http://github.com/azer/blog) - De me fabula narratur
