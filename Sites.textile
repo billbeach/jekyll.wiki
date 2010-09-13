@@ -142,3 +142,4 @@ Custom fork with support for LESS and Growl notifications.
 * "Jaime Iniesta's Free As In Freelance":http://jaimeiniesta.com ("source":http://github.com/jaimeiniesta/jaimeiniesta.github.com) - Tech Blog
 * "DigitalSanctum.com":http://www.digitalsanctum.com("source":http://github.com/digitalsanctum/ds) - software development and other square topics.
 * "Jekyll + 960.gs":http://code.btbytes.com/jekyll_960/index.html ("source":http://github.com/btbytes/jekyll_960) - 960.gs based template for Jekyll. Uses good default fonts (Inconsolata for monospace and Droid for headings).
+* "Datakrup.com":http://www.datakrup.com - Ferhat Ziba's personal blog ("source":http://github.com/fero46/datakrup.com) - Theme inspired by textmate theme 'midnight'
