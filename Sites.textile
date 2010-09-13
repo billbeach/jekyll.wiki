@@ -204,4 +204,4 @@ It's interesting to see what designs and features others have come up with. Link
 * "Fabrizio Fantini":http://www.fantini.name - personal website and blog of Fabrizio Fantini
 * "Ben Vinegar":http://benv.ca
 * "Mihail Szabolcs":http://www.szabster.net/ ("source":http://github.com/icebreaker/szabster.net)
-* "Harlan Knight Wood":http://www.harlanknightwood.net/ ("source":http://github.com/onesunone/onesunone.github.com) - musings on enlightened technology, spiritual transhumanism, and open source screenplays
+* "Harlan Knight Wood":http://www.harlanknightwood.net/ ("source":http://github.com/onesunone/onesunone.github.com) - musings on enlightened technology, spiritual transhumanism, and open source screenplays (creative commons licensed for remixability)
