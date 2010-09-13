@@ -65,3 +65,6 @@ It's interesting to see what designs and features others have come up with. Link
 * "blindgaenger":http://blog.blindgaenger.net/ (based on "Jonas Bonér's":http://github.com/jboner/jboner.github.com great fork)
 * "Kevin Menard":http://nirvdrum.com/
 * "Marc Chung":http://blog.marcchung.com ("source":https://github.com/mchung/blog/tree)
+* "Patrick Crosby":http://blog.patrickcrosby.com
+* "XB Labs Blog":http://blog.xblabs.com
+* "Langalot Blog":http://blog.langalot.com
