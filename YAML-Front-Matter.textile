@@ -22,3 +22,10 @@ h2. Custom Variables
 Any variables in the front matter that are not predefined are mixed into the data that is sent to the Liquid templating engine during the conversion. For instance, if you set a title, you can use that in your layout to set the page title:
 
 @<title>{{ page.title }}</title>@
+
+h2. Predefined Variables for Post Front-Matter
+
+These are available out-of-the-box to be used in the front-matter for a post.
+
+| Variable | Description |
+| @date@ | A date here overrides the date from the name of the post. This can be used to ensure correct sorting of posts. |
