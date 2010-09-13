@@ -25,6 +25,7 @@ Still, I think that some changes would carry such a great benefit, that they are
 
  # Making `category` a first class citizen, see issue "#29":http://github.com/mojombo/jekyll/issues#issue/29 for an example
  # Decouple the domain model from the filesystem layout. See  issue "#30":http://github.com/mojombo/jekyll/issues#issue/30 for one example
+ # Default layouts in _config.yml, "see issue 25":http://github.com/mojombo/jekyll/issues/#issue/25/comment/12903 
  # ...
 
 The idea is to discuss specific changes/improvements as issues and link to them from here.
