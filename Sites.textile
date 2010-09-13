@@ -34,7 +34,6 @@ It's interesting to see what designs and features others have come up with. Link
 * "Tom Ward":http://tomafro.net/ ("source":http://github.com/tomafro/tomafro.net) - Fully featured blog using a Rakefile to generate index pages (of tags, years and months), custom tags to help display posts, and capistrano to publish.
 * "koraktor":http://koraktor.github.com ("source":http://github.com/koraktor/koraktor.github.com)
 * "Cory Ondrejka":http://cory.github.com/ ("source":http://github.com/cory/cory.github.com/tree/master) - My regularly updated personal blog, talks, open source projects, etc
-* "Marten Veldthuis":http://marten.veldthuis.com ("source":http://github.com/marten/marten.veldthuis.com/tree/master / "Jekyll fork":http://github.com/marten/jekyll) - Both a regular blog and a photoblog. Some minor modifications to Jekyll to browse prev/next within category
 * "Alex Payne":http://al3x.net ("source":http://github.com/al3x/al3x.github.com/tree/master)
 * "Thomas Kollbach":http://thomas.kollba.ch
 * "iPhone Plazer Application Page":http://plazer.bits.io
