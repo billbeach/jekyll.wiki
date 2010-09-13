@@ -38,6 +38,9 @@ On OSX with MacPorts:
 Alternatively on OS X Leopard:
 @sudo easy_install Pygments@
 
+On Archlinux:
+@sudo pacman -S pygments@
+
 On Ubuntu:
 @sudo apt-get install python-pygments@
 
