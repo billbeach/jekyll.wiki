@@ -155,3 +155,4 @@ It's interesting to see what designs and features others have come up with. Link
 * "skim":http://sl4m.github.com/ - ruby, rails on windows environment
 * "Zach Holman":http://zachholman.com/ ("source":http://github.com/holman/holman.github.com) @holman blogs on Apple, Ruby, and startups. And bank robberies.
 * "MHFS":http://mhfs.com.br/ - Marcelo Silveira's personal website/blog.
+* "Anti's World":http://anti.cute-ninjas.com/ ("source":http://github.com/AndreasOM/anti.cute-ninjas.com) @andreasOM is slowly importing 10 years worth of random blabbering to jekyll.
