@@ -47,3 +47,4 @@ It's interesting to see what designs and features others have come up with. Link
 * "Jason Toy":http://jtoy.net ("source":http://github.com/jtoy.net/jtoyblog)
 * "Paolo Dona: not (yet) entrepreneur":http://paolodona.com ("source":http://github.com/paolodona/paolodona.com)
 * "Łukasz Adamczak":http://czak.pl - Polish only, but you want to see it
+* "Joel Bradbury":http://joelbradbury.net ("source":http://github.com/joelbradbury/joelbradbury.github.com) - My personal blog, things on software and web development. 
