@@ -165,3 +165,4 @@ It's interesting to see what designs and features others have come up with. Link
 * "Ryan Clough":http://becomingaweso.me ("source":http://github.com/RyanCacophony/becomingaweso.me) - Personal Website and blog of Ryan Clough (on code, linux, music, and dance)
 * "Andrew Heiss":http://www.andrewheiss.com ("source":http://github.com/andrewheiss/ah-jekyll / "Jekyll fork":http://github.com/andrewheiss/jekyll) - Custom fork that allows for custom Ruby filters in /_lib/, making tag pages simple. Also has support for caching Pygments.Uses a rakefile for deploying and building.
 * "Which Ruby CMS Should I Use?":http://whichrubycmsshouldiuse.com ("source":http://github.com/ychaker/whichrubycmsshouldiuse.com) - A project to help understand the Ruby CMS ecosystem
+* "ronin.rubyforge.org":http://ronin.rubyforge.org/ - Project website for Ronin, a Ruby platform for exploit development and security research.
