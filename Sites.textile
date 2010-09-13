@@ -39,3 +39,4 @@ It's interesting to see what designs and features others have come up with. Link
 * "IS Development Blog":http://isdevelopment.weblog.glam.ac.uk - Uni of Glamorgan Development blog (in development!)
 * "Bernard 'Imanel' Potocki":http://imanel.org (Using "Henrik's Jekyll fork":http://github.com/henrik/jekyll)
 * "Matías Flores":http://matflores.com ("fork":http://github.com/matflores/jekyll)
+* "Stefan Saasen":http://www.juretta.com
