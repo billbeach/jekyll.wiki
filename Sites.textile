@@ -199,3 +199,4 @@ It's interesting to see what designs and features others have come up with. Link
 * "grepthepipe":http://grepthepipe.com - personal blog of @leifg
 * "NiftySchool language school administration software blog":http://blog.niftyschool.com - blog of the NiftySchool platform, includes disqus comments
 * "Skroutz.gr Developer blog":http://team.skroutz.gr/ - Developer Blog of Skroutz.gr, the greek price comparison site.
+* "Dejan Simic":http://rors.org ("source":http://github.com/dejan/blog) -- personal blog
