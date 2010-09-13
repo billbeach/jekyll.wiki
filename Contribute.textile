@@ -4,8 +4,6 @@ So you've got an awesome idea to throw into Jekyll. Great! Please keep the follo
 * If you're creating a small fix or patch to an existing feature, just a simple test will do. Please stay in the confines of the current test suite and use "Shoulda":http://github.com/thoughtbot/shoulda/tree/master and "RR":http://github.com/btakita/rr/tree/master.
 * If it's a brand new feature, make sure to create a new "Cucumber":http://github.com/aslakhellesoy/cucumber/tree/master feature and reuse steps where appropriate. Also, whipping up some documentation in your fork's wiki would be appreciated, and once merged it will be transferred over to the main wiki.
 
-Here's the most direct way to get your work merged into the project:
-
 h2. Dependencies
 
 <pre>
@@ -16,6 +14,7 @@ sudo gem install thoughtbot-shoulda
 
 h2. Workflow
 
+Here's the most direct way to get your work merged into the project:
 # Fork the project
 # Clone down your fork ( @git clone git://github.com/mojombo/jekyll.git@ )
 # Create a topic branch to contain your change ( @git checkout -b my_awesome_feature@ )
