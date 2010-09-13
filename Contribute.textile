@@ -4,13 +4,16 @@ So you've got an awesome idea to throw into Jekyll. Great! Please keep the follo
 * If you're creating a small fix or patch to an existing feature, just a simple test will do. Please stay in the confines of the current test suite and use "Shoulda":http://github.com/thoughtbot/shoulda/tree/master and "RR":http://github.com/btakita/rr/tree/master.
 * If it's a brand new feature, make sure to create a new "Cucumber":http://github.com/aslakhellesoy/cucumber/tree/master feature and reuse steps where appropriate. Also, whipping up some documentation in your fork's wiki would be appreciated, and once merged it will be transferred over to the main wiki.
 
-h2. Dependencies
+h2. Test Dependencies
+
+To run the test suite and build the gem you'll need the following gems installed:
 
 <pre>
-sudo gem install jeweler
+sudo gem install jeweler thoughtbot-shoulda redgreen rr rdiscount maruku
 sudo gem install RedCloth --version '= 4.1.0'
-sudo gem install thoughtbot-shoulda
 </pre>
+
+You'll also need "Pygments":http://pygments.org/ installed to run the features.
 
 h2. Workflow
 
