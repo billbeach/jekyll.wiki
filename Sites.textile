@@ -22,7 +22,8 @@ It's interesting to see what designs and features others have come up with. Link
 * "Anil Wadghule":http://www.anilwadghule.com/ ("source":http://github.com/anildigital/anildigital.github.com/)
 * "Basil Shkara":http://oiledmachine.com/posts -- Running Jekyll with a tag structure.
 * "Elijah Miller / jqr":http://jqr.github.com/ ("source":http://github.com/jqr/jqr.github.com)
-* "Tate Johnson":http://tatey.com ("source":http://github.com/tatey/tatey.com/tree/master)
+* "Tate Johnson":http://tatey.com ("source":http://github.com/tatey/tatey.com/tree/master / "Jekyll fork":http://github.com/tatey/jekyll)
+Custom fork with support for LESS and Growl notifications.
 * "Jens Neuhalfen":http://neuhalfen.name
 * "zegoggl.es":http://zegoggl.es ("source":http://github.com/jberkel/zegoggl.es  / "Jekyll fork":http://github.com/jberkel/jekyll/) -- based on Henrik's "fork":http://github.com/henrik/jekyll and "blog":http://henrik.nyh.se
 * "Pencil Case Studios":http://pencilcasestudios.github.com/ ("source":http://github.com/pencilcasestudios/pencilcasestudios.github.com)
