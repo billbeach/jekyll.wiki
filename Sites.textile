@@ -59,4 +59,4 @@ It's interesting to see what designs and features others have come up with. Link
 * "Relatively Early Development":http://relativelyearly.com ("source":http://github.com/relativelyearly/relativelyearly.github.com/tree)
 * "Ali Polatel":http://alip.github.com/ ("source":http://github.com/alip/alip.github.com/tree/master)
 * "Under the hat, a weblog written by 10to1":http://blog.10to1.be
-* "Dmitry Belitsky":http://belitsky.info ("source":http://github.com/dab/belitsky.info/tree/master)
+* "Dmitry Belitsky":http://belitsky.info (Worked on Jekyll with Compass &mdash; "source":http://github.com/dab/belitsky.info/tree/master)
