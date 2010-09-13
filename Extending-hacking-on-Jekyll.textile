@@ -1,0 +1,4 @@
+Examples and links to various extensions/hackings on Jekyll.
+
+"Blogging with Git, Emacs and Jekyll":http://metajack.im/2009/01/23/blogging-with-git-emacs-and-jekyll/
+"Integrating Twitter with Jekyll":http://www.justkez.com/integrating-twitter-with-jekyll/
