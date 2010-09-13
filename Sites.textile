@@ -113,3 +113,4 @@ Custom fork with support for LESS and Growl notifications.
 * "Rack-Jekyll":http://github.com/bry4n/rack-jekyll - Transform your Jekyll application into Rack application ("Heroku Demo":http://bry4n.heroku.com/)
 * "Drivemeup carpooling":http://drivemeup.github.com/ ("source":http://github.com/drivemeup/drivemeup.github.com)  —Drivemeup Blog (English and French) 
 * "mojobojo":http://boj.github.com/ ("source":http://github.com/boj/boj.github.com) - Simple personal blog.
+* "ridcully.info":http://ridcully.info/ - Personal blog (in German)
