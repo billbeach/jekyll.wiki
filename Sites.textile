@@ -9,6 +9,7 @@ It's interesting to see what designs and features others have come up with. Link
 * "überduper":http://danhixon.github.com/ ("source":http://github.com/danhixon/danhixon.github.com)
 * "The Pug Automatic":http://henrik.nyh.se ("source":http://github.com/henrik/henrik.nyh.se / "Jekyll fork":http://github.com/henrik/jekyll)
   Custom fork with Haml, Sass etc. Single page for tags with per-tag anchors. Single page archive by year/month.
+* "Wael Nasreddine":http://wael.nasreddine.com/ (forked from George Ombo)
 * "Paperplanes":http://www.paperplanes.de/ ("source":http://github.com/mattmatt/paperplanes / "Jekyll fork":http://github.com/mattmatt/jekyll/)
 * "Tagaholic":http://tagaholic.me ("source":http://github.com/cldwalker/cldwalker.github.com) Machine tags and js are used to organize posts and calculate related posts.
 * "Thomas Glasgow":http://www.thomasglasgow.com --- Personnal website of a french engineer and entrepreneur.
