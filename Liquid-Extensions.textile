@@ -12,13 +12,13 @@ h3. XML Escape
 
 Escape some text for use in XML.
 
-<code>{{ post.content | xml_escape }}</code>
+<code>{{ page.content | xml_escape }}</code>
 
 h3. Number of Words
 
 Count the number of words in some text.
 
-<code>{{ post.content | number_of_words }}</code> => @1337@
+<code>{{ page.content | number_of_words }}</code> => @1337@
 
 h3. Array to Sentence
 
