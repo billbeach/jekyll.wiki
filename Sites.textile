@@ -203,3 +203,4 @@ It's interesting to see what designs and features others have come up with. Link
 * "Dejan Simic":http://rors.org ("source":http://github.com/dejan/blog) -- personal blog
 * "Fabrizio Fantini":http://www.fantini.name - personal website and blog of Fabrizio Fantini
 * "Ben Vinegar":http://benv.ca
+* "Mihail Szabolcs":http://www.szabster.net/ ("source":http://github.com/icebreaker/szabster.net)
