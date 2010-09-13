@@ -15,6 +15,13 @@ sudo gem install RedCloth --version '= 4.1.0'
 
 You'll also need "Pygments":http://pygments.org/ installed to run the features.
 
+Before you start, run the tests and make sure that pass (to confirm your environment is all good):
+
+<pre>
+rake test
+rake features
+</pre>
+
 h2. Workflow
 
 Here's the most direct way to get your work merged into the project:
