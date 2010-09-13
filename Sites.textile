@@ -125,3 +125,4 @@ Custom fork with support for LESS and Growl notifications.
 * "Levent Ali":http://purebreeze.com/ - Business and blog for freelance technologist Levent Ali
 * "Codigo Ergo Sum":http://codigoergosum.com/ ("source":http://github.com/balinterdi/balinterdi.github.com) - Balint Erdi's personal tech blog.
 * "alpinegizmo.com":http://alpinegizmo.com - David Anderson's personal blog ("source":http://github.com/alpinegizmo/alpinegizmo.com)
+* "Neil Grogan":http://dueyfinster.github.com - Neil Grogan's personal blog ("source":http://github.com/dueyfinster/dueyfinster.github.com)
