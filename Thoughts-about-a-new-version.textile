@@ -4,7 +4,7 @@ It is very easy to point a finger at an existing project and shout "problem". As
 
 This page discusses enchantments and __quirk fixes__ that would break the API of jekyll. 
 
-Definition: The API for jekyll is the `site` object and all [[children|usage]].
+Definition for this discussion: The API for jekyll is the `site` object and all [[children|usage]].
 
 h2. jekyll with a software engineers eyes
 
