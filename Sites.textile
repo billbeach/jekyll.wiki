@@ -192,3 +192,4 @@ It's interesting to see what designs and features others have come up with. Link
 * "Infochimps Data API":http://api.infochimps.com -- front-end and documentation for the API of @infochimps.
 * "Realized: A blog about stock portfolio management":http://blog.realized-app.com/ -- based on Henrik’s fork; blog for "realized-app.com":http://realized-app.com  
 * "Utilise.ca":http://utilise.ca/ — A french-canadian version of "_The Setup_":http://usesthis.com ("source":http://github.com/remiprev/utilise.ca)
+* "Dan Loewenherz":http://dlo.github.com/ ("source":http://github.com/dlo/dlo.github.com) -- personal blog of @dwlz, influenced by "mojombo.github.com":http://mojombo.github.com.
