@@ -126,3 +126,4 @@ Custom fork with support for LESS and Growl notifications.
 * "Codigo Ergo Sum":http://codigoergosum.com/ ("source":http://github.com/balinterdi/balinterdi.github.com) - Balint Erdi's personal tech blog.
 * "alpinegizmo.com":http://alpinegizmo.com - David Anderson's personal blog ("source":http://github.com/alpinegizmo/alpinegizmo.com)
 * "Neil Grogan":http://dueyfinster.github.com - Neil Grogan's personal blog ("source":http://github.com/dueyfinster/dueyfinster.github.com)
+* "Golf Application Server Documentation":http://golf.github.com ("source":http://github.com/golf/golf.github.com) - Documentation for Golf app developers.
