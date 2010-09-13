@@ -49,7 +49,7 @@ It's interesting to see what designs and features others have come up with. Link
 * "Paolo Dona: not (yet) entrepreneur":http://paolodona.com ("source":http://github.com/paolodona/paolodona.com)
 * "Łukasz Adamczak":http://czak.pl - Polish only, but you want to see it
 * "Joel Bradbury":http://joelbradbury.net ("source":http://github.com/joelbradbury/joelbradbury.github.com) - My personal blog, things on software and web development.
-* "Morten Liebach":http://zentience.org ("source":http://github.com/Liebach/zentience.org / using "Henrik's Jekyll fork":http://github.com/henrik/jekyll) - Served from a "Soekris net4801":http://soekris.com/net4801.htm.
+* "Morten Liebach":http://lieba.ch/ ("source":http://github.com/Liebach/liebach.github.com) Personal blog & website - served from a "Soekris net4801":http://soekris.com/net4801.htm with OpenBSD.
 * "Andrew Benton":http://hellosorld.com ("source":http://github.com/stanleydrew/hellosorld.git) - Personal blog on software, development, web technologies, general startup stuff
 * "Mike Champion":http://graysky.org/
 * "Brandon Mathis":http://brandonmathis.com ("source":http://github.com/imathis/design-enthusiast/ using "Henrik's Jekyll fork":http://github.com/henrik/jekyll) - Personal blog on interactive design and my work portfolio
