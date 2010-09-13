@@ -20,3 +20,4 @@ It's interesting to see what designs and features others have come up with. Link
 * "Elijah Miller / jqr":http://jqr.github.com/ ("source":http://github.com/jqr/jqr.github.com)
 * "Tate Johnson":http://tatey.com ("source":http://github.com/tatey/tatey.com/tree/master)
 * "Jens Neuhalfen":http://neuhalfen.name
+* "zegoggl.es":http://zegoggl.es ("source":http://github.com/jberkel/zegoggl.es  / "Jekyll fork":http://github.com/jberkel/jekyll/) -- based on Henrik's "fork":http://github.com/henrik/jekyll and "blog":http://henrik.nyh.se
