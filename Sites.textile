@@ -144,3 +144,6 @@ Custom fork with support for LESS and Growl notifications.
 * "Jekyll + 960.gs":http://code.btbytes.com/jekyll_960/index.html ("source":http://github.com/btbytes/jekyll_960) - 960.gs based template for Jekyll. Uses good default fonts (Inconsolata for monospace and Droid for headings).
 * "Datakrup.com":http://www.datakrup.com - Ferhat Ziba's personal blog ("source":http://github.com/fero46/datakrup.com) - Theme inspired by textmate theme 'midnight'
 * "Marko Anastasov":http://www.marko.anastasov.name - personal site and blog.
+* "Juan Reyero":http://juanreyero.com - site and blog written in "Org-mode":http://orgmode.org.  The blog is exported to Jekyll using "Org-jekyll":http://juanreyero.com/open/org-jekyll/
+* "Greater Skies":http://greaterskies.com - multi-language educational site written in "Org-mode":http://orgmode.org.  "Source":http://github.com/juanre/Greater-Skies .
+* "Junto al camino":http://juntoalcamino.com - personal blog in Spanish. 
