@@ -6,3 +6,4 @@ h2. Integrating with Git
 
 h2. Other hacks
 * "Integrating Twitter with Jekyll":http://www.justkez.com/integrating-twitter-with-jekyll/
+* "'My Jekyll Fork' - Mike West":http://mikewest.org/2009/11/my-jekyll-fork
