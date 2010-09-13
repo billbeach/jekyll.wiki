@@ -123,7 +123,7 @@ Custom fork with support for LESS and Growl notifications.
 * "mojobojo":http://boj.github.com/ ("source":http://github.com/boj/boj.github.com) - Simple personal blog.
 * "ridcully.info":http://ridcully.info/ - Personal blog (in German)
 * "jouire.com":http://jouire.com/ - Personal blog
-* "PseudoWeb.net":http://pseudoweb.net/ ("source":http://github.com/icco/icco.github.com)
+* "PseudoWeb.net":http://pseudoweb.net/ ("source":http://github.com/icco/pseudoweb)
 * "paradigmatic's playground":http://paradigmatic.streum.org - contains articles about Jekyll tricks.
 * "algorithmique.net":http://algorithmique.net - Personal blog (French)
 * "Jordan Bracco":http://webs.ly - Personal blog & website in french ("source":http://github.com/webs/webs.ly)
