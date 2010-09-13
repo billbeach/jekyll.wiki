@@ -64,4 +64,4 @@ $ export PASS=dbpass
 $ ruby -r './lib/jekyll/converters/mephisto' -e 'Jekyll::Mephisto.process( "#{ENV["DB"]}", "#{ENV["USER"]}", "#{ENV["PASS"]}")’
 </pre>
 
-
+Need to import Mephisto comments too? Here's some "nice code":http://github.com/mokolabs/mokolabs.github.com/blob/master/_import/comments.rb to get you started.
