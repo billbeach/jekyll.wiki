@@ -11,7 +11,7 @@ These converters are part of the Jekyll gem. There's probably a better way to do
 # Install "open_gem":http://github.com/adamsanderson/open_gem (unless you already have it)
 # Type gem open jekyll
 # Open lib/jekyll/converters/
-# Copy csv.rsb to _import
+# Copy csv.rb to _import
 # Copy your converter of choice (mephisto.rb, etc.) to _import
 # Navigate to the _import directory via terminal
 # Run the respective commands below.
