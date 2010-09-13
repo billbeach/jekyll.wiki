@@ -117,3 +117,4 @@ Custom fork with support for LESS and Growl notifications.
 * "jouire.com":http://jouire.com/ - Personal blog
 * "PseudoWeb.net":http://pseudoweb.net/ ("source":http://github.com/icco/icco.github.com)
 * "paradigmatic's playground":http://paradigmatic.streum.org - contains articles about Jekyll tricks.
+* "algorithmique.net":http://algorithmique.net - Personal blog (French)
