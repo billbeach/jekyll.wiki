@@ -2,7 +2,7 @@ Jekyll allows you to concoct your sites in any way you can dream up. The followi
 
 # Command-line flags
 # Configuration file settings
-# Defaults (listed below)
+# Defaults
 
 h2. Configuration Settings
 
