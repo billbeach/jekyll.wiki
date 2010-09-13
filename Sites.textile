@@ -76,4 +76,4 @@ It's interesting to see what designs and features others have come up with. Link
 * "Kaspar Schiess":http://blog.absurd.li ("source":http://github.com/kschiess/blog.absurd.li)
   Very minimal theme, using a haml/sass enabled fork.
 * "RFelix.com":http://rfelix.com/ ("Jekyll fork":http://github.com/rfelix/jekyll)
-  Custom fork that has a category iterator so category page listing is now automatic(http://rfelix.com/topics); added a shorten filter to liquid; folders under _posts are now considered categories; and added a new type of permalink that uses pretty but doesn't contain the category in the URL. All modifications come with tests.
+  Custom fork that has a category iterator so category page listing is now automatic("http://rfelix.com/topics":http://rfelix.com/topics); added a shorten filter to liquid; folders under _posts are now considered categories; and added a new type of permalink that uses pretty but doesn't contain the category in the URL. All modifications come with tests.
