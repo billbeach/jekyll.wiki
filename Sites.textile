@@ -31,3 +31,4 @@ It's interesting to see what designs and features others have come up with. Link
 * "tychoish":http://www.tychoish.com ("source":http://github.com/tychoish/tychoish.com) - A daily blog with 1300 entries, with jekyll-inspiration from metajack.im 
 * "Cory Ondrejka":http://cory.github.com/ ("source":http://github.com/cory/cory.github.com/tree/master) - My regularly updated personal blog, talks, open source projects, etc
 * "Marten Veldthuis":http://marten.veldthuis.com ("source":http://github.com/marten/marten.veldthuis.com/tree/master / "Jekyll fork":http://github.com/marten/jekyll) - Both a regular blog and a photoblog. Some minor modifications to Jekyll to browse prev/next within category
+* "Alex Payne":http://al3x.net ("source":http://github.com/al3x/al3x.github.com/tree/master)
