@@ -50,4 +50,4 @@ On Ubuntu:
 
 On Gentoo:
 @sudo emerge -av dev-python/pygments@
-<a href="http://www.professays.com/">essay help> from professional essay writers
+<a href="http://www.professays.com/">essay help</a> from professional essay writers
