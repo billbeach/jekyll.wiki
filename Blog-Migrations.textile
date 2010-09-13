@@ -65,11 +65,3 @@ $ ruby -r './lib/jekyll/converters/mephisto' -e 'Jekyll::Mephisto.process( "#{EN
 </pre>
 
 Need to import Mephisto comments too? Here's some "nice code":http://github.com/mokolabs/mokolabs.github.com/blob/master/_import/comments.rb to get you started.
-
-h3. UK Sites
-
-"Assignment":http://www.theassignments.co.uk/
-"Coursework":http://www.thecoursework.co.uk/
-"Thesis":http://www.theonlinethesis.co.uk/
-"Dissertation":http://www.thedissertation.co.uk/
-"Essay":http://www.theessay.co.uk/
