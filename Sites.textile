@@ -44,3 +44,4 @@ It's interesting to see what designs and features others have come up with. Link
 * "Eric Johnson":http://el-studio.com/ ("fork":http://github.com/elstudio/jekyll) - Fork sorts tags alphabetically by key
 * "Michael Nhat":http://michaelnhat.com/ - Great music, simple design
 * "Superfeedr's Blog":http://superfeedr.com/ - Real-time cloudy thoughts from a super-hero
+* "Jason Toy":http://jtoy.net ("source":http://github.com/jtoy.net/jtoyblog)
