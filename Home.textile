@@ -4,7 +4,15 @@ Jekyll is a simple, blog aware, static site generator. It takes a template direc
 
 h3. Getting Started
 
-# [[Install]] the gem
-# Read up about its [[Usage]] and [[Configuration]]
-# Take a gander at some existing [[Sites]]
-# Fork and [[Contribute]] your own modifications
+* [[Install]] the gem
+* Read up about its [[Usage]] and [[Configuration]]
+* Take a gander at some existing [[Sites]]
+* Fork and [[Contribute]] your own modifications
+
+h3. Diving In
+
+* [[Migrate|Blog Migrations]] from your previous system
+* Learn how the [[YAML Front Matter]] works
+* Put information on your site with [[Template Data]]
+* Customize the [[Permalinks]] your posts are generated with
+* Use the built-in [[Liquid Extensions]] to make your life easier
