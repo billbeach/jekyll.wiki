@@ -23,14 +23,14 @@ TMP_GIT_CLONE=$HOME/tmp/myrepo
 PUBLIC_WWW=/var/www/myrepo
 
 git clone $GIT_REPO $TMP_GIT_CLONE
-jekyll $TMP_GIT_CLONE $PUBLIC_WWW
+jekyll --no-auto $TMP_GIT_CLONE $PUBLIC_WWW
 rm -Rf $TMP_GIT_CLONE
 exit
 </code></pre>
 
 Finally do the following on any users laptop that needs to be able to deploy
 
-<pre><code>laptops$ git remote add deploy deployer@myserver.com/~/myrepo.git</code></pre>
+<pre><code>laptops$ git remote add deploy deployer@myserver.com:~/myrepo.git</code></pre>
 
 Deploying is now as easy as telling nginx or apache to look at /var/www/myrepo and running the following:
 
