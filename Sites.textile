@@ -62,3 +62,4 @@ It's interesting to see what designs and features others have come up with. Link
 * "Dmitry Belitsky":http://belitsky.info (Worked on Jekyll with Compass &mdash; "source":http://github.com/dab/belitsky.info/tree/master)
 * "ozmm.org":http://ozmm.org
 * "Jamie van Dyke":http://www.jamievandyke.com/ Blog, with atom feed, sitemap and pygments for syntax highlighting. ("source":https://github.com/fearoffish/jamievandyke.com/tree)
+* "blindgaenger":http://blog.blindgaenger.net/ (based on "Jonas Bonér's":http://github.com/jboner/jboner.github.com great fork)
