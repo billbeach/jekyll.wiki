@@ -98,3 +98,4 @@ It's interesting to see what designs and features others have come up with. Link
 * "Avand":http://avandamiri.com — personal site and blog of Avand Amiri
 * "m4n":http://m4n.github.com/ ("source":http://github.com/m4n/m4n.github.com/)
 * "Aaron Kalin":http://www.martinisoftware.com/ ("source":http://github.com/martinisoft/martinisoft.github.com)
+* "Bryan Goines":http://bry4n.ffiirree.com/ ("source":http://github.com/bry4n/bry4n.github.com)
