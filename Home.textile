@@ -16,4 +16,4 @@ h3. Diving In
 * Learn how the [[YAML Front Matter]] works
 * Put information on your site with [[Template Data]]
 * Customize the [[Permalinks]] your posts are generated with
-* Use the built-in [[Liquid Extensions]] to make your life easier.
+* Highlight code, include other files, and transform text with [[Liquid Extensions]].
