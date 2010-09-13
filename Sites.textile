@@ -51,5 +51,5 @@ It's interesting to see what designs and features others have come up with. Link
 * "Morten Liebach":http://zentience.org ("source":http://github.com/Liebach/zentience.org / using "Henrik's Jekyll fork":http://github.com/henrik/jekyll) - Served from a "Soekris net4801":http://soekris.com/net4801.htm.
 * "Andrew Benton":http://hellosorld.com ("source":http://github.com/stanleydrew/hellosorld.git) - Personal blog on software, development, web technologies, general startup stuff
 * "Mike Champion":http://graysky.org/
-* "Brandon Mathis":http://brandonmathis.com ("source":http://github.com/imathis/design-enthusiast/ using "Henrik's Jekyll fork":http://github.com/henrik/jekyll)
+* "Brandon Mathis":http://brandonmathis.com ("source":http://github.com/imathis/design-enthusiast/ using "Henrik's Jekyll fork":http://github.com/henrik/jekyll) - Personal blog on interactive design and my work portfolio
 * "80KV":http://80kv.com ("source":http://github.com/crossblaim/80kv-jekyll/tree/master) - Personal blog of Claudio Perez Gamayo, english and spanish
