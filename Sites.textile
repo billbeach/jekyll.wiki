@@ -122,3 +122,4 @@ Custom fork with support for LESS and Growl notifications.
 * "webs' code labs":http://code.webs.ly - github page & english blog ("source":http://github.com/webs/webs.github.com)
 * "Rendered Text":http://renderedtext.com - Company web site and blog
 * "senoj.net":http://www.senoj.net - Stephen Jones's personal blog ("source":http://github.com/stephenjones/stephenjones.github.com)
+* "Levent Ali":http://purebreeze.com/ - Business and blog for freelance technologist Levent Ali
