@@ -193,3 +193,4 @@ It's interesting to see what designs and features others have come up with. Link
 * "Realized: A blog about stock portfolio management":http://blog.realized-app.com/ -- based on Henrik’s fork; blog for "realized-app.com":http://realized-app.com  
 * "Utilise.ca":http://utilise.ca/ — A french-canadian version of "_The Setup_":http://usesthis.com ("source":http://github.com/remiprev/utilise.ca)
 * "Dan Loewenherz":http://dlo.github.com/ ("source":http://github.com/dlo/dlo.github.com) -- personal blog of @dwlz, influenced by "mojombo.github.com":http://mojombo.github.com.
+* "Tony Landis":http://tonylandis.com ("source":http://github.com/tony-landis/tony-landis.github.com) -- personal blog of @tony_landis based on "mojombo.github.com":http://mojombo.github.com for now.
