@@ -54,3 +54,11 @@ On Ubuntu:
 
 On Gentoo:
 @sudo emerge -av dev-python/pygments@
+
+h2. Related Sites
+
+* "Buy essay":http://www.buy-essay-online.com
+* "buy thesis":http://www.buy-thesis-online.com
+* "buy research paper":http://www.buy-researchpaper-online.com
+* "buy term paper":http://www.buy-termpaper-online.com
+* "buy dissertation":http://www.buy-dissertation-online.com
