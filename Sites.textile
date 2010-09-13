@@ -187,3 +187,4 @@ It's interesting to see what designs and features others have come up with. Link
 * "Seattle Xcoders":http://seattlexcoders.org/ ("source":http://github.com/xcoders/xcoders.github.com) - Seattle Xcoders Mac developer group web site
 * "the art journal":http://www.artkauffman.com/ - personal blog of "@silentrhythms":http://twitter.com/silentrhythms/
 * "Ginzametrics SEO Dashboard":http://ginzametrics.com - SEO Dashboard for marketing reporting and analytics
+* "listbot.org":http://listbot.org -- personal blog of @polera
