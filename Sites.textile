@@ -60,3 +60,4 @@ It's interesting to see what designs and features others have come up with. Link
 * "Ali Polatel":http://alip.github.com/ ("source":http://github.com/alip/alip.github.com/tree/master)
 * "Under the hat, a weblog written by 10to1":http://blog.10to1.be
 * "Dmitry Belitsky":http://belitsky.info (Worked on Jekyll with Compass &mdash; "source":http://github.com/dab/belitsky.info/tree/master)
+* "ozmm.org":http://ozmm.org
