@@ -70,4 +70,4 @@ It's interesting to see what designs and features others have come up with. Link
 * "XB Labs Blog":http://blog.xblabs.com
 * "Langalot Blog":http://blog.langalot.com
 * "AppDen":http://appden.com ("source":http://github.com/appden/appden.github.com)
-* "Guestlist":http://www.guestlistapp.com
+* "Guestlist":http://www.guestlistapp.com - marketing website for Guestlist, an event registration app
