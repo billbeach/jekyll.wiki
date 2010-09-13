@@ -94,3 +94,4 @@ It's interesting to see what designs and features others have come up with. Link
 * "Domain51":http://domain51.com/ - Site for "tswicegood's":http://github.com/tswicegood/ business. ("source":http://github.com/tswicegood/domain51.com/)
 * "David Parker":http://davidwparker.com - Portfolio and Blog
 * "Mottr.am":http://mottr.am ("source":http://github.com/mottram/mottram) - a weblog with comments via Twitter hashtags.
+* "kle•pas":http://klepas.org ("source":http://github.com/klepas/klepas.org/) — personal site of Simon Pascal Klein
