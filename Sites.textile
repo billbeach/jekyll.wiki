@@ -148,3 +148,4 @@ Custom fork with support for LESS and Growl notifications.
 * "Greater Skies":http://greaterskies.com - multi-language educational site written in "Org-mode":http://orgmode.org.  "Source":http://github.com/juanre/Greater-Skies .
 * "Junto al camino":http://juntoalcamino.com - personal blog in Spanish. 
 * "dumb-bunny.com":http://www.dumb-bunny.com ("source":http://github.com/pui/pui.github.com) - Erica Kwan's personal blog 
+* "The Ruby Reflector - Jekyll":http://rubyreflector.com/Jekyll - Jekyll News
