@@ -100,3 +100,4 @@ It's interesting to see what designs and features others have come up with. Link
 * "Aaron Kalin":http://www.martinisoftware.com/ ("source":http://github.com/martinisoft/martinisoft.github.com)
 * "Bryan Goines":http://bry4n.ffiirree.com/ ("source":http://github.com/bry4n/bry4n.github.com)
 * "Mutelight":http://mutelight.org/ ("source":http://github.com/fyrerise/mutelight) — blog for engineer/developer Brandur Leach
+* "Vanity":http://vanity.labnotes.org — Experiment Driven Development framework for Rails
