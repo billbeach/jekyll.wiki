@@ -108,4 +108,4 @@ Custom fork with support for LESS and Growl notifications.
 * "Damien Mathieu":http://42.dmathieu.com ("source":http://github.com/dmathieu/dmathieu.github.com/)
 * "Ruby on ZiGzAg":http://zigzag.github.com ("source":http://github.com/zigzag/zigzag.github.com/)
 * "wulfovitch.net":http://wulfovitch.net — Personal blog covering programming topics
-* "SaForge":http://www.saforge.com - Personal 2nd blog of Emanuel-S (in German)
+* "SaForge":http://www.saforge.com - Personal blog of Emanuel-S (in German)
