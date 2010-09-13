@@ -68,3 +68,4 @@ It's interesting to see what designs and features others have come up with. Link
 * "Patrick Crosby":http://blog.patrickcrosby.com
 * "XB Labs Blog":http://blog.xblabs.com
 * "Langalot Blog":http://blog.langalot.com
+* "AppDen":http://appden.com ("source":http://github.com/appden/appden.github.com)
