@@ -43,3 +43,4 @@ It's interesting to see what designs and features others have come up with. Link
 * "Jason Rudolph":http://jasonrudolph.com ("source":http://github.com/jasonrudolph/jasonrudolph.com) - Tags implemented with JavaScript to build URL for Google Custom Search Engine
 * "Eric Johnson":http://el-studio.com/ ("fork":http://github.com/elstudio/jekyll) - Fork sorts tags alphabetically by key
 * "Michael Nhat":http://michaelnhat.com/ - Great music, simple design
+* "Superfeedr's Blog":http://superfeedr.com/ - Real-time cloudy thoughts from a super-hero
