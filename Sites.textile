@@ -40,3 +40,4 @@ It's interesting to see what designs and features others have come up with. Link
 * "Bernard 'Imanel' Potocki":http://imanel.org (Using "Henrik's Jekyll fork":http://github.com/henrik/jekyll)
 * "Matías Flores":http://matflores.com ("fork":http://github.com/matflores/jekyll)
 * "Stefan Saasen":http://www.juretta.com
+* "Jason Rudolph":http://jasonrudolph.com ("source":http://github.com/jasonrudolph/jasonrudolph.github.com) - Tags implemented with JavaScript to build URL for Google Custom Search Engine
