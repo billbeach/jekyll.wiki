@@ -210,3 +210,4 @@ It's interesting to see what designs and features others have come up with. Link
 * "Ben Hoskings":http://benhoskin.gs/ ("source":http://github.com/benhoskings/benhoskin.gs)
 * "Johnson Page":http://johnsonpage.org/ ("source":http://github.com/jwpage/johnsonpage-blog)
 * "Atompad":http://atompad.com/ ("source":http://github.com/johnantoni/johnantoni.github.com) based on mojombo's site, slowly adding to it other stuff, ported from red91.com
+* "Flood Magazine":http://floodmagazine.com/
