@@ -11,3 +11,5 @@ Another way to deploy your jekyll site is to use rake, highline, and net-ssh, li
 h2. rsync
 
 Just generate the @_site@ and rsync it, e.g. with a @tasks/deploy@ "shell script":http://github.com/henrik/henrik.nyh.se/blob/master/tasks/deploy.
+
+There's even "a TextMate command":http://gist.github.com/214959 to run this script.
