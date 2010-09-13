@@ -1,0 +1,1 @@
+If you store your jekyll site in git, it's pretty easy to automate the deployment process by setting up a post-update hook in your git repository, "like this":http://www.taknado.com/en/2009/03/26/deploying-a-jekyll-generated-site/.
