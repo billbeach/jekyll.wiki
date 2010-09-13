@@ -188,3 +188,4 @@ It's interesting to see what designs and features others have come up with. Link
 * "Ginzametrics SEO Dashboard":http://ginzametrics.com - SEO Dashboard for marketing reporting and analytics
 * "listbot.org":http://listbot.org -- personal blog of @polera
 * "Developing Ego":http://developingego.com -- personal and dev blog of @ltw_
+* "jain basil aliyas.":http://jainbasil.net/ ("source":http://github.com/jainbasil/jain.basil.aliyas.blog) – Jain Basil Aliyas's personal blog/website
