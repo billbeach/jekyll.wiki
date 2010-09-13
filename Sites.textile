@@ -124,3 +124,4 @@ Custom fork with support for LESS and Growl notifications.
 * "senoj.net":http://www.senoj.net - Stephen Jones's personal blog ("source":http://github.com/stephenjones/stephenjones.github.com)
 * "Levent Ali":http://purebreeze.com/ - Business and blog for freelance technologist Levent Ali
 * "Codigo Ergo Sum":http://codigoergosum.com/ ("source":http://github.com/balinterdi/balinterdi.github.com) - Balint Erdi's personal tech blog.
+* "alpinegizmo.com":http://alpinegizmo.com - David Anderson's personal blog ("source":http://github.com/alpinegizmo/alpinegizmo.com)
