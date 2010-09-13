@@ -25,7 +25,7 @@ It's interesting to see what designs and features others have come up with. Link
 * "Pencil Case Studios":http://pencilcasestudios.github.com/ ("source":http://github.com/pencilcasestudios/pencilcasestudios.github.com)
 * "Crantastic Blog":http://blog.crantastic.org/ ("source":http://github.com/hadley/crantastic/tree/gh-pages)
 * "Second Drawer":http://seconddrawer.com.au/
-* "Tom Ward":http://tomafro.net/ ("source":http://github.com/tomafro/tomafro.github.com) - Using a Rakefile to generate tag pages and archives
+* "Tom Ward":http://tomafro.net/ ("source":http://github.com/tomafro/tomafro.net) - Using a Rakefile to generate tag pages and date based archives
 * "koraktor":http://koraktor.github.com ("source":http://github.com/koraktor/koraktor.github.com)
 * "tychoish":http://www.tychoish.com ("source":http://github.com/tychoish/tychoish.com) - A daily blog with 1300 entries, with jekyll-inspiration from metajack.im 
 * "Cory Ondrejka":http://cory.github.com/ ("source":http://github.com/cory/cory.github.com/tree/master) - My regularly updated personal blog, talks, open source projects, etc
