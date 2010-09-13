@@ -9,7 +9,7 @@ h2. Test Dependencies
 To run the test suite and build the gem you'll need the following gems installed:
 
 <pre>
-sudo gem install jeweler thoughtbot-shoulda redgreen rr rdiscount maruku RedCloth cucumber
+sudo gem install jeweler shoulda redgreen rr rdiscount maruku RedCloth cucumber
 </pre>
 
 You'll also need "Pygments":http://pygments.org/ installed to run the features.
