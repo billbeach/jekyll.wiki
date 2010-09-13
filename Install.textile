@@ -2,7 +2,7 @@ The best way to install Jekyll is via RubyGems:
 
   $ sudo gem install mojombo-jekyll -s http://gems.github.com/
 
-Jekyll requires the gems @directory_watcher@, @liquid@, @open4@, and @maruku@. These are automatically installed by the gem install command.
+Jekyll requires the gems @directory_watcher@, @liquid@, @open4@, and @maruku@ @classifier@. These are automatically installed by the gem install command.
 
 h2. LaTeX to PNG
 
