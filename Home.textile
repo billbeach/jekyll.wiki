@@ -7,6 +7,7 @@ h3. Getting Started
 * [[Install]] the gem
 * Read up about its [[Usage]] and [[Configuration]]
 * Take a gander at some existing [[Sites]]
+* Customize Jekyll with [[Plugins]]
 * Fork and [[Contribute]] your own modifications
 * Have questions? Post them on the "Mailing List":http://groups.google.com/group/jekyll-rb
 
