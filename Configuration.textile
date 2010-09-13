@@ -34,9 +34,3 @@ maruku:
   png_dir:    images/latex
   png_url:    /images/latex
 </pre>
-
-* "affordable essay":http://www.affordable-essay-online.com/
-* "affordable research paper":http://www.affordable-researchpaper-online.com/
-* "affordable thesis":http://www.affordable-thesis-online.com/
-* "affordable term paper":http://www.affordable-termpaper-online.com/
-* "affordable dissertation":http://www.affordable-dissertation-online.com/
