@@ -50,3 +50,4 @@ It's interesting to see what designs and features others have come up with. Link
 * "Joel Bradbury":http://joelbradbury.net ("source":http://github.com/joelbradbury/joelbradbury.github.com) - My personal blog, things on software and web development.
 * "Morten Liebach":http://zentience.org ("source":http://github.com/Liebach/zentience.org / using "Henrik's Jekyll fork":http://github.com/henrik/jekyll) - Served from a "Soekris net4801":http://soekris.com/net4801.htm.
 * "Andrew Benton":http://hellosorld.com ("source":http://github.com/stanleydrew/hellosorld.git) - Personal blog on software, development, web technologies, general startup stuff
+* "Mike Champion":http://graysky.org/
