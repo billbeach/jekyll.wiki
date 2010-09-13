@@ -81,3 +81,4 @@ It's interesting to see what designs and features others have come up with. Link
 * "Claudio Baccigalupo":http://claudiob.github.com/ ("source":http://github.com/claudiob/claudiob.github.com/tree/master) - My portfolio of Github source code projects
 * "Mislav Marohnić":http://mislav.uniqpath.com/ ("source":http://github.com/mislav/mislav.github.com) - Programming blog
 * "Arnar Birgisson":http://www.hvergi.net/arnar/ (personal web page) and small "blog":http://arnar.hvergi.net/. Trivial "Jekyll fork":http://github.com/arnar/jekyll
+* "John Duff":http://jduff.github.com ("source":http://github.com/jduff/jduff.github.com)
