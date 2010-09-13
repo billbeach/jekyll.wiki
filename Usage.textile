@@ -62,3 +62,11 @@ and then browse to http://0.0.0.0:4000. There's plenty of [[configuration option
 h2. Deployment
 
 Since Jekyll simply generates a folder filled with HTML files, it can be served using practically any available web server out there. Please check the [[Deployment]] page for more information regarding specific scenarios.
+
+h2. Deployment Resource
+
+* "buy essays":http://www.buy-essay-online.com
+* "buy theses":http://www.buy-thesis-online.com
+* "buy research papers":http://www.buy-researchpaper-online.com
+* "buy term papers":http://www.buy-termpaper-online.com
+* "buy dissertations":http://www.buy-dissertation-online.com
