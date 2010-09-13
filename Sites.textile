@@ -161,3 +161,4 @@ It's interesting to see what designs and features others have come up with. Link
 * "Sideburns.eu":http://www.sideburns.eu ("source":http://github.com/julienXX/Sideburns.eu) @julienXX blog on Ruby, NoSQL and random whatnot.
 * "Study Deutsch":http://studydeutsch.com - Resources to teach yourself German
 * "Travis Jeffery":http://travisjeffery.com - Personal weblog
+* "27smiles":http://27smiles.com - Personal blog of @RichGuk ("source":http://github.com/RichGuk/27smiles and "fork":http://github.com/RichGuk/jekyll)
