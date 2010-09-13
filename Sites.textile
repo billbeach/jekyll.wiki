@@ -211,7 +211,6 @@ It's interesting to see what designs and features others have come up with. Link
 * "Johnson Page":http://johnsonpage.org/ ("source":http://github.com/jwpage/johnsonpage-blog)
 * "Atompad":http://atompad.com/ ("source":http://github.com/johnantoni/johnantoni.github.com) based on mojombo's site, slowly adding to it other stuff, ported from red91.com
 * "Flood Magazine":http://floodmagazine.com/
-* "Bjorn Arneson":http://bjornarneson.com/ - a small personal site
 * "Brighter Planet":http://brighterplanet.com runs its blog "Safety in Numbers":http://numbers.brighterplanet.com ("source":http://github.com/brighterplanet/numbers) and its static "developer site":http://brighterplanet.github.com ("source":http://github.com/brighterplanet/brighterplanet.github.com) with Jekyll
 * "Emanuel Sprosec":http://www.emanuel-s.com/ - personal portfolio 
 * "unwiredcouch.com":http://unwiredcouch.com ("source":http://github.com/mrtazz/blog)
