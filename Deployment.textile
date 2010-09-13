@@ -14,6 +14,10 @@ Just generate the @_site@ and rsync it, e.g. with a @tasks/deploy@ "shell script
 
 There's even "a TextMate command":http://gist.github.com/214959 to run this script.
 
+h2. ftp
+
+As sometimes you don't have anything else than FTP to deploy your site (not dedicated hosting), with "glynn":http://github.com/dmathieu/glynn, you can easily generate your jekyll powered website's static files and send them to your host through ftp.
+
 h2. Rack-Jekyll
 
 Easy way to deploy your site on any server (EC2, Slicehost, Heroku, etc) with "rack-jekyll":http://github.com/bry4n/rack-jekyll/. It also can run with "shotgun":http://github.com/rtomakyo/shotgun/ , "rackup":http://github.com/rack/rack , "mongrel":http://github.com/mongrel/mongrel,  "unicorn":http://github.com/defunkt/unicorn/ , and more...
