@@ -72,3 +72,4 @@ It's interesting to see what designs and features others have come up with. Link
 * "Langalot Blog":http://blog.langalot.com
 * "AppDen":http://appden.com ("source":http://github.com/appden/appden.github.com)
 * "Guestlist":http://www.guestlistapp.com - marketing website for Guestlist, an event registration app
+* "Brandon Philips":http://ifup.org/ ("source":http://ifup.org/git/?p=ifup.git;a=summary)
