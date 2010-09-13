@@ -60,4 +60,4 @@ It's interesting to see what designs and features others have come up with. Link
 * "Anthony Short":http://anthonyshort.com.au ("source":http://github.com/anthonyshort/anthonyshort.com.au) - Personal blog. Uses Compass.
 * "ESWAT":http://eswat.ca/ ("source":http://github.com/eswat/eswat.github.com) – simple blog and stuff about me
 * "testomatic.co.uk":http://testomatic.co.uk/ ("source":http://github.com/testomatic/site) - Blog on web development and programming
-* "biketowork.org.uk/":http://biketowork.org.uk/ - Site about cycle commuting
+* "Bike to work":http://biketowork.org.uk/ - Site about cycle commuting
