@@ -42,11 +42,3 @@ h2. Gotchas
 h2. Finally...
 
 Thanks! Hacking on Jekyll should be fun, and for some reason it's a pain to do so let us know so we can fix it.
-
-h2. Resource
-
-"Affordable Essays":http://www.affordable-essay-online.com/
-"Affordable Research Papesr":http://www.affordable-researchpaper-online.com/
-"Affordable Theses":http://www.affordable-thesis-online.com/
-"Affordable Term Papers":http://www.affordable-termpaper-online.com/
-"Affordable Dissertations":http://www.affordable-dissertation-online.com/
