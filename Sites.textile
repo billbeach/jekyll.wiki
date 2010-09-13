@@ -118,3 +118,5 @@ Custom fork with support for LESS and Growl notifications.
 * "PseudoWeb.net":http://pseudoweb.net/ ("source":http://github.com/icco/icco.github.com)
 * "paradigmatic's playground":http://paradigmatic.streum.org - contains articles about Jekyll tricks.
 * "algorithmique.net":http://algorithmique.net - Personal blog (French)
+* "Jordan Bracco":http://webs.ly - Personal blog & website in french ("source":http://github.com/webs/webs.ly)
+* "webs' code labs":http://code.webs.ly - github page & english blog ("source":http://github.com/webs/webs.github.com)
