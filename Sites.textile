@@ -63,4 +63,4 @@ It's interesting to see what designs and features others have come up with. Link
 * "Bike to work":http://biketowork.org.uk/ - Site about cycle commuting
 * "sem4r":http://www.sem4r.com/ - Site about sem4r ruby library
 * "iZ-smart.net IRC Network":http://www.iZ-smart.net/ - Websites of the 2nd largest German IRC Network
-* "Provence Linux User Group":http://plugfr.org/ - Website of a french LUG with posts, categories, RSS feed, sitemap, Googe CSE, …  ("source":http://github.com/plug/plugfr.org/)
+* "Provence Linux User Group":http://plugfr.org/ ("source":http://github.com/plug/plugfr.org/) Website of a french LUG with posts, categories, RSS feed, sitemap, Googe CSE, …  
