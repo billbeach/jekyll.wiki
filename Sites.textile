@@ -68,7 +68,6 @@ It's interesting to see what designs and features others have come up with. Link
 * "Jeff Kreeftmeijer":http://jeffkreeftmeijer.com/  ("source":http://github.com/jeffkreeftmeijer/jeffkreeftmeijer.com)
 * "RFelix.com":http://rfelix.com – Personal blog (Original Jekyll gem + "jekyll_ext":http://github.com/rfelix/jekyll_ext)
   My blog post on how to extend Jekyll without modifying the Jekyll gem codebase: "Jekyll Extensions -= Pain":http://rfelix.com/2010/01/19/jekyll-extensions-minus-equal-pain/
-* "27smiles":http://27smiles.com – Personal blog of @RichGuk ("source":http://github.com/RichGuk/27smiles and "fork":http://github.com/RichGuk/jekyll)
   "My extensions":http://github.com/rfelix/my_jekyll_extensions which you can also use in your own blog, using "jekyll_ext":http://github.com/rfelix/jekyll_ext:
 ** Iterable categories and tags which enables me to have an automatic category page listing and a tag cloud
 ** Folders under _posts are now considered categories
@@ -76,3 +75,4 @@ It's interesting to see what designs and features others have come up with. Link
 ** Category page generation e.g. "http://rfelix.com/topics/Programming/":http://rfelix.com/topics/Programming/
 ** Archive generation e.g. "http://rfelix.com/2010/01/":http://rfelix.com/2010/01/
 ** Post Preview on Homepage with “Continue Reading…” e.g. "http://rfelix.com":http://rfelix.com
+* "27smiles":http://27smiles.com – Personal blog of @RichGuk ("source":http://github.com/RichGuk/27smiles and "fork":http://github.com/RichGuk/jekyll)
