@@ -181,7 +181,7 @@ It's interesting to see what designs and features others have come up with. Link
 * "Jeff Kreeftmeijer":http://jeffkreeftmeijer.com/  ("source":http://github.com/jeffkreeftmeijer/jeffkreeftmeijer.com)
 * "Snort a Sprocket":http://smerpology.org/sprocket/ -- personal blog of @smerp ("source":http://bitbucket.org/smerp/snort_a_sprocket/)
 * "The iNK blot":http://novemberkilo.com -- personal blog of @novemberkilo ("source":http://github.com/novemberkilo/novemberkilo.github.com)
-* "Coding in the Rain":http://ascarter.net/ ("source":http://github.com/ascarter/ascater.github.com/) - personal blog of @ascarter
+* "Coding in the Rain":http://ascarter.net/ ("source":http://github.com/ascarter/ascarter.github.com/) - personal blog of @ascarter
 * "Al3xandr3":http://al3xandr3.github.com/ ("source":http://github.com/al3xandr3/al3xandr3.github.com)
 * "ruddzw.com":http://www.ruddzw.com/ ("source":http://github.com/ruddzw/ruddzw.com) -- personal blog of @ruddzw
 * "Seattle Xcoders":http://seattlexcoders.org/ ("source":http://github.com/xcoders/xcoders.github.com) - Seattle Xcoders Mac developer group web site
