@@ -153,3 +153,4 @@ Custom fork with support for LESS and Growl notifications.
 * "Codeography.com":http://codeography.com/ ("source":http://github.com/csexton/csexton.github.com)
 * "Jim Myhrberg":http://jimeh.me/ ("source":http://github.com/jimeh/jimeh.me) - Personal site and blog, using two jekyll projects together. One for the site, and one for the blog. Building and deployment done via a few simple rake tasks.
 * "Sven Dahlstrand":http://svendahlstrand.se/ - Sven Dahlstrand's personal blog in Swedish
+* "skim":http://sl4m.github.com/ - ruby, rails on windows environment
