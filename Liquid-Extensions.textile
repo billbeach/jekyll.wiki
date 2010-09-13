@@ -12,25 +12,25 @@ h3. XML Escape
 
 Escape some text for use in XML.
 
-@{{ post.content | xml_escape }}@
+<code>{{ post.content | xml_escape }}</code>
 
 h3. Number of Words
 
 Count the number of words in some text.
 
-@{{ post.content | number_of_words }}@ => @1337@
+<code>{{ post.content | number_of_words }}</code> => @1337@
 
 h3. Array to Sentence
 
 Convert an array into a sentence.
 
-@{{ page.tags | array_to_sentence_string }}@ => @foo, bar, and baz@
+<code>{{ page.tags | array_to_sentence_string }}</code> => @foo, bar, and baz@
 
 h3. Textilize
 
 Convert a Textile-formatted string into HTML, formatted via RedCloth
 
-@{{ page.excerpt | textilize }}@
+<code>{{ page.excerpt | textilize }}</code>
 
 h2. Tags
 
