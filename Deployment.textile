@@ -23,3 +23,7 @@ h2. Rack-Jekyll
 Easy way to deploy your site on any server (EC2, Slicehost, Heroku, etc) with "rack-jekyll":http://github.com/bry4n/rack-jekyll/. It also can run with "shotgun":http://github.com/rtomakyo/shotgun/ , "rackup":http://github.com/rack/rack , "mongrel":http://github.com/mongrel/mongrel,  "unicorn":http://github.com/defunkt/unicorn/ , and more...
 
 See rack-jekyll's "README":http://github.com/bry4n/rack-jekyll#readme
+
+h2. Jekyll-Admin for Rails
+
+If you want to maintain Jekyll inside your existing Rails app, "Jekyll-Admin":http://github.com/zkarpinski/Jekyll-Admin contains drop in code to make this possible.  See Jekyll-Admin's "README":http://github.com/zkarpinski/Jekyll-Admin/blob/master/README 
