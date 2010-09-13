@@ -28,6 +28,11 @@ h2. Pygments
 
 If you want syntax highlighting via the @{% highlight %}@ tag in your posts, you'll need to install "Pygments":http://pygments.org/.
 
-On OSX with MacPorts: @sudo port install python25 py25-pygments@
+On OSX with MacPorts:
+@sudo port install python25 py25-pygments@
 
-On Ubuntu: @sudo apt-get install python-pygments@
+Alternatively on OS X Leopard:
+@sudo easy_install Pygments@
+
+On Ubuntu:
+@sudo apt-get install python-pygments@
