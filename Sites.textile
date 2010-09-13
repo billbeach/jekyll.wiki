@@ -62,3 +62,4 @@ It's interesting to see what designs and features others have come up with. Link
 * "testomatic.co.uk":http://testomatic.co.uk/ ("source":http://github.com/testomatic/site) - Blog on web development and programming
 * "Bike to work":http://biketowork.org.uk/ - Site about cycle commuting
 * "sem4r":http://www.sem4r.com/ - Site about sem4r ruby library
+* "iZ-smart.net IRC Network":http://www.iZ-smart.net/ - Websites of the 2nd largest German IRC Network
