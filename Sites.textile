@@ -121,3 +121,4 @@ Custom fork with support for LESS and Growl notifications.
 * "Jordan Bracco":http://webs.ly - Personal blog & website in french ("source":http://github.com/webs/webs.ly)
 * "webs' code labs":http://code.webs.ly - github page & english blog ("source":http://github.com/webs/webs.github.com)
 * "Rendered Text":http://renderedtext.com - Company web site and blog
+* "senoj.net":http://www.senoj.net - Stephen Jones's personal blog ("source":http://github.com/stephenjones/stephenjones.github.com)
