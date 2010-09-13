@@ -128,3 +128,4 @@ Custom fork with support for LESS and Growl notifications.
 * "Neil Grogan":http://dueyfinster.github.com - Neil Grogan's personal blog ("source":http://github.com/dueyfinster/dueyfinster.github.com)
 * "Golf Application Server Documentation":http://golf.github.com ("source":http://github.com/golf/golf.github.com) - Documentation for Golf app developers.
 * "Jim Hansson":http://jimhansson.github.com ("source":http://github.com/jimhansson/jimhansson.github.com) - Personal blog
+* "Passing Curiosity":http://passingcuriosity.com/ ("source":http://github.com/thsutton/passingcuriosity.com/) - Personal blog with content about development and a smattering of scepticism, reading, and education.
