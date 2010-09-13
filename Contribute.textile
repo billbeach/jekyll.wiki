@@ -9,12 +9,12 @@ h2. Test Dependencies
 To run the test suite and build the gem you'll need the following gems installed:
 
 <pre>
-sudo gem install jeweler shoulda redgreen rr rdiscount maruku RedCloth cucumber
+sudo gem install shoulda redgreen rr rdiscount maruku RedCloth cucumber
 </pre>
 
 You'll also need "Pygments":http://pygments.org/ installed to run the features.
 
-Before you start, run the tests and make sure that pass (to confirm your environment is all good):
+Before you start, run the tests and make sure that they pass (to confirm your environment is configured properly):
 
 <pre>
 rake test
@@ -25,7 +25,7 @@ h2. Workflow
 
 Here's the most direct way to get your work merged into the project:
 # Fork the project
-# Clone down your fork ( @git clone git://github.com/mojombo/jekyll.git@ )
+# Clone down your fork ( @git clone git://github.com/<username>/jekyll.git@ )
 # Create a topic branch to contain your change ( @git checkout -b my_awesome_feature@ )
 # Hack away, add tests. Not necessarily in that order.
 # Make sure everything still passes by running @rake@
@@ -41,4 +41,4 @@ h2. Gotchas
 
 h2. Finally...
 
-Thanks! Hacking on Jekyll should be fun, and for some reason it's a pain to do so let us know so we can fix it.
+Thanks! Hacking on Jekyll should be fun, and if for some reason it's a pain to do so let us know so we can fix it.
