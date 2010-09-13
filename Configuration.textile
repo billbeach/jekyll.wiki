@@ -15,7 +15,7 @@ h2. Configuration Settings
 | Markdown | <pre>markdown: [engine]</pre> | @--rdiscount@ | Uses RDiscount or [engine] instead of Maruku. |
 | Pygments | <pre>pygments: [boolean]</pre> | @--pygments@ | Enables highlight tag with Pygments. |
 | LSI | <pre>lsi: [boolean]</pre> | @--lsi@ | Produces an index for related posts. |
-| Permalink | <pre>permalink: [style]</pre> | @--permalink=[style]@ | Controls the URLs that posts are generated with. Please refer to the [[Permalink]] page for more info. |
+| Permalink | <pre>permalink: [style]</pre> | @--permalink=[style]@ | Controls the URLs that posts are generated with. Please refer to the [[Permalinks]] page for more info. |
 
 h2. Default Configuration
 
