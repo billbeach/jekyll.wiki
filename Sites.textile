@@ -208,3 +208,4 @@ It's interesting to see what designs and features others have come up with. Link
 * "Harlan Knight Wood":http://www.harlanknightwood.net/ ("source":http://github.com/onesunone/onesunone.github.com) - musings on enlightened technology, spiritual transhumanism, and open source screenplays (creative commons licensed for remixability)
 * "Lake Denman":http://lakedenman.com/ ("source":http://github.com/ldenman/lakedenman.com)
 * "Ben Hoskings":http://benhoskin.gs/ ("source":http://github.com/benhoskings/benhoskin.gs)
+* "Johnson Page":http://johnsonpage.org/ ("source":http://github.com/jwpage/johnsonpage-blog)
