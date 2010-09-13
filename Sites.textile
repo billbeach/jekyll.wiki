@@ -158,3 +158,4 @@ It's interesting to see what designs and features others have come up with. Link
 * "Anti's World":http://anti.cute-ninjas.com/ ("source":http://github.com/AndreasOM/anti.cute-ninjas.com) @andreasOM is slowly importing 10 years worth of random blabbering to jekyll.
 * "GnuVision Blog":http://pramode.net - Pramode C.E's personal website/blog.
 * "AudioBox.fm":http://www.audiobox.fm - Your media library in the cloud.
+* "Sideburns.eu":http://www.sideburns.eu - @julienXX blog on Ruby, NoSQL and random whatnot.
