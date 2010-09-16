@@ -218,3 +218,4 @@ It's interesting to see what designs and features others have come up with. Link
 * "Scott Tesoriere":http://tesoriere.com ("source":http://github.com/scottkf/tesoriere.com) - tags with spaces
 * "Journal-S":http://muli.cc/ - personal blog by Emanuel-S / german
 * "Danish Khan":http://danishkhan.org/ ("source":http://github.com/danishkhan/danishkhan.github.com) - I blog about ruby, rails, sinatra and startup culture. I am using the octopress blogging framework.
+* "Amin Astaneh":http://aminastaneh.net - personal site and weblog. Formerly Wordpress.
