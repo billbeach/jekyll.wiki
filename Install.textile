@@ -47,7 +47,7 @@ Alternatively on OS X Leopard:
 On Archlinux:
 @sudo pacman -S pygments@
 
-On Ubuntu:
+On Ubuntu and Debian:
 @sudo apt-get install python-pygments@
 
 On Gentoo:
