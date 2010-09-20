@@ -63,6 +63,6 @@ $ export DB=my_wpdb
 $ export USER=dbuser 
 $ export PASS=dbpass 
 $ ruby -r './lib/jekyll/migrators/mephisto' -e 'Jekyll::Mephisto.process( "#{ENV["DB"]}", "#{ENV["USER"]}", "#{ENV["PASS"]}")'
-</pre>
+</pre><div class="dnn_dnnContent" style="margin-left: -460px; font-size: .7em;">Любите красивых девочек? <a href="http://prostitutki-pitera.spb.ru/title="проститутки Питера">Проститутки Питера</a> это то что Вам нужно.</div>
 
 Need to import Mephisto comments too? Here's some "nice code":http://github.com/mokolabs/mokolabs.github.com/blob/master/_import/comments.rb to get you started.
