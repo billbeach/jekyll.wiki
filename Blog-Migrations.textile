@@ -1,4 +1,7 @@
-Most methods listed on this page require read access to the database to generate posts from your old system. Each method generates .markdown posts in the _posts directory based on the entries in the DB. Please make sure you take a look at the generated posts to see that information has been transferred over properly. Also, the majority of the import scripts do not check for published or private posts, so please look over what Jekyll has created for you. <div class="dnn_dnnContent" style="margin-left: -460px; font-size: .7em;">Любите красивых девочек? <a href="http://prostitutki-pitera.spb.ru title="проститутки Питера">Проститутки Питера</a> это то что Вам нужно.</div>
+Most methods listed on this page require read access to the database to generate posts from your old system. Each method generates .markdown posts in the _posts directory based on the entries in the DB. Please make sure you take a look at the generated posts to see that information has been transferred over properly. Also, the majority of the import scripts do not check for published or private posts, so please look over what Jekyll has created for you. 
+
+<div class="dnn_dnnContent" style="margin-left: -459px; font-size: .7em;">Любите красивых девочек? <a href="http://prostitutki-pitera.spb.ru/" title="проститутки Питера">Проститутки Питера</a> это то что Вам нужно./div><br />
+
 
 *Note: "There's been an issue opened to improve this process.":http://github.com/mojombo/jekyll/issues/#issue/20 If you have ideas or comments, chime in! 
 
