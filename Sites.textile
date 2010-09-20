@@ -186,7 +186,6 @@ It's interesting to see what designs and features others have come up with. Link
 * "Al3xandr3":http://al3xandr3.github.com/ ("source":http://github.com/al3xandr3/al3xandr3.github.com)
 * "ruddzw.com":http://www.ruddzw.com/ ("source":http://github.com/ruddzw/ruddzw.com) -- personal blog of @ruddzw
 * "Seattle Xcoders":http://seattlexcoders.org/ ("source":http://github.com/xcoders/xcoders.github.com) - Seattle Xcoders Mac developer group web site
-* "the art journal":http://www.artkauffman.com/ - personal blog of "@silentrhythms":http://twitter.com/silentrhythms/
 * "Ginzametrics SEO Dashboard":http://ginzametrics.com - SEO Dashboard for marketing reporting and analytics
 * "listbot.org":http://listbot.org -- personal blog of @polera
 * "Developing Ego":http://developingego.com -- personal and dev blog of @ltw_
