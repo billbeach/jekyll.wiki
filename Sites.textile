@@ -12,7 +12,6 @@ It's interesting to see what designs and features others have come up with. Link
 * "Paperplanes":http://www.paperplanes.de/ ("source":http://github.com/mattmatt/paperplanes / "Jekyll fork":http://github.com/mattmatt/jekyll/)
 * "Tagaholic":http://tagaholic.me ("source":http://github.com/cldwalker/cldwalker.github.com) Machine tags and js are used to organize posts and calculate related posts.
 * "Thomas Glasgow":http://www.thomasglasgow.com --- Personnal website of a french engineer and entrepreneur.
-* "Flight search":http://www.skycheck.com/de/ --- flight search portal - the newest thang! 
 * "favrik.com":http://favrik.com/ ("source":http://github.com/favrik/favrik.com/)
 * "Mark Reid":http://mark.reid.name ("source":http://github.com/mreid/mark.reid.name/tree) --- Jekyll used as CMS for personal site and running two blogs: "Inductio Ex Machina":http://mark.reid.name/iem/ (machine learning research) and "Structure & Process":http://mark.reid.name/sap/ (programming).
 * "tychoish":http://www.tychoish.com ("source":http://www.github.com/tychoish/tychoish.com/) --- Large scale Jekyll site, based on metajack.im's fork, and using themes from Mark Reid's site (with a few modifications). 1300+ entries. 
@@ -222,3 +221,5 @@ It's interesting to see what designs and features others have come up with. Link
 * "Chris Blunt":http://chrisblunt.com - My blog about software development with Ruby/Rails, Android, and business startup.
 * "Crowd Interactive's Tech Blog":http://blog.crowdint.com - ("source":http://github.com/crowdint/blog.crowdint.com) - A Blog about Ruby, Rails, gems and git.
 * "Brilliant Corners":http://brilliantcorners.org/ - ("source":http://github.com/billturner/brilliantcorners.org)
+* "Hundefutter":http://www.zoo-keller.de/ - Hundefutter - weblog with jekyll & fastercsv)
+* "Auto Ersatzteile":http://autoersatzteile.vehicle-data-processor.de/ - car parts -> jekyll, fastercsv & ar 
