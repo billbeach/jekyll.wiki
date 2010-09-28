@@ -224,3 +224,4 @@ It's interesting to see what designs and features others have come up with. Link
 * "Hundefutter":http://www.zoo-keller.de/ - Hundefutter - weblog with jekyll & fastercsv)
 * "Auto Ersatzteile":http://autoersatzteile.vehicle-data-processor.de/ - car parts -> jekyll, fastercsv & ar 
 * "GeekUp":http://geekup.org/ ("source":http://github.com/AndrewDisley/GeekUp) - Events
+* "Peter Hajdu":http://peterhajdu.github.com/ ("source":http://github.com/peterhajdu/peterhajdu.github.com) - personal blog
