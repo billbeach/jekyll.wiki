@@ -218,7 +218,6 @@ It's interesting to see what designs and features others have come up with. Link
 * "Danish Khan":http://danishkhan.org/ ("source":http://github.com/danishkhan/danishkhan.github.com) - I blog about ruby, rails, sinatra and startup culture. I am using the octopress blogging framework.
 * "Amin Astaneh":http://aminastaneh.net - personal site and weblog. Formerly Wordpress.
 * "Develop With Passion® - Jean-Paul S. Boodhoo":http://blog.developwithpassion.com/ - I blog about coding, family, faith, and how to encourage others to develop with passion!!.
-* "Chris Blunt":http://chrisblunt.com - My blog about software development with Ruby/Rails, Android, and business startup.
 * "Crowd Interactive's Tech Blog":http://blog.crowdint.com - ("source":http://github.com/crowdint/blog.crowdint.com) - A Blog about Ruby, Rails, gems and git.
 * "Brilliant Corners":http://brilliantcorners.org/ - ("source":http://github.com/billturner/brilliantcorners.org)
 * "Hundefutter":http://www.zoo-keller.de/ - Hundefutter - weblog with jekyll & fastercsv)
