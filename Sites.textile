@@ -227,4 +227,4 @@ It's interesting to see what designs and features others have come up with. Link
 * "yeban's weblog":http://yeban.in/ ("source":http://github.com/yeban/weblog) - personal blog
 * "David Sanson":http://www.davidsanson.com/ - Personal website and course webpages
 * "Bauria":http://www.bauria.com/en/ - Small startup website.
-* "Tigraine's weblog":http://www.tigraine.at/ ("source:http://github.com/tigraine/www.tigraine.at) - My weblog about programming
+* "Tigraine's weblog":http://www.tigraine.at/ ("source":http://github.com/tigraine/www.tigraine.at) - My weblog about programming
