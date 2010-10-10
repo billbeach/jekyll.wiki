@@ -231,3 +231,4 @@ It's interesting to see what designs and features others have come up with. Link
 * "BetterVPS.net":http://www.bettervps.net/ ("source":http://repo.no/better/site.git). Xen VPS hosting for geeks.
 * "Bullshit mode on":http://zahardzhan.github.com/ - Russian blog about Emacs and dynamic languages.
 * "Jon Buys":http://ibuys.github.com/ - ("source":http://github.com/ibuys/ibuys.github.com)
+* "zerothabhishek":http://zerothabhishek.github.com/ - ("source":http://github.com/zerothabhishek/zerothabhishek.github.com)
