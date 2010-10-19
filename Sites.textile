@@ -232,7 +232,7 @@ It's interesting to see what designs and features others have come up with. Link
 * "Bullshit mode on":http://zahardzhan.github.com/ - Russian blog about Emacs and dynamic languages.
 * "Jon Buys":http://ibuys.github.com/ - ("source":http://github.com/ibuys/ibuys.github.com)
 * "zerothabhishek":http://zerothabhishek.github.com/ - ("source":http://github.com/zerothabhishek/zerothabhishek.github.com)
-* "Monkey Snatch Banana":http://www.monkeysnatchbanana.com/ - ("source":http://github.com/SeanTAllen/MonkeySnatchBanana.com) - personal blog
+* "Monkey Snatch Banana":http://www.monkeysnatchbanana.com/ - ("source":http://github.com/SeanTAllen/MonkeySnatchBanana.com) - personal blog that integrates compass via rake.
 * "Justin Woodbridge":http://siberianfaucet.com/ - ("source":http://github.com/glitterfang/glitterfang.github.com)
 * "Greg Heartsfield":http://gregheartsfield.com/ - personal blog
 * "Matthias Endler":http://www.matthias-endler.de/ ("source":http://github.com/mre/mre.github.com) - Blog created by purple unicorns with lots of open source love.
