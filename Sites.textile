@@ -238,3 +238,4 @@ It's interesting to see what designs and features others have come up with. Link
 * "Matthias Endler":http://www.matthias-endler.de/ ("source":http://github.com/mre/mre.github.com) - Blog created by purple unicorns with lots of open source love.
 * "Jason's Tech Blog":http://jlwestsr.com/ ("source:":http://github.com/jlwestsr/jlwestsr.github.com) - A technical blog by Jason L. West, Sr.
 * "dotlesscss Project Site":http://www.dotlesscss.org
+* "Romain Dorgueil":http://romain.dorgueil.net/ - Technical blog migrated to jekyll to keep control on my content.
