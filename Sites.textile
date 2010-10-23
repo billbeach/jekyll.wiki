@@ -239,3 +239,4 @@ It's interesting to see what designs and features others have come up with. Link
 * "Jason's Tech Blog":http://jlwestsr.com/ ("source:":http://github.com/jlwestsr/jlwestsr.github.com) - A technical blog by Jason L. West, Sr.
 * "dotlesscss Project Site":http://www.dotlesscss.org
 * "Romain Dorgueil":http://romain.dorgueil.net/ - Technical blog migrated to jekyll to keep control on my content.
+* "Mark Szymanski":http://mrminimalist.nfshost.com
