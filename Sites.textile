@@ -241,3 +241,4 @@ It's interesting to see what designs and features others have come up with. Link
 * "Romain Dorgueil":http://romain.dorgueil.net/ - Technical blog migrated to jekyll to keep control on my content.
 * "Mark Szymanski":http://mrminimalist.nfshost.com
 * "Pradeep Gowda's Code Blog":http://code.btbytes.com/
+* "Hacker News Resources":http://hnresources.com/ ("source":http://github.com/yatsyk/HNResources/tree/gh-pages) - Directory of resources related to Hacker News
