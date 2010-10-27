@@ -240,3 +240,4 @@ It's interesting to see what designs and features others have come up with. Link
 * "dotlesscss Project Site":http://www.dotlesscss.org
 * "Romain Dorgueil":http://romain.dorgueil.net/ - Technical blog migrated to jekyll to keep control on my content.
 * "Mark Szymanski":http://mrminimalist.nfshost.com
+* "Pradeep Gowda's Code Blog":http://code.btbytes.com/
