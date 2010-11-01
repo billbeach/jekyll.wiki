@@ -243,3 +243,4 @@ It's interesting to see what designs and features others have come up with. Link
 * "Pradeep Gowda's Code Blog":http://code.btbytes.com/
 * "Hacker News Resources":http://hnresources.com/ ("source":http://github.com/yatsyk/HNResources/tree/gh-pages) - Directory of resources related to Hacker News
 * "The website of Matt Kempster":http://matt.kempster.co.uk/ ("source":http://github.com/kempster/kempster.github.com)
+* "61924":http://61924.nl - Personal site and blog of Frank Smit. ("source":http://github.com/fsx/fsx.github.com)
