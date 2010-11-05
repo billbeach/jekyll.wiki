@@ -245,3 +245,5 @@ It's interesting to see what designs and features others have come up with. Link
 * "The website of Matt Kempster":http://matt.kempster.co.uk/ ("source":http://github.com/kempster/kempster.github.com)
 * "61924":http://61924.nl - Personal site and blog of Frank Smit. ("source":http://github.com/fsx/fsx.github.com)
 * "Ryan McGeary":http://ryan.mcgeary.org ("source":https://github.com/rmm5t/ryan.mcgeary.org) - Personal site and programming blog
+* "宋文强":http://mochidino.github.com ("source":https://github.com/mochidino/mochidino.github.com) - CODING MACHINE
+
