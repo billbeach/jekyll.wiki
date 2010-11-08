@@ -67,3 +67,7 @@ $ ruby -r './lib/jekyll/migrators/mephisto' -e 'Jekyll::Mephisto.process( "#{ENV
 
 
 Need to import Mephisto comments too? Here's some "nice code":http://github.com/mokolabs/mokolabs.github.com/blob/master/_import/comments.rb to get you started.
+
+h2. Blogger (Blogspot)
+
+See [Migrate from Blogger to Jekyll](http://coolaj86.info/articles/migrate-from-blogger-to-jekyll.html)
