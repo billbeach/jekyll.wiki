@@ -70,4 +70,4 @@ Need to import Mephisto comments too? Here's some "nice code":http://github.com/
 
 h2. Blogger (Blogspot)
 
-See [Migrate from Blogger to Jekyll](http://coolaj86.info/articles/migrate-from-blogger-to-jekyll.html)
+See "Migrate from Blogger to Jekyll":http://coolaj86.info/articles/migrate-from-blogger-to-jekyll.html
