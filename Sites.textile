@@ -248,3 +248,4 @@ It's interesting to see what designs and features others have come up with. Link
 * "宋文强":http://mochidino.github.com ("source":https://github.com/mochidino/mochidino.github.com) - CODING MACHINE
 * "The prometheus Image Archive":http://prometheus-bildarchiv.de ("source":https://github.com/prometheus-ev/promhp)
 * "Bjorn Arneson":http://bjornarneson.com ("source":https://github.com/bjornarneson/bjornarneson.github.com)
+* "Nutshell.com":http://www.nutshell.com - Nutshell CRM's company website. Uses Nutshell's "Less.js Jekyll Plugin":https://gist.github.com/642739.
