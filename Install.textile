@@ -8,6 +8,10 @@ If you encounter errors during gem installation, you may need to install the hea
 
 @sudo apt-get install ruby1.8-dev@
 
+or on Red Hat / CentOS / Fedora systems by:
+
+@sudo yum install ruby-devel@
+
 On "NearlyFreeSpeech":http://nearlyfreespeech.net/ you need:
 
 @RB_USER_INSTALL=true gem install jekyll@
