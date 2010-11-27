@@ -28,6 +28,9 @@ $ export PASS=dbpass
 $ ruby -r './lib/jekyll/migrators/wordpress' -e 'Jekyll::WordPress.process( "#{ENV["DB"]}", "#{ENV["USER"]}", "#{ENV["PASS"]}")'
 </pre>
 
+h2. Drupal
+Please post instructions here if you have them.
+
 h2. Movable Type
 
 <pre>
