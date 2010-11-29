@@ -30,7 +30,14 @@ $ ruby -r './lib/jekyll/migrators/wordpress' -e 'Jekyll::WordPress.process( "#{E
 
 h2. Drupal
 
-Please post instructions here if you have them.
+Note: Please copy the [Drupal migrator](https://github.com/mattdipasquale/jekyll/blob/master/lib/jekyll/migrators/drupal.rb) to `_import`. I just wrote this and sent mojombo a pull request. Once it's part of this repo, please delete this note, and I'll delete my fork.
+
+<pre>
+$ export DB=my_dpdb
+$ export USER=dbuser 
+$ export PASS=dbpass 
+$ ruby -r './lib/jekyll/migrators/drupal' -e 'Jekyll::Drupal.process( "#{ENV["DB"]}", "#{ENV["USER"]}", "#{ENV["PASS"]}")'
+</pre>
 
 h2. Movable Type
 
