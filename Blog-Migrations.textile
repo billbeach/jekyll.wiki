@@ -28,6 +28,12 @@ $ export PASS=dbpass
 $ ruby -r './lib/jekyll/migrators/wordpress' -e 'Jekyll::WordPress.process( "#{ENV["DB"]}", "#{ENV["USER"]}", "#{ENV["PASS"]}")'
 </pre>
 
+h2. WordPress.com
+
+<pre>
+$ ruby -r './lib/jekyll/migrators/wordpress.com' -e 'Jekyll::WordpressDotCom.process'
+</pre>
+
 h2. Drupal
 
 Note: This was written for Drupal 6.1. Please update it if necessary. Thanks!
