@@ -17,7 +17,7 @@ It's interesting to see what designs and features others have come up with. Link
 * "tychoish":http://www.tychoish.com ("source":http://www.github.com/tychoish/tychoish.com/) --- Large scale Jekyll site, based on metajack.im's fork, and using themes from Mark Reid's site (with a few modifications). 1300+ entries. 
 * "Cyborg Institute":http://www.cyborginstitute.com/ ("source":http://cyborginstitute.net/git/?p=cyborginstitute.com.git;a=summary) uses Jekyll to power the whole site (save the wiki). Uses the same version of the code as tychoish, above. 
 * "Buildr":http://buildr.apache.org/ ("source":http://github.com/assaf/buildr/tree/master) -- Generate the site with Jekyll, and use PrinceXML to "generate PDF out of it":http://blog.labnotes.org/2009/03/14/buildr-how-we-generate-the-documentation-web-site-and-pdf/.
-* "Bjørn Arild Mæland":http://chrononaut.net/ ("source":http://github.com/Chrononaut/chrononaut.net)
+* "Bjørn Arild Mæland":http://bmaland.com/ ("source":https://github.com/bmaland/bmaland.com)
    I generate the pages with org-mode and then processes the entire site with Jekyll.
 * "Teddy Zetterlund":http://teddyzetterlund.com/ ("source":http://github.com/teddyzetterlund/teddyzetterlund.github.com)
 * "Anil Wadghule":http://www.anilwadghule.com/ ("source":http://github.com/anildigital/anildigital.github.com/)
