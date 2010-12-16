@@ -43,9 +43,9 @@ h3. _site
 
 This is where the generated site will be placed once Jekyll is done transforming it. It's probably a good idea to add this to your @.gitignore@ file.
 
-h3. index.html
+h3. index.html and Other HTML/Markdown/Textile Files
 
-Granted that this file has a [[YAML Front Matter]] section, it will be transformed by Jekyll. The same will happen for any @.html@, @.markdown@, or @.textile@ file in your site's root directory.
+Granted that this file has a [[YAML Front Matter]] section, it will be transformed by Jekyll. The same will happen for any @.html@, @.markdown@, or @.textile@ file in your site's root directory or directories not listed above.
 
 h3. Other Files/Folders
 
