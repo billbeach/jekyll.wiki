@@ -254,3 +254,4 @@ It's interesting to see what designs and features others have come up with. Link
 * "Foo, bar n baz: A Developer's Diary":http://foobarnbaz.com/ ("source":https://github.com/semk/semk.github.com) A jekyll powered blog by Sreejith Kesavan
 * Brian Clapper's "blog":http://brizzled.clapper.org/, "personal web site":http://www.clapper.org/ and "company web site":http://www.ardentex.com/.
 * "MxS' area":http://mxs.buffout.org ("source":https://github.com/aimxhaisse/mxs-area) - Personal blog
+* "saberma":http://saberma.me ("source":https://github.com/saberma/saberma.github.com) - (马海波) Personal blog in China
