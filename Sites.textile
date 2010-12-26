@@ -257,4 +257,4 @@ It's interesting to see what designs and features others have come up with. Link
 * "saberma":http://saberma.me ("source":https://github.com/saberma/saberma.github.com) - (马海波) Personal blog in China
 * "Clint Shryock's super awesome 'site/blog'":http://ctshryock.com ("source":https://github.com/ctshryock/ctshryock.com)
 * "G33k":http://gauthamponnu.com/g33k - Gautham Ponnu's geek blog.
-* "Some Ruby Stuff":http://somerubystuff.com - Personal and Programming Blog
+* "Some Ruby Stuff":http://somerubystuff.com ("source":https://github.com/guilleiguaran/somerubystuff.com) - Personal and Programming Blog
