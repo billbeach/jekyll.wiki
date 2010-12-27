@@ -259,3 +259,4 @@ It's interesting to see what designs and features others have come up with. Link
 * "G33k":http://gauthamponnu.com/g33k - Gautham Ponnu's geek blog.
 * "Some Ruby Stuff":http://somerubystuff.com ("source":https://github.com/guilleiguaran/somerubystuff.com) - Personal and Programming Blog
 * derrickj's "website":http://www.hillcrestlab.com ("source":https://github.com/derrickj/hillcrestlab.com) - My site/blog. Has an Atom feed and has a few posts with published time specified.
+* "MetaSkills.net":http://metaskills.net/ ("source":https://github.com/metaskills/metaskills.net)
