@@ -261,3 +261,4 @@ It's interesting to see what designs and features others have come up with. Link
 * derrickj's "website":http://www.hillcrestlab.com ("source":https://github.com/derrickj/hillcrestlab.com) - My site/blog. Has an Atom feed and has a few posts with published time specified.
 * "MetaSkills.net":http://metaskills.net/ ("source":https://github.com/metaskills/metaskills.net)
 * "Corin Cole":http://www.corincole.com ("source":https://github.com/corincole/corincole.com) - Personal blog/profile
+* "Budi Dharmawan":http://log.budi.ca - Life Log
