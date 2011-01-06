@@ -263,3 +263,4 @@ It's interesting to see what designs and features others have come up with. Link
 * "Corin Cole":http://www.corincole.com ("source":https://github.com/corincole/corincole.com) - Personal blog/profile
 * "Budi Dharmawan":http://log.budi.ca - Life Log
 * "Alan Hecht":http://alanhecht.me/ ("source":https://github.com/aghecht/alanhecht.me) - Personal site and technical blog
+* "Veraisvoboda.info":http://veraisvoboda.info/, the project in witness for Freedom of Conscience in Russia. Powered by Jekyll/Sinatra/Rack/Heroky combination.
