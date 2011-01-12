@@ -267,3 +267,4 @@ It's interesting to see what designs and features others have come up with. Link
 * "_layout - themes for jekyll":http://layouts.studiomohawk.com/ ("source":https://github.com/studiomohawk/_layouts)- A theme gallery for jekyll powered websites. You can download themes for jekyll via github for free.
 * "Luca Pette":http://lucapette.com/ ("source":http://github.com/lucapette/lucapette.github.com)
 * "Seyi Ogunyemi":http://micrypt.com/ ("source":http://github.com/micrypt/micrypt.github.com)
+* "PaulStamatiou.com":http://paulstamatiou.com - Blog about technology, startups and gadgets
