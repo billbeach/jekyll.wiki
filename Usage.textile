@@ -28,7 +28,7 @@ An overview of what each of these does:
 
 h3. _config.yml
 
-Stores configuration data. A majority of these options can be specified from the command line exectuable but it's easier to throw them in here so you don't have to remember them.
+Stores configuration data. A majority of these options can be specified from the command line executable but it's easier to throw them in here so you don't have to remember them.
 
 h3. _layouts
 
