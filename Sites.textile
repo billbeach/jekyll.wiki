@@ -121,7 +121,7 @@ It's interesting to see what designs and features others have come up with. Link
 * "Rack-Jekyll":http://github.com/bry4n/rack-jekyll – Transform your Jekyll application into Rack application ("Heroku Demo":http://bry4n.heroku.com/)
 * "Drivemeup carpooling":http://drivemeup.github.com/ ("source":http://github.com/drivemeup/drivemeup.github.com) —Drivemeup Blog (English and French)
 * "mojobojo":http://boj.github.com/ ("source":http://github.com/boj/boj.github.com) – Simple personal blog.
-* "ridcully.info":http://ridcully.info/ – Personal blog (in German)
+* "egbers.info":http://egbers.info/ – Personal blog (in German)
 * "jouire.com":http://jouire.com/ – Personal blog
 * "PseudoWeb.net":http://pseudoweb.net/ ("source":http://github.com/icco/pseudoweb)
 * "paradigmatic’s playground":http://paradigmatic.streum.org/ – contains articles about Jekyll tricks.
