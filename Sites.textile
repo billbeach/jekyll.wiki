@@ -267,3 +267,4 @@ It's interesting to see what designs and features others have come up with. Link
 * "Luca Pette":http://lucapette.com/ ("source":http://github.com/lucapette/lucapette.github.com)
 * "Seyi Ogunyemi":http://micrypt.com/ ("source":http://github.com/micrypt/micrypt.github.com)
 * "PaulStamatiou.com":http://paulstamatiou.com - Blog about technology, startups and gadgets
+* "Richard Huang":http://www.huangzhimin.com/ ("source":https://github.com/flyerhzm/flyerhzm.github.com) - Blog about ruby/rails and other web develop technology.
