@@ -37,7 +37,6 @@ $ ruby -r './lib/jekyll/migrators/wordpress.com' -e 'Jekyll::WordpressDotCom.pro
 h2. Drupal
 
 Note: This was written for Drupal 6.1. Please update it if necessary. Thanks!
-Note: Please copy the "Drupal migrator":https://github.com/mattdipasquale/jekyll/blob/master/lib/jekyll/migrators/drupal.rb to `_import`. I just wrote this and sent mojombo a pull request. Once it's part of this repo, please delete this note, and I'll delete my fork.
 
 <pre>
 $ export DB=my_dpdb
