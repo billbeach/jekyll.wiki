@@ -269,3 +269,4 @@ It's interesting to see what designs and features others have come up with. Link
 * "PaulStamatiou.com":http://paulstamatiou.com - Blog about technology, startups and gadgets
 * "Richard Huang":http://www.huangzhimin.com/ ("source":https://github.com/flyerhzm/flyerhzm.github.com) - Blog about ruby/rails and other web develop technology.
 * "TJ Stein":http://tjstein.com/ ("source":https://github.com/bummercloud/tjstein.com)
+* "Dave Lim":http://dlimiter.net/ ("source":https://github.com/dlimiter/dlimiter.net)
