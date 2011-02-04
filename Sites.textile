@@ -275,3 +275,4 @@ It's interesting to see what designs and features others have come up with. Link
 * "Open Source Life":http://juev.info/ - Personal site and technical blog 
 * "Victor Diaz":http://victordiaz.github.com/ - Portfolio
 * "David Collantes":http://collantes.us/ - Personal weblog
+* "Adam Coffman":http://thecoffman.com/ ("source":https://github.com/thecoffman/thecoffman.com) - Personal and technical blog
