@@ -277,4 +277,4 @@ It's interesting to see what designs and features others have come up with. Link
 * "David Collantes":http://collantes.us/ - Personal weblog
 * "Adam Coffman":http://thecoffman.com/ ("source":https://github.com/thecoffman/thecoffman.com) - Personal and technical blog
 * "Tunghsiao Liu":http://sparanoid.com/ ("source":https://github.com/sparanoid/sparanoid.com) - Tunghsiao Liu's personal blog
-* "Kw’s Blog":http://kwpolska.co.cc/ — The weblog of a Pole.
+* "Kw’s Blog":http://kwpolska.co.cc/ ("source":https://github.com/Kwpolska/kwsblog) — The weblog of a Pole.
