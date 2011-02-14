@@ -279,3 +279,4 @@ It's interesting to see what designs and features others have come up with. Link
 * "Adam Coffman":http://thecoffman.com/ ("source":https://github.com/thecoffman/thecoffman.com) - Personal and technical blog
 * "Tunghsiao Liu":http://sparanoid.com/ ("source":https://github.com/sparanoid/sparanoid.com) - Tunghsiao Liu (劉通曉) personal blog about web designs, freehand drawings and other interesting gadgets 
 * "Kw’s Blog":http://kwpolska.co.cc/ ("source":https://github.com/Kwpolska/kwsblog) — The weblog of a Pole.
+* "Gueorgui Tcherednitchenko":http://gueorgui.net — Photographer, Web designer & developer
