@@ -282,3 +282,4 @@ It's interesting to see what designs and features others have come up with. Link
 * "Gueorgui Tcherednitchenko":http://gueorgui.net — Photographer, Web designer & developer
 * "Russell Harmon":http://eatnumber1.com ("source":https://github.com/eatnumber1/eatnumber1.com) - Personal site and technical blog
 * "Tom Bell":http://tombell.org.uk ("source":http://github.com/tombell/tombell2) - Personal site and blog
+* "Mariusz Nosiński":http://marioosh.5dots.pl - Developer's blog (in polish)
