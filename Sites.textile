@@ -284,3 +284,4 @@ It's interesting to see what designs and features others have come up with. Link
 * "Tom Bell":http://tombell.org.uk ("source":http://github.com/tombell/tombell2) - Personal site and blog
 * "Mariusz Nosiński":http://marioosh.5dots.pl - Developer's blog (in polish)
 * "AtlasHost techblog":http://blog.atlashost.eu/ on JIRA, Java, FreeBSD and open source
+* "Nerian.blog":http://nerian.github.com/ ("source":https://github.com/Nerian/nerian.github.com) - On Ruby and friends
