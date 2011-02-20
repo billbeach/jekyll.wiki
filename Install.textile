@@ -45,6 +45,9 @@ If you want syntax highlighting via the @{% highlight %}@ tag in your posts, you
 On OSX with MacPorts:
 @sudo port install python25 py25-pygments@
 
+On OSX with Homebrew:
+@brew install pip && pip install pygments@
+
 Alternatively on OS X Leopard:
 @sudo easy_install Pygments@
 
