@@ -285,4 +285,4 @@ It's interesting to see what designs and features others have come up with. Link
 * "Mariusz Nosiński":http://marioosh.5dots.pl - Developer's blog (in polish)
 * "AtlasHost techblog":http://blog.atlashost.eu/ on JIRA, Java, FreeBSD and open source
 * "Nerian.blog":http://nerian.github.com/ ("source":https://github.com/Nerian/nerian.github.com) - On Ruby and friends
-* "Danny Bartlett":http://dannybartlett.co.uk/
+* "Danny Bartlett":http://dannybartlett.co.uk/ - Personal and Mobile / Web Technology blog
