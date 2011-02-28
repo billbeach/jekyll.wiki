@@ -286,3 +286,4 @@ It's interesting to see what designs and features others have come up with. Link
 * "AtlasHost techblog":http://blog.atlashost.eu/ on JIRA, Java, FreeBSD and open source
 * "Nerian.blog":http://nerian.github.com/ ("source":https://github.com/Nerian/nerian.github.com) - On Ruby and friends
 * "Danny Bartlett":http://dannybartlett.co.uk/ - Personal site and Mobile / Web Technology blog
+* "Coffee Comrade":http://coffeecomrade.com/ ("source":https://github.com/haircut/coffeecomrade.com) - Coffee reviews, tasting notes and commentary
