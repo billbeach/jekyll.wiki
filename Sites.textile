@@ -287,3 +287,4 @@ It's interesting to see what designs and features others have come up with. Link
 * "Nerian.blog":http://nerian.github.com/ ("source":https://github.com/Nerian/nerian.github.com) - On Ruby and friends
 * "Danny Bartlett":http://dannybartlett.co.uk/ - Personal site and Mobile / Web Technology blog
 * "Coffee Comrade":http://coffeecomrade.com/ ("source":https://github.com/haircut/coffeecomrade.com) - Coffee reviews, tasting notes and commentary
+* "Exolucere":http://exolucere.ca/ ("source":https://github.com/robru/robru.github.com) - Robert Park's photography portfolio
