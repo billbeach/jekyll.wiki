@@ -23,6 +23,7 @@ module Jekyll
     def generate(site)
       File.open(File.join(site.config['destination'], 'version.html'), 'w') do |f|
         f.write(generate_report(site))
+        site.static_files << index
       end
     end
 
