@@ -288,3 +288,4 @@ It's interesting to see what designs and features others have come up with. Link
 * "Danny Bartlett":http://dannybartlett.co.uk/ - Personal site and Mobile / Web Technology blog
 * "Coffee Comrade":http://coffeecomrade.com/ ("source":https://github.com/haircut/coffeecomrade.com) - Coffee reviews, tasting notes and commentary
 * "Exolucere":http://exolucere.ca/ ("source":https://github.com/robru/robru.github.com) - Robert Park's photography portfolio
+* "redbluemagenta":http://redbluemagenta.com ("source":https://github.com/cparedes/redbluemagenta-new) - Christian Paredes's system administration blog
