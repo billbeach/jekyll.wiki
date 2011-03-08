@@ -52,7 +52,9 @@ Alternatively on OS X Leopard:
 @sudo easy_install Pygments@
 
 On Archlinux:
-@sudo pacman -S pygments@
+@sudo pacman -S python-pygments@
+Or to use python2 for pygments:
+@sudo pacman -S python2-pygments@
 
 On Ubuntu and Debian:
 @sudo apt-get install python-pygments@
