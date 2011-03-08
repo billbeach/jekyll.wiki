@@ -291,3 +291,4 @@ It's interesting to see what designs and features others have come up with. Link
 * "Exolucere":http://exolucere.ca/ ("source":https://github.com/robru/robru.github.com) - Robert Park's photography portfolio
 * "redbluemagenta":http://redbluemagenta.com ("source":https://github.com/cparedes/redbluemagenta-new) - Christian Paredes's system administration blog
 * "yelyah":http://yelyah.com ("source":https://github.com/hayley/yelyah.com) - singer/songwriter posting new music everyday
+* "Vern's Blog":http://du1abadd.org/ ("source":https://github.com/s5unty/du1abadd.org) - based on Alip's "fork":https://github.com/alip/alip.github.com
