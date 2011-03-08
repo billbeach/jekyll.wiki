@@ -273,7 +273,8 @@ It's interesting to see what designs and features others have come up with. Link
 * "Dave Lim":http://dlimiter.net/ ("source":https://github.com/dlimiter/dlimiter.net)
 * "Oto Brglez FERI":http://feri-faks.opalab.com/ ("source":https://github.com/otobrglez/feri-faks.opalab.com) - Personal collage projects and assignments
 * "Neil Ang":http://neilang.com/ - Personal blog
-* "Open Source Life":http://juev.info/ - Personal site and technical blog 
+* "Open Source Life Eng":http://juev.info/ - Personal site and technical blog in English
+* "Open Source Life Rus":http://www.juev.ru/ - Personal site and technical blog in Russian
 * "Victor Diaz":http://victordiaz.github.com/ - Portfolio
 * "David Collantes":http://collantes.us/ - Personal weblog
 * "Adam Coffman":http://thecoffman.com/ ("source":https://github.com/thecoffman/thecoffman.com) - Personal and technical blog
