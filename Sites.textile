@@ -264,7 +264,7 @@ It's interesting to see what designs and features others have come up with. Link
 * "Budi Dharmawan":http://log.budi.ca - Life Log
 * "Alan Hecht":http://alanhecht.me/ ("source":https://github.com/aghecht/alanhecht.me) - Personal site and technical blog
 * "Veraisvoboda.info":http://veraisvoboda.info/, the project in witness for Freedom of Conscience in Russia. Powered by Jekyll/Sinatra/Rack/Heroky combination.
-* "_layout - themes for jekyll":http://layouts.studiomohawk.com/ ("source":https://github.com/studiomohawk/_layouts)- A theme gallery for jekyll powered websites. You can download themes for jekyll via github for free.
+* "_layout - themes for jekyll":http://www.layouts-the.me/ ("source":https://github.com/studiomohawk/_layouts)- A theme gallery for jekyll powered websites. You can download themes for jekyll via github for free.
 * "Luca Pette":http://lucapette.com/ ("source":http://github.com/lucapette/lucapette.github.com)
 * "Seyi Ogunyemi":http://micrypt.com/ ("source":http://github.com/micrypt/micrypt.github.com)
 * "PaulStamatiou.com":http://paulstamatiou.com - Blog about technology, startups and gadgets
