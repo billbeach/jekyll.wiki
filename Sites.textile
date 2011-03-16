@@ -294,3 +294,4 @@ It's interesting to see what designs and features others have come up with. Link
 * "Vern's Blog":http://du1abadd.org/ ("source":https://github.com/s5unty/du1abadd.org) - based on Alip's "fork":https://github.com/alip/alip.github.com
 * "c00kiemon5ter's masterplan":http://c00kiemon5ter.github.com ("source":https://github.com/c00kiemon5ter/c00kiemon5ter.github.com) -- the life of a cookie
 * "PHPTracker - seed server":http://php-tracker.org/ ("source":https://github.com/tcz/PHPTracker/tree/gh-pages)
+* "Aaron Beckerman":http://www.aaronbeckerman.com/ ("source":https://github.com/ab9/www.aaronbeckerman.com) - Personal site and blog
