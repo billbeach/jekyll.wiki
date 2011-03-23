@@ -296,3 +296,4 @@ It's interesting to see what designs and features others have come up with. Link
 * "PHPTracker - seed server":http://php-tracker.org/ ("source":https://github.com/tcz/PHPTracker/tree/gh-pages)
 * "Aaron Beckerman":http://www.aaronbeckerman.com/ ("source":https://github.com/ab9/www.aaronbeckerman.com) - Personal site and blog
 * "Miloš Hadžić":http://miloshadzic.com/ ("source":http://github.com/miloshadzic/miloshadzic.github.com) - Blog and personal site
+* "Swedish Pixels":http://swedishpixels.com - Writings
