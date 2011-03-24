@@ -28,11 +28,11 @@ An overview of what each of these does:
 
 h3. _config.yml
 
-Stores configuration data. A majority of these options can be specified from the command line executable but it's easier to throw them in here so you don't have to remember them.
+Stores [[configuration]] data. A majority of these options can be specified from the command line executable but it's easier to throw them in here so you don't have to remember them.
 
 h3. _layouts
 
-These are the templates which posts are inserted into. Layouts are defined on a post-by-post basis in the YAML front matter, which is described in the next section. The liquid tag <code>{{ content }}</code> is used to inject data onto the page.
+These are the templates which posts are inserted into. Layouts are defined on a post-by-post basis in the [[YAML front matter]], which is described in the next section. The liquid tag <code>{{ content }}</code> is used to inject data onto the page.
 
 
 h3. _posts
