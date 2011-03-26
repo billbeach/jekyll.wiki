@@ -297,3 +297,4 @@ It's interesting to see what designs and features others have come up with. Link
 * "Aaron Beckerman":http://www.aaronbeckerman.com/ ("source":https://github.com/ab9/www.aaronbeckerman.com) - Personal site and blog
 * "Miloš Hadžić":http://miloshadzic.com/ ("source":http://github.com/miloshadzic/miloshadzic.github.com) - Blog and personal site
 * "Swedish Pixels":http://swedishpixels.com - Writings
+* "Georges Auberger":http://auberger.com ("source":https://github.com/georges/auberger.com) - Blog and personal site
