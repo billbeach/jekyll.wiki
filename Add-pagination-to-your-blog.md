@@ -1,3 +1,5 @@
+Note: pagination does not work with markdown files, it only works with html file extensions.
+
 just follow this steps to add pagination to your blog:
 
 ## _config.yml
