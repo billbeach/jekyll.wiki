@@ -298,3 +298,4 @@ It's interesting to see what designs and features others have come up with. Link
 * "Miloš Hadžić":http://miloshadzic.com/ ("source":http://github.com/miloshadzic/miloshadzic.github.com) - Blog and personal site
 * "Swedish Pixels":http://swedishpixels.com - Writings
 * "Georges Auberger":http://auberger.com ("source":https://github.com/georges/auberger.com) - Blog and personal site
+* "scheibo.com":http://scheibo.com ("source":https://github.com/scheibo/scheibo.github.com) and "kirkscheibelhut.com":http://kirkscheibelhut.com, both blogs built upon the basic structure provided by "static":https://github.com/scheibo/static and inspired heavily by "jeffkreeftmeijer.com":http://jeffkreeftmeijer.com/
