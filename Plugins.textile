@@ -12,32 +12,51 @@ In general, plugins you make will generally fall under three categories:
 
 h2. Generators
 
-You can create a generator when you need Jekyll to create additional content based on your own rules. For example, a simple generator might look like this:
+You can create a generator when you need Jekyll to create additional content based on your own rules. For example, a generator might look like this:
 
 <pre>
 module Jekyll
-  class VersionReporter < Generator
-    safe true
-    priority :low
 
+  class CategoryIndex < Page
+    def initialize(site, base, dir, category)
+      @site = site
+      @base = base
+      @dir = dir
+      @name = 'index.html'
+
+      self.process(@name)
+      self.read_yaml(File.join(base, '_layouts'), 'category_index.html')
+      self.data['category'] = category
+
+      category_title_prefix = site.config['category_title_prefix'] || 'Category: '
+      self.data['title'] = "#{category_title_prefix}#{category}"
+    end
+  end
+
+  class CategoryGenerator < Generator
+    safe true
+    
     def generate(site)
-      File.open(File.join(site.config['destination'], 'version.html'), 'w') do |f|
-        f.write(generate_report(site))
-        site.static_files << f
+      if site.layouts.key? 'category_index'
+        dir = site.config['category_dir'] || 'categories'
+        site.categories.keys.each do |category|
+          write_category_index(site, File.join(dir, category), category)
+        end
       end
     end
-
-    private
-
-    def generate_report(site)
-      "Site generated with Jekyll version: #{Jekyll::VERSION}"
+  
+    def write_category_index(site, dir, category)
+      index = CategoryIndex.new(site, site.source, dir, category)
+      index.render(site.layouts, site.site_payload)
+      index.write(site.dest)
+      site.static_files << index
     end
-
   end
+
 end
 </pre>
 
-In this example, our generator will create a file named 'version.html' in the root of the site directory with the body being the Jekyll version number.
+In this example, our generator will create a series of files under the `categories` directory for each category, listing the posts in each category using the `category_index.html` layout.
 
 Generators are only required to implement one method:
 
