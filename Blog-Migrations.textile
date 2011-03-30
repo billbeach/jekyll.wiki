@@ -34,6 +34,11 @@ h2. WordPress.com
 $ ruby -r './lib/jekyll/migrators/wordpress.com' -e 'Jekyll::WordpressDotCom.process'
 </pre>
 
+h2. Wordpress alternatives
+
+ * "Exitwp":https://github.com/thomasf/exitwp is a configurable tool written in python for migrating one or more wordpress blogs into jekyll/markdown format.
+
+
 h2. Drupal
 
 Note: This was written for Drupal 6.1. Please update it if necessary. Thanks!
