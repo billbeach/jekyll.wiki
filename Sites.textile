@@ -301,3 +301,4 @@ It's interesting to see what designs and features others have come up with. Link
 * "scheibo.com":http://scheibo.com ("source":https://github.com/scheibo/scheibo.github.com) and "kirkscheibelhut.com":http://kirkscheibelhut.com, both blogs built upon the basic structure provided by "static":https://github.com/scheibo/static and inspired heavily by "jeffkreeftmeijer.com":http://jeffkreeftmeijer.com/
 * "sparkjs.co.uk":http://sparkjs.co.uk ("source":https://github.com/Wolfy87/sparkjs.co.uk) - Documentation and downloads for the Spark JavaScript library
 * "Rioki's Corner":http://rioki.org ("source":https://github.com/rioki/rioki.github.com) - Sean "Rioki" Farrell's personal website and blog.
+* "Jtalk Smalltalk":http://jtalk-project.org ("source":https://github.com/NicolasPetton/jtalk) - Website of the Jtalk Smalltalk project.
