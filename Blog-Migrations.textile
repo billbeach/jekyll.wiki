@@ -29,9 +29,10 @@ $ ruby -r './lib/jekyll/migrators/wordpress' -e 'Jekyll::WordPress.process( "#{E
 </pre>
 
 h2. WordPress.com
-
+First, export your blog: https://YOUR-USER-NAME.wordpress.com/wp-admin/export.php.
+Assuming that file is called wordpress.xml:
 <pre>
-$ ruby -r './lib/jekyll/migrators/wordpress.com' -e 'Jekyll::WordpressDotCom.process'
+$ ruby -r './lib/jekyll/migrators/wordpress.com' -e 'Jekyll::WordpressDotCom.process("wordpress.xml")'
 </pre>
 
 h2. Wordpress alternatives
