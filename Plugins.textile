@@ -169,7 +169,7 @@ There are a few useful, prebuilt plugins at the following locations:
 # "MathJax Liquid Tags by Jessy Cowan-Sharp":https://gist.github.com/834610 : A simple liquid tag for Jekyll that converts {% m %} and {% em %} into inline math, and {% math %} and {% endmath %} into block equations, by replacing with the appropriate MathJax script tags.
 # "Non-JS Gist Tag by Brandon Tilley":https://gist.github.com/803483 A Liquid tag for Jekyll sites that allows embedding Gists and showing code for non-JavaScript enabled browsers and readers.
 # "Growl Notification Generator by Tate Johnson":https://gist.github.com/490101
-# "Growl Notification Hook by Tate Johnson":https://gist.github.com/525267 : Better alternative to the above
+# "Growl Notification Hook by Tate Johnson":https://gist.github.com/525267 : Better alternative to the above, but requires his "hook" fork.
 # "Version Reporter by Blake Smith":https://gist.github.com/449491
 # "Upcase Converter by Blake Smith":https://gist.github.com/449463
 # "Render Time Tag by Blake Smith":https://gist.github.com/449509
