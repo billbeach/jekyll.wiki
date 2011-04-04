@@ -277,7 +277,7 @@ It's interesting to see what designs and features others have come up with. Link
 * "Open Source Life Rus":http://www.juev.ru/ - Personal site and technical blog in Russian
 * "Victor Diaz":http://victordiaz.github.com/ - Portfolio
 * "David Collantes":http://collantes.us/ - Personal weblog
-* "Adam Coffman":http://thecoffman.com/ ("source":https://github.com/thecoffman/thecoffman.com) - Personal and technical blog
+* "Adam Coffman":http://thecoffman.com/ ("source":https://github.com/thecoffman/thecoffman.github.com) - Personal and technical blog
 * "Tunghsiao Liu":http://sparanoid.com/ ("source":https://github.com/sparanoid/sparanoid.com) - Tunghsiao Liu (劉通曉) personal blog about web designs, freehand drawings and other interesting gadgets 
 * "Kw’s Blog":http://kwpolska.co.cc/ ("source":https://github.com/Kwpolska/kwsblog) — The weblog of a Pole.
 * "Gueorgui Tcherednitchenko":http://gueorgui.net — Photographer, Web designer & developer
