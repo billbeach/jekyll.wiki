@@ -48,6 +48,9 @@ On OSX with MacPorts:
 On OSX with Homebrew:
 @brew install pip && pip install pygments@
 
+Note: Homebrew doesn't symlink the executable for you. For Homebrew default Cellar location and Python 2.7:
+@ln -s /usr/local/Cellar/python/2.7/bin/pygmentize /usr/local/bin/pygmentize@
+
 Alternatively on OS X Leopard:
 @sudo easy_install Pygments@
 
