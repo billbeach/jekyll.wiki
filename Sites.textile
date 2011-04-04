@@ -302,4 +302,4 @@ It's interesting to see what designs and features others have come up with. Link
 * "sparkjs.co.uk":http://sparkjs.co.uk ("source":https://github.com/Wolfy87/sparkjs.co.uk) - Documentation and downloads for the Spark JavaScript library
 * "Rioki's Corner":http://rioki.org ("source":https://github.com/rioki/rioki.github.com) - Sean "Rioki" Farrell's personal website and blog.
 * "Jtalk Smalltalk":http://jtalk-project.org ("source":https://github.com/NicolasPetton/jtalk) - Website of the Jtalk Smalltalk project.
-* "music-as-data":http://mad.emotionull.com ("source":http://mad.emotionull.com) - Website of the M.A.D. project, music generation in Clojure.
+* "music-as-data":http://mad.emotionull.com - Website of the M.A.D. project, music generation in Clojure.
