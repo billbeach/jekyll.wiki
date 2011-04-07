@@ -72,28 +72,3 @@ end
 </pre>
 
 In order for the highlighting to show up, you'll need to include a highlighting stylesheet. For an example stylesheet you can look at "syntax.css":http://github.com/mojombo/tpw/tree/master/css/syntax.css. These are the same styles as used by GitHub and you are free to use them for your own site. If you use linenos, you might want to include an additional CSS class definition for <code>lineno</code> in syntax.css to distinguish the line numbers from the highlighted code.
-
-h4. Line number with separates elements
-
-It is possible without modification on *Jekyll* to have the same system than on github. Take with snippet, with <code>highlight.markdown</code> as name, in the <code>_includes</code> directory :
-
-```html
-{% capture lines %}{% for line in code %}{% if forloop.rindex > 3 %}<div>{{ forloop.index }}</div>{% endif %}{% endfor %}{% endcapture %}
-<table class="highlightcode">
-	<tr>
-		<td class="linenumber">{{ lines }}</td>
-		<td class="linecode">{{ code }}</td>
-	</tr>
-</table>
-```
-And call the highlight with those additionnals tags :
-
-<pre>
-{% capture code %}{% highlight ruby %}
-def foo
-  puts 'foo'
-end
-{% endhighlight %}{% endcapture %}{% include highlight.markdown %}
-</pre>
-
-*Note* : This code work on github's pages too, but the iteration <code>if forloop.rindex > 3</code> isn't identical. On github the <code>3</code> must be replace by <code>4</code> for the same result.
