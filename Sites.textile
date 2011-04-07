@@ -304,3 +304,4 @@ It's interesting to see what designs and features others have come up with. Link
 * "Jtalk Smalltalk":http://jtalk-project.org ("source":https://github.com/NicolasPetton/jtalk) - Website of the Jtalk Smalltalk project.
 * "music-as-data":http://mad.emotionull.com - Website of the M.A.D. project, music generation in Clojure.
 * "A Day Without Chocolate":http://blog.hardikr.com ("source":https://github.com/hardikr/hardikr.github.com) - Personal Blog
+* "Georges Duplessy":http://gduplessy.com/ ("source":https://github.com/gduplessy/gduplessy.github.com) - Personal blog and portfolio.
