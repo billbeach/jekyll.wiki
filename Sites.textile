@@ -303,3 +303,4 @@ It's interesting to see what designs and features others have come up with. Link
 * "Rioki's Corner":http://rioki.org ("source":https://github.com/rioki/rioki.github.com) - Sean "Rioki" Farrell's personal website and blog.
 * "Jtalk Smalltalk":http://jtalk-project.org ("source":https://github.com/NicolasPetton/jtalk) - Website of the Jtalk Smalltalk project.
 * "music-as-data":http://mad.emotionull.com - Website of the M.A.D. project, music generation in Clojure.
+* "A Day Without Chocolate":http://blog.hardikr.com ("source":https://github.com/hardikr/hardikr.github.com) - Personal Blog
