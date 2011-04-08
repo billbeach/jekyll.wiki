@@ -305,3 +305,4 @@ It's interesting to see what designs and features others have come up with. Link
 * "music-as-data":http://mad.emotionull.com - Website of the M.A.D. project, music generation in Clojure.
 * "A Day Without Chocolate":http://blog.hardikr.com ("source":https://github.com/hardikr/hardikr.github.com) - Personal Blog
 * "Georges Duplessy":http://gduplessy.com/ ("source":https://github.com/gduplessy/gduplessy.github.com) - Personal blog and portfolio.
+* "Jisedai":http://jisedai.heroku.com/ ("source":https://github.com/Vayn/vayn.github.com) - Personal blog.
