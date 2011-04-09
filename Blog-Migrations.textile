@@ -21,6 +21,7 @@ If you need to tweak something in the import process, just edit your local copie
 
 h2. WordPress 
 
+h3. Using Jekyll + Mysql server connection
 <pre>
 $ export DB=my_wpdb
 $ export USER=dbuser 
@@ -28,17 +29,20 @@ $ export PASS=dbpass
 $ ruby -r './lib/jekyll/migrators/wordpress' -e 'Jekyll::WordPress.process( "#{ENV["DB"]}", "#{ENV["USER"]}", "#{ENV["PASS"]}")'
 </pre>
 
-h2. WordPress.com
+h3. Using Jekyll + Wordpress export file (works with wordpress.com)
+
 First, export your blog: https://YOUR-USER-NAME.wordpress.com/wp-admin/export.php.
 Assuming that file is called wordpress.xml:
 <pre>
 $ ruby -r './lib/jekyll/migrators/wordpress.com' -e 'Jekyll::WordpressDotCom.process("wordpress.xml")'
 </pre>
 
-h2. Wordpress alternatives
+h3. Further wordpress + alternatives
 
- * "Exitwp":https://github.com/thomasf/exitwp is a configurable tool written in python for migrating one or more wordpress blogs into jekyll/markdown format.
+While the above methods usually works they do not import very much of the meta data that usually is stored in wordpress posts and pages. If you need to keep more of pages, tags, custom fields, image attachments and so on the following resources might be of intrest:
 
+ * "Exitwp":https://github.com/thomasf/exitwp is a configurable tool written in python for migrating one or more wordpress blogs into jekyll/markdown format while keeping as much meta data as possible.
+ * "This blog entry":http://vitobotta.com/how-to-migrate-from-wordpress-to-jekyll/ has a detailed step by step guide on how to migrate an wordpress blog most of the structure and meta data.
 
 h2. Drupal
 
