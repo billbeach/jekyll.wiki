@@ -41,8 +41,8 @@ h3. Further wordpress + alternatives
 
 While the above methods usually works they do not import very much of the meta data that usually is stored in wordpress posts and pages. If you need to keep more of pages, tags, custom fields, image attachments and so on the following resources might be of intrest:
 
- * "Exitwp":https://github.com/thomasf/exitwp is a configurable tool written in python for migrating one or more wordpress blogs into jekyll/markdown format while keeping as much meta data as possible.
- * "This blog entry":http://vitobotta.com/how-to-migrate-from-wordpress-to-jekyll/ has a detailed step by step guide on how to migrate an wordpress blog most of the structure and meta data.
+ * "Exitwp":https://github.com/thomasf/exitwp is a configurable tool written in python for migrating one or more wordpress blogs into jekyll/markdown format while keeping as much meta data as possible. Also downloads attachments and pages.
+ * "An great article":http://vitobotta.com/how-to-migrate-from-wordpress-to-jekyll/ with a step by step guide on migrating an wordpress blog while keeping most of the structure and meta data.
 
 h2. Drupal
 
