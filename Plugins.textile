@@ -174,3 +174,4 @@ There are a few useful, prebuilt plugins at the following locations:
 # "Upcase Converter by Blake Smith":https://gist.github.com/449463
 # "Render Time Tag by Blake Smith":https://gist.github.com/449509
 # "Summarize Filter by Mathieu Arnold":https://gist.github.com/731597
+# "Status.net/OStatus Tag by phaer":https://gist.github.com/912466
