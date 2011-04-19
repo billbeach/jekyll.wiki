@@ -311,3 +311,4 @@ It's interesting to see what designs and features others have come up with. Link
 * "Sanjit Saluja":http://sanjitsaluja.com ("source":https://github.com/loopwhile1/SanjitSaluja.com) - Personal Website and Blog
 * "Philippe Mongeau":http://phmongeau.github.com ("source":https://github.com/phmongeau/phmongeau.github.com) - Personal Blog and portfolio
 * "Robert Seaton":http://www.rs.io ("source":https://github.com/robertseaton/rs.io) - Archive of written works
+* "Kinnetica":http://www.kinnetica.com ("source":https://github.com/kinnetica/kinnetica.com) - Michael Levin's personal website and blog about web development.
