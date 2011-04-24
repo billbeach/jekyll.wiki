@@ -176,3 +176,4 @@ There are a few useful, prebuilt plugins at the following locations:
 # "Summarize Filter by Mathieu Arnold":https://gist.github.com/731597
 # "Status.net/OStatus Tag by phaer":https://gist.github.com/912466
 # "URL encoding by James An":https://gist.github.com/919275
+# "Sitemap.xml Generator by Michael Levin":http://www.kinnetica.com/projects/jekyll-sitemap-generator/
