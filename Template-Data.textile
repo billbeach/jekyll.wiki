@@ -6,7 +6,7 @@ h2. Global
 | @site@ | Sitewide information + Configuration settings from @_config.yml@ |
 | @page@ | This is just the [[YAML Front Matter]] with 2 additions: @url@ and @content@. |
 | @post@ | Contains more computed data than a normal page (such as the @date@ and @title@) in addition to the [[YAML Front Matter]]  |
-| @content@ | In layout files, this contains the content of the subview(s). In Posts or Pages, this is undefined. |
+| @content@ | In layout files, this contains the content of the subview(s). This is the variable used to insert the rendered content into the layout. This is not used in post files or page files. |
 | @paginator@| When the @paginate@ configuration option is set, this variable becomes available for use. |
 
 h2. Site
@@ -22,7 +22,7 @@ h2. Page
 
 | *Variable* | *Description* |
 | @page.url@ | The URL of the Page without the domain. e.g. @/es/index.html@ |
-| @page.content@ | The content of the Page. |
+| @page.content@ | The un-rendered content of the Page. |
 
 h2. Post
 
