@@ -312,3 +312,4 @@ It's interesting to see what designs and features others have come up with. Link
 * "Philippe Mongeau":http://phmongeau.github.com ("source":https://github.com/phmongeau/phmongeau.github.com) - Personal Blog and portfolio
 * "Robert Seaton":http://www.rs.io ("source":https://github.com/robertseaton/rs.io) - Archive of written works
 * "Kinnetica":http://www.kinnetica.com ("source":https://github.com/kinnetica/kinnetica.com) - Michael Levin's personal website and blog about web development.
+* "spoonfullofpoo.com":http://www.spoonfullofpoo.com ("source":https://github.com/kenmickles/spoonfullofpoo.com) - spoonfullofpoo.com produces lo-fi Internet TV for the discerning viewer. Jekyll produces our blog.
