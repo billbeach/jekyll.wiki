@@ -314,3 +314,4 @@ It's interesting to see what designs and features others have come up with. Link
 * "Kinnetica":http://www.kinnetica.com ("source":https://github.com/kinnetica/kinnetica.com) - Michael Levin's personal website and blog about web development.
 * "spoonfullofpoo.com":http://www.spoonfullofpoo.com ("source":https://github.com/kenmickles/spoonfullofpoo.com) - spoonfullofpoo.com produces lo-fi Internet TV for the discerning viewer. Jekyll produces our blog.
 * "The Linux Alternative Project":http://www.linuxalt.com 
+* "The Setup":http://usesthis.com/ ("source":http://github.com/waferbaby/usesthis/) - A bunch of nerdy interviews.
