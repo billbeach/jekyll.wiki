@@ -29,6 +29,7 @@ It's interesting to see what designs and features others have come up with. Link
 * "Jens Neuhalfen":http://neuhalfen.name
 * "Seton Consulting":http://www.seton-consulting.com --- Corporate website of a web agency specialized in the development of video on demand and visioconferencing websites.
 * "zegoggl.es":http://zegoggl.es ("source":http://github.com/jberkel/zegoggl.es  / "Jekyll fork":http://github.com/jberkel/jekyll/) -- based on Henrik's "fork":http://github.com/henrik/jekyll and "blog":http://henrik.nyh.se
+* "Noah Watkins":http://noahdesu.com ("source":https://github.com/noahdesu/noahdesu.github.com) - Personal/academic blog
 * "Pencil Case Studios":http://pencilcasestudios.github.com/ ("source":http://github.com/pencilcasestudios/pencilcasestudios.github.com)
 * "Crantastic Blog":http://blog.crantastic.org/ ("source":http://github.com/hadley/crantastic/tree/gh-pages)
 * "Second Drawer":http://seconddrawer.com.au/
