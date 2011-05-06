@@ -175,6 +175,6 @@ There are a few useful, prebuilt plugins at the following locations:
 # "Render Time Tag by Blake Smith":https://gist.github.com/449509
 # "Summarize Filter by Mathieu Arnold":https://gist.github.com/731597
 # "Status.net/OStatus Tag by phaer":https://gist.github.com/912466
-# "CoffeeScript converter by phaer":https://gist.github.com/959921 Put this file in _plugins/ and write a YAML header to your .coffee files (i.e. "---\n---\n"). See http://coffeescript.org for more info
+# "CoffeeScript converter by phaer":https://gist.github.com/959938 Put this file in _plugins/ and write a YAML header to your .coffee files (i.e. "---\n---\n"). See http://coffeescript.org for more info
 # "URL encoding by James An":https://gist.github.com/919275
 # "Sitemap.xml Generator by Michael Levin":http://www.kinnetica.com/projects/jekyll-sitemap-generator/
