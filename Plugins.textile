@@ -160,6 +160,7 @@ There are a few useful, prebuilt plugins at the following locations:
 # "ArchiveGenerator by Ilkka Laukkanen":https://gist.github.com/707909 : Uses "this archive page":https://gist.github.com/707020 to generate archives
 # "Tag Cloud Plugin by Ilkka Laukkanen":https://gist.github.com/710577 : Jekyll tag cloud / tag pages plugin
 # "HAML/SASS Converter by Adam Pearson":https://gist.github.com/481456 : Simple haml-sass conversion for jekyll. "Fork":https://gist.github.com/528642 by Sam X
+# "SASS scss Converter by Mark Wolfe":https://gist.github.com/960150 : Jekyll Converter which uses the new css compatible syntax, based on the one written by Sam X. 
 # "GIT Tag by Alexandre Girard":https://gist.github.com/730347 : Jekyll plugin to add Git activity inside a list
 # "Draft/Publish Plugin by Michael Ivey":https://gist.github.com/49630
 # "Less.js generator by Andy Fowler":https://gist.github.com/642739 : Jekyll plugin to render less.js files during generation.
