@@ -26,7 +26,7 @@ h3. Using Jekyll + Mysql server connection
 $ export DB=my_wpdb
 $ export USER=dbuser 
 $ export PASS=dbpass 
-$ ruby -r './lib/jekyll/migrators/wordpress' -e 'Jekyll::WordPress.process( "#{ENV["DB"]}", "#{ENV["USER"]}", "#{ENV["PASS"]}")'
+$ ruby -r './_import/wordpress.rb' -e 'Jekyll::WordPress.process( "#{ENV["DB"]}", "#{ENV["USER"]}", "#{ENV["PASS"]}" )'
 </pre>
 
 h3. Using Jekyll + Wordpress export file (works with wordpress.com)
@@ -34,7 +34,7 @@ h3. Using Jekyll + Wordpress export file (works with wordpress.com)
 First, export your blog: https://YOUR-USER-NAME.wordpress.com/wp-admin/export.php.
 Assuming that file is called wordpress.xml:
 <pre>
-$ ruby -r './lib/jekyll/migrators/wordpress.com' -e 'Jekyll::WordpressDotCom.process("wordpress.xml")'
+$ ruby -r './_import/wordpress.com' -e 'Jekyll::WordpressDotCom.process("wordpress.xml")'
 </pre>
 
 h3. Further wordpress + alternatives
@@ -52,7 +52,7 @@ Note: This was written for Drupal 6.1. Please update it if necessary. Thanks!
 $ export DB=my_dpdb
 $ export USER=dbuser 
 $ export PASS=dbpass 
-$ ruby -r './lib/jekyll/migrators/drupal' -e 'Jekyll::Drupal.process( "#{ENV["DB"]}", "#{ENV["USER"]}", "#{ENV["PASS"]}")'
+$ ruby -r './_import/drupal' -e 'Jekyll::Drupal.process( "#{ENV["DB"]}", "#{ENV["USER"]}", "#{ENV["PASS"]}")'
 </pre>
 
 h2. Movable Type
@@ -61,7 +61,7 @@ h2. Movable Type
 $ export DB=my_mtdb
 $ export USER=dbuser 
 $ export PASS=dbpass 
-$ ruby -r './lib/jekyll/migrators/mt' -e 'Jekyll::MT.process( \ “#{ENV[”DB"]}", “#{ENV[”USER"]}", “#{ENV[”PASS"]}")'
+$ ruby -r './_import/mt' -e 'Jekyll::MT.process( \ “#{ENV[”DB"]}", “#{ENV[”USER"]}", “#{ENV[”PASS"]}")'
 </pre>
 
 h2. Typo 4+
@@ -70,7 +70,7 @@ h2. Typo 4+
 $ export DB=my_typo_db 
 $ export USER=dbuser 
 $ export PASS=dbpass 
-$ ruby -r './lib/jekyll/migrators/typo' -e 'Jekyll::Typo.process( \ “#{ENV[”DB"]}", “#{ENV[”USER"]}", “#{ENV[”PASS"]}")'
+$ ruby -r './_import/typo' -e 'Jekyll::Typo.process( \ “#{ENV[”DB"]}", “#{ENV[”USER"]}", “#{ENV[”PASS"]}")'
 </pre>
 
 This code also has only been tested with Typo version 4+. 
@@ -78,7 +78,7 @@ This code also has only been tested with Typo version 4+.
 h2. TextPattern
 
 <pre>
-$ ruby -r './lib/jekyll/migrators/textpattern' -e 'Jekyll::TextPattern.process( \ “database_name”, “username”, “password”, “hostname”)'
+$ ruby -r './_import/textpattern' -e 'Jekyll::TextPattern.process( \ “database_name”, “username”, “password”, “hostname”)'
 </pre>
 
 The hostname defaults to localhost, all other variables are needed. You may need to adjust the code used to filter entries. Left alone, it will attempt to pull all entries that are live or sticky. 
@@ -89,7 +89,7 @@ h2. Mephisto
 $ export DB=my_wpdb
 $ export USER=dbuser 
 $ export PASS=dbpass 
-$ ruby -r './lib/jekyll/migrators/mephisto' -e 'Jekyll::Mephisto.process( "#{ENV["DB"]}", "#{ENV["USER"]}", "#{ENV["PASS"]}")'
+$ ruby -r './_import/mephisto' -e 'Jekyll::Mephisto.process( "#{ENV["DB"]}", "#{ENV["USER"]}", "#{ENV["PASS"]}")'
 </pre>
 
 
