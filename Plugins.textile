@@ -180,3 +180,4 @@ There are a few useful, prebuilt plugins at the following locations:
 # "URL encoding by James An":https://gist.github.com/919275
 # "Sitemap.xml Generator by Michael Levin":http://www.kinnetica.com/projects/jekyll-sitemap-generator/
 # "Markdown references by Olov Lassus":https://gist.github.com/961336 : Keep all your markdown reference-style link definitions in one file (_references.md)
+# "Full-text search by Pascal Widdershoven":https://github.com/PascalW/jekyll_indextank : Add full-text search to your Jekyll site with this plugin and a bit of JavaScript.
