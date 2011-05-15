@@ -319,3 +319,4 @@ It's interesting to see what designs and features others have come up with. Link
 * "The Linux Alternative Project":http://www.linuxalt.com 
 * "The Setup":http://usesthis.com/ ("source":http://github.com/waferbaby/usesthis/) - A bunch of nerdy interviews.
 * "mattaust.in":http://mattaust.in/ ("source":http://github.com/maafy6/mattaust.in)
+* "Shallow Thoughts":http://carlosedp.com/ ("source":http://github.com/carlosedp/shallowthoughts/) - Carlos Eduardo's  personal blog about tech, development and music.
