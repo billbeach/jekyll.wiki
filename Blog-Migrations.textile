@@ -101,6 +101,14 @@ See "Migrate from Blogger to Jekyll":http://coolaj86.info/articles/migrate-from-
 
 h2. Posterous
 
+For your primary blog:
+
 <pre> 
 $ ruby -r './lib/jekyll/migrators/posterous.rb' -e 'Jekyll::Posterous.process("my_email", "my_pass")'
+</pre>
+
+For another blog:
+
+<pre> 
+$ ruby -r './lib/jekyll/migrators/posterous.rb' -e 'Jekyll::Posterous.process("my_email", "my_pass", "blog_id")'
 </pre>
