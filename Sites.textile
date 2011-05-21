@@ -323,3 +323,4 @@ It's interesting to see what designs and features others have come up with. Link
 * "CrowdConf2011":http://crowdconf2011.com/ - Home of the first and leading conference on crowdsourcing and the future of distributed work.
 * "Leto Labs":http://letolabs.github.com ("source":http://github.com/letolabs/letolabs.github.com/)- New PDX-based startup founded by Jonathan "Duke" Leto
 * "Morgan Sutherland's Portfolio":http://msutherl.net - Responsive environment designer.
+* "John Tornow":http://johntornow.com - Personal photography blog
