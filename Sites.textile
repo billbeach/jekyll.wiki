@@ -326,3 +326,4 @@ It's interesting to see what designs and features others have come up with. Link
 * "John Tornow":http://johntornow.com - Personal photography blog
 * "Ted Kulp":http://tedkulp.com ("source":https://github.com/tedkulp/jekyll-template/) - Personal blog about code, tech and photography using custom Jekyll "fork":https://github.com/tedkulp/jekyll
 * "XCSoar":http://www.xcsoar.org ("source":http://git.xcsoar.org/cgit/master/website.git/) - Open Source Aviation Application (includes generation of "trac":http://trac.edgewall.org/ and "phpBB3":http://www.phpbb.com/ templates)
+* "Does Ideas":http://doesideas.com ("source":https://github.com/mlanza/doesideas/) - Curated blog by a Rubyist
