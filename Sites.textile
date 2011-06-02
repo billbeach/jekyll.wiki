@@ -328,3 +328,4 @@ It's interesting to see what designs and features others have come up with. Link
 * "XCSoar":http://www.xcsoar.org ("source":http://git.xcsoar.org/cgit/master/website.git/) - Open Source Aviation Application (includes generation of "trac":http://trac.edgewall.org/ and "phpBB3":http://www.phpbb.com/ templates)
 * "Does Ideas":http://doesideas.com ("source":https://github.com/mlanza/doesideas/) - Curated blog by a Rubyist
 * "wikimatze":http://blog.wikimatze.de - Personal Blog
+* "r00tshell":http://www.r00tshell.com - Justin Mazzi's Blog
