@@ -8,11 +8,29 @@ Convert a Time into XML Schema format.
 
 <code>{{ site.time | date_to_xmlschema }}</code> => @2008-11-17T13:07:54-08:00@
 
+h3. Date to String
+
+Convert a date in short format, e.g. "27 Jan 2011".
+
+<code>{{ site.time | date_to_string }}</code> => @17 Nov 2008@
+
+h3. Date to Long String
+
+Format a date in long format e.g. "27 January 2011".
+
+<code>{{ site.time | date_to_long_string }}</code> => @17 November 2008@
+
 h3. XML Escape
 
 Escape some text for use in XML.
 
 <code>{{ page.content | xml_escape }}</code>
+
+h3. CGI Escape
+
+CGI escape a string for use in a URL. Replaces any special characters with appropriate %XX replacements.
+
+<code>{{ "foo,bar;baz?" | cgi_escape }}</code> => @foo%2Cbar%3Bbaz%3F@
 
 h3. Number of Words
 
@@ -31,6 +49,12 @@ h3. Textilize
 Convert a Textile-formatted string into HTML, formatted via RedCloth
 
 <code>{{ page.excerpt | textilize }}</code>
+
+h3. Markdownify
+
+Convert a Markdown-formatted string into HTML.
+
+<code>{{ page.excerpt | markdownify }}</code>
 
 h2. Tags
 
