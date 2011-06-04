@@ -329,3 +329,4 @@ It's interesting to see what designs and features others have come up with. Link
 * "Does Ideas":http://doesideas.com ("source":https://github.com/mlanza/doesideas/) - Curated blog by a Rubyist
 * "wikimatze":http://blog.wikimatze.de - Personal Blog
 * "r00tshell":http://www.r00tshell.com - Justin Mazzi's Blog
+* "Madhur@Web:~# :(){ :|: & };":http://madhur.github.com - Personal / technology / coding blog by Madhur
