@@ -331,3 +331,4 @@ It's interesting to see what designs and features others have come up with. Link
 * "r00tshell":http://www.r00tshell.com - Justin Mazzi's Blog
 * "Madhur@Web:~# :(){ :|: & };":http://madhur.github.com - Personal / technology / coding blog by Madhur
 * "Michael Ebens":http://nova-fusion.com ("source":http://github.com/BlackBulletIV/nova-fusion.com) - Personal site with a tech blog on various topics, usually related to programming and web development, pages for Michael's projects, and other pages. Check out the source, it's got a lot in it.
+* "Bitfluxx":http://bitfluxx.com ("source":https://github.com/fluxx/bitfluxx.com) - Software engineer blog.
