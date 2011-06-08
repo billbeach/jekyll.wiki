@@ -40,7 +40,7 @@ BOOM!
 
 h2. Rake
 
-Another way to deploy your jekyll site is to use rake, highline, and net-ssh, like used for "litanyagainstfear":http://github.com/qrush/litanyagainstfear/blob/master/Rakefile A more complex example that deals with multiple branches used in "gitready":http://github.com/qrush/gitready/blob/en/Rakefile.
+Another way to deploy your jekyll site is to use rake, highline, and net-ssh, like used for "litanyagainstfear":http://github.com/qrush/litanyagainstfear/blob/master/Rakefile A more complex example that deals with multiple branches used in "gitready":https://github.com/gitready/gitready/blob/en/Rakefile.
 
 h2. rsync
 
