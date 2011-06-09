@@ -334,3 +334,4 @@ It's interesting to see what designs and features others have come up with. Link
 * "Bitfluxx":http://bitfluxx.com ("source":https://github.com/fluxx/bitfluxx.com) - Software engineer blog.
 * "Topguest Blog":http://blog.topguest.com ("source":https://github.com/Topguest/topguest.github.com) - Topguest company blog
 * "Nathan McGinness":http://njmcgee.com ("source":https://github.com/njmcgee/njmcgee.github.com) - Personal site and portfolio
+* "/dev/alip":http://alip.github.com ("source":https://github.com/alip/alip.github.com) Personal weblog of Ali Polatel
