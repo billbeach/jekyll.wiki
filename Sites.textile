@@ -336,3 +336,4 @@ It's interesting to see what designs and features others have come up with. Link
 * "Nathan McGinness":http://njmcgee.com ("source":https://github.com/njmcgee/njmcgee.github.com) - Personal site and portfolio
 * "/dev/alip":http://alip.github.com ("source":https://github.com/alip/alip.github.com) Personal weblog of Ali Polatel
 * "Lee Jarvis":http://lee.jarvis.co ("source":https://github.com/injekt/injekt.github.com) - Personal Blog
+* "Happy Hacking":http://dyang.github.com ("source":https://github.com/dyang/dyang.github.com) - Derek Yang's personal Blog about agile software development, continuous integration and software configuration management.
