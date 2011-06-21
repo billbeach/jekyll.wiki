@@ -339,3 +339,4 @@ It's interesting to see what designs and features others have come up with. Link
 * "Happy Hacking":http://dyang.github.com ("source":https://github.com/dyang/dyang.github.com) - Derek Yang's personal Blog about agile software development, continuous integration and software configuration management.
 * "Peteris Erins":http://peteriserins.com ("source":https://github.com/Pet3ris/peteriserins.com) - Blog & Personal Landing Page
 * "Dropshado.ws":http://dropshado.ws/ ("source":https://github.com/desandro/dropshado.ws/)
+* "Lorenz Kitzmann":http://lorenzkitzmann.de ("source":https://github.com/lorenzk/lorenzkitzmann.de)
