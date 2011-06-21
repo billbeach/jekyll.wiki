@@ -22,25 +22,27 @@ If you need to tweak something in the import process, just edit your local copie
 h2. WordPress 
 
 h3. Using Jekyll + Mysql server connection
-<pre>
+```
 $ export DB=my_wpdb
 $ export USER=dbuser 
 $ export PASS=dbpass 
-$ ruby -r './_import/wordpress.rb' -e 'Jekyll::WordPress.process( "#{ENV["DB"]}", "#{ENV["USER"]}", "#{ENV["PASS"]}" )'
-</pre>
+$ ruby -r './_import/wordpress.rb' -e 'Jekyll::WordPress.process("#{ENV["DB"]}", "#{ENV["USER"]}", "#{ENV["PASS"]}")'
+```
 
 h3. Using Jekyll + Wordpress export file (works with wordpress.com)
 
 First, export your blog: https://YOUR-USER-NAME.wordpress.com/wp-admin/export.php.  Check if the migrator has
-<pre>require 'time'</pre>
+```
+require 'time'
+```
 If not, add it.  Assuming that file is called wordpress.xml:
-<pre>
+```
 $ ruby -r './_import/wordpressdotcom.rb' -e 'Jekyll::WordpressDotCom.process("wordpress.xml")'
-</pre>
+```
 
 h3. Further wordpress + alternatives
 
-While the above methods usually works they do not import very much of the meta data that usually is stored in wordpress posts and pages. If you need to keep more of pages, tags, custom fields, image attachments and so on the following resources might be of intrest:
+While the above methods usually works they do not import very much of the meta data that usually is stored in wordpress posts and pages. If you need to keep more of pages, tags, custom fields, image attachments and so on the following resources might be of interest:
 
  * "Exitwp":https://github.com/thomasf/exitwp is a configurable tool written in python for migrating one or more wordpress blogs into jekyll/markdown format while keeping as much meta data as possible. Also downloads attachments and pages.
  * "An great article":http://vitobotta.com/how-to-migrate-from-wordpress-to-jekyll/ with a step by step guide on migrating an wordpress blog while keeping most of the structure and meta data.
@@ -49,49 +51,49 @@ h2. Drupal
 
 Note: This was written for Drupal 6.1. Please update it if necessary. Thanks!
 
-<pre>
+```
 $ export DB=my_dpdb
 $ export USER=dbuser 
 $ export PASS=dbpass 
-$ ruby -r './_import/drupal' -e 'Jekyll::Drupal.process( "#{ENV["DB"]}", "#{ENV["USER"]}", "#{ENV["PASS"]}")'
-</pre>
+$ ruby -r './_import/drupal' -e 'Jekyll::Drupal.process("#{ENV["DB"]}", "#{ENV["USER"]}", "#{ENV["PASS"]}")'
+```
 
 h2. Movable Type
 
-<pre>
+```
 $ export DB=my_mtdb
 $ export USER=dbuser 
 $ export PASS=dbpass 
-$ ruby -r './_import/mt' -e 'Jekyll::MT.process( \ “#{ENV[”DB"]}", “#{ENV[”USER"]}", “#{ENV[”PASS"]}")'
-</pre>
+$ ruby -r './_import/mt' -e 'Jekyll::MT.process("#{ENV["DB"]}", "#{ENV["USER"]}", "#{ENV["PASS"]}")'
+```
 
 h2. Typo 4+
 
-<pre>
+```
 $ export DB=my_typo_db 
 $ export USER=dbuser 
 $ export PASS=dbpass 
-$ ruby -r './_import/typo' -e 'Jekyll::Typo.process( \ “#{ENV[”DB"]}", “#{ENV[”USER"]}", “#{ENV[”PASS"]}")'
-</pre>
+$ ruby -r './_import/typo' -e 'Jekyll::Typo.process("#{ENV["DB"]}", "#{ENV["USER"]}", "#{ENV["PASS"]}")'
+```
 
 This code also has only been tested with Typo version 4+. 
 
 h2. TextPattern
 
-<pre>
-$ ruby -r './_import/textpattern' -e 'Jekyll::TextPattern.process( \ “database_name”, “username”, “password”, “hostname”)'
-</pre>
+```
+$ ruby -r './_import/textpattern' -e 'Jekyll::TextPattern.process("database_name", "username", "password", "hostname")'
+```
 
 The hostname defaults to localhost, all other variables are needed. You may need to adjust the code used to filter entries. Left alone, it will attempt to pull all entries that are live or sticky. 
 
 h2. Mephisto
 
-<pre>
+```
 $ export DB=my_wpdb
 $ export USER=dbuser 
 $ export PASS=dbpass 
-$ ruby -r './_import/mephisto' -e 'Jekyll::Mephisto.process( "#{ENV["DB"]}", "#{ENV["USER"]}", "#{ENV["PASS"]}")'
-</pre>
+$ ruby -r './_import/mephisto' -e 'Jekyll::Mephisto.process("#{ENV["DB"]}", "#{ENV["USER"]}", "#{ENV["PASS"]}")'
+```
 
 
 Need to import Mephisto comments too? Here's some "nice code":http://github.com/mokolabs/mokolabs.github.com/blob/master/_import/comments.rb to get you started.
@@ -104,14 +106,14 @@ h2. Posterous
 
 For your primary blog:
 
-<pre> 
+```
 $ ruby -r './lib/jekyll/migrators/posterous.rb' -e 'Jekyll::Posterous.process("my_email", "my_pass")'
-</pre>
+```
 
 For another blog:
 
-<pre> 
+```
 $ ruby -r './lib/jekyll/migrators/posterous.rb' -e 'Jekyll::Posterous.process("my_email", "my_pass", "blog_id")'
-</pre>
+```
 
 _An alternative Posterous migrator that maintains permalinks and attempts to import images lives "here":https://github.com/pepijndevos/jekyll/blob/patch-1/lib/jekyll/migrators/posterous.rb_
