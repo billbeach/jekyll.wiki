@@ -19,6 +19,7 @@ h2. Configuration Settings
 | Permalink | <pre>permalink: [style]</pre> | @--permalink=[style]@ | Controls the URLs that posts are generated with. Please refer to the [[Permalinks]] page for more info. |
 | Pagination| <pre>paginate: [per_page]</pre> | @--paginate [per_page]@ | Splits your posts up over multiple subdirectories called "page2", "page3", ... "pageN" |
 | Exclude | <pre>exclude: [dir1, file1, dir2]</pre> | | A list of directories and files to exclude from the conversion |
+| Limit Posts | <pre>limit_posts: [max_posts]</pre> | <pre> @--limit_posts=[max_posts]@</pre> | Limits the number of posts to parse and publish |
 
 h2. Default Configuration
 
