@@ -342,3 +342,4 @@ It's interesting to see what designs and features others have come up with. Link
 * "Lorenz Kitzmann":http://lorenzkitzmann.de ("source":https://github.com/lorenzk/lorenzkitzmann.de) - Professional home page and blog
 * "Jentrata":http://jentrata.org/ ("source":https://github.com/jentrata/jentrata.github.com) - Open Source B2B Gateway for AS2 and ebXML
 * "\v/ julian gruber":http://juliangruber.com/ - personal site and blog
+* "fmeyer.org":http://fmeyer.org/ ("source":https://github.com/fmeyer/fmeyer.org) - Personal blog, or kind off 
