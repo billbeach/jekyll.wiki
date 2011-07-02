@@ -4,13 +4,13 @@ Most methods listed on this page require read access to the database to generate
 
 h2. How to use
 
-These converters are part of the Jekyll gem. There's probably a better way to do this... but, here's what I did.
+These "migrators are part of the Jekyll gem":https://github.com/mojombo/jekyll/tree/master/lib/jekyll/migrators. There's probably a better way to do this, but here's what I did.
 
 # Add an _import directory to your project
 # Open a terminal
 # Install "open_gem":http://github.com/adamsanderson/open_gem (unless you already have it)
 # Type gem open jekyll
-# Open lib/jekyll/migrators/ (used to be lib/jekyll/converters/)
+# Open "lib/jekyll/migrators/":https://github.com/mojombo/jekyll/tree/master/lib/jekyll/migrators (used to be lib/jekyll/converters/)
 # Copy csv.rb to _import
 # Copy your converter of choice (mephisto.rb, etc.) to _import
 # Navigate to the _import directory via terminal
@@ -47,7 +47,7 @@ While the above methods usually works they do not import very much of the meta d
  * "Exitwp":https://github.com/thomasf/exitwp is a configurable tool written in python for migrating one or more wordpress blogs into jekyll/markdown format while keeping as much meta data as possible. Also downloads attachments and pages.
  * "An great article":http://vitobotta.com/how-to-migrate-from-wordpress-to-jekyll/ with a step by step guide on migrating an wordpress blog while keeping most of the structure and meta data.
 
-h2. Drupal
+h2. "Drupal":https://github.com/mojombo/jekyll/blob/master/lib/jekyll/migrators/drupal.rb
 
 Note: This was written for Drupal 6.1. Please update it if necessary. Thanks!
 
