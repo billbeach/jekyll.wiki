@@ -46,26 +46,36 @@ h2. Pygments
 
 If you want syntax highlighting via the @{% highlight %}@ tag in your posts, you'll need to install "Pygments":http://pygments.org/.
 
-On OSX with MacPorts:
+*On OSX with MacPorts:*
 @sudo port install python25 py25-pygments@
 
-On OSX with Homebrew:
-@brew install pip && pip install pygments@
-_Note: Homebrew doesn't symlink the executable for you. For Homebrew default Cellar location and Python 2.7:_
-@ln -s /usr/local/Cellar/python/2.7/bin/pygmentize /usr/local/bin/pygmentize@
+*On OSX with Homebrew:*
 
-Alternatively on OS X Leopard:
+<pre>
+brew install python
+# export PATH="/usr/local/Cellar/python:${PATH}"
+easy_install pip
+pip install --upgrade distribute
+pip install pygments
+</pre>
+
+_Note: Homebrew doesn't symlink the executables for you. For the Homebrew default Cellar location and Python 2.7, be sure to add @/usr/local/Cellar/python@ to your @PATH@:_
+
+*Alternatively on OS X Leopard:*
 @sudo easy_install Pygments@
 
-On Archlinux:
+*On Archlinux:*
+
 @sudo pacman -S python-pygments@
 Or to use python2 for pygments:
 @sudo pacman -S python2-pygments@
 *Note*: python2 pygments version creates a @pygmentize2@ executable, while jekyll tries to find @pygmentize@. 
 Either create a symlink @# ln -s /usr/bin/pygmentize2 /usr/bin/pygmentize@ or use the python3 version.
 
-On Ubuntu and Debian:
+*On Ubuntu and Debian:*
+
 @sudo apt-get install python-pygments@
 
-On Gentoo:
+*On Gentoo:*
+
 @sudo emerge -av dev-python/pygments@
