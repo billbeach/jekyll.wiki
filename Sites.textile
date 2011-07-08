@@ -346,3 +346,5 @@ It's interesting to see what designs and features others have come up with. Link
 * "tristanoneil.com":http://tristanoneil.com/ ("source":https://github.com/tristanoneil/tristanoneil.github.com/) - Personal blog, web presence
 * "tuananh.us":http://tuananh.us/ - Personal blog, web presence
 * "onycloud.com":http://onycloud.com - onycloud company website, blog
+* "chadround.co.uk":http://chadround.co.uk - Personal site and blog
+  Custom fork with support for haml layouts, sass support from plugins, and pandoc markdown. ("source":https://github.com/serenium/jekyll)
