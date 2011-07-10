@@ -183,3 +183,4 @@ There are a few useful, prebuilt plugins at the following locations:
 # "Markdown references by Olov Lassus":https://gist.github.com/961336 : Keep all your markdown reference-style link definitions in one file (_references.md)
 # "Full-text search by Pascal Widdershoven":https://github.com/PascalW/jekyll_indextank : Add full-text search to your Jekyll site with this plugin and a bit of JavaScript.
 # "Stylus Converter":https://gist.github.com/988201 Convert .styl to .css.
+# "Embed.ly client by Robert Böhnke":https://github.com/robb/jekyll-embedly-client Autogenerate embeds from URLs using oEmbed
