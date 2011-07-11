@@ -183,4 +183,5 @@ There are a few useful, prebuilt plugins at the following locations:
 # "Markdown references by Olov Lassus":https://gist.github.com/961336 : Keep all your markdown reference-style link definitions in one file (_references.md)
 # "Full-text search by Pascal Widdershoven":https://github.com/PascalW/jekyll_indextank : Add full-text search to your Jekyll site with this plugin and a bit of JavaScript.
 # "Stylus Converter":https://gist.github.com/988201 Convert .styl to .css.
-# "Embed.ly client by Robert Böhnke":https://github.com/robb/jekyll-embedly-client Autogenerate embeds from URLs using oEmbed
+# "Embed.ly client by Robert Böhnke":https://github.com/robb/jekyll-embedly-client Autogenerate embeds from URLs using oEmbed.
+# "Tag Cloud":https://github.com/yeban/weblog/blob/master/_plugins/tag_cloud.rb : Flexible. Logarithmic distribution. Usage eg: {% tag_cloud font-size: 60 - 150%, threshold: 2 %}. See the plugin documentation (inline) for more.
