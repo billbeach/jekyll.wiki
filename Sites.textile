@@ -347,5 +347,5 @@ It's interesting to see what designs and features others have come up with. Link
 * "tuananh.us":http://tuananh.us/ - Personal blog, web presence
 * "onycloud.com":http://onycloud.com - onycloud company website, blog
 * "chadround.co.uk":http://chadround.co.uk - Personal site and blog
-* "Scriptish.org":http://scriptish.org/ - Home for Scriptish a Firefox add-on to run user scripts.
+* "Scriptish.org":http://scriptish.org/ ("source":https://github.com/scriptish/scriptish.github.com) - Home for Scriptish a Firefox add-on to run user scripts.
   Custom fork with support for haml layouts, sass support from plugins, and pandoc markdown. ("source":https://github.com/serenium/jekyll)
