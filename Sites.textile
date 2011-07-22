@@ -349,3 +349,4 @@ It's interesting to see what designs and features others have come up with. Link
 * "chadround.co.uk":http://chadround.co.uk - Personal site and blog
 * "Scriptish.org":http://scriptish.org/ ("source":https://github.com/scriptish/scriptish.github.com) - Home for Scriptish a Firefox add-on to run user scripts.
   Custom fork with support for haml layouts, sass support from plugins, and pandoc markdown. ("source":https://github.com/serenium/jekyll)
+* "shenfeng.me":http://shenfeng.me ("source":https://github.com/shenfeng/shenfeng.me) - Personal site and blog
