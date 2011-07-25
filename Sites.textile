@@ -351,3 +351,4 @@ It's interesting to see what designs and features others have come up with. Link
   Custom fork with support for haml layouts, sass support from plugins, and pandoc markdown. ("source":https://github.com/serenium/jekyll)
 * "shenfeng.me":http://shenfeng.me ("source":https://github.com/shenfeng/shenfeng.me) - Personal site and blog
 * "BauCloud.com":http://www.baucloud.com/ - Cloud computing for the construction management. Website hosted at github
+* "Alex Ganov":http://aganov.github.com ("source":https://github.com/aganov/aganov.github.com) - Personal site and blog
