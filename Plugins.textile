@@ -184,4 +184,4 @@ There are a few useful, prebuilt plugins at the following locations:
 # "Full-text search by Pascal Widdershoven":https://github.com/PascalW/jekyll_indextank : Add full-text search to your Jekyll site with this plugin and a bit of JavaScript.
 # "Stylus Converter":https://gist.github.com/988201 Convert .styl to .css.
 # "Embed.ly client by Robert Böhnke":https://github.com/robb/jekyll-embedly-client Autogenerate embeds from URLs using oEmbed.
-# "Tag Cloud":https://github.com/yeban/weblog/blob/master/_plugins/tag_cloud.rb : Flexible. Logarithmic distribution. Usage eg: {% tag_cloud font-size: 60 - 150%, threshold: 2 %}. See the plugin documentation (inline) for more.
+# "Tag Cloud":http://yeban.in/jekyll-tag-cloud.html ("Source":https://github.com/yeban/weblog/blob/master/_plugins/tag_cloud.rb) : Flexible. Logarithmic distribution. Usage eg: {% tag_cloud font-size: 50 - 150%, threshold: 2 %}.
