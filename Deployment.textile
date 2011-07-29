@@ -6,7 +6,7 @@ If you store your jekyll site in git, it's pretty easy to automate the deploymen
 
 h2. Post-receive hook
 
-This is where it's at.  You created a user account named deployer which has all the users public keys that are authorized to deploy in it's `authorized_keys` file right?  Great, deploying Jekyll is this easy then:
+This is where it's at.  You created a user account named deployer which has all the users public keys that are authorized to deploy in its `authorized_keys` file right?  Great, deploying Jekyll is this easy then:
 
 <pre><code>laptop$ ssh deployer@myserver.com
 server$ mkdir myrepo.git
