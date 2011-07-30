@@ -102,6 +102,8 @@ h2. Blogger (Blogspot)
 
 See "Migrate from Blogger to Jekyll":http://coolaj86.info/articles/migrate-from-blogger-to-jekyll.html
 
+"kennym":https://github.com/kennym created a "little migration script":https://gist.github.com/1115810, because the solutions in the previous article didn't work out for him.
+
 h2. Posterous
 
 For your primary blog:
