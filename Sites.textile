@@ -353,3 +353,4 @@ It's interesting to see what designs and features others have come up with. Link
 * "BauCloud.com":http://www.baucloud.com/ - Cloud computing for the construction management. Website hosted at github
 * "Alex Ganov":http://aganov.github.com ("source":https://github.com/aganov/aganov.github.com) - Personal site and blog
 * "CocoaHeads Siegen":http://cocoaheads.informatik.uni-siegen.de ("source":https://github.com/bmeurer/cocoaheads.informatik.uni-siegen.de) - Website of the CocoaHeads Siegen chapter
+* "Benedikt Meurer":http://benediktmeurer.de ("source":https://github.com/bmeurer/benediktmeurer.de) - Personal website and blog
