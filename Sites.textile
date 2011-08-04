@@ -355,3 +355,4 @@ It's interesting to see what designs and features others have come up with. Link
 * "CocoaHeads Siegen":http://cocoaheads.informatik.uni-siegen.de ("source":https://github.com/bmeurer/cocoaheads.informatik.uni-siegen.de) - Website of the CocoaHeads Siegen chapter
 * "Benedikt Meurer":http://benediktmeurer.de ("source":https://github.com/bmeurer/benediktmeurer.de) - Personal website and blog
 * "Rodrigo Alves Vieira":http://www.rodrigoalvesvieira.com - Personal Blog
+* "Dan Foreman-Mackey":http://dfm.github.com ("source":https://github.com/dfm/dfm.github.com) - personal blog with comments via GitHub forks
