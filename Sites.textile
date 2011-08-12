@@ -357,3 +357,4 @@ It's interesting to see what designs and features others have come up with. Link
 * "Rodrigo Alves Vieira":http://www.rodrigoalvesvieira.com - Personal Blog
 * "Dan Foreman-Mackey":http://dfm.github.com ("source":https://github.com/dfm/dfm.github.com) - personal blog with comments via GitHub forks
 * "Nick Knowlson":http://nickknowlson.com ("source":https://github.com/nickknw/nickknowlson.com) - Personal website with blog and project pages.
+* "TechTinkering":http://techtinkering.com ("source":https://github.com/lawrencewoodman/techtinkering.com) - A Blog About Retro Computers, Programming, Open Source and General Technical Tinkering.
