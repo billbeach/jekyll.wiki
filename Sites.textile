@@ -359,3 +359,4 @@ It's interesting to see what designs and features others have come up with. Link
 * "Nick Knowlson":http://nickknowlson.com ("source":https://github.com/nickknw/nickknowlson.com) - Personal website with blog and project pages.
 * "TechTinkering":http://techtinkering.com ("source":https://github.com/lawrencewoodman/techtinkering.com) - A Blog About Retro Computers, Programming, Open Source and General Technical Tinkering.
 * "Greg Osuri":http://gregosuri.com ("source":https://github.com/gosuri/gosuri.github.com)
+* "Alistair MacLeod":http://mm0hai.net ("source":https://github.com/anm/anm.github.com) - Programming, amateur radio, life. A minimal layout with disqus and sharing buttons.
