@@ -2,7 +2,7 @@ Deploying Jekyll? No problem: Just copy the generated @_site@ to somewhere that 
 
 h2. Post-update hook
 
-If you store your jekyll site in git, it's pretty easy to automate the deployment process by setting up a post-update hook in your git repository, "like this":http://www.taknado.com/en/2009/03/26/deploying-a-jekyll-generated-site/.
+If you store your jekyll site in git, it's pretty easy to automate the deployment process by setting up a post-update hook in your git repository, "like this":http://www.taknado.com/en/2009/03/26/deploying-a-jekyll-generated-site/ (<- Broken link, any alternative?). 
 
 h2. Post-receive hook
 
