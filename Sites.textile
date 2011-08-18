@@ -361,3 +361,4 @@ It's interesting to see what designs and features others have come up with. Link
 * "Greg Osuri":http://gregosuri.com ("source":https://github.com/gosuri/gosuri.github.com)
 * "Alistair MacLeod":http://mm0hai.net ("source":https://github.com/anm/anm.github.com) - Programming, amateur radio, life. A minimal layout with disqus and sharing buttons.
 * "Jen Hanni":http://compendiarious.net ("source":https://github.com/wicker/compendiarious.net) - Personal project portfolio and world travel photo gallery of an airplane and hardware geek.
+* "Prasanna N":http://www.nprasanna.com - Personal Blog (forked from "@holman":https://github.com/holman/holman.github.com)
