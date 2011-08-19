@@ -360,6 +360,6 @@ It's interesting to see what designs and features others have come up with. Link
 * "TechTinkering":http://techtinkering.com ("source":https://github.com/lawrencewoodman/techtinkering.com) - A Blog About Retro Computers, Programming, Open Source and General Technical Tinkering.
 * "Greg Osuri":http://gregosuri.com ("source":https://github.com/gosuri/gosuri.github.com)
 * "Alistair MacLeod":http://mm0hai.net ("source":https://github.com/anm/anm.github.com) - Programming, amateur radio, life. A minimal layout with disqus and sharing buttons.
-* "Jen Hanni":http://compendiarious.net ("source":https://github.com/wicker/compendiarious.net) - Personal project portfolio and world travel photo gallery of an airplane and hardware geek.
+* "Jen Hanni":http://compendiarious.net ("source":https://github.com/wicker/compendiarious.net) - Over a hundred posts in the project portfolio and world travel photo gallery of an airplane and hardware geek.
 * "Prasanna N":http://www.nprasanna.com - Personal Blog (forked from "@holman":https://github.com/holman/holman.github.com)
 * "jnrbsn.com":http://jnrbsn.com/ ("source":https://github.com/jnrbsn/jnrbsn.com) - Personal website and blog of Jonathan Robson.
