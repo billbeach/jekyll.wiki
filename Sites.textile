@@ -365,3 +365,4 @@ It's interesting to see what designs and features others have come up with. Link
 * "Princeton Roaring 20":http://www.princetonroaring20.com/ ("source":https://github.com/dskang/princetonroaring20.com) - Website of Roaring 20, a co-ed a cappella group at Princeton University. Built using compass and sass.
 * "Meditations by Farasha Euker":http://faeu.org ("source":https://github.com/farasha/farasha.github.com) - Personal site of Farasha Euker. Built using a mostly classless design based on the book designs of William Morris.
 * "YOLK":http://yolk.cc ("source":https://github.com/yyolk/yolkportfolio) - Portfolio of Joseph Chiocchi
+* "Jonathan Cremin":http://crem.in ("source":https://github.com/kudos/crem.in) - Personal site of Jonathan Cremin
