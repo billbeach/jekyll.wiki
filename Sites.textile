@@ -362,5 +362,5 @@ It's interesting to see what designs and features others have come up with. Link
 * "Jen Hanni":http://compendiarious.net ("source":https://github.com/wicker/compendiarious.net) - Over a hundred posts in the project portfolio and world travel photo gallery of an airplane and hardware geek.
 * "Prasanna N":http://www.nprasanna.com - Personal Blog (forked from "@holman":https://github.com/holman/holman.github.com)
 * "jnrbsn.com":http://jnrbsn.com/ ("source":https://github.com/jnrbsn/jnrbsn.com) - Personal website and blog of Jonathan Robson.
-* "Princeton Roaring 20":http://www.princetonroaring20.com/ ("source":https://github.com/dskang/roaring) - Website of Roaring 20, a co-ed a cappella group at Princeton University. Built using compass and sass.
+* "Princeton Roaring 20":http://www.princetonroaring20.com/ ("source":https://github.com/dskang/princetonroaring20.com) - Website of Roaring 20, a co-ed a cappella group at Princeton University. Built using compass and sass.
 * "Meditations by Farasha Euker":http://faeu.org ("source":https://github.com/farasha/farasha.github.com) - Personal site of Farasha Euker. Built using a mostly classless design based on the book designs of William Morris.
