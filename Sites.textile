@@ -110,6 +110,7 @@ It's interesting to see what designs and features others have come up with. Link
 * "kle•pas":http://klepas.org/ ("source":http://github.com/klepas/klepas.org/) — personal site of Simon Pascal Klein
 * "Avand":http://avandamiri.com/ — personal site and blog of Avand Amiri
 * "m4n":http://m4n.github.com/ ("source":http://github.com/m4n/m4n.github.com/)
+* "Bilal Hussain":http://bilalh.github.com/ - Personal site and blog and projects details
 * "Aaron Kalin":http://www.martinisoftware.com/ ("source":http://github.com/martinisoft/martinisoft.github.com)
 * "Bryan Goines":http://bry4n.ffiirree.com/ ("source":http://github.com/bry4n/bry4n.github.com)
 * "Mutelight":http://mutelight.org/ ("source":http://github.com/fyrerise/mutelight) — blog for engineer/developer Brandur Leach
