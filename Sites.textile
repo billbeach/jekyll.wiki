@@ -369,4 +369,5 @@ It's interesting to see what designs and features others have come up with. Link
 * "Jonathan Cremin":http://crem.in ("source":https://github.com/kudos/crem.in) - Personal site of Jonathan Cremin
 * "Sergey Karayev":http://sergeykarayev.com ("source":https://github.com/sergeyk/website) - Personal site of a graduate student in AI
 * "Thomas Mango":http://thomasmango.com ("source":https://github.com/tsmango/thomasmango.com) - Personal site of Thomas Mango.
-* "robbie/trencheny":http://robbie.io ("source":https://github.com/robbiet480/robbie.io) - Braindumping grounds for Robbie Trencheny. Features Disqus, Facebook Like/Send, works with iPhone 
+* "robbie/trencheny":http://robbie.io ("source":https://github.com/robbiet480/robbie.io) - Braindumping grounds for Robbie Trencheny. Features Disqus, Facebook Like/Send, works with iPhone
+* "Thomas Kerpe":http://toke.de ("source":https://github.com/toke/toke.github.com) - Personal site and blog
