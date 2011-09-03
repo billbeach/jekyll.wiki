@@ -288,7 +288,7 @@ It's interesting to see what designs and features others have come up with. Link
 * "Tom Bell":http://tombell.org.uk ("source":http://github.com/tombell/tombell.github.com) - Personal site and blog
 * "Mariusz Nosiński":http://marioosh.5dots.pl - Developer's blog (in polish)
 * "AtlasHost techblog":http://blog.atlashost.eu/ on JIRA, Java, FreeBSD and open source
-* "Nerian.blog":http://nerian.github.com/ ("source":https://github.com/Nerian/nerian.github.com) - On Ruby and friends
+* "Gonzalo Rodríguez":http://nerian.es ("source":https://github.com/Nerian/nerian.github.com) - Freelance Ruby Developer
 * "Danny Bartlett":http://dannybartlett.co.uk/ - Personal site and Mobile / Web Technology blog
 * "Coffee Comrade":http://coffeecomrade.com/ ("source":https://github.com/haircut/coffeecomrade.com) - Coffee reviews, tasting notes and commentary
 * "Exolucere":http://exolucere.ca/ ("source":https://github.com/robru/robru.github.com) - Robert Park's photography portfolio
