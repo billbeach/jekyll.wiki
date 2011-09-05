@@ -372,3 +372,4 @@ It's interesting to see what designs and features others have come up with. Link
 * "robbie/trencheny":http://robbie.io ("source":https://github.com/robbiet480/robbie.io) - Braindumping grounds for Robbie Trencheny. Features Disqus, Facebook Like/Send, works with iPhone
 * "Thomas Kerpe":http://toke.de ("source":https://github.com/toke/toke.github.com) - Personal site and blog
 * "Marcin Pietraszek":http://marcin.pietraszek.pl ("source":https://github.com/kbl/kbl.github.com) - Personal site of Marcin Pietraszek hosted on github
+* "Eli Naeher":http://flyoverblues.com ("source":https://github.com/enaeher/fb) - Personal blog
