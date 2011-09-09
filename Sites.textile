@@ -12,6 +12,7 @@ It's interesting to see what designs and features others have come up with. Link
 * "The Pug Automatic":http://henrik.nyh.se ("source":http://github.com/henrik/henrik.nyh.se / "Jekyll fork":http://github.com/henrik/jekyll)
   Custom fork with Haml, Sass etc. Single page for tags with per-tag anchors. Single page archive by year/month.
 * "Paperplanes":http://www.paperplanes.de/ ("source":http://github.com/mattmatt/paperplanes / "Jekyll fork":http://github.com/mattmatt/jekyll/)
+* "Development Seed":http://developmentseed.org ("source":http://developmentseed.org/blog/2011/09/09/jekyll-github-pages/)
 * "My Thoughts Are Yours":http://mythoughtsareyours.yolk.cc ("source":http://github.com/yyolk/mythoughtsareyours) My Thoughts Are Yours - a project by "YOLK":http://yolk.cc
 * "Rails Developer London":http://www.jackkinsella.ie/rails-developer-london.html ("source":git://github.com/jackkinsella/Personal-Site-of-Jack-Kinsella.git) 
 _Heroku ready and search engine optimised portfolio site and blog of Jack Kinsella_
