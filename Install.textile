@@ -47,12 +47,13 @@ h2. Pygments
 If you want syntax highlighting via the @{% highlight %}@ tag in your posts, you'll need to install "Pygments":http://pygments.org/.
 
 *On OS X Leopard, Snow Leopard:*
+It already comes preinstalled with Python 2.6
 @sudo easy_install Pygments@
 
-*Alternatively On OSX with MacPorts:*
+*Alternatively on OS X with MacPorts:*
 @sudo port install python25 py25-pygments@
 
-*Alternatively On OSX with Homebrew:*
+*Alternatively on OS X with Homebrew:*
 
 <pre>
 brew install python
