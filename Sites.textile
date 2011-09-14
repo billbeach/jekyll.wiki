@@ -378,3 +378,4 @@ _Heroku ready and search engine optimised portfolio site and blog of Jack Kinsel
 * "Marcin Pietraszek":http://marcin.pietraszek.pl ("source":https://github.com/kbl/kbl.github.com) - Personal site of Marcin Pietraszek hosted on github
 * "Eli Naeher":http://flyoverblues.com ("source":https://github.com/enaeher/fb) - Personal blog
 * "Old Fireball":http://www.oldfireball.com – Mac-centric publication
+* "Philip Thrasher":http://philipthrasher.com – Personal blog
