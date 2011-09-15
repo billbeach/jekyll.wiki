@@ -379,3 +379,4 @@ _Heroku ready and search engine optimised portfolio site and blog of Jack Kinsel
 * "Eli Naeher":http://flyoverblues.com ("source":https://github.com/enaeher/fb) - Personal blog
 * "Old Fireball":http://www.oldfireball.com – Mac-centric publication
 * "Philip Thrasher":http://philipthrasher.com – Personal blog
+* "jeremy.tagada.hu":http://jeremy.tagada.hu ("source":https://github.com/jeherve/jeherve.github.com) - Personal blog (forked from "Jekyll Skeleton":https://github.com/jeherve/jekyll-skeleton)
