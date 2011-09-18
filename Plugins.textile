@@ -191,3 +191,4 @@ There are a few useful, prebuilt plugins at the following locations:
 # "FlickrSetTag by Thomas Mango":https://github.com/tsmango/jekyll_flickr_set_tag : Generates image galleries from Flickr sets.
 # "Projectlist by Frederic Hemberger":https://github.com/fhemberger/jekyll-projectlist : Loads all files from a directory and renders the entries into a single page, instead of creating separate posts.
 # "Tiered Archives by Eli Naeher":https://gist.github.com/88cda643aa7e3b0ca1e5 : creates a tiered template variable that allows you to create archives grouped by year and month.
+# "Jammit generator by Vladimir Andrijevik":https://gist.github.com/1224971 : enables use of "Jammit":http://documentcloud.github.com/jammit/ for JavaScript and CSS packaging.
