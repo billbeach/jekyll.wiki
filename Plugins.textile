@@ -145,6 +145,8 @@ There are two flags to be aware of when writing a plugin:
 1. *safe*: boolean that allows a plugin to be safely included in jekyll core for exclusion from use with GitHub pages. In general, set this to true.
 2. *priority*: determines what order the plugin is loaded in. Valid values are: :lowest, :low, :normal, :high, :highest
 
+<a id="available-plugins"></a>
+
 h2. Available Plugins
 
 There are a few useful, prebuilt plugins at the following locations:
