@@ -25,6 +25,8 @@ h2. Page
 | @page.url@ | The URL of the Page without the domain. e.g. @/es/index.html@ |
 | @page.content@ | The un-rendered content of the Page. |
 
+Note: Any custom front matter that you specify will be available under @page@. For example, if you specify @custom_css: true@ in a page's front matter, that value will be available in templates as @page.custom_css@
+
 h2. Post
 
 | *Variable* | *Description* |
