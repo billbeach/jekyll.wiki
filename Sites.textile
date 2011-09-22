@@ -307,7 +307,7 @@ _Heroku ready and search engine optimised portfolio site and blog of Jack Kinsel
 * "Georges Auberger":http://auberger.com ("source":https://github.com/georges/auberger.com) - Blog and personal site
 * "scheibo.com":http://scheibo.com ("source":https://github.com/scheibo/scheibo.github.com) and "kirkscheibelhut.com":http://kirkscheibelhut.com, both blogs built upon the basic structure provided by "static":https://github.com/scheibo/static and inspired heavily by "jeffkreeftmeijer.com":http://jeffkreeftmeijer.com/
 * "sparkjs.co.uk":http://sparkjs.co.uk ("source":https://github.com/Wolfy87/sparkjs.co.uk) - Documentation and downloads for the Spark JavaScript library
-* "Rioki's Corner":http://rioki.org ("source":https://github.com/rioki/rioki-website) - Sean "Rioki" Farrell's personal website and blog.
+* "Rioki's Corner":http://rioki.org ("source":https://github.com/rioki/www.rioki.org) - Sean "Rioki" Farrell's personal website and blog.
 * "Jtalk Smalltalk":http://jtalk-project.org ("source":https://github.com/NicolasPetton/jtalk) - Website of the Jtalk Smalltalk project.
 * "music-as-data":http://mad.emotionull.com ("source":https://github.com/jonromero/music-as-data) - Website of the M.A.D. project, music generation in Clojure.
 * "A Day Without Chocolate":http://blog.hardikr.com ("source":https://github.com/hardikr/hardikr.github.com) - Personal Blog
