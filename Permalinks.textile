@@ -8,6 +8,8 @@ h2. Template Variables
 | @day@ | Day from the post's filename |
 | @title@ | Title from the post's filename |
 | @categories@ | The specified categories for this post. Jekyll automatically parses out double slashes in the URLs, so if no categories are present, it basically ignores this. |
+| @i_month@ | Month from the post's filename without leading zeros. |
+| @i_day@ | Day from the post's filename without leading zeros. |
 
 h2. Built-in styles
 
