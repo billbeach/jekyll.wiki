@@ -119,3 +119,9 @@ $ ruby -r './lib/jekyll/migrators/posterous.rb' -e 'Jekyll::Posterous.process("m
 ```
 
 _An alternative Posterous migrator that maintains permalinks and attempts to import images lives "here":https://github.com/pepijndevos/jekyll/blob/patch-1/lib/jekyll/migrators/posterous.rb_
+
+h2. Tumblr
+
+```
+$ ruby -r './_import/tumblr' -e 'Jekyll::Tumblr.process("http://www.your_blog_url.com", true)'
+```
