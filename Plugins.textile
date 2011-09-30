@@ -154,7 +154,7 @@ end
 Liquid::Template.register_filter(Jekyll::AssetFilter)
 </pre>
 
-*Advanced:* you can access the <code>site</code> object through the <code>@context.registers</code> feature of liquid. Registers a hash where arbitrary context objects can be attached to. In Jekyll you can access the site object through registers. As an example, you can access the global configuration (_config.yml) like this: <code>@context.registers[:site].config['cdn_url']}</code>. 
+*Advanced:* you can access the <code>site</code> object through the <code>@context.registers</code> feature of liquid. Registers a hash where arbitrary context objects can be attached to. In Jekyll you can access the site object through registers. As an example, you can access the global configuration (_config.yml) like this: <notextile><code>@context.registers[:site].config['cdn']</code></notextile>. 
 
 h3. Flags
 
