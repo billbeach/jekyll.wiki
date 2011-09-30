@@ -138,6 +138,24 @@ And we would get something like this on the page:
 
 <pre>page rendered at: Tue June 22 23:38:47 -0500 2010</pre>
 
+h2. Liquid filters
+
+You can add your own filters to the liquid system much like you can add tags above. Filters are simply modules that export their methods to liquid. All methods will have to take at least one parameter which represents the input of the filter. The return value will be the output of the filter. 
+
+<pre>
+module Jekyll
+  module AssetFilter
+    def asset_url(input)      
+      "http://www.example.com/#{input}?#{Time.now.to_i}"
+    end
+  end
+end
+
+Liquid::Template.register_filter(Jekyll::AssetFilter)
+</pre>
+
+*Advanced:* you can access the <code>site</code> object through the <code>@context.registers</code> feature of liquid. Registers a hash where arbitrary context objects can be attached to. In Jekyll you can access the site object through registers. As an example, you can access the global configuration (_config.yml) like this: <code>@context.registers[:site].config['cdn_url']}</code>. 
+
 h3. Flags
 
 There are two flags to be aware of when writing a plugin:
