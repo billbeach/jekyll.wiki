@@ -14,6 +14,7 @@ A basic Jekyll site usually looks something like this:
 <pre>
 .
 |-- _config.yml
+|-- _includes
 |-- _layouts
 |   |-- default.html
 |   `-- post.html
@@ -29,6 +30,10 @@ An overview of what each of these does:
 h3. _config.yml
 
 Stores configuration data. A majority of these options can be specified from the command line executable but it's easier to throw them in here so you don't have to remember them.
+
+h3. _includes
+
+These are the partials that can be mixed and matched by your _layouts and _posts to facilitate reuse.  The liquid tag <code>{% include file.ext %}</code> can be used to include the partial in _includes/file.ext.
 
 h3. _layouts
 
