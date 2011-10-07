@@ -41,4 +41,4 @@ h2. Gotchas
 
 h2. Finally...
 
-Thanks! Hacking on Jekyll should be fun, and if for some reason it's a pain to do so let us know so we can fix it.
+Thanks! Hacking on Jekyll should be fun, and if for some reason it's a pain to do let us know so we can fix it.
