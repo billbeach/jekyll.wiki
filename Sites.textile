@@ -381,7 +381,6 @@ _Heroku ready and search engine optimised portfolio site and blog of Jack Kinsel
 * "jeremy.tagada.hu":http://jeremy.tagada.hu ("source":https://github.com/jeherve/jeherve.github.com) - Personal blog (forked from "Jekyll Skeleton":https://github.com/jeherve/jekyll-skeleton)
 * "Ellis Berner":http://ellisberner.com ("source":https://github.com/maletor/maletor.github.com) - Blog and portfolio
 * "Apertu.re":http://Apertu.re - My Experience Through The Lens - Blog
-* "gevorg.me":http://gevorg.me ("source":https://github.com/gevorg/gevorg.github.com) - Gevorg Harutyunyan's work and basic information details.
 * "DirectStupid.net":http://directstupid.net("source":https://github.com/hongguang/hongguang.github.com) - A chemist thinks in open.
 * "danielsmiller.com":http://www.danielsmiller.com("source":https://github.com/jazzdan/danielsmiller.com) - Dan Miller's personal blog (modified from "Jekyll Skeleton":https://github.com/jeherve/jekyll-skeleton)
 * "The Setup":http://www.usesthis.com ("source":http://www.github.com/waferbaby/usesthis/) --- Nerdy interviews with nerds to like to nerd it up nerdily.
