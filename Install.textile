@@ -77,6 +77,10 @@ Either create a symlink @# ln -s /usr/bin/pygmentize2 /usr/bin/pygmentize@ or us
 
 @sudo apt-get install python-pygments@
 
+*On Fedora:*
+
+@sudo yum install python-pygments@
+
 *On Gentoo:*
 
 @sudo emerge -av dev-python/pygments@
