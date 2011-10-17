@@ -23,6 +23,8 @@ h2. Configuration Settings
 
 h2. Default Configuration
 
+**Note** &mdash; You cannot use spaces in configuration files. This will either lead to parsing errors, or Jekyll will use the default settings.
+
 <pre>
 safe:        false
 auto:        false
