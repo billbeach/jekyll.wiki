@@ -387,4 +387,4 @@ _Heroku ready and search engine optimised portfolio site and blog of Jack Kinsel
 * "Fuse4X":http://fuse4x.org ("source":https://github.com/fuse4x/fuse4x.github.com) --- Fuse API implementation for MacOSX
 * "ArunRocks":http://arunrocks.com --- Arun Ravindran's personal blog using tags for related pages
 * "Chris Christensen":http://imetchrischris.com/
-* "Jigar Patel":http://jigarpatel.in("source":http://github.com/jagira/jagira.github.com) --- Personal blog
+* "Jigar Patel":http://jigarpatel.in ("source":http://github.com/jagira/jagira.github.com) --- Personal blog
