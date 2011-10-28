@@ -282,6 +282,7 @@ _Heroku ready and search engine optimised portfolio site and blog of Jack Kinsel
 * "Neil Ang":http://neilang.com/ - Personal blog
 * "Open Source Life Eng":http://juev.info/ - Personal site and technical blog in English
 * "Open Source Life Rus":http://www.juev.ru/ - Personal site and technical blog in Russian
+* "Satori Tea":http://satori-tea.ru/ - Tea Satori project
 * "Victor Diaz":http://victordiaz.github.com/ - Portfolio
 * "David Collantes":http://collantes.us/ - Personal weblog
 * "Adam Coffman":http://thecoffman.com/ ("source":https://github.com/thecoffman/thecoffman.github.com) - Personal and technical blog
