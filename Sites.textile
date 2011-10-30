@@ -254,7 +254,7 @@ _Heroku ready and search engine optimised portfolio site and blog of Jack Kinsel
 * "Ryan McGeary":http://ryan.mcgeary.org ("source":https://github.com/rmm5t/ryan.mcgeary.org) - Personal site and programming blog
 * "宋文强":http://mochidino.github.com ("source":https://github.com/mochidino/mochidino.github.com) - CODING MACHINE
 * "The prometheus Image Archive":http://prometheus-bildarchiv.de ("source":https://github.com/prometheus-ev/promhp)
-* "Bjorn Arneson":http://bjornarneson.com ("source":https://github.com/bjornarneson/bjornarneson.github.com)
+* "Bjorn Arneson":http://bjornarneson.com - Personal website with responsive layout and jQuery/JSON integration to parse linked Flickr and Twitter accounts ("source":https://github.com/bjornarneson/bjornarneson.github.com)
 * "Nutshell.com":http://www.nutshell.com - Nutshell CRM's company website. Uses Nutshell's "Less.js Jekyll Plugin":https://gist.github.com/642739.
 * "Jason Graham":http://jason.the-graham.com ("source":https://github.com/jasongraham/blog) - Personal blog.  Uses the "kramdown":http://kramdown.rubyforge.org/ Markdown interpreter.  Color scheme based on "Zenburn":http://slinky.imukuppi.org/zenburnpage/
 * "Christopher H. Laco":http://chrislaco.com/ ("source":https://github.com/claco/claco.github.com) Converted from MT txt file w/converted comments to Disqus + Jekyll/Jekyll.vim/Liquid patches.
