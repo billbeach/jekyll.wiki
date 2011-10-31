@@ -324,7 +324,7 @@ _Heroku ready and search engine optimised portfolio site and blog of Jack Kinsel
 * "The Linux Alternative Project":http://www.linuxalt.com 
 * "The Setup":http://usesthis.com/ ("source":http://github.com/waferbaby/usesthis/) - A bunch of nerdy interviews.
 * "mattaust.in":http://mattaust.in/ ("source":http://github.com/maafy6/mattaust.in)
-* "Shallow Thoughts":http://carlosedp.com/ ("source":http://github.com/carlosedp/shallowthoughts/) - Carlos Eduardo's  personal blog about tech, development and music.
+* "Shallow Thoughts":http://carlosedp.com/ ("source":https://github.com/carlosedp/carlosedp.github.com) - Carlos Eduardo's  personal blog about tech, development and music.
 * "CrowdConf2011":http://crowdconf2011.com/ - Home of the first and leading conference on crowdsourcing and the future of distributed work.
 * "Leto Labs":http://letolabs.github.com ("source":http://github.com/letolabs/letolabs.github.com/)- New PDX-based startup founded by Jonathan "Duke" Leto
 * "Morgan Sutherland's Portfolio":http://msutherl.net - Responsive environment designer.
