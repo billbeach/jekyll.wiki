@@ -390,3 +390,4 @@ _Heroku ready and search engine optimised portfolio site and blog of Jack Kinsel
 * "David Lynch":http://davidlynch.org ("source":http://github.com/kemayo/davidlynch.org) --- Blog and website for David Lynch. Meddles with pagination, tags, and related posts. Includes a complete port of the WordPress toolbox theme, if anyone wants to reuse their styles with it.
 * "Carl Groner":http://carlgroner.me ("source":https://github.com/cgroner/cgroner.github.com) --- Personal Site.
 * "Robert Boloc":http://robertboloc.github.com ("source":https://github.com/robertboloc/robertboloc.github.com) --- Blog & Playground
+* "Dented Triangle":http://dentedtriangle.com ("source":https://github.com/dentedtriangle/blog) - Personal, Projects & all things rock climbing
