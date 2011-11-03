@@ -1,1 +1,1 @@
-https://ivoarch.github.com/2011-11-03-hello-world/index.html
+https://ivoarch.github.com/2011-11-03/hello-world/index.html
