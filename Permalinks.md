@@ -1,1 +1,1 @@
-http://ivoarch.github.com/2011/11/04/archlinux-is-the-best
+http://ivoarch.github.com/blog/2011/11/04/archlinux-is-the-best.index.html
