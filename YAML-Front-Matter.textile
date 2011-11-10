@@ -1,4 +1,4 @@
-Any files that contain a YAML front matter block will be processed by Jekyll as special files. The front matter must be the first thing in the file and takes the form of:
+Any files that contain a "YAML":http://yaml.org/ front matter block will be processed by Jekyll as special files. The front matter must be the first thing in the file and takes the form of:
 
 <pre>
 ---
