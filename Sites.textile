@@ -394,3 +394,4 @@ _Heroku ready and search engine optimised portfolio site and blog of Jack Kinsel
 * "Alex Lande":http://alexlande.com ("source":https://github.com/lawnday/alexlande.com) --- Blog & Portfolio
 * "James Moss":http://jamesmoss.co.uk ("source":https://github.com/jamesmoss/jamesmoss.github.com) --- Personal blog.
 * "Stéphane R. Richard":http://www.zanshine.com ("source":https://zanshine@github.com/zanshine/zanshine-jekyll-website) --- French CG Artist, Musician and Programmer
+* "Restfuse":http://www.restfuse.com ("source":https://github.com/eclipsesource/restfuse/tree/gh-pages) --- An open-source JUnit extension for automated HTTP/REST Tests
