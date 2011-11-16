@@ -7,6 +7,7 @@ Jekyll allows you to concoct your sites in any way you can dream up. The followi
 h2. Configuration Settings
 
 | *Setting* | *Config* | *Flag* | *Description* |
+| Safe | <pre>safe: [boolean]</pre> | @--safe@ | Disables custom "plugins":Plugins. |
 | Regeneration | <pre>auto: [boolean]</pre> | @--no-auto --auto@ | Enables or disables Jekyll from recreating the site when files are modified. |
 | Local Server | <pre>server: [boolean]</pre> | @--server@ | Fires up a server that will host your _site directory |
 | Local Server Port | <pre>server_port: [integer]</pre> | @--server [port]@ | Changes the port that the Jekyll server will run on |
