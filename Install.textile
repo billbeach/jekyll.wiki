@@ -57,13 +57,13 @@ It already comes preinstalled with Python 2.6
 
 <pre>
 brew install python
-# export PATH="/usr/local/Cellar/python:${PATH}"
+# export PATH="/usr/local/share/python:${PATH}"
 easy_install pip
 pip install --upgrade distribute
 pip install pygments
 </pre>
 
-_Note: Homebrew doesn't symlink the executables for you. For the Homebrew default Cellar location and Python 2.7, be sure to add @/usr/local/Cellar/python@ to your @PATH@:_
+_Note: Homebrew doesn't symlink the executables for you. For the Homebrew default Cellar location and Python 2.7, be sure to add @/usr/local/share/python@ to your @PATH@:_ For, more information, check out [this][https://github.com/mxcl/homebrew/wiki/Homebrew-and-Python].
 
 *On Archlinux:*
 
