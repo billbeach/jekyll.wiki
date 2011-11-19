@@ -63,7 +63,7 @@ pip install --upgrade distribute
 pip install pygments
 </pre>
 
-_Note: Homebrew doesn't symlink the executables for you. For the Homebrew default Cellar location and Python 2.7, be sure to add @/usr/local/share/python@ to your @PATH@:_ For, more information, check out "this":https://github.com/mxcl/homebrew/wiki/Homebrew-and-Python
+_Note: Homebrew doesn't symlink the executables for you. For the Homebrew default Cellar location and Python 2.7, be sure to add @/usr/local/share/python@ to your @PATH@:_ For, more information, check out "this":https://github.com/mxcl/homebrew/wiki/Homebrew-and-Python.
 
 *On Archlinux:*
 
