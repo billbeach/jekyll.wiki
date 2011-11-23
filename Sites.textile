@@ -400,3 +400,4 @@ _Heroku ready and search engine optimised portfolio site and blog of Jack Kinsel
 * "krig":http://tusk.se ("plugins":https://github.com/krig/jekyll-plugins) --- Personal Site.
 * "CodeRetrear Warsaw":http://coderetreat-warsaw.heroku.com/ --- Warsaw page of Global day of Code Retreat (pl)
 * "wrug.eu":http://wrug.eu/ --- Warsaw Ruby Users Group blog (pl)
+* "abhidsm":http://abhidsm.github.com ("source":https://github.com/abhidsm/abhidsm.github.com) --- Personal Blog
