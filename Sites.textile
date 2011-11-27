@@ -402,3 +402,4 @@ _Heroku ready and search engine optimised portfolio site and blog of Jack Kinsel
 * "wrug.eu":http://wrug.eu/ --- Warsaw Ruby Users Group blog (pl)
 * "abhidsm":http://abhidsm.github.com ("source":https://github.com/abhidsm/abhidsm.github.com) --- Personal Blog
 * "alt.pathawks.com":http://alt.pathawks.com ("source":https://github.com/pathawks/pathawks.github.com) --- Personal blog. Hosted on GitHub. Pure Jekyll with custom template
+* "MoveToArctic.com":http://movetoarctic.com ("source":https://github.com/kevinrenskers/movetoarctic.com/tree/gh-pages) --- Personal blog about life in Iceland. Hosted on GitHub. Built with Bootstrap and Less.
