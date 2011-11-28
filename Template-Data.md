@@ -40,6 +40,8 @@ h2. Post
 
 h2. Paginator
 
+*note: only available in index files, can be in subdirectory /blog/index.html*
+
 | *Variable* | *Description* |
 | @paginator.per_page@ | Number of posts per page. |
 | @paginator.posts@ | Posts available for that page. |
