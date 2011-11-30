@@ -32,7 +32,7 @@ h2. Post
 | *Variable* | *Description* |
 | @post.title@ | The title of the Post. |
 | @post.url@ | The URL of the Post without the domain. e.g. @/2008/12/14/my-post.html@ |
-| @post.date@ | The Date assigned to the Post. |
+| @post.date@ | The Date assigned to the Post. This can be overridden in a post's front matter by specifying a new date/time in the format @YYYY-MM-DD HH:MM:SS@ |
 | @post.id@ | An identifier unique to the Post (useful in RSS feeds). e.g. @/2008/12/14/my-post@ |
 | @post.categories@ | The list of categories to which this post belongs. Categories are derived from the directory structure above the ==_posts== directory. For example, a post at @/work/code/_posts/2008-12-24-closures.textile@ would have this field set to @['work', 'code']@. These can also be specified in the [[YAML Front Matter]] |
 | @post.tags@ | The list of tags to which this post belongs. These can be specified in the [[YAML Front Matter]] |
