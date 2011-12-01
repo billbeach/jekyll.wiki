@@ -405,3 +405,5 @@ _Heroku ready and search engine optimised portfolio site and blog of Jack Kinsel
 * "The Arcanaeum":http://www.arcanaeum.com/ ("source":https://github.com/spilth/arcanaeum) --- The Arcanaeum contains all the books of Skyrim in a simple, clean format for easy reading on your iPad, iPhone, Android devices and laptop.
 * "Sebastian G&uuml;nther":http://sebastianguenther.org --- Personal webpage and blog of a computer scientist researching DSLs in Ruby, Python, and Scala
 * "Varibru Configuration Languages":http://soft.vub.ac.be/varibru/ --- Landing page of a research project about software variability, explaining why software configuration languages help to provide mor variants for more customers
+* "Hacker Monthly":http://hackermonthly.com/ --- Print magazine of Hacker News.
+* "Lim Cheng Soon":http://chengsoon.com --- Personal Blog.
