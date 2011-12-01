@@ -1,7 +1,5 @@
 Most methods listed on this page require read access to the database to generate posts from your old system. Each method generates .markdown posts in the _posts directory based on the entries in the DB. Please make sure you take a look at the generated posts to see that information has been transferred over properly. Also, the majority of the import scripts do not check for published or private posts, so please look over what Jekyll has created for you. 
 
-*Note: "There's been an issue opened to improve this process.":http://github.com/mojombo/jekyll/issues/#issue/20 If you have ideas or comments, chime in! 
-
 h2. How to use
 
 These "migrators are part of the Jekyll gem":https://github.com/mojombo/jekyll/tree/master/lib/jekyll/migrators. There's probably a better way to do this, but here's what I did.
@@ -94,9 +92,6 @@ $ export USER=dbuser
 $ export PASS=dbpass 
 $ ruby -r './_import/mephisto' -e 'Jekyll::Mephisto.process("#{ENV["DB"]}", "#{ENV["USER"]}", "#{ENV["PASS"]}")'
 ```
-
-
-Need to import Mephisto comments too? Here's some "nice code":http://github.com/mokolabs/mokolabs.github.com/blob/master/_import/comments.rb to get you started.
 
 h2. Blogger (Blogspot)
 
