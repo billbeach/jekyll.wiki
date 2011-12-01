@@ -403,3 +403,5 @@ _Heroku ready and search engine optimised portfolio site and blog of Jack Kinsel
 * "alt.pathawks.com":http://alt.pathawks.com ("source":https://github.com/pathawks/pathawks.github.com) --- Personal blog. Hosted on GitHub. Pure Jekyll with custom template
 * "MoveToArctic.com":http://movetoarctic.com ("source":https://github.com/kevinrenskers/movetoarctic.com/tree/gh-pages) --- Personal blog about life in Iceland. Hosted on GitHub. Built with Bootstrap and Less.
 * "The Arcanaeum":http://www.arcanaeum.com/ ("source":https://github.com/spilth/arcanaeum) --- The Arcanaeum contains all the books of Skyrim in a simple, clean format for easy reading on your iPad, iPhone, Android devices and laptop.
+* "Sebastian G&uuml;nther":http://sebastianguenther.org --- Personal webpage and blog of a computer scientist researching DSLs in Ruby, Python, and Scala
+* "Varibru Configuration Languages":http://soft.vub.ac.be/varibru/ --- Landing page of a research project about software variability, explaining why software configuration languages help to provide mor variants for more customers
