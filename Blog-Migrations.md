@@ -135,6 +135,6 @@ It requires the json gem and Python's html2text:
 
 Once installed, simply use the format arg:
 
-    $ ruby -r './_import/tumblr' -e 'Jekyll::Tumblr.process("http://www.your_blog_url.com", true, format="md")'
+    $ ruby -r './_import/tumblr' -e 'Jekyll::Tumblr.process("http://www.your_blog_url.com", format="md")'
 
 
