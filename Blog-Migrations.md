@@ -92,7 +92,7 @@ This code also has only been tested with Typo version 4+.
 
     $ ruby -r './_import/textpattern' -e 'Jekyll::TextPattern.process("database_name", "username", "password", "hostname")'
 
-The hostname defaults to localhost, all other variables are needed. You may
+Run the above from the folder above _import in Terminal. i.e. If _import is located in /path/source/_import, run the code from /path/source. The hostname defaults to localhost, all other variables are needed. You may
 need to adjust the code used to filter entries. Left alone, it will attempt to
 pull all entries that are live or sticky. 
 
