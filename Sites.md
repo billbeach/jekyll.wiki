@@ -407,3 +407,4 @@ _Heroku ready and search engine optimised portfolio site and blog of Jack Kinsel
 * "Varibru Configuration Languages":http://soft.vub.ac.be/varibru/ --- Landing page of a research project about software variability, explaining why software configuration languages help to provide mor variants for more customers
 * "Hacker Monthly":http://hackermonthly.com/ --- Print magazine of Hacker News.
 * "Lim Cheng Soon":http://chengsoon.com --- Personal Blog.
+* "Akash Garg": http://akashkgarg.com --- Personal site of a student of computer science, entrepreneurship and life. 
