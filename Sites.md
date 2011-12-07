@@ -408,3 +408,4 @@ _Heroku ready and search engine optimised portfolio site and blog of Jack Kinsel
 * "Hacker Monthly":http://hackermonthly.com/ --- Print magazine of Hacker News.
 * "Lim Cheng Soon":http://chengsoon.com --- Personal Blog.
 * "Akash Garg": http://akashkgarg.com --- Personal site of a student of computer science, entrepreneurship and life. 
+* "f8t.me":http://f8t.me --- Personal site of a cook, home to his book project, blog, and some more stuff
