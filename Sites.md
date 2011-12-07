@@ -1,4 +1,5 @@
 It's interesting to see what designs and features others have come up with. Link to Jekyll-powered blogs and other sites here.
+* "Minimalist theme":http://stephan83.github.com/ ("source":https://github.com/stephan83/stephan83.github.com, "instructions":http://stephan83.github.com/12-07-2011/use-this-theme-on-github.html)
 * "Tom Preston-Werner":http://tom.preston-werner.com/ ("source":http://github.com/mojombo/mojombo.github.com)
 * "Litany Against Fear":http://litanyagainstfear.com/ ("source":https://github.com/qrush/qrush.github.com)
 * "Git Ready":http://gitready.com/ ("source":http://github.com/gitready/gitready)
