@@ -401,6 +401,7 @@ _Heroku ready and search engine optimised portfolio site and blog of Jack Kinsel
 * "wrug.eu":http://wrug.eu/ --- Warsaw Ruby Users Group blog (pl)
 * "abhidsm":http://abhidsm.github.com ("source":https://github.com/abhidsm/abhidsm.github.com) --- Personal Blog
 * "alt.pathawks.com":http://alt.pathawks.com ("source":https://github.com/pathawks/pathawks.github.com) --- Personal blog. Hosted on GitHub. Pure Jekyll with custom template
+*"play dress up games for girls":http://playdressupforgirlsonline.blogspot.com/
 * "MoveToArctic.com":http://movetoarctic.com ("source":https://github.com/kevinrenskers/movetoarctic.com/tree/gh-pages) --- Personal blog about life in Iceland. Hosted on GitHub. Built with Bootstrap and Less.
 * "The Arcanaeum":http://www.arcanaeum.com/ ("source":https://github.com/spilth/arcanaeum) --- The Arcanaeum contains all the books of Skyrim in a simple, clean format for easy reading on your iPad, iPhone, Android devices and laptop.
 * "Sebastian G&uuml;nther":http://sebastianguenther.org --- Personal webpage and blog of a computer scientist researching DSLs in Ruby, Python, and Scala
