@@ -40,10 +40,15 @@ _Heroku ready and search engine optimised portfolio site and blog of Jack Kinsel
 * "Second Drawer":http://seconddrawer.com.au/
 * "Tom Ward":http://tomafro.net/ ("source":http://github.com/tomafro/tomafro.net) - Fully featured blog using a Rakefile to generate index pages (of tags, years and months), custom tags to help display posts, and capistrano to publish.
 * "koraktor":http://koraktor.github.com ("source":http://github.com/koraktor/koraktor.github.com)
+*[Watch Spartacus Vengeance Online](http://www.gspartacus-vengeancej.info/)
 * "Cory Ondrejka":http://cory.github.com/ ("source":http://github.com/cory/cory.github.com/tree/master) - My regularly updated personal blog, talks, open source projects, etc
 * "Alex Payne":http://al3x.net ("source":http://github.com/al3x/al3x.github.com/tree/master)
 * "Thomas Kollbach":http://thomas.kollba.ch
 * "iPhone Plazer Application Page":http://plazer.bits.io
+*[watch glee season 3 online](http://www.gleeonmegavideo.com/)
+*[watch glee season 3 online](http://www.gleeonmegavideo.com/)
+*[watch glee season 3 episode 9 online](http://www.gleeonmegavideo.com/glee-season-3-episode-9-extraordinary-merry-christmas/)
+*[glee season 3 episode 9](http://www.gleeonmegavideo.com/glee-season-3-episode-9-extraordinary-merry-christmas/)
 * "Tomasz 'Tomash' Stachewicz":http://tomash.wrug.eu
 * "Dan's Blog":http://caffeine.cc - regular blog, updated through Capistrano.
 * "IS Development Blog":http://isdevelopment.weblog.glam.ac.uk - Uni of Glamorgan Development blog (in development!)
@@ -58,6 +63,8 @@ _Heroku ready and search engine optimised portfolio site and blog of Jack Kinsel
 * "Paolo Dona: not (yet) entrepreneur":http://paolodona.com ("source":http://github.com/paolodona/paolodona.com)
 * "Łukasz Adamczak":http://czak.pl - Polish only, but you want to see it
 * "Joel Bradbury":http://joelbradbury.net ("source":http://github.com/joelbradbury/joelbradbury.github.com) - My personal blog, things on software and web development.
+*[watch jersey shore season 5 online](http://www.jimaro-tv.net/)
+*[rosei-tv | tv series & movies free online](http://www.rosei-tv.com/)
 * "morten lieba.ch":http://m.lieba.ch/ ("source":http://github.com/Liebach/liebach.github.com) — personal blog & website on "github pages":http://pages.github.com/.
 * "Andrew Benton":http://hellosorld.com ("source":http://github.com/stanleydrew/hellosorld.git) - Personal blog on software, development, web technologies, general startup stuff
 * "Mike Champion":http://graysky.org
