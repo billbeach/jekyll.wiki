@@ -1,4 +1,5 @@
 It's interesting to see what designs and features others have come up with. Link to Jekyll-powered blogs and other sites here.
+
 * "Tom Preston-Werner":http://tom.preston-werner.com/ ("source":http://github.com/mojombo/mojombo.github.com)
 * "Litany Against Fear":http://litanyagainstfear.com/ ("source":https://github.com/qrush/qrush.github.com)
 * "Git Ready":http://gitready.com/ ("source":http://github.com/gitready/gitready)
@@ -18,7 +19,6 @@ _Heroku ready and search engine optimised portfolio site and blog of Jack Kinsel
 * "Tagaholic":http://tagaholic.me ("source":http://github.com/cldwalker/cldwalker.github.com) Machine tags and js are used to organize posts and calculate related posts.
 *[play dress up games for girls](http://playdressupforgirlsonline.blogspot.com/)
 * "Kismetik Interactive":http://www.kismetik.com/ ("source":http://github.com/spo11/kismetik-jekyll) --- Jekyll-managed site deployed on Amazon S3 with tag pages, pagination, custom layouts.
-
 * "Thomas Glasgow":http://www.thomasglasgow.com --- Personnal website of a french engineer and entrepreneur.
 * "favrik.com":http://favrik.com/ ("source":http://github.com/favrik/favrik.com/)
 * "Mark Reid":http://mark.reid.name ("source":http://github.com/mreid/mark.reid.name/tree) --- Jekyll used as CMS for personal site and running two blogs: "Inductio Ex Machina":http://mark.reid.name/iem/ (machine learning research) and "Structure & Process":http://mark.reid.name/sap/ (programming).
