@@ -71,7 +71,7 @@ _Note: Homebrew doesn't symlink the executables for you. For the Homebrew defaul
 Or to use python2 for pygments:
 @sudo pacman -S python2-pygments@
 *Note*: python2 pygments version creates a @pygmentize2@ executable, while jekyll tries to find @pygmentize@. 
-Either create a symlink @# ln -s /usr/bin/pygmentize2 /usr/bin/pygmentize@ or use the python3 version.
+Either create a symlink @# ln -s /usr/bin/pygmentize2 /usr/bin/pygmentize@ or use the python3 version. (This advice seems to be outdated -- python2-pygments does install pygmentize).
 
 *On Ubuntu and Debian:*
 
