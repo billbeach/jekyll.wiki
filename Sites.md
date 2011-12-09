@@ -420,3 +420,4 @@ _Heroku ready and search engine optimised portfolio site and blog of Jack Kinsel
 * "Akash Garg": http://akashkgarg.com --- Personal site of a student of computer science, entrepreneurship and life. 
 * "f8t.me":http://f8t.me --- Personal site of a cook, home to his book project, blog, and some more stuff
 * "Minimalist theme":http://stephan83.github.com/ ("source":https://github.com/stephan83/stephan83.github.com / "instructions":http://stephan83.github.com/12-07-2011/use-this-theme-on-github.html)
+* "Alexcp.com" :http://alexcp.com/ ("source" :https://github.com/alexcp/alexcp-blog) ---Personal Blog.
