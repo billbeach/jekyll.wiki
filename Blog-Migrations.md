@@ -126,7 +126,7 @@ _An alternative Posterous migrator that maintains permalinks and attempts to imp
 
     $ ruby -r './_import/tumblr' -e 'Jekyll::Tumblr.process("http://www.your_blog_url.com", true)'
 
-A modified Tumblr migrator that exports posts as Markdown and also exports post tags lives [here](https://github.com/stephenmcd/jekyll/blob/master/lib/jekyll/migrator/tumblr.rb)
+A modified Tumblr migrator that exports posts as Markdown and also exports post tags lives [here](https://github.com/stephenmcd/jekyll/blob/master/lib/jekyll/migrators/tumblr.rb)
 
 It requires the json gem and Python's html2text:
 
