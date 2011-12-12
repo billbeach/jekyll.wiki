@@ -386,7 +386,7 @@ _Heroku ready and search engine optimised portfolio site and blog of Jack Kinsel
 * "danielsmiller.com":http://www.danielsmiller.com("source":https://github.com/jazzdan/danielsmiller.com) - Dan Miller's personal blog (modified from "Jekyll Skeleton":https://github.com/jeherve/jekyll-skeleton)
 * "The Setup":http://www.usesthis.com ("source":http://www.github.com/waferbaby/usesthis/) --- Nerdy interviews with nerds to like to nerd it up nerdily.
 * "Fuse4X":http://fuse4x.org ("source":https://github.com/fuse4x/fuse4x.github.com) --- Fuse API implementation for MacOSX
-* "ArunRocks":http://arunrocks.com --- Arun Ravindran's personal blog using tags for related pages
+* "ArunRocks":http://arunrocks.com ("source":https://github.com/arocks/arunrocks) --- Arun Ravindran's personal blog using tags for related pages
 * "Chris Christensen":http://imetchrischris.com/
 * "Jigar Patel":http://jigarpatel.in ("source":http://github.com/jagira/jagira.github.com) --- Personal blog
 * "David Lynch":http://davidlynch.org ("source":http://github.com/kemayo/davidlynch.org) --- Blog and website for David Lynch. Meddles with pagination, tags, and related posts. Includes a complete port of the WordPress toolbox theme, if anyone wants to reuse their styles with it.
