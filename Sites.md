@@ -3,6 +3,7 @@ It's interesting to see what designs and features others have come up with. Link
 * "Tom Preston-Werner":http://tom.preston-werner.com/ ("source":http://github.com/mojombo/mojombo.github.com)
 * "Litany Against Fear":http://litanyagainstfear.com/ ("source":https://github.com/qrush/qrush.github.com)
 * "Git Ready":http://gitready.com/ ("source":http://github.com/gitready/gitready)
+* "Julian Yap":http://julianyap.com/ ("source":https://github.com/jyap808/jyap808.github.com) Personal blog and web site. Theme is based off of and customized from Tom Preston-Werner's.
 * "GitHub Rebase":http://rebase.github.com ("source":http://github.com/rebase/rebase.github.com)
 * "metajack.im":http://metajack.im/ ("source":http://github.com/metajack/metajack.im / "Jekyll fork":http://github.com/metajack/jekyll)
   Custom fork with support for times, archives, custom script output etc. Tags implemented with Google search.
