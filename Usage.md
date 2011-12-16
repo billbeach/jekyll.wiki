@@ -5,7 +5,7 @@ Creating a Jekyll site usually involves the following, [[once jekyll is installe
 # Run your site locally to see how it looks
 # Deploy your site
 
-h2. Basic Structure
+## Basic Structure
 
 Jekyll at its core is a text transformation engine. The concept behind the system is this: you give it text written in your favorite markup language, be that Markdown, Textile, or just plain HTML, and it churns that through a layout or series of layout files. Throughout that process you can tweak how you want the site URLs to look, what data gets displayed on the layout and more. This is all done through strictly editing files, and the web interface is the final product.
 
@@ -27,63 +27,63 @@ A basic Jekyll site usually looks something like this:
 
 An overview of what each of these does:
 
-h3. _config.yml
+### _config.yml
 
 Stores configuration data. A majority of these options can be specified from the command line executable but it's easier to throw them in here so you don't have to remember them.
 
-h3. _includes
+### _includes
 
 These are the partials that can be mixed and matched by your _layouts and _posts to facilitate reuse.  The liquid tag <code>{% include file.ext %}</code> can be used to include the partial in _includes/file.ext.
 
-h3. _layouts
+### _layouts
 
 These are the templates which posts are inserted into. Layouts are defined on a post-by-post basis in the [[YAML front matter]], which is described in the next section. The liquid tag <code>{{ content }}</code> is used to inject data onto the page.
 
 
-h3. _posts
+### _posts
 
-Your dynamic content, so to speak. The format of these files is important, as named as @YEAR-MONTH-DAY-title.MARKUP@. The [[Permalinks|permalinks]] can be adjusted very flexibly for each post, but the date and markup language are determined solely by the file name.
+Your dynamic content, so to speak. The format of these files is important, as named as `YEAR-MONTH-DAY-title.MARKUP`. The [[Permalinks|permalinks]] can be adjusted very flexibly for each post, but the date and markup language are determined solely by the file name.
 
-h3. _site
+### _site
 
-This is where the generated site will be placed once Jekyll is done transforming it. It's probably a good idea to add this to your @.gitignore@ file.
+This is where the generated site will be placed once Jekyll is done transforming it. It's probably a good idea to add this to your `.gitignore` file.
 
-h3. index.html and Other HTML/Markdown/Textile Files
+### index.html and Other HTML/Markdown/Textile Files
 
-Provided that the file has a [[YAML Front Matter]] section, it will be transformed by Jekyll. The same will happen for any @.html@, @.markdown@, or @.textile@ file in your site's root directory or directories not listed above.
+Provided that the file has a [[YAML Front Matter]] section, it will be transformed by Jekyll. The same will happen for any `.html`, `.markdown`, or `.textile` file in your site's root directory or directories not listed above.
 
-h3. Other Files/Folders
+### Other Files/Folders
 
-Every other directory and file except for those listed above will be transferred over as expected. For example, you could have a @css@ folder, a @favicon.ico@, etc, etc. There's [[plenty of sites|Sites]] already using Jekyll if you're curious as to how they're laid out.
+Every other directory and file except for those listed above will be transferred over as expected. For example, you could have a `css` folder, a `favicon.ico`, etc, etc. There's [[plenty of sites|Sites]] already using Jekyll if you're curious as to how they're laid out.
 
 Any files in these directories will be parsed and transformed, according to the same rules mentioned previously for files in the root directory.
 
-h2. Running Jekyll
+### Running Jekyll
 
-Usually this is done through the @jekyll@ executable, which is installed with the gem. In order to get a server up and running with your Jekyll site, run:
+Usually this is done through the `jekyll` executable, which is installed with the gem. In order to get a server up and running with your Jekyll site, run:
 
-@jekyll --server@ 
+`jekyll --server` 
 
 and then browse to http://0.0.0.0:4000. There's plenty of [[configuration options|Configuration]] available to you as well.
 
 On Debian or Ubuntu, you may need to add @/var/lib/gems/1.8/bin/@ to your path.
 
-h2. base-url option
+### base-url option
 
 If you are using base-url option like 
 
-@jekyll --server --base-url '/blog'@ 
+`jekyll --server --base-url '/blog'`
 
 then make sure that you access the site at 
 
-@http://localhost:4000/blog/index.html@ . 
+`http://localhost:4000/blog/index.html` . 
 
 Just accessing 
 
-@http://localhost:4000/blog@ 
+`http://localhost:4000/blog`
 
 will not work.
 
-h2. Deployment
+### Deployment
 
 Since Jekyll simply generates a folder filled with HTML files, it can be served using practically any available web server out there. Please check the [[Deployment]] page for more information regarding specific scenarios.
