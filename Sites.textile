@@ -417,3 +417,4 @@ _Heroku ready and search engine optimised portfolio site and blog of Jack Kinsel
 * "Alexcp.com":http://alexcp.com/ ("source":https://github.com/alexcp/alexcp-blog) ---Personal Blog.
 * Flatterline ("source":https://github.com/flatterline/flatterline.com) --- A "Ruby on Rails development company":http://flatterline.com/ website and blog. Includes a few custom "Jekyll plugins":https://github.com/flatterline/jekyll-plugins written specifically for company websites (e.g., project portfolio, team page, etc.).
 * "Neban's notebook":http://neban.github.com/ ("source":http://github.com/neban/neban.github.com) --- Personal site, hosted at Github.
+* "Ganz-Sichert.Net":http://ganz-sicher.net/blog/ ("source":https://github.com/pylight/gsn) --- Personal Blog (German) about Linux and OpenSource
