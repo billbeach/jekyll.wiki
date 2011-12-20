@@ -1,9 +1,9 @@
 Creating a Jekyll site usually involves the following, [[once jekyll is installed.|Install]]
 
-# Set up the basic structure of the site
-# Create some posts, or [[import them from your previous platform|Blog migrations]]
-# Run your site locally to see how it looks
-# Deploy your site
+1. Set up the basic structure of the site
+2. Create some posts, or [[import them from your previous platform|Blog migrations]]
+3. Run your site locally to see how it looks
+4. Deploy your site
 
 ## Basic Structure
 
