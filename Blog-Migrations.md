@@ -110,6 +110,8 @@ See [Migrate from Blogger to Jekyll](http://coolaj86.info/articles/migrate-from-
 [kennym](https://github.com/kennym) created a [little migration script](https://gist.github.com/1115810), because the solutions in the
 previous article didn't work out for him.
 
+[ngauthier](https://github.com/ngauthier) created [another importer](https://gist.github.com/1506614) that imports comments, and does so via blogger's archive instead of the rss feed.
+
 ## Posterous
 
 For your primary blog:
