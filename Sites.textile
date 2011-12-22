@@ -420,3 +420,4 @@ _Heroku ready and search engine optimised portfolio site and blog of Jack Kinsel
 * "Ganz-Sicher.Net":http://ganz-sicher.net/blog/ ("source":https://github.com/pylight/gsn) --- Personal Blog (German) about Linux and OpenSource
 * "夜深blog":http://blog.lenage.com ("source":https://github.com/lenage/lenage.github.com) --- Personal Blog(chinese) about archLinux and  Ruby
 * "setImpl":http://lhzhang.com ("source":https://github.com/waynezhang/blog/tree/gh-pages) --- Personal Blog
+* "Giovanni Cappellotto's Focus the Web":http://www.focustheweb.com/ ("source":http://github.com/focustheweb/www.focustheweb.com)
