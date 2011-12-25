@@ -427,4 +427,4 @@ _Heroku ready and search engine optimised portfolio site and blog of Jack Kinsel
 * "setImpl":http://lhzhang.com ("source":https://github.com/waynezhang/blog/tree/gh-pages) --- Personal Blog
 * "Giovanni Cappellotto's Focus the Web":http://www.focustheweb.com/ ("source":http://github.com/focustheweb/www.focustheweb.com)
 * "Lost Decade Games":http://www.lostdecadegames.com/ ("source":https://github.com/lostdecade/lostdecade.github.com) -- HTML5 game development blog
-* "Dave Peck":http://davepeck.org/ 
+* "Dave Peck":http://davepeck.org/ --- Personal blog of a "github user":https://github.com/davepeck/
