@@ -330,16 +330,21 @@ _Heroku ready and search engine optimised portfolio site and blog of Jack Kinsel
 * "Leto Labs":http://letolabs.github.com ("source":http://github.com/letolabs/letolabs.github.com/)- New PDX-based startup founded by Jonathan "Duke" Leto
 * "Morgan Sutherland's Portfolio":http://msutherl.net - Responsive environment designer.
 * "John Tornow":http://johntornow.com - Personal photography blog
+* "watch jersey shore season 5" :"watch jersey shore season 5":http://www.jerseyshoreonmegavideo.com/
 * "Ted Kulp":http://tedkulp.com ("source":https://github.com/tedkulp/jekyll-template/) - Personal blog about code, tech and photography using custom Jekyll "fork":https://github.com/tedkulp/jekyll
 * "XCSoar":http://www.xcsoar.org ("source":http://git.xcsoar.org/cgit/master/website.git/) - Open Source Aviation Application (includes generation of "trac":http://trac.edgewall.org/ and "phpBB3":http://www.phpbb.com/ templates)
 * "Does Ideas":http://doesideas.com ("source":https://github.com/mlanza/doesideas/) - Curated blog by a Rubyist
 * "wikimatze":http://wikimatze.de - Personal Blog
+* "watch jersey shore season 5 online":http://www.jimaro-tv.net/
 * "r00tshell":http://www.r00tshell.com - Justin Mazzi's Blog
 * "Madhur@Web:~# :(){ :|: & };":http://madhur.github.com ("Source":https://github.com/madhur/madhur.github.com) - Personal / technology / coding blog by Madhur
 * "Michael Ebens":http://nova-fusion.com ("source":http://github.com/BlackBulletIV/blackbulletiv.github.com) - Personal site with a tech blog on various topics, usually related to programming and web development, pages for Michael's projects, and other pages. Check out the source, it's got a lot in it.
 * "Bitfluxx":http://bitfluxx.com ("source":https://github.com/fluxx/bitfluxx.com) - Software engineer blog.
 * "Topguest Blog":http://blog.topguest.com ("source":https://github.com/Topguest/topguest.github.com) - Topguest company blog
 * "Nathan McGinness":http://njmcgee.com ("source":https://github.com/njmcgee/njmcgee.github.com) - Personal site and portfolio
+* "watch spartacus vengeance online":http://www.gspartacus-vengeancej.info/
+* "play dress up games for girls":http://playdressupforgirlsonline.blogspot.com/
+* "rosei-tv | tv series & movies free online":http://www.rosei-tv.com/ 
 * "/dev/alip":http://alip.github.com ("source":https://github.com/alip/alip.github.com) Personal weblog of Ali Polatel
 * "Lee Jarvis":http://lee.jarvis.co ("source":https://github.com/injekt/injekt.github.com) - Personal Blog
 * "Happy Hacking":http://dyang.github.com ("source":https://github.com/dyang/dyang.github.com) - Derek Yang's personal Blog about agile software development, continuous integration and software configuration management.
