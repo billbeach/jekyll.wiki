@@ -431,4 +431,4 @@ _Heroku ready and search engine optimised portfolio site and blog of Jack Kinsel
 * "Stephen McDonald":http://blog.jupo.org ("source":https://github.com/stephenmcd/stephenmcd.github.com) --- Personal blog on Django and Python. Bootstrap theme, bar charts for word counts and Github projects, a rewritten Tumblr migrator to support exporting in Markdown and automatic redirects from old post URLs, and a custom offline tag generator to support lack of plugins on Github Pages.
 * "Josh Suereth":http://jsuereth.com ("source":http://github.com/jsuereth/jsuereth.github.com)--- Personal programming blog, mostly Scala related.  
 * "Dmytro Yashkir":http://dyashkir.com("source":https://github.com/dyashkir/dyashkir.github.com)--- Personal blog on programming and other topics
-* "Court Ewing":http://epixa.com ("source":"https://github.com/epixa/epixa.com-source")--- Personal blog
+* "Court Ewing":http://epixa.com ("source":https://github.com/epixa/epixa.com-source) --- Personal blog
