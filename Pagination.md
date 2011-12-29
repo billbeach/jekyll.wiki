@@ -51,7 +51,7 @@ just add the posts and the pagination links:
 
 ## A note about page1
 
-Jekyll does not produce a page1 folder so using the above code will not work when a link is produced of the form "/page1". The following textile will handles page1 and render a list of each page with links to all but the current page.
+Jekyll does not produce a page1 folder so using the above code will not work when a link is produced of the form "/page1". The following textile will handle page1 and render a list of each page with links to all but the current page.
 
 ``` textile
 <div id="post-pagination" class="pagination">
