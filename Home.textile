@@ -7,6 +7,11 @@ h3. Getting Started
 * Take a gander at some existing [[Sites]]
 * Have questions? Post them on the "Mailing List":http://groups.google.com/group/jekyll-rb or join us at #Jekyll on Freenode (chat.freenode.net)
 
+h3. Tutorials
+
+* "http://jekyllbootstrap.com":http://jekyllbootstrap.com 
+  Provides detailed explanations, examples, and helper-code to make getting started with Jekyll easier.
+
 h3. Diving In
 
 * [[Migrate|Blog Migrations]] from your previous system
