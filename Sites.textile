@@ -433,3 +433,4 @@ _Heroku ready and search engine optimised portfolio site and blog of Jack Kinsel
 * "Court Ewing":http://epixa.com ("source":https://github.com/epixa/epixa.com-source) -- Personal blog
 * "Useful Paradigm":http://usefulparadigm.com ("source":https://github.com/usefulparadigm/usefulparadigm.github.com)-- Web 2.0 based SW service & solutions (Korea)
 * "sitescraper.net":http://sitescraper.net-- Website and blog for my business
+* "Adolfo Villafiorita":http://www.ict4g.net/adolfo ("source":https://bitbucket.org/adolfov/newhome/) -- Personal homepage, based on Twitter Bootstrap, (a bit of) jQuery, and some Liquid programming to find posts with a given tag and generate a bibliography.
