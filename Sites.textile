@@ -65,7 +65,7 @@ _Heroku ready and search engine optimised portfolio site and blog of Jack Kinsel
 * "jekyll.atog.be":http://jekyll.atog.be/ – personal blog of Koen Van der Auwera (prev version)
 * "Relatively Early Development":http://relativelyearly.com/ ("source":http://github.com/relativelyearly/relativelyearly.github.com/tree)
 * "Ali Polatel":http://alip.github.com/ ("source":http://github.com/alip/alip.github.com/tree/master)
-* "Under the hat, a weblog written by 10to1":http://blog.10to1.be/
+* "Under the hat, a weblog written by 10to1":http://blog.10to1.be ("source":http://github.com/10to1/10to1.github.com)
 * "Dmitry Belitsky":http://belitsky.info/ (Worked on Jekyll with Compass — "source":http://github.com/dab/belitsky.info/tree/master)
 * "ozmm.org":http://ozmm.org/
 * "blindgaenger":http://blog.blindgaenger.net/ (based on "Jonas Bonér’s":http://github.com/jboner/jboner.github.com great fork)
