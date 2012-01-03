@@ -434,8 +434,3 @@ _Heroku ready and search engine optimised portfolio site and blog of Jack Kinsel
 * "Useful Paradigm":http://usefulparadigm.com ("source":https://github.com/usefulparadigm/usefulparadigm.github.com)-- Web 2.0 based SW service & solutions (Korea)
 * "sitescraper.net":http://sitescraper.net-- Website and blog for my business
 * "Adolfo Villafiorita":http://www.ict4g.net/adolfo ("source":https://bitbucket.org/adolfov/newhome/) -- Personal homepage, based on Twitter Bootstrap, (a bit of) jQuery, and some Liquid programming to find posts with a given tag and generate a bibliography.
-* "watch jersey shore season 5 online":http://www.jimaro-tv.net/
-* "watch jersey shore season 5 episode 1 online":http://www.jerseyshoreonmegavideo.com/jersey-shore-season-5-episode-1-back-to-the-shore/
-* "play dress up games":http://playdressupforgirlsonline.blogspot.com/
-* "watch tv shows":http://www.rosei-tv.com/
-* "watch spartacus vengeance online":http://www.gspartacus-vengeancej.info/
