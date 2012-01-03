@@ -32,7 +32,6 @@ _Heroku ready and search engine optimised portfolio site and blog of Jack Kinsel
 * "PseudoWeb.Net":http://pseudoweb.net/ ("source":http://github.com/icco/pseudoweb)
 * "Tate Johnson":http://tatey.com ("source":http://github.com/tatey/tatey.com/)
 * "Jens Neuhalfen":http://neuhalfen.name
-* "Seton Consulting":http://www.seton-consulting.com --- Corporate website of a web agency specialized in the development of video on demand and visioconferencing websites.
 * "zegoggl.es":http://zegoggl.es ("source":http://github.com/jberkel/zegoggl.es  / "Jekyll fork":http://github.com/jberkel/jekyll/) -- based on Henrik's "fork":http://github.com/henrik/jekyll and "blog":http://henrik.nyh.se
 * "Noah Watkins":http://noahdesu.com ("source":https://github.com/noahdesu/noahdesu.github.com) - Personal/academic blog
 * "Pencil Case Studios":http://pencilcasestudios.github.com/ ("source":http://github.com/pencilcasestudios/pencilcasestudios.github.com)
