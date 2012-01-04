@@ -73,15 +73,6 @@ _Heroku ready and search engine optimised portfolio site and blog of Jack Kinsel
 * "Brandon Philips":http://ifup.org/ ("source":http://ifup.org/git/?p=ifup.git;a=summary)
 * "Kaspar Schiess":http://blog.absurd.li/ ("source":http://github.com/kschiess/blog.absurd.li)
 ** Very minimal theme, using a haml/sass enabled fork.
-* "RFelix.com":http://rfelix.com – Personal blog (Original Jekyll gem + "jekyll_ext":http://github.com/rfelix/jekyll_ext)
-  My blog post on how to extend Jekyll without modifying the Jekyll gem codebase: "Jekyll Extensions -= Pain":http://rfelix.com/2010/01/19/jekyll-extensions-minus-equal-pain/
-  "My extensions":http://github.com/rfelix/my_jekyll_extensions which you can also use in your own blog, using "jekyll_ext":http://github.com/rfelix/jekyll_ext:
-** Iterable categories and tags which enables me to have an automatic category page listing and a tag cloud
-** Folders under _posts are now considered categories
-** Individual tag page generation e.g. "http://rfelix.com/tags/jekyll/":http://rfelix.com/tags/jekyll/
-** Category page generation e.g. "http://rfelix.com/topics/Programming/":http://rfelix.com/topics/Programming/
-** Archive generation e.g. "http://rfelix.com/2010/01/":http://rfelix.com/2010/01/
-** Post Preview on Homepage with “Continue Reading…” e.g. "http://rfelix.com":http://rfelix.com
 * "Joshua Poehls":http://www.zduck.com/ ("source":http://github.com/jpoehls/zduck-web)
 * "Ben Ubois":http://benubois.com/ ("source":http://github.com/benubois/benubois.com)
 * "Lukas Rieder":http://overbryd.github.com/ ("source":http://github.com/Overbryd/overbryd.github.com)
