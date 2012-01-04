@@ -99,7 +99,6 @@ _Heroku ready and search engine optimised portfolio site and blog of Jack Kinsel
 * "Bryan Goines":http://bry4n.ffiirree.com/ ("source":http://github.com/bry4n/bry4n.github.com)
 * "Mutelight":http://mutelight.org/ ("source":http://github.com/fyrerise/mutelight) — blog for engineer/developer Brandur Leach
 * "Vanity":http://vanity.labnotes.org/ — Experiment Driven Development framework for Rails
-* "Jordan Bracco":http://webs.ly/ — Personal website & blog (in French) of "webs":http://github.com/webs ("source":http://git.omgcookie.org/webs-ly.git)
 * "Overtly Open":http://overtlyopen.com/ ("source":http://bitbucket.org/longoria/overtly-open/) — Tech Editorial Cartoon
 * "Alex Coles":http://alexbcoles.com/ ("source":http://github.com/myabc/myabc.github.com/)
 * "Damien Mathieu":http://42.dmathieu.com/ ("source":http://github.com/dmathieu/dmathieu.github.com/)
