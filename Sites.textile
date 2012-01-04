@@ -70,7 +70,6 @@ _Heroku ready and search engine optimised portfolio site and blog of Jack Kinsel
 * "Michael Dwan":http://michaeldwan.com ("source":http://github.com/michaeldwan/michaeldwan.github.com) - Personal site and blog of Michael Dwan
 * "Marc Chung":http://blog.marcchung.com/ ("source":https://github.com/mchung/blog/tree)
 * "AppDen":http://appden.com/ ("source":http://github.com/appden/appden.github.com)
-* "Guestlist":http://www.guestlistapp.com/ – marketing website for Guestlist, an event registration app
 * "Brandon Philips":http://ifup.org/ ("source":http://ifup.org/git/?p=ifup.git;a=summary)
 * "Kaspar Schiess":http://blog.absurd.li/ ("source":http://github.com/kschiess/blog.absurd.li)
 ** Very minimal theme, using a haml/sass enabled fork.
