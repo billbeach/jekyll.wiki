@@ -69,7 +69,6 @@ _Heroku ready and search engine optimised portfolio site and blog of Jack Kinsel
 * "Dmitry Belitsky":http://belitsky.info/ (Worked on Jekyll with Compass — "source":http://github.com/dab/belitsky.info/tree/master)
 * "Michael Dwan":http://michaeldwan.com ("source":http://github.com/michaeldwan/michaeldwan.github.com) - Personal site and blog of Michael Dwan
 * "Marc Chung":http://blog.marcchung.com/ ("source":https://github.com/mchung/blog/tree)
-* "Langalot Blog":http://blog.langalot.com/
 * "AppDen":http://appden.com/ ("source":http://github.com/appden/appden.github.com)
 * "Guestlist":http://www.guestlistapp.com/ – marketing website for Guestlist, an event registration app
 * "Brandon Philips":http://ifup.org/ ("source":http://ifup.org/git/?p=ifup.git;a=summary)
