@@ -109,7 +109,6 @@ _Heroku ready and search engine optimised portfolio site and blog of Jack Kinsel
 * "mojobojo":http://boj.github.com/ ("source":http://github.com/boj/boj.github.com) – Simple personal blog.
 * "jouire.com":http://jouire.com/ – Personal blog
 * "algorithmique.net":http://algorithmique.net/ – Personal blog (French)
-* "webs’ code labs":http://code.webs.ly/ – github page & english blog ("source":http://github.com/webs/webs.github.com)
 * "Rendered Text":http://renderedtext.com/ – Company web site and blog
 * "senoj.net":http://www.senoj.net/ – Stephen Jones’s personal blog ("source":http://github.com/stephenjones/stephenjones.github.com)
 * "Levent Ali":http://purebreeze.com/ – Business and blog for freelance technologist Levent Ali
