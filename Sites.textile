@@ -78,7 +78,6 @@ _Heroku ready and search engine optimised portfolio site and blog of Jack Kinsel
 * "Lukas Rieder":http://overbryd.github.com/ ("source":http://github.com/Overbryd/overbryd.github.com)
 * "Claudio Baccigalupo":http://claudiob.github.com/ ("source":http://github.com/claudiob/claudiob.github.com/tree/master) – My portfolio of Github source code projects
 * "Mislav Marohnić":http://mislav.uniqpath.com/ ("source":http://github.com/mislav/mislav.github.com) – Programming blog
-* "Arnar Birgisson":http://www.hvergi.net/arnar/ (personal web page) and small "blog":http://arnar.hvergi.net/. Trivial "Jekyll fork":http://github.com/arnar/jekyll
 * "John Duff":http://jduff.github.com/ ("source":http://github.com/jduff/jduff.github.com)
 * "iruel.net":http://iruel.net/ personal site and blog, fork of John Duff’s config ("source":http://github.com/sardaukar/iruel.net)
 * "johng Blog":http://www.johng.co.uk ("source":http://github.com/john-griffin/johng.co.uk/tree/gh-pages) - based on Tom's original Jekyll with added compass+sass
