@@ -108,7 +108,6 @@ _Heroku ready and search engine optimised portfolio site and blog of Jack Kinsel
 * "Drivemeup carpooling":http://drivemeup.github.com/ ("source":http://github.com/drivemeup/drivemeup.github.com) —Drivemeup Blog (English and French)
 * "mojobojo":http://boj.github.com/ ("source":http://github.com/boj/boj.github.com) – Simple personal blog.
 * "jouire.com":http://jouire.com/ – Personal blog
-* "paradigmatic’s playground":http://paradigmatic.streum.org/ – contains articles about Jekyll tricks.
 * "algorithmique.net":http://algorithmique.net/ – Personal blog (French)
 * "webs’ code labs":http://code.webs.ly/ – github page & english blog ("source":http://github.com/webs/webs.github.com)
 * "Rendered Text":http://renderedtext.com/ – Company web site and blog
