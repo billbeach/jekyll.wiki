@@ -8,42 +8,23 @@ or private posts, so please look over what Jekyll has created for you.
 ## How to use
 
 These [migrators are part of the Jekyll gem](https://github.com/mojombo/jekyll/tree/master/lib/jekyll/migrators).
-There's probably a better way to do this, but here's what I did.
 
 - Add an _import directory to your project
 - Open a terminal
-- Install [open_gem](http://github.com/adamsanderson/open_gem) (unless you
-  already have it)
-- Type gem open jekyll
-- Open [lib/jekyll/migrators/](https://github.com/mojombo/jekyll/tree/master/lib/jekyll/migrators)
-  (used to be lib/jekyll/converters/)
-- Copy csv.rb to _import
-- Copy your converter of choice (mephisto.rb, etc.) to _import
-- Navigate to the _import directory via terminal
 - `gem install sequel mysqlplus`
 - Run the respective commands below.
-
-If you need to tweak something in the import process, just edit your local
-copies of the converter code.
 
 ## WordPress 
 
 ## Using Jekyll + Mysql server connection
 
-    $ export DB=my_wpdb
-    $ export USER=dbuser 
-    $ export PASS=dbpass 
-    $ ruby -r './_import/wordpress.rb' -e 'Jekyll::WordPress.process("#{ENV["DB"]}", "#{ENV["USER"]}", "#{ENV["PASS"]}")'
+    $ ruby -rubygems -e 'require "jekyll/migrators/wordpress"; Jekyll::WordPress.process("database", "user", "pass")'
 
 ### Using Jekyll + Wordpress export file (works with wordpress.com)
 
-First, export your blog: https://YOUR-USER-NAME.wordpress.com/wp-admin/export.php. Check if the migrator has
+First, export your blog: https://YOUR-USER-NAME.wordpress.com/wp-admin/export.php. Assuming that file is called wordpress.xml:
 
-    require 'time'
-
-If not, add it. Assuming that file is called wordpress.xml:
-
-    $ ruby -r './_import/wordpressdotcom.rb' -e 'Jekyll::WordpressDotCom.process("wordpress.xml")'
+    $ ruby -rubygems -e 'require "jekyll/migrators/wordpressdotcom"; Jekyll::WordpressDotCom.process("wordpress.xml")'
 
 
 ### Further wordpress + alternatives
@@ -66,31 +47,21 @@ resources might be of interest:
 Note: This was written for Drupal 6.1. Please update it if necessary.
 Thanks!
 
-    $ export DB=my_dpdb
-    $ export USER=dbuser 
-    $ export PASS=dbpass 
-    $ ruby -r './_import/drupal' -e 'Jekyll::Drupal.process("#{ENV["DB"]}", "#{ENV["USER"]}", "#{ENV["PASS"]}")'
+    $ ruby -rubygems -e 'require "jekyll/migrators/drupal"; Jekyll::Drupal.process("database", "user", "pass")'
 
 ## Movable Type
 
-
-    $ export DB=my_mtdb
-    $ export USER=dbuser 
-    $ export PASS=dbpass 
-    $ ruby -r './_import/mt' -e 'Jekyll::MT.process("#{ENV["DB"]}", "#{ENV["USER"]}", "#{ENV["PASS"]}")'
+    $ ruby -rubygems -e 'require "jekyll/migrators/mt"; Jekyll::MT.process("database", "user", "pass")'
 
 ## Typo 4+
 
-    $ export DB=my_typo_db 
-    $ export USER=dbuser 
-    $ export PASS=dbpass 
-    $ ruby -r './_import/typo' -e 'Jekyll::Typo.process("#{ENV["DB"]}", "#{ENV["USER"]}", "#{ENV["PASS"]}")'
+    $ ruby -rubygems -e 'require "jekyll/migrators/typo"; Jekyll::Typo.process("database", "user", "pass")'
 
 This code also has only been tested with Typo version 4+. 
 
 ## TextPattern
 
-    $ ruby -r './_import/textpattern' -e 'Jekyll::TextPattern.process("database_name", "username", "password", "hostname")'
+    $ ruby -rubygems -e 'require "jekyll/migrators/textpattern"; Jekyll::TextPattern.process("database_name", "username", "password", "hostname")'
 
 Run the above from the folder above _import in Terminal. i.e. If _import is located in /path/source/_import, run the code from /path/source. The hostname defaults to localhost, all other variables are needed. You may
 need to adjust the code used to filter entries. Left alone, it will attempt to
@@ -98,10 +69,7 @@ pull all entries that are live or sticky.
 
 ## Mephisto
 
-    $ export DB=my_wpdb
-    $ export USER=dbuser 
-    $ export PASS=dbpass 
-    $ ruby -r './_import/mephisto' -e 'Jekyll::Mephisto.process("#{ENV["DB"]}", "#{ENV["USER"]}", "#{ENV["PASS"]}")'
+    $ ruby -rubygems -e 'require "jekyll/migrators/mephisto"; Jekyll::Mephisto.process("database", "user", "password")'
 
 ## Blogger (Blogspot)
 
@@ -119,17 +87,17 @@ previous article didn't work out for him.
 
 For your primary blog:
 
-    $ ruby -r './lib/jekyll/migrators/posterous.rb' -e 'Jekyll::Posterous.process("my_email", "my_pass")'
+    $ ruby -rubygems -e 'require "jekyll/migrators/posterous"; Jekyll::Posterous.process("my_email", "my_pass")'
 
 For another blog:
 
-    $ ruby -r './lib/jekyll/migrators/posterous.rb' -e 'Jekyll::Posterous.process("my_email", "my_pass", "blog_id")'
+    $ ruby -rubygems -e 'require "jekyll/migrators/posterous"; Jekyll::Posterous.process("my_email", "my_pass", "blog_id")'
 
 _An alternative Posterous migrator that maintains permalinks and attempts to import images lives [here](https://github.com/pepijndevos/jekyll/blob/patch-1/lib/jekyll/migrators/posterous.rb)_
 
 ## Tumblr
 
-    $ ruby -r './_import/tumblr' -e 'Jekyll::Tumblr.process("http://www.your_blog_url.com", true)'
+    $ ruby -rubygems -e 'require "jekyll/migrators/tumblr"; Jekyll::Tumblr.process("http://www.your_blog_url.com", true)'
 
 A modified Tumblr migrator that exports posts as Markdown and also exports post tags lives [here](https://github.com/stephenmcd/jekyll/blob/master/lib/jekyll/migrators/tumblr.rb)
 
@@ -140,6 +108,6 @@ It requires the json gem and Python's html2text:
 
 Once installed, simply use the format arg:
 
-    $ ruby -r './_import/tumblr' -e 'Jekyll::Tumblr.process("http://www.your_blog_url.com", format="md")'
+    $ ruby -rubygems -e 'require "jekyll/migrators/tumblr"; Jekyll::Tumblr.process("http://www.your_blog_url.com", format="md")'
 
 
