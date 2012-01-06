@@ -326,7 +326,7 @@ _Heroku ready and search engine optimised portfolio site and blog of Jack Kinsel
 * "\v/ julian gruber":http://juliangruber.com/ - personal site and blog
 * "fmeyer.org":http://fmeyer.org/ ("source":https://github.com/fmeyer/fmeyer.org) - Personal blog, or kind off
 * "tristanoneil.com":http://tristanoneil.com/ ("source":https://github.com/tristanoneil/tristanoneil.github.com/) - Personal blog, web presence
-* "Tuan Anh Tran":http://tuananh.us/ - Personal blog, web presence
+* "Tuan Anh Tran":http://tuananh.us/ - Personal blog, web presence (a fork of "Julian Yap":http://julianyap.com/ with a theme, ported from Tumblr)
 * "onycloud.com":http://onycloud.com - onycloud company website, blog
 * "chadround.co.uk":http://chadround.co.uk - Personal site and blog
 * "Scriptish.org":http://scriptish.org/ ("source":https://github.com/scriptish/scriptish.github.com) - Home for Scriptish a Firefox add-on to run user scripts.
