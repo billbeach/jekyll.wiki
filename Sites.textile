@@ -287,7 +287,7 @@ _Heroku ready and search engine optimised portfolio site and blog of Jack Kinsel
 * "A Day Without Chocolate":http://blog.hardikr.com ("source":https://github.com/hardikr/hardikr.github.com) - Personal Blog
 * "Georges Duplessy":http://gduplessy.com/ ("source":https://github.com/gduplessy/gduplessy.github.com) - Personal blog and portfolio.
 * "Jisedai 次世代":http://jisedai.heroku.com/ ("source":https://github.com/Vayn/vayn.github.com) - Personal Blog, based on Ben Ubois's "fork":https://github.com/benubois/benubois.com
-* "i5m.co.uk":http://i5m.co.uk/ ("source":https://github.com/i5m/i5m.github.com) - Personal Blog, with Tumblr-inspired post types and archive page. Uses default Jekyll on Github Pages.
+* "atomicules.co.uk":http://atomicules.co.uk/ ("source":https://github.com/atomicules/atomicules.github.com) - Personal Blog, with Tumblr-inspired post types and archive page. Uses default Jekyll on Github Pages.
 * "Stefano Verna":http://stefanoverna.com ("source":https://github.com/stefanoverna/stefanoverna.com) - Personal blog!
 * "Sanjit Saluja":http://sanjitsaluja.com ("source":https://github.com/loopwhile1/SanjitSaluja.com) - Personal Website and Blog
 * "Philippe Mongeau":http://phmongeau.github.com ("source":https://github.com/phmongeau/phmongeau.github.com) - Personal Blog and portfolio
