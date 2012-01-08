@@ -409,3 +409,4 @@ _Heroku ready and search engine optimised portfolio site and blog of Jack Kinsel
 * "Jekyll Bootstrap":https://github.com/nhoss2/jekyll-bootstrap ("source":https://github.com/nhoss2/jekyll-bootstrap) -- A super simple theme to get started with jekyll. Made with twitter bootstrap
 * "Ali Raza's personal Blog":http://www.aliirz.com 
 * "John Crepezzi's Dev Blog":http://seejohncode.com ("source":https://github.com/seejohnrun/seejohnrun.github.com)
+* "Lauri Mäkinen":http://laurimakinen.net -- Personal website/blog
