@@ -3,10 +3,13 @@ It's interesting to see what designs and features others have come up with. Link
 * "Tom Preston-Werner":http://tom.preston-werner.com/ ("source":http://github.com/mojombo/mojombo.github.com)
 * "Litany Against Fear":http://litanyagainstfear.com/ ("source":https://github.com/qrush/qrush.github.com)
 * "Git Ready":http://gitready.com/ ("source":http://github.com/gitready/gitready)
-* "Julian Yap":http://julianyap.com/?pk_campaign=github ("source":https://github.com/jyap808/jyap808.github.com) Personal blog and web site. Theme is based off of and customized from Tom Preston-Werner's.
-* "GitHub Rebase":http://rebase.github.com ("source":http://github.com/rebase/rebase.github.com)
+* "Bilal Hussain":http://bilalh.github.com/ - Personal site and blog and projects details
+* "Richard Huang":http://www.huangzhimin.com/ ("source":https://github.com/flyerhzm/flyerhzm.github.com) - Blog about ruby/rails and other web develop technology.
+* "Michael Ebens":http://nova-fusion.com ("source":http://github.com/BlackBulletIV/blackbulletiv.github.com) - Personal site with a tech blog on various topics, usually related to programming and web development, pages for Michael's projects, and other pages. Check out the source, it's got a lot in it.
 * "metajack.im":http://metajack.im/ ("source":http://github.com/metajack/metajack.im / "Jekyll fork":http://github.com/metajack/jekyll)
   Custom fork with support for times, archives, custom script output etc. Tags implemented with Google search.
+* "Julian Yap":http://julianyap.com/?pk_campaign=github ("source":https://github.com/jyap808/jyap808.github.com) Personal blog and web site. Theme is based off of and customized from Tom Preston-Werner's.
+* "GitHub Rebase":http://rebase.github.com ("source":http://github.com/rebase/rebase.github.com)
 * "User Obsessed":http://userobsessed.net ("source":http://github.com/joefiorini/userobsessed)
   Link (and non-link) blog with some nice automation and rsync deployment script.
 * "überduper":http://danhixon.github.com/ ("source":http://github.com/danhixon/danhixon.github.com)
@@ -94,7 +97,6 @@ _Heroku ready and search engine optimised portfolio site and blog of Jack Kinsel
 * "kle•pas":http://klepas.org/ ("source":http://github.com/klepas/klepas.org/) — personal site of Simon Pascal Klein
 * "Avand":http://avandamiri.com/ — personal site and blog of Avand Amiri
 * "m4n":http://m4n.github.com/ ("source":http://github.com/m4n/m4n.github.com/)
-* "Bilal Hussain":http://bilalh.github.com/ - Personal site and blog and projects details
 * "Aaron Kalin":http://www.martinisoftware.com/ ("source":http://github.com/martinisoft/martinisoft.github.com)
 * "Bryan Goines":http://bry4n.ffiirree.com/ ("source":http://github.com/bry4n/bry4n.github.com)
 * "Mutelight":http://mutelight.org/ ("source":http://github.com/fyrerise/mutelight) — blog for engineer/developer Brandur Leach
@@ -247,7 +249,6 @@ _Heroku ready and search engine optimised portfolio site and blog of Jack Kinsel
 * "Luca Pette":http://lucapette.com/ ("source":http://github.com/lucapette/lucapette.github.com)
 * "Seyi Ogunyemi":http://micrypt.com/ ("source":http://github.com/micrypt/micrypt.github.com)
 * "PaulStamatiou.com":http://paulstamatiou.com - Blog about technology, startups and gadgets
-* "Richard Huang":http://www.huangzhimin.com/ ("source":https://github.com/flyerhzm/flyerhzm.github.com) - Blog about ruby/rails and other web develop technology.
 * "TJ Stein":http://tjstein.com/ ("source":https://github.com/bummercloud/tjstein.com)
 * "Dave Lim":http://dlimiter.net/ ("source":https://github.com/dlimiter/dlimiter.net)
 * "Oto Brglez FERI":http://feri-faks.opalab.com/ ("source":https://github.com/otobrglez/feri-faks.opalab.com) - Personal collage projects and assignments
@@ -309,7 +310,6 @@ _Heroku ready and search engine optimised portfolio site and blog of Jack Kinsel
 * "watch jersey shore season 5 online":http://www.jimaro-tv.net/
 * "r00tshell":http://www.r00tshell.com - Justin Mazzi's Blog
 * "Madhur@Web:~# :(){ :|: & };":http://madhur.github.com ("Source":https://github.com/madhur/madhur.github.com) - Personal / technology / coding blog by Madhur
-* "Michael Ebens":http://nova-fusion.com ("source":http://github.com/BlackBulletIV/blackbulletiv.github.com) - Personal site with a tech blog on various topics, usually related to programming and web development, pages for Michael's projects, and other pages. Check out the source, it's got a lot in it.
 * "Bitfluxx":http://bitfluxx.com ("source":https://github.com/fluxx/bitfluxx.com) - Software engineer blog.
 * "Topguest Blog":http://blog.topguest.com ("source":https://github.com/Topguest/topguest.github.com) - Topguest company blog
 * "Nathan McGinness":http://njmcgee.com ("source":https://github.com/njmcgee/njmcgee.github.com) - Personal site and portfolio
