@@ -411,3 +411,4 @@ _Heroku ready and search engine optimised portfolio site and blog of Jack Kinsel
 * "John Crepezzi's Dev Blog":http://seejohncode.com ("source":https://github.com/seejohnrun/seejohnrun.github.com)
 * "Lauri Mäkinen":http://laurimakinen.net -- Personal website/blog
 * "Dead epsilon":http://juanlu001.github.com ("source":https://github.com/Juanlu001/juanlu001.github.com) -- Blog about Python in scientific environments (Spanish)
+* "Ivan Torres":http://ivantorres.me
