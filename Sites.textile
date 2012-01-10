@@ -253,8 +253,8 @@ _Heroku ready and search engine optimised portfolio site and blog of Jack Kinsel
 * "Dave Lim":http://dlimiter.net/ ("source":https://github.com/dlimiter/dlimiter.net)
 * "Oto Brglez FERI":http://feri-faks.opalab.com/ ("source":https://github.com/otobrglez/feri-faks.opalab.com) - Personal collage projects and assignments
 * "Neil Ang":http://neilang.com/ - Personal blog
-* "Open Source Life":http://www.juev.ru/ ("source":https://github.com/Juev/juev.ru)- Personal site and technical blog in Russian
-* "Denis Evsyukov":http://denis.evsyukov.org/ - Personal Page
+* "Open Source Life":http://www.juev.ru/ ("source":https://github.com/Juev/juev.ru) - Personal site and technical blog in Russian
+* "Denis Evsyukov":http://denis.evsyukov.org/ ("source":https://github.com/Juev/denis.evsyukov.org) - Personal Page
 * "Satori Tea":http://satori-tea.ru/ - Tea Satori project
 * "Victor Diaz":http://victordiaz.github.com/ - Portfolio
 * "David Collantes":http://collantes.us/ - Personal weblog
