@@ -302,7 +302,6 @@ _Heroku ready and search engine optimised portfolio site and blog of Jack Kinsel
 * "Leto Labs":http://letolabs.github.com ("source":http://github.com/letolabs/letolabs.github.com/)- New PDX-based startup founded by Jonathan "Duke" Leto
 * "Morgan Sutherland's Portfolio":http://msutherl.net - Responsive environment designer.
 * "John Tornow":http://johntornow.com - Personal photography blog
-* "watch jersey shore season 5" :"watch jersey shore season 5":http://www.jerseyshoreonmegavideo.com/
 * "Ted Kulp":http://tedkulp.com ("source":https://github.com/tedkulp/jekyll-template/) - Personal blog about code, tech and photography using custom Jekyll "fork":https://github.com/tedkulp/jekyll
 * "XCSoar":http://www.xcsoar.org ("source":http://git.xcsoar.org/cgit/master/website.git/) - Open Source Aviation Application (includes generation of "trac":http://trac.edgewall.org/ and "phpBB3":http://www.phpbb.com/ templates)
 * "Does Ideas":http://doesideas.com ("source":https://github.com/mlanza/doesideas/) - Curated blog by a Rubyist
@@ -313,9 +312,6 @@ _Heroku ready and search engine optimised portfolio site and blog of Jack Kinsel
 * "Bitfluxx":http://bitfluxx.com ("source":https://github.com/fluxx/bitfluxx.com) - Software engineer blog.
 * "Topguest Blog":http://blog.topguest.com ("source":https://github.com/Topguest/topguest.github.com) - Topguest company blog
 * "Nathan McGinness":http://njmcgee.com ("source":https://github.com/njmcgee/njmcgee.github.com) - Personal site and portfolio
-* "watch spartacus vengeance online":http://www.gspartacus-vengeancej.info/
-* "play dress up games for girls":http://playdressupforgirlsonline.blogspot.com/
-* "rosei-tv | tv series & movies free online":http://www.rosei-tv.com/ 
 * "/dev/alip":http://alip.github.com ("source":https://github.com/alip/alip.github.com) Personal weblog of Ali Polatel
 * "Lee Jarvis":http://lee.jarvis.co ("source":https://github.com/injekt/injekt.github.com) - Personal Blog
 * "Happy Hacking":http://dyang.github.com ("source":https://github.com/dyang/dyang.github.com) - Derek Yang's personal Blog about agile software development, continuous integration and software configuration management.
@@ -380,7 +376,6 @@ _Heroku ready and search engine optimised portfolio site and blog of Jack Kinsel
 * "wrug.eu":http://wrug.eu/ --- Warsaw Ruby Users Group blog (pl)
 * "abhidsm":http://abhidsm.github.com ("source":https://github.com/abhidsm/abhidsm.github.com) --- Personal Blog
 * "alt.pathawks.com":http://alt.pathawks.com ("source":https://github.com/pathawks/pathawks.github.com) --- Personal blog. Hosted on GitHub. Pure Jekyll with custom template
-*"play dress up games for girls":http://playdressupforgirlsonline.blogspot.com/
 * "MoveToArctic.com":http://movetoarctic.com ("source":https://github.com/kevinrenskers/movetoarctic.com/tree/gh-pages) --- Personal blog about life in Iceland. Hosted on GitHub. Built with Bootstrap and Less.
 * "The Arcanaeum":http://www.arcanaeum.com/ ("source":https://github.com/spilth/arcanaeum) --- The Arcanaeum contains all the books of Skyrim in a simple, clean format for easy reading on your iPad, iPhone, Android devices and laptop.
 * "Sebastian G&uuml;nther":http://sebastianguenther.org --- Personal webpage and blog of a computer scientist researching DSLs in Ruby, Python, and Scala
