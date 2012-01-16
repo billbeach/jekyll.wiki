@@ -410,3 +410,4 @@ _Heroku ready and search engine optimised portfolio site and blog of Jack Kinsel
 * "Marko Kaartinen":https://kaartinen.me -- Humble blog about tech and stuff
 * "Itai Ferber":http://itaiferber.net -- Personal site and blog.
 * "Recology":http://schamberlain.github.com ("source":https://github.com/SChamberlain/schamberlain.github.com) A blog about using the R language in science. 
+* "Andy Freeland":http://andyfreeland.net ("source":https://github.com/rouge8/andyfreeland.net) -- Personal site and blog
