@@ -207,7 +207,7 @@ _Heroku ready and search engine optimised portfolio site and blog of Jack Kinsel
 * "GeekUp":http://geekup.org/ ("source":http://github.com/AndrewDisley/GeekUp) - Events
 * "Peter Hajdu":http://peterhajdu.github.com/ ("source":http://github.com/peterhajdu/peterhajdu.github.com) - personal blog
 * "yeban's weblog":http://yeban.in/ ("source":http://github.com/yeban/weblog) - personal blog
-* "David Sanson":http://www.davidsanson.com/ ("source": http://github.com/dsanson/dsanson.github.com) - Personal website and course webpages
+* "David Sanson":http://www.davidsanson.com/ ("source":http://github.com/dsanson/dsanson.github.com) - Personal website and course webpages
 * "Bauria":http://www.bauria.com/en/ - Small startup website.
 * "Tigraine's weblog":http://www.tigraine.at/ ("source":http://github.com/tigraine/www.tigraine.at) - My weblog about programming
 * "BetterVPS.net":http://www.bettervps.net/ ("source":http://repo.no/better/site.git). Xen VPS hosting for geeks.
