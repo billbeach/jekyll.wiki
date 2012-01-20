@@ -9,6 +9,10 @@ title: Blogging Like a Hacker
 
 Between the triple-dashed lines, you can set predefined variables (see below for a reference) or custom data of your own.
 
+*IMPORTANT! (Especially for Windows users)*
+
+When you use <code>UTF-8</code> encoding for your file, make it clear that no <code>BOM</code> header chars in your file. Or everything will goes down! (By "@mytharcher":/mytharcher)
+
 h2. Predefined Global Variables
 
 | Variable | Description |
