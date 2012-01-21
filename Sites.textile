@@ -412,3 +412,4 @@ _Heroku ready and search engine optimised portfolio site and blog of Jack Kinsel
 * "Recology":http://schamberlain.github.com ("source":https://github.com/SChamberlain/schamberlain.github.com) A blog about using the R language in science. 
 * "Andy Freeland":http://andyfreeland.net ("source":https://github.com/rouge8/andyfreeland.net) -- Personal site and blog
 * "Joshua Platt":http://joshuaplatt.com -- Personal site
+* "pala":http://ztpala.com -- Personal blog (Chinese, 中文)
