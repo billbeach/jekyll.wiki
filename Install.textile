@@ -22,6 +22,10 @@ On OSX, you may need to update RubyGems:
 
 @sudo gem update --system@ 
 
+To install gem on Gentoo:
+
+@sudo emerge -av dev-ruby/rubygems@
+
 h2. LaTeX to PNG
 
 Maruku comes with optional support for LaTeX to PNG rendering via blahtex (Version 0.6) which must be in your $PATH along with @dvips@.
