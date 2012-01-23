@@ -413,3 +413,4 @@ _Heroku ready and search engine optimised portfolio site and blog of Jack Kinsel
 * "Andy Freeland":http://andyfreeland.net ("source":https://github.com/rouge8/andyfreeland.net) -- Personal site and blog
 * "Joshua Platt":http://joshuaplatt.com -- Personal site
 * "pala":http://ztpala.com -- Personal blog (Chinese, 中文)
+* "Shaun Bentzen":http://bentzen.ws/ ("source":http://github.com/sbentzen/sbentzen.github.com)
