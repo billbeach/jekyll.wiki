@@ -402,7 +402,7 @@ _Heroku ready and search engine optimised portfolio site and blog of Jack Kinsel
 * "sitescraper.net":http://sitescraper.net-- Website and blog for my business
 * "Adolfo Villafiorita":http://www.ict4g.net/adolfo ("source":https://bitbucket.org/adolfov/newhome/) -- Personal homepage, based on Twitter Bootstrap, (a bit of) jQuery, and some Liquid programming to find posts with a given tag and generate a bibliography.
 * "Jekyll Bootstrap":https://github.com/nhoss2/jekyll-bootstrap ("source":https://github.com/nhoss2/jekyll-bootstrap) -- A super simple theme to get started with jekyll. Made with twitter bootstrap
-* "Ali Raza's personal Blog":http://www.aliirz.com 
+* "Ali Raza's personal Blog":http://www.aliirz.com ("source":https://github.com/aliirz/aliirz.com)
 * "John Crepezzi's Dev Blog":http://seejohncode.com ("source":https://github.com/seejohnrun/seejohnrun.github.com)
 * "Lauri Mäkinen":http://laurimakinen.net -- Personal website/blog
 * "Dead epsilon":http://juanlu001.github.com ("source":https://github.com/Juanlu001/juanlu001.github.com) -- Blog about Python in scientific environments (Spanish)
