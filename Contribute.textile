@@ -9,10 +9,14 @@ h2. Test Dependencies
 To run the test suite and build the gem you'll need the following gems installed:
 
 <pre>
-$ [sudo] gem install shoulda redgreen rr rdiscount kramdown maruku RedCloth cucumber liquid redcarpet
+$ [sudo] gem install shoulda redgreen rr rdiscount kramdown maruku RedCloth cucumber liquid
 </pre>
 
 You'll also need "Pygments":http://pygments.org/ installed to run the features.
+You'll also need "RedCarpet", but not the latest version (2.x), because it is not compatible
+<pre>$ [sudo] gem install redcarpet --version=1.17.2</pre>
+
+
 
 Before you start, run the tests and make sure that they pass (to confirm your environment is configured properly):
 
