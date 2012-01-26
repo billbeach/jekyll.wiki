@@ -414,3 +414,4 @@ _Heroku ready and search engine optimised portfolio site and blog of Jack Kinsel
 * "Joshua Platt":http://joshuaplatt.com -- Personal site
 * "pala":http://ztpala.com -- Personal blog (Chinese, 中文)
 * "Shaun Bentzen":http://bentzen.ws/ ("source":http://github.com/sbentzen/sbentzen.github.com)
+* "Simply Measured Blog":http://simplymeasured.com/blog/ ("source":http://simplymeasured.com/blog/)
