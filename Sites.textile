@@ -407,12 +407,17 @@ _Heroku ready and search engine optimised portfolio site and blog of Jack Kinsel
 * "Lauri Mäkinen":http://laurimakinen.net -- Personal website/blog
 * "Dead epsilon":http://juanlu001.github.com ("source":https://github.com/Juanlu001/juanlu001.github.com) -- Blog about Python in scientific environments (Spanish)
 * "Ivan Torres":http://ivantorres.me
+* "spartacus vengeance":http://www.gspartacus-vengeancej.info/
+* "watch spartacus vengeance episodes" :http://www.gspartacus-vengeancej.info/
+* "watch spartacus vengeance episode 1 online:http://www.gspartacus-vengeancej.info/spartacus-vengeance-episode-1-fugitivus
+* "spartacus vengeance episode 1":http://www.gspartacus-vengeancej.info/spartacus-vengeance-episode-1-fugitivus
 * "Marko Kaartinen":https://kaartinen.me -- Humble blog about tech and stuff
 * "Itai Ferber":http://itaiferber.net -- Personal site and blog.
 * "Recology":http://schamberlain.github.com ("source":https://github.com/SChamberlain/schamberlain.github.com) A blog about using the R language in science. 
 * "Andy Freeland":http://andyfreeland.net ("source":https://github.com/rouge8/andyfreeland.net) -- Personal site and blog
 * "Joshua Platt":http://joshuaplatt.com -- Personal site
 * "pala":http://ztpala.com -- Personal blog (Chinese, 中文)
+* "watch spartacus vengeance":http://www.gspartacus-vengeancej.info/
 * "Shaun Bentzen":http://bentzen.ws/ ("source":http://github.com/sbentzen/sbentzen.github.com)
 * "Simply Measured Blog":http://simplymeasured.com/blog/ ("source":http://simplymeasured.com/blog/)
 * "ArvinderKang.com":http://arvinderkang.com/ -- Portfolio website and blog of Arvinder Singh Kang - Designer. Programmer. Researcher.
