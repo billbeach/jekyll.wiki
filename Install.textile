@@ -1,6 +1,6 @@
 The best way to install Jekyll is via RubyGems:
 
-@gem install jekyll@
+@sudo gem install jekyll@
 
 Jekyll requires the gems @directory_watcher@, @liquid@, @open4@, @maruku@ and @classifier@. These are automatically installed by the gem install command.
 
