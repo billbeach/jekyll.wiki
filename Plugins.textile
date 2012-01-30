@@ -216,3 +216,4 @@ There are a few useful, prebuilt plugins at the following locations:
 # "Company website and blog plugins":https://github.com/flatterline/jekyll-plugins by Flatterline, a "Ruby on Rails development company":http://flatterline.com/ : portfolio/project page generator, team/individual page generator, author bio liquid template tag for use on posts and a few other smaller plugins.
 # "Transform Layouts":https://gist.github.com/1472645 Monkey patching allowing HAML layouts (you need a HAML Converter plugin for this to work)
 # "ReStructuredText converter":https://github.com/xdissent/jekyll-rst : Converts ReST documents to HTML with Pygments syntax highlighting.
+# "Tweet Tag by Scott W. Bradley":https://github.com/scottwb/jekyll-tweet-tag : Liquid tag for "Embedded Tweets":https://dev.twitter.com/docs/embedded-tweets using Twitter's shortcodes
