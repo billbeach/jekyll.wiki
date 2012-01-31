@@ -217,3 +217,7 @@ There are a few useful, prebuilt plugins at the following locations:
 # "Transform Layouts":https://gist.github.com/1472645 Monkey patching allowing HAML layouts (you need a HAML Converter plugin for this to work)
 # "ReStructuredText converter":https://github.com/xdissent/jekyll-rst : Converts ReST documents to HTML with Pygments syntax highlighting.
 # "Tweet Tag by Scott W. Bradley":https://github.com/scottwb/jekyll-tweet-tag : Liquid tag for "Embedded Tweets":https://dev.twitter.com/docs/embedded-tweets using Twitter's shortcodes
+# "jekyll-localization":https://github.com/blackwinter/jekyll-localization : Jekyll plugin that adds localization features to the rendering engine.
+# "jekyll-rendering":https://github.com/blackwinter/jekyll-rendering : Jekyll plugin to provide alternative rendering engines.
+# "jekyll-pagination":https://github.com/blackwinter/jekyll-pagination : Jekyll plugin to extend the pagination generator.
+# "jekyll-tagging":https://github.com/pattex/jekyll-tagging : Jekyll plugin to automatically generate a tag cloud and tag pages.
