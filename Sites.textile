@@ -417,3 +417,4 @@ _Heroku ready and search engine optimised portfolio site and blog of Jack Kinsel
 * "ArvinderKang.com":http://arvinderkang.com/ -- Portfolio website and blog of Arvinder Singh Kang - Designer. Programmer. Researcher.
 * "Eric Hamiter":http://erichamiter.com/ ("source":https://github.com/ehamiter/ehamiter.github.com) -- Personal site/landing page, using HTML5
 * "Jiang Le":http://jiangle.name/ ("source":https://github.com/naokij/naokij.github.com) -- Personal blog(Chinese，中文)
+* "Alessandro Vermeulen":http://alessandrovermeulen.me -- Personal Blog (English)
