@@ -418,3 +418,4 @@ _Heroku ready and search engine optimised portfolio site and blog of Jack Kinsel
 * "Eric Hamiter":http://erichamiter.com/ ("source":https://github.com/ehamiter/ehamiter.github.com) -- Personal site/landing page, using HTML5
 * "Jiang Le":http://jiangle.name/ ("source":https://github.com/naokij/naokij.github.com) -- Personal blog(Chinese，中文)
 * "Alessandro Vermeulen":http://alessandrovermeulen.me -- Personal Blog (English)
+* "The Utrecht Haskell Compiler JavaScript Backend":http://uu-computerscience.github.com/uhc-js/ -- Launchpad for using the UHC JS backend.
