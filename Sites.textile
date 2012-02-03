@@ -419,4 +419,4 @@ _Heroku ready and search engine optimised portfolio site and blog of Jack Kinsel
 * "Jiang Le":http://jiangle.name/ ("source":https://github.com/naokij/naokij.github.com) -- Personal blog(Chinese，中文)
 * "Alessandro Vermeulen":http://alessandrovermeulen.me -- Personal Blog (English)
 * "The Utrecht Haskell Compiler JavaScript Backend":http://uu-computerscience.github.com/uhc-js/ -- Launchpad for using the UHC JS backend.
-* "Vladislav Bykov (vladislavbyk)":http://vladislavbyk.github.com ("source":http://github.com/vladislavbyk/vladislavbyk.github.com)
+* "Vladislav Bykov (vladislavbyk)":http://vladislavbyk.github.com ("source":http://github.com/vladislavbyk/vladislavbyk.github.com) -- Personal Blog (Russian)
