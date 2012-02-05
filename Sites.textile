@@ -421,3 +421,4 @@ _Heroku ready and search engine optimised portfolio site and blog of Jack Kinsel
 * "The Utrecht Haskell Compiler JavaScript Backend":http://uu-computerscience.github.com/uhc-js/ -- Launchpad for using the UHC JS backend.
 * "Vladislav Bykov (vladislavbyk)":http://vladislavbyk.github.com ("source":http://github.com/vladislavbyk/vladislavbyk.github.com) -- Personal Blog (Russian)
 * "Sahat.me (Sahat Yalkabov)":http://sahat.me ("source":http://sahat.me) -- Personal Site and Blog
+* "Garron.me" (Guillermo Garron): http://garron.me -- Personal site and Blog (English)
