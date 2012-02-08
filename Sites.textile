@@ -423,3 +423,4 @@ _Heroku ready and search engine optimised portfolio site and blog of Jack Kinsel
 * "Sahat.me (Sahat Yalkabov)":http://sahat.me ("source":http://sahat.me) -- Personal Site and Blog
 * "Garron.me (Guillermo Garron)":http://garron.me -- Personal site and Blog (English)
 * "Pradeepnayak.in (Pradeep Nayak)":http://pradeepnayak.in -- Personal site and Blog
+* "Fredrik Appelberg":http://mulli.nu -- Personal Blog
