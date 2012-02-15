@@ -1,4 +1,4 @@
-The best way to install Jekyll is via RubyGems:
+The best way to install Jekyll is via "RubyGems":http://docs.rubygems.org/read/chapter/3:
 
 @sudo gem install jekyll@
 
