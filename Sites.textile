@@ -57,7 +57,6 @@ _Heroku ready and search engine optimised portfolio site and blog of Jack Kinsel
 * "Superfeedr's Blog":http://superfeedr.com/ - Real-time cloudy thoughts from a super-hero
 * "Jason Toy":http://jtoy.net ("source":http://github.com/jtoy.net/jtoyblog)
 * "Paolo Dona: not (yet) entrepreneur":http://paolodona.com ("source":http://github.com/paolodona/paolodona.com)
-* "Łukasz Adamczak":http://czak.pl - Polish only, but you want to see it
 * "Joel Bradbury":http://joelbradbury.net ("source":http://github.com/joelbradbury/joelbradbury.github.com) - My personal blog, things on software and web development.
 * "morten lieba.ch":http://m.lieba.ch/ ("source":http://github.com/Liebach/liebach.github.com) — personal blog & website on "github pages":http://pages.github.com/.
 * "Andrew Benton":http://hellosorld.com ("source":http://github.com/stanleydrew/hellosorld.git) - Personal blog on software, development, web technologies, general startup stuff
