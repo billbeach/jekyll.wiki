@@ -1,7 +1,5 @@
 It's interesting to see what designs and features others have come up with. Link to Jekyll-powered blogs and other sites here.
 
-* "Finch Blog":http://finchformac.com/blog/
-The official blog for the Mac app Finch
 * "Tom Preston-Werner":http://tom.preston-werner.com/ ("source":http://github.com/mojombo/mojombo.github.com)
 * "Litany Against Fear":http://litanyagainstfear.com/ ("source":https://github.com/qrush/qrush.github.com)
 * "Git Ready":http://gitready.com/ ("source":http://github.com/gitready/gitready)
@@ -429,3 +427,4 @@ _Heroku ready and search engine optimised portfolio site and blog of Jack Kinsel
 * "Mike Stegeman":http://thestegemans.com/ ("source":http://github.com/mrstegeman/thestegemans.com) -- Personal Site and Blog
 * "elf+js":http://elfjs.com/ ("source":http://github.com/elfjs/elfjs.github.com) -- "elf+js":http://github.com/elfjs/ JavaScript库项目主页，博客(Chinese, 中文)
 * "/abyme":http://abyme.github.com ("source":http://github.com/abyme/abyme.github.com) ("theme source":http://github.com/abyme/abyme-theme) -- Personal blog, hosted at Github. The theme is available separately.
+* "Finch Blog":http://finchformac.com/blog/ -- The official blog for the Mac app Finch
