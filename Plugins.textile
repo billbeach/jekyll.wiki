@@ -224,3 +224,4 @@ There are a few useful, prebuilt plugins at the following locations:
 # "Generate YouTube Embed (tag)":https://gist.github.com/1805814 by "joelverhagen":https://github.com/joelverhagen : Jekyll plugin which allows you to embed a YouTube video in your page with the YouTube ID. Optionally specify width and height dimensions. Like "oEmbed Tag" but just for YouTube.
 # "JSON Filter":https://gist.github.com/1850654 by "joelverhagen":https://github.com/joelverhagen : filter that takes input text and outputs it as JSON. Great for rendering JavaScript.
 # "jekyll-beastiepress":https://github.com/okeeblow/jekyll-beastiepress : FreeBSD utility tags for Jekyll sites.
+# "jsonball":https://gist.github.com/1895282 : reads json files and produces maps for use in jekylled files
