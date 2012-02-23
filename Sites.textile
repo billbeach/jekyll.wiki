@@ -428,4 +428,4 @@ _Heroku ready and search engine optimised portfolio site and blog of Jack Kinsel
 * "/abyme":http://abyme.github.com ("source":http://github.com/abyme/abyme.github.com) ("theme source":http://github.com/abyme/abyme-theme) -- Personal blog, hosted at Github. The theme is available separately.
 * "Finch Blog":http://finchformac.com/blog/ -- The official blog for the Mac app Finch
 * "TJ VanToll":http://tjvantoll.com ("source":http://github.com/tjvantoll/tjvantoll.github.com) -- Personal Site and Blog
-* "Paydirt Blog":https://paydirtapp.com/blog/
+* "Paydirt Blog":https://paydirtapp.com/blog/ -- The official blog for Paydirt time-tracking app
