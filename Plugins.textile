@@ -226,3 +226,5 @@ There are a few useful, prebuilt plugins at the following locations:
 # "jekyll-beastiepress":https://github.com/okeeblow/jekyll-beastiepress : FreeBSD utility tags for Jekyll sites.
 # "jsonball":https://gist.github.com/1895282 : reads json files and produces maps for use in jekylled files
 # "redcarpet2":https://github.com/nono/Jekyll-plugins : use Redcarpet2 for rendering markdown
+# "bibjekyll":https://github.com/pablooliveira/bibjekyll : render BibTeX-formatted bibliographies/citations included in posts/pages using bibtex2html
+# "jekyll-citation":https://github.com/archome/jekyll-citation : render BibTeX-formatted bibliographies/citations included in posts/pages (pure Ruby)
