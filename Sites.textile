@@ -259,7 +259,7 @@ _Heroku ready and search engine optimised portfolio site and blog of Jack Kinsel
 * "Victor Diaz":http://victordiaz.github.com/ - Portfolio
 * "David Collantes":http://collantes.us/ - Personal weblog
 * "Adam Coffman":http://thecoffman.com/ ("source":https://github.com/thecoffman/thecoffman.github.com) - Personal and technical blog
-* "Tunghsiao Liu":http://sparanoid.com/ ("source":https://github.com/sparanoid/sparanoid.com) - Tunghsiao Liu (劉通曉) personal blog about web designs, freehand drawings and other interesting gadgets 
+* "Sparanoid":http://sparanoid.com/ ("source":https://github.com/sparanoid/sparanoid.com) - Tunghsiao Liu (劉通曉) personal blog about web designs, freehand drawings and other interesting gadgets 
 * "Kw’s Blog":http://kwpolska.co.cc/ ("source":https://github.com/Kwpolska/kwsblog) — The weblog of a Pole.
 * "Gueorgui Tcherednitchenko":http://gueorgui.net — Photographer, Web designer & developer
 * "Russell Harmon":http://eatnumber1.com ("source":https://github.com/eatnumber1/eatnumber1.com) - Personal site and technical blog
