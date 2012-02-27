@@ -54,6 +54,10 @@ If you want syntax highlighting via the @{% highlight %}@ tag in your posts, you
 It already comes preinstalled with Python 2.6
 @sudo easy_install Pygments@
 
+*On OS X Lion:*
+OS X Lion comes preinstalled with Python 2.7
+@sudo easy_install Pygments@
+
 *Alternatively on OS X with MacPorts:*
 @sudo port install python25 py25-pygments@
 
