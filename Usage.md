@@ -66,7 +66,7 @@ Usually this is done through the `jekyll` executable, which is installed with th
 
 and then browse to http://0.0.0.0:4000. There's plenty of [[configuration options|Configuration]] available to you as well.
 
-On Debian or Ubuntu, you may need to add @/var/lib/gems/1.8/bin/@ to your path.
+On Debian or Ubuntu, you may need to add `/var/lib/gems/1.8/bin/` to your path.
 
 ### base-url option
 
