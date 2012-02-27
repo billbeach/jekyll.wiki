@@ -430,3 +430,4 @@ _Heroku ready and search engine optimised portfolio site and blog of Jack Kinsel
 * "TJ VanToll":http://tjvantoll.com ("source":http://github.com/tjvantoll/tjvantoll.github.com) -- Personal Site and Blog
 * "Paydirt Blog":https://paydirtapp.com/blog/ -- The official blog for Paydirt time-tracking app
 * "NoFeed ~ No Music for the Masses":http://nofeed.org ("source":https://github.com/ngw/ngw.github.com) -- Personal Blog hosted on Github.
+* [instant-thinking.de](http://instant-thinking.de) - Personal blog in german. Contains my personal tidbits and the occasional tech post. Running with Octopress.
