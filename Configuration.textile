@@ -15,7 +15,7 @@ h2. Configuration Settings
 | URL | <pre>url: [URL]</pre> | @--url [url]@ | Sets site.url, useful for environment switching |
 | Site Destination | <pre>destination: [dir]</pre> | <pre>jekyll [dest]</pre> | Changes the directory where Jekyll will write files to |
 | Site Source | <pre>source: [dir]</pre> | <pre>jekyll [source] [dest]</pre> | Changes the directory where Jekyll will look to transform files |
-| Markdown | <pre>markdown: [engine]</pre> | @--rdiscount@ or @--kramdown@ | Uses RDiscount or [engine] instead of Maruku. |
+| Markdown | <pre>markdown: [engine]</pre> | @--rdiscount@ or @--kramdown@ or @--redcarpet@ | Uses RDiscount or [engine] instead of Maruku. |
 | Pygments | <pre>pygments: [boolean]</pre> | @--pygments@ | Enables highlight tag with Pygments. |
 | LSI | <pre>lsi: [boolean]</pre> | @--lsi@ | Produces an index for related posts. |
 | Permalink | <pre>permalink: [style]</pre> | @--permalink=[style]@ | Controls the URLs that posts are generated with. Please refer to the [[Permalinks]] page for more info. |
