@@ -29,7 +29,7 @@ An overview of what each of these does:
 
 ### _config.yml
 
-Stores configuration data. A majority of these options can be specified from the command line executable but it's easier to throw them in here so you don't have to remember them.
+Stores [[configuration|Configuration]] data. A majority of these options can be specified from the command line executable but it's easier to throw them in here so you don't have to remember them.
 
 ### _includes
 
