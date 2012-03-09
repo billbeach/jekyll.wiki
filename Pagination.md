@@ -1,10 +1,10 @@
-Note: pagination does not work with markdown files, it only works with html file extensions.
+Note: Pagination does not work with markdown files, it only works with html file extensions.
 
-just follow this steps to add pagination to your blog:
+Just follow these steps to add pagination to your blog:
 
 ## _config.yml
 add the pagination setting:
-<pre>
+```yaml
 markdown: rdiscount
 pygments: true
 lsi: true
@@ -12,7 +12,8 @@ exclude: ['README.markdown', 'README_FOR_COLLABORATORS.markdown', 'Gemfile.lock'
 production: false
 //add this line to add pagination
 paginate: 3 //the number of post per page
-</pre>
+```
+
 
 ## index.html 
 just add the posts and the pagination links:
