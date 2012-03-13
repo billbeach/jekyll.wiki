@@ -229,3 +229,4 @@ There are a few useful, prebuilt plugins at the following locations:
 # "bibjekyll":https://github.com/pablooliveira/bibjekyll : render BibTeX-formatted bibliographies/citations included in posts/pages using bibtex2html
 # "jekyll-citation":https://github.com/archome/jekyll-citation : render BibTeX-formatted bibliographies/citations included in posts/pages (pure Ruby)
 # "jekyll-asset_bundler":https://github.com/moshen/jekyll-asset_bundler : bundles and minifies JavaScript and CSS
+# "Jekyll Dribbble Set Tag":https://github.com/ericdfields/Jekyll-Dribbble-Set-Tag : builds Dribbble image galleries from any user
