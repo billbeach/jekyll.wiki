@@ -434,3 +434,4 @@ _Heroku ready and search engine optimised portfolio site and blog of Jack Kinsel
 * "Computer-Heimwerker Blog":http://home-server-mind.com -- Personal computer blog in german
 * "Matthew Scharley":http://matt.scharley.me ("source":http://github.com/mscharley/mscharley.github.com) Personal blog of a web developer hosted as GitHub
 * "Edward Hotchkiss, Blog":http://edwardhotchkiss.com/ ("source":http://github.com/edwardhotchkiss/edwardhotchkiss.github.com/) -- Site & Blog
+* "闭门造轮子":http://mytharcher.github.com/ ("source":https://github.com/mytharcher/mytharcher.github.com) 造轮子工程师的代码笔记
