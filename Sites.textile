@@ -337,7 +337,7 @@ _Heroku ready and search engine optimised portfolio site and blog of Jack Kinsel
 * "TechTinkering":http://techtinkering.com ("source":https://github.com/lawrencewoodman/techtinkering.com) - A Blog About Retro Computers, Programming, Open Source and General Technical Tinkering.
 * "Greg Osuri":http://gregosuri.com ("source":https://github.com/gosuri/gosuri.github.com)
 * "Alistair MacLeod":http://mm0hai.net ("source":https://github.com/anm/anm.github.com) - Programming, amateur radio, life. A minimal layout with disqus and sharing buttons.
-* "Jen Hanni":http://compendiarious.net ("source":https://github.com/wicker/compendiarious.net) - Over a hundred posts in the project portfolio and world travel photo gallery of an airplane and hardware geek.
+* "Jen Hanni":http://wickerbox.net ("source":https://github.com/wicker/wicker.github.com) - Over a hundred posts in the project portfolio and world travel photo gallery of an airplane and hardware geek.
 * "Prasanna N":http://www.nprasanna.com - Personal Blog (forked from "@holman":https://github.com/holman/holman.github.com)
 * "jnrbsn.com":http://jnrbsn.com/ ("source":https://github.com/jnrbsn/jnrbsn.com) - Personal website and blog of Jonathan Robson.
 * "Princeton Roaring 20":http://www.princetonroaring20.com/ ("source":https://github.com/dskang/princetonroaring20.com) - Website of Roaring 20, a co-ed a cappella group at Princeton University. Built using compass and sass.
