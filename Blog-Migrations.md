@@ -1,22 +1,17 @@
-Most methods listed on this page require read access to the database to
-generate posts from your old system. Each method generates .markdown posts in
-the \_posts directory based on the entries in the DB. Please make sure you take
-a look at the generated posts to see that information has been transferred over
-properly. Also, the majority of the import scripts do not check for published
-or private posts, so please look over what Jekyll has created for you. 
+Most methods listed on this page require read access to the database to generate posts from your old system. Each method generates `.markdown` posts in the `_posts` directory based on the entries in the DB. Please make sure you take a look at the generated posts to see that information has been transferred over properly. Also, the majority of the import scripts do not check for published or private posts, so please look over what Jekyll has created for you. 
 
 ## How to use
 
 These [migrators are part of the Jekyll gem](https://github.com/mojombo/jekyll/tree/master/lib/jekyll/migrators).
 
-- Add an _import directory to your project
-- Open a terminal
-- `gem install sequel mysqlplus`
-- Run the respective commands below.
+1. Add an _import directory to your project
+2. Open a terminal
+3. `gem install sequel mysqlplus`
+4. Run the respective commands below.
 
 ## WordPress 
 
-## Using Jekyll + Mysql server connection
+### Using Jekyll + Mysql server connection
 
     $ ruby -rubygems -e 'require "jekyll/migrators/wordpress"; Jekyll::WordPress.process("database", "user", "pass")'
 
@@ -31,7 +26,7 @@ First, export your blog: https://YOUR-USER-NAME.wordpress.com/wp-admin/export.ph
     $ ruby -rubygems -e 'require "jekyll/migrators/wordpressdotcom"; Jekyll::WordpressDotCom.process("wordpress.xml")'
 
 
-### Further wordpress + alternatives
+### Further Wordpress + alternatives
 
 While the above methods usually works they do not import very much of the meta
 data that usually is stored in wordpress posts and pages. If you need to keep
@@ -86,7 +81,6 @@ previous article didn't work out for him.
 
 [juniorz](https://github.com/juniorz) created [another importer](https://gist.github.com/1564581) that works for [Octopress](http://octopress.org). It is like [ngauthier](https://github.com/ngauthier)'s version but separates drafts from posts, imports tags and permalinks.
 
-
 ## Posterous
 
 For your primary blog:
@@ -113,4 +107,3 @@ It requires the json gem and Python's html2text:
 Once installed, simply use the format arg:
 
     $ ruby -rubygems -e 'require "jekyll/migrators/tumblr"; Jekyll::Tumblr.process("http://www.your_blog_url.com", format="md")'
-
