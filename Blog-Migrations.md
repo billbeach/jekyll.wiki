@@ -21,7 +21,7 @@ If you are using Webfaction and have to set an [SSH tunnel](http://docs.webfacti
 
 ### Using Jekyll + Wordpress export file (works with wordpress.com)
 
-First, export your blog: https://YOUR-USER-NAME.wordpress.com/wp-admin/export.php. Assuming that file is called wordpress.xml:
+If hpricot is not already installed, `gem install hpricot`. Export your blog: https://YOUR-USER-NAME.wordpress.com/wp-admin/export.php. Assuming that file is called wordpress.xml:
 
     $ ruby -rubygems -e 'require "jekyll/migrators/wordpressdotcom"; Jekyll::WordpressDotCom.process("wordpress.xml")'
 
