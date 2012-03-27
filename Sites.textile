@@ -32,7 +32,6 @@ _Heroku ready and search engine optimised portfolio site and blog of Jack Kinsel
 * "Anil Wadghule":http://www.anilwadghule.com/ ("source":http://github.com/anildigital/anildigital.github.com/)
 * "Basil Shkara":http://oiledmachine.com/posts -- Running Jekyll with a tag structure.
 * "Elijah Miller / jqr":http://jqr.github.com/ ("source":http://github.com/jqr/jqr.github.com)
-* "Morgan Sutherland / d474":http://d474.net/ ("source":http://github.com/d474/d474.net) -- Forked from Elijah Miller's jqr.
 * "PseudoWeb.Net":http://pseudoweb.net/ ("source":http://github.com/icco/pseudoweb)
 * "Tate Johnson":http://tatey.com ("source":http://github.com/tatey/tatey.com/)
 * "Jens Neuhalfen":http://neuhalfen.name
