@@ -21,7 +21,6 @@ h2. Site
 h2. Page
 
 | *Variable* | *Description* |
-| @page.url@ | The URL of the Page without the domain. e.g. @/es/index.html@ |
 | @page.content@ | The un-rendered content of the Page. |
 | @page.title@ | The title of the Post. |
 | @page.url@ | The URL of the Post without the domain. e.g. @/2008/12/14/my-post.html@ |
