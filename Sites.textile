@@ -439,3 +439,4 @@ _Heroku ready and search engine optimised portfolio site and blog of Jack Kinsel
 * "Jilles Oldenbeuving":http://www.jilles.net/ ("source":https://github.com/ojilles/jilles.net) -- Personal Blog
 * "ACBuS":http://www.acbus.org/  -- Automotive Communication Bus Sniffer
 * "Lauri Lehmijoki":http://lauri.lehmijoki.net ("source":https://github.com/laurilehmijoki/lauri.lehmijoki.net) -- Personal web site
+* "Xiaoli":http://xiaoli.github.com/
