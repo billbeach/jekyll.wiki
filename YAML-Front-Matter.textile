@@ -11,7 +11,7 @@ Between the triple-dashed lines, you can set predefined variables (see below for
 
 *IMPORTANT! (Especially for Windows users)*
 
-When you use <code>UTF-8</code> encoding for your file, make it clear that no <code>BOM</code> header chars in your file. Or everything will blow up!
+When you use <code>UTF-8</code> encoding for your file, make ensure that no <code>BOM</code> header chars exist in your file or everything will blow up!
 
 h2. Predefined Global Variables
 
