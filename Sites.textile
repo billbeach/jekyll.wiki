@@ -442,3 +442,4 @@ _Heroku ready and search engine optimised portfolio site and blog of Jack Kinsel
 * "Lauri Lehmijoki":http://lauri.lehmijoki.net ("source":https://github.com/laurilehmijoki/lauri.lehmijoki.net) -- Personal web site
 * "Xiaoli":http://xiaoli.github.com/
 * "Andrew C. Reed":http://andrewcreed.com ("source":https://github.com/Networc/networc.github.com) -- Personal website & blog. Theme from Tom Preston-Werner. Added Google+ & Tweet buttons for repo list.
+* "Jonathan Tsai":http://www.jonathantsai.com ("source":https://github.com/jontsai/jontsai.github.com) -- Personal website and blog.
