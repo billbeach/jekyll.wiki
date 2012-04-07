@@ -444,3 +444,4 @@ _Heroku ready and search engine optimised portfolio site and blog of Jack Kinsel
 * "Andrew C. Reed":http://andrewcreed.com ("source":https://github.com/Networc/networc.github.com) -- Personal website & blog. Theme from Tom Preston-Werner. Added Google+ & Tweet buttons for repo list.
 * "Jonathan Tsai":http://www.jonathantsai.com ("source":https://github.com/jontsai/jontsai.github.com) -- Personal website and blog.
 * "雁起平沙的文艺博客":http://art.yanping.me ("source":https://github.com/yanping/art) -- Personal blog (Chinese, 中文)
+* "Daniel Nyström":http://www.danielnystrom.se/ ("source":https://github.com/xazax/xazax.github.com) -- Personal Blog
