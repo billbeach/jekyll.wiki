@@ -232,3 +232,4 @@ There are a few useful, prebuilt plugins at the following locations:
 # "Jekyll Dribbble Set Tag":https://github.com/ericdfields/Jekyll-Dribbble-Set-Tag : builds Dribbble image galleries from any user
 # "debbugs":https://gist.github.com/2218470 : allows posting links to Debian BTS easily
 # "refheap_tag":https://github.com/aburdette/refheap_tag : Liquid tag that allows embedding pastes from "refheap":https://refheap.com
+# "i18n_filter":https://github.com/gacha/gacha.id.lv/blob/master/_plugins/i18n_filter.rb : Liquid filter to use I18n localization.
