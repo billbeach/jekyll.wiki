@@ -446,3 +446,4 @@ _Heroku ready and search engine optimised portfolio site and blog of Jack Kinsel
 * "雁起平沙的文艺博客":http://art.yanping.me ("source":https://github.com/yanping/art) -- Personal blog (Chinese, 中文)
 * "Daniel Nyström":http://www.danielnystrom.se/ ("source":https://github.com/xazax/xazax.github.com) -- Personal Blog
 * "Marcin Świerczyński":http://blog.swierczynski.net/ ("source":https://github.com/MarcinOS/marcinos.github.com) -- Personal Blog
+* "ddatsh":http://ddatsh.com ("source":https://github.com/zhangthe9/blog) -- Personal blog (Chinese, 中文)
