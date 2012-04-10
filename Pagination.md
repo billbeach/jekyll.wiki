@@ -4,6 +4,7 @@ Just follow these steps to add pagination to your blog:
 
 ## _config.yml
 add the pagination setting:
+
 ```yaml
 markdown: rdiscount
 pygments: true
