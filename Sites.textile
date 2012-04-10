@@ -186,7 +186,7 @@ _Heroku ready and search engine optimised portfolio site and blog of Jack Kinsel
 * "Fabrizio Fantini":http://www.fantini.name - personal website and blog of Fabrizio Fantini
 * "Ben Vinegar":http://benv.ca
 * "Mihail Szabolcs":http://szabster.net/ ("source":http://github.com/icebreaker/icebreaker.github.com)
-* "Harlan Knight Wood":http://www.harlanknightwood.net/ ("source":http://github.com/onesunone/onesunone.github.com) - musings on enlightened technology, spiritual transhumanism, and open source screenplays (creative commons licensed for remixability)
+* "Harlan T Wood":http://www.harlantwood.net/ - enlightened technology, spiritual transhumanism, open source screenplays...
 * "Lake Denman":http://lakedenman.com/ ("source":http://github.com/ldenman/lakedenman.com)
 * "Ben Hoskings":http://benhoskin.gs/ ("source":http://github.com/benhoskings/benhoskin.gs)
 * "Johnson Page":http://johnsonpage.org/ ("source":http://github.com/jwpage/johnsonpage-blog)
