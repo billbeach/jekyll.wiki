@@ -452,3 +452,4 @@ _Heroku ready and search engine optimised portfolio site and blog of Jack Kinsel
 * "Xiaodong Xu":http://toy.linuxtoy.org ("source":https://github.com/xuxiaodong/xuxiaodong.github.com) -- About Linux, Perl, Ruby and more.
 * "Mijndert Stuij":http://mijndertstuij.nl ("source":https://github.com/mijndert/mijndertstuij.nl) -- Personal blog featuring various articles for sysadmins and people alike
 * "ImPua's blog":http://impua.info ("source":https://github.com/pua/pua.github.com) -- (Geeks get laid, Chiness blog, 中文博客).
+* "PiZn":http://www.pizn.me ("source":https://github.com/pizn/pizn.github.com) -- This blog use for fast recording my work, learning and life. 用来快速记录工作，学习，生活的一点一滴
