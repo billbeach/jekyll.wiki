@@ -454,3 +454,4 @@ _Heroku ready and search engine optimised portfolio site and blog of Jack Kinsel
 * "Mijndert Stuij":http://mijndertstuij.nl ("source":https://github.com/mijndert/mijndertstuij.nl) -- Personal blog featuring various articles for sysadmins and people alike
 * "PiZn":http://www.pizn.me ("source":https://github.com/pizn/pizn.github.com) -- This blog use for fast recording my work, learning and life. 用来快速记录工作，学习，生活的一点一滴 
 * "Ivaylo Kuzev":http://ivo.tehif.eu ("source":https://github.com/ivoarch/ivoarch.github.com) -- Sourcecode of my weblog (Bulgarian)
+* "Mort":http://www.soimort.org -- Looking Glasses
