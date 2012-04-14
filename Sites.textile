@@ -387,6 +387,7 @@ _Heroku ready and search engine optimised portfolio site and blog of Jack Kinsel
 * "Alexcp.com":http://alexcp.com/ ("source":https://github.com/alexcp/alexcp-blog) ---Personal Blog.
 * Flatterline ("source":https://github.com/flatterline/flatterline.com) --- A "Ruby on Rails development company":http://flatterline.com/ website and blog. Includes a few custom "Jekyll plugins":https://github.com/flatterline/jekyll-plugins written specifically for company websites (e.g., project portfolio, team page, etc.).
 * "Neban's notebook":http://neban.github.com/ ("source":http://github.com/neban/neban.github.com) --- Personal site, hosted at Github.
+* "ImPua's blog":http://impua.info ("source":https://github.com/pua/pua.github.com) -- (Geeks get laid, Chiness blog, 中文博客).
 * "Ganz-Sicher.Net":http://ganz-sicher.net/blog/ ("source":https://github.com/pylight/gsn) --- Personal Blog (German) about Linux and OpenSource
 * "夜深blog":http://blog.lenage.com ("source":https://github.com/lenage/lenage.github.com) --- Personal Blog(chinese) about archLinux and  Ruby
 * "setImpl":http://lhzhang.com ("source":https://github.com/waynezhang/blog/tree/gh-pages) --- Personal Blog
@@ -451,5 +452,4 @@ _Heroku ready and search engine optimised portfolio site and blog of Jack Kinsel
 * "Amir Chaudhry":http://amirchaudhry.com ("source":https://github.com/amirmc/amirmc.github.com) -- Personal Blog exported from Posterous and using Jekyll Bootstrap and (customised) Twitter Bootstrap theme. Included AddThis sharing buttons for posts.
 * "Xiaodong Xu":http://toy.linuxtoy.org ("source":https://github.com/xuxiaodong/xuxiaodong.github.com) -- About Linux, Perl, Ruby and more.
 * "Mijndert Stuij":http://mijndertstuij.nl ("source":https://github.com/mijndert/mijndertstuij.nl) -- Personal blog featuring various articles for sysadmins and people alike
-* "ImPua's blog":http://impua.info ("source":https://github.com/pua/pua.github.com) -- (Geeks get laid, Chiness blog, 中文博客).
 * "PiZn":http://www.pizn.me ("source":https://github.com/pizn/pizn.github.com) -- This blog use for fast recording my work, learning and life. 用来快速记录工作，学习，生活的一点一滴
