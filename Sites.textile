@@ -451,4 +451,4 @@ _Heroku ready and search engine optimised portfolio site and blog of Jack Kinsel
 * "Amir Chaudhry":http://amirchaudhry.com ("source":https://github.com/amirmc/amirmc.github.com) -- Personal Blog exported from Posterous and using Jekyll Bootstrap and (customised) Twitter Bootstrap theme. Included AddThis sharing buttons for posts.
 * "Xiaodong Xu":http://toy.linuxtoy.org ("source":https://github.com/xuxiaodong/xuxiaodong.github.com) -- About Linux, Perl, Ruby and more.
 * "Mijndert Stuij":http://mijndertstuij.nl ("source":https://github.com/mijndert/mijndertstuij.nl) -- Personal blog featuring various articles for sysadmins and people alike
-* "ImPua's blog":http://impua.info ("source":https://github.com/pua/pua.github.com) -- (Geeks get laid, Chiness blog, 中文博客).
+* "ImPua":http://impua.info ("source":https://github.com/pua/pua.github.com) -- (Geeks get laid, Chiness, 中文).
