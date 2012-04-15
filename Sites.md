@@ -12,6 +12,8 @@ It's interesting to see what designs and features others have come up with. Link
 * "metajack.im":http://metajack.im/ ("source":http://github.com/metajack/metajack.im / "Jekyll fork":http://github.com/metajack/jekyll)
   Custom fork with support for times, archives, custom script output etc. Tags implemented with Google search.
 * "Julian Yap":http://julianyap.com/?pk_campaign=github ("source":https://github.com/jyap808/jyap808.github.com) Personal blog and web site. Theme is based off of and customized from Tom Preston-Werner's.
+* "Corey Smith":http://www.coreynsmith.com/ 
+  Personal blog, made with Octopress.
 * "GitHub Rebase":http://rebase.github.com ("source":http://github.com/rebase/rebase.github.com)
 * "User Obsessed":http://userobsessed.net ("source":http://github.com/joefiorini/userobsessed)
   Link (and non-link) blog with some nice automation and rsync deployment script.
