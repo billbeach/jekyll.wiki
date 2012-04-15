@@ -234,3 +234,4 @@ There are a few useful, prebuilt plugins at the following locations:
 # "refheap_tag":https://github.com/aburdette/refheap_tag : Liquid tag that allows embedding pastes from "refheap":https://refheap.com
 # "i18n_filter":https://github.com/gacha/gacha.id.lv/blob/master/_plugins/i18n_filter.rb : Liquid filter to use I18n localization.
 # "singlepage-jekyll":https://github.com/JCB-K/singlepage-jekyll by "JCB-K":https://github.com/JCB-K : turns Jekyll into a dynamic one-page website.
+# "flickr":http://jonasforsberg.se/2012/04/15/flickr-plugin-for-jekyll/ : Embed photos from flickr right into your posts.
