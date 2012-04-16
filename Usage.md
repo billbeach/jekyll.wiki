@@ -50,7 +50,7 @@ This is where the generated site will be placed once Jekyll is done transforming
 
 ### index.html and Other HTML/Markdown/Textile Files
 
-Provided that the file has a [[YAML Front Matter]] section, it will be transformed by Jekyll. The same will happen for any `.html`, `.markdown`, or `.textile` file in your site's root directory or directories not listed above.
+Provided that the file has a [[YAML Front Matter]] section, it will be transformed by Jekyll. The same will happen for any `.html`, `.markdown`, `.md`, or `.textile` file in your site's root directory or directories not listed above.
 
 ### Other Files/Folders
 
