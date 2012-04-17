@@ -235,3 +235,4 @@ There are a few useful, prebuilt plugins at the following locations:
 # "i18n_filter":https://github.com/gacha/gacha.id.lv/blob/master/_plugins/i18n_filter.rb : Liquid filter to use I18n localization.
 # "singlepage-jekyll":https://github.com/JCB-K/singlepage-jekyll by "JCB-K":https://github.com/JCB-K : turns Jekyll into a dynamic one-page website.
 # "flickr":http://jonasforsberg.se/2012/04/15/flickr-plugin-for-jekyll/ : Embed photos from flickr right into your posts.
+# "jekyll-devonly_tag":https://gist.github.com/2403522 : A block tag for including markup only during development.
