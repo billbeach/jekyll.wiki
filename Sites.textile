@@ -458,3 +458,4 @@ _Heroku ready and search engine optimised portfolio site and blog of Jack Kinsel
 * "Ivaylo Kuzev":http://ivo.tehif.eu ("source":https://github.com/ivoarch/ivoarch.github.com) -- Sourcecode of my weblog (Bulgarian)
 * "Mort":http://www.soimort.org -- Looking Glasses
 * "Monupco":http://monupco.com/blog/ ("source":https://github.com/monupco/blog) -- Company blog with custom theme
+* "Giant Robot Battle":http://giantrobotbattle.com ("source":http://giantrobotbattle.com) -- Articles about bootstrapping startup companies
