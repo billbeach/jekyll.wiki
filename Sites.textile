@@ -1,4 +1,6 @@
 It's interesting to see what designs and features others have come up with. Link to Jekyll-powered blogs and other sites here.
+
+* Emap/FGV (School of Applied Mathematics), http://emap.fgv.br
 * "fankai's Blog":http://fankai.me
 * "brucebot/于仁颇黎":http://brucebot.com/ Blog about robotics/Automation and other personal life.
 * "justjavac在线文档":http://justjavac.com/ ("source":https://github.com/justjavac/justjavac.github.com)
