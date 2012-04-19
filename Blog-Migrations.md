@@ -70,6 +70,9 @@ pull all entries that are live or sticky.
 
     $ ruby -rubygems -e 'require "jekyll/migrators/mephisto"; Jekyll::Mephisto.process("database", "user", "password")'
 
+If your data is in postgres, you can do this:
+    $ ruby -rubygems -e 'require "jekyll/migrators/mephisto"; Jekyll::Mephisto.postgres({:database => "database", :username=>"username", :password =>"password"})'
+
 ## Blogger (Blogspot)
 
 See [Migrate from Blogger to Jekyll](http://coolaj86.info/articles/migrate-from-blogger-to-jekyll.html)
