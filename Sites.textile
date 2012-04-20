@@ -461,3 +461,4 @@ _Heroku ready and search engine optimised portfolio site and blog of Jack Kinsel
 * "Mort":http://www.soimort.org -- Looking Glasses
 * "Monupco":http://monupco.com/blog/ ("source":https://github.com/monupco/blog) -- Company blog with custom theme
 * "Giant Robot Battle":http://giantrobotbattle.com ("source":https://github.com/jwwest/jwwest.github.com) -- Articles about bootstrapping startup companies
+* "Paul W. Rankin's Website":http://www.paulrankinwebsite.com/ ("source":http://github.com/rnkn/rnkn.github.com) -- Filmmaking portfolio
