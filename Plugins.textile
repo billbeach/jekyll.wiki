@@ -228,7 +228,7 @@ There are a few useful, prebuilt plugins at the following locations:
 # "redcarpet2":https://github.com/nono/Jekyll-plugins : use Redcarpet2 for rendering markdown
 # "bibjekyll":https://github.com/pablooliveira/bibjekyll : render BibTeX-formatted bibliographies/citations included in posts/pages using bibtex2html
 # "jekyll-citation":https://github.com/archome/jekyll-citation : render BibTeX-formatted bibliographies/citations included in posts/pages (pure Ruby)
-# "jekyll-scholar":https://github.com/inukshuk/jekyll-scholar > Jekyll extensions for the blogging scholar
+# "jekyll-scholar":https://github.com/inukshuk/jekyll-scholar : Jekyll extensions for the blogging scholar
 # "jekyll-asset_bundler":https://github.com/moshen/jekyll-asset_bundler : bundles and minifies JavaScript and CSS
 # "Jekyll Dribbble Set Tag":https://github.com/ericdfields/Jekyll-Dribbble-Set-Tag : builds Dribbble image galleries from any user
 # "debbugs":https://gist.github.com/2218470 : allows posting links to Debian BTS easily
