@@ -460,3 +460,4 @@ _Heroku ready and search engine optimised portfolio site and blog of Jack Kinsel
 * "Paul W. Rankin's Website":http://www.paulrankinwebsite.com/ ("source":http://github.com/rnkn/rnkn.github.com) -- Filmmaking portfolio
 * "jekylog":http://fingaholic.github.com/ ("source":https://github.com/FiNGAHOLiC/fingaholic.github.com) -- My personal blog powered by jekyll
 * "Denis Roussel":http://denisroussel.fr/ -- Tech blog (in french)
+* "Alan W. Smith":http://alanwsmith.com/ -- Personal site, gallery and code snippets.
