@@ -14,7 +14,7 @@ h2. Generators
 
 You can create a generator when you need Jekyll to create additional content based on your own rules. For example, a generator might look like this:
 
-<pre>
+```ruby
 module Jekyll
 
   class CategoryIndex < Page
@@ -54,8 +54,7 @@ module Jekyll
   end
 
 end
-</pre>
-
+```
 In this example, our generator will create a series of files under the `categories` directory for each category, listing the posts in each category using the `category_index.html` layout.
 
 Generators are only required to implement one method:
@@ -68,7 +67,7 @@ If you have a new markup language you'd like to include in your site, you can in
 
 Below is a converter that will take all posts ending in .upcase and process them using the UpcaseConverter:
 
-<pre>
+```ruby
 module Jekyll
   class UpcaseConverter < Converter
     safe true
@@ -88,7 +87,7 @@ module Jekyll
     end
   end
 end
-</pre>
+```
 
 Converters should implement at a minimum 3 methods:
 
@@ -104,7 +103,7 @@ If you'd like to include custom liquid tags in your site, you can do so by hooki
 
 As an example, here is a custom liquid tag that will output the time the page was rendered:
 
-<pre>
+```ruby
 module Jekyll
   class RenderTimeTag < Liquid::Tag
 
@@ -120,7 +119,7 @@ module Jekyll
 end
 
 Liquid::Template.register_tag('render_time', Jekyll::RenderTimeTag)
-</pre>
+```
 
 At a minimum, liquid tags must implement:
 
@@ -128,11 +127,15 @@ At a minimum, liquid tags must implement:
 
 You must also register the custom liquid tag with the Liquid templating system by calling:
 
-<code>Liquid::Template.register_tag('render_time', Jekyll::RenderTimeTag)</code>
+```ruby
+Liquid::Template.register_tag('render_time', Jekyll::RenderTimeTag)
+```
 
 In the example above, we can place the following tag anywhere in one of our pages:
 
-<pre>{% render_time page rendered at: %}</pre>
+```jinja
+{% render_time page rendered at: %}
+```
 
 And we would get something like this on the page:
 
@@ -142,7 +145,7 @@ h2. Liquid filters
 
 You can add your own filters to the liquid system much like you can add tags above. Filters are simply modules that export their methods to liquid. All methods will have to take at least one parameter which represents the input of the filter. The return value will be the output of the filter. 
 
-<pre>
+```ruby
 module Jekyll
   module AssetFilter
     def asset_url(input)      
@@ -152,7 +155,7 @@ module Jekyll
 end
 
 Liquid::Template.register_filter(Jekyll::AssetFilter)
-</pre>
+```
 
 *Advanced:* you can access the <code>site</code> object through the <code>@context.registers</code> feature of liquid. Registers a hash where arbitrary context objects can be attached to. In Jekyll you can access the site object through registers. As an example, you can access the global configuration (_config.yml) like this: <notextile><code>@context.registers[:site].config['cdn']</code></notextile>. 
 
