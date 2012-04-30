@@ -447,7 +447,7 @@ It's interesting to see what designs and features others have come up with. Link
 * "Mijndert Stuij":http://mijndertstuij.nl ("source":https://github.com/mijndert/mijndertstuij.nl) - Personal blog featuring various articles for sysadmins and people alike.
 * "PiZn":http://www.pizn.me/ ("source":https://github.com/pizn/pizn.github.com) - This blog use for fast recording my work, learning and life. 用来快速记录工作，学习，生活的一点一滴 
 * "Ivaylo Kuzev":http://ivo.tehif.eu ("source":https://github.com/ivoarch/ivoarch.github.com) - Sourcecode of my weblog (Bulgarian).
-* "Mort":http://www.soimort..org/ - Looking Glasses.
+* "Mort | Looking Glass":http://www.soimort.org/ - Personal website and blog.
 * "Monupco":http://monupco.com/blog/ ("source":https://github.com/monupco/blog) - Company blog with custom theme.
 * "Giant Robot Battle":http://giantrobotbattle.com/ ("source":https://github.com/jwwest/jwwest.github.com) - Articles about bootstrapping startup companies.
 * "Paul W. Rankin's Website":http://www.paulrankinwebsite.com/ ("source":http://github.com/rnkn/rnkn.github.com) - Filmmaking portfolio.
