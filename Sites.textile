@@ -454,4 +454,4 @@ It's interesting to see what designs and features others have come up with. Link
 * "jekylog":http://fingaholic.github.com/ ("source":https://github.com/FiNGAHOLiC/fingaholic.github.com) - My personal blog powered by jekyll.
 * "Denis Roussel":http://denisroussel.fr/ - Tech blog (in french).
 * "Alan W. Smith":http://alanwsmith.com/ - Personal site, gallery and code snippets.
-* "BusinessGuide.co.uk":http://www.businessguide.co.uk/  - Converted Wordpress blog .
+* "Business Guide.co.uk":http://www.businessguide.co.uk/  - Converted Wordpress blog .
