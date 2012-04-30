@@ -456,3 +456,4 @@ It's interesting to see what designs and features others have come up with. Link
 * "Alan W. Smith":http://alanwsmith.com/ - Personal site, gallery and code snippets.
 * "Business Guide.co.uk":http://www.businessguide.co.uk/  - Converted Wordpress blog .
 * "Roland Warmerdam":http://rolandwarmerdam.co.nz ("source":https://github.com/Rowno/rolandwarmerdam.co.nz) – Personal website and blog.
+* "Thatch Arce aka 希夷先生":http://blankego.github.com/ - An all-inclusive personal site, programming and hobbies, blog and aggregation of useful resources.（汝安知魚之樂，我知之濠上也） Just take peek!
