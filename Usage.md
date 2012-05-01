@@ -1,4 +1,4 @@
-Creating a Jekyll site usually involves the following, [[once jekyll is installed.|Install]]
+Creating a Jekyll site usually involves the following, [[once jekyll is installed.|Install]]  
 
 1. Set up the basic structure of the site
 2. Create some posts, or [[import them from your previous platform|Blog migrations]]
