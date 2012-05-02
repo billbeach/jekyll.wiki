@@ -431,7 +431,7 @@ It's interesting to see what designs and features others have come up with. Link
 * "Edward Hotchkiss, Blog":http://edwardhotchkiss.com/ ("source":http://github.com/edwardhotchkiss/edwardhotchkiss.github.com/) - Site & Blog.
 * "闭门造轮子":http://mytharcher.github.com/ ("source":https://github.com/mytharcher/mytharcher.github.com) 造轮子工程师的代码笔记
 * "Rod Ebrahimi":http://innovatebig.com/ - Personal blog on business and tech, co-founder/ceo of ReadyForZero.
-* "Hong Xu":http://hong-xu.github.com/ ("source":https://github.com/xuhdev/homepage) - Personal Site and Blog.
+* "Hong Xu":http://dev.hongxu.me/ ("source":https://github.com/xuhdev/homepage) - Personal Site and Blog.
 * "Jilles Oldenbeuving":http://www.jilles.net/ ("source":https://github.com/ojilles/jilles.net) - Personal Blog.
 * "ACBuS":http://www.acbus.org/ - Automotive Communication Bus Sniffer.
 * "Lauri Lehmijoki":http://lauri.lehmijoki.net/ ("source":https://github.com/laurilehmijoki/lauri.lehmijoki.net) - Personal web site.
