@@ -190,7 +190,6 @@ There are a few useful, prebuilt plugins at the following locations:
 # "Less.js generator by Andy Fowler":https://gist.github.com/642739 : Jekyll plugin to render less.js files during generation.
 # "Less Converter by Jason Graham":https://gist.github.com/639920 : A Jekyll plugin to convert a .less file to .css
 # "Less Converter by Josh Brown":https://gist.github.com/760265
-# "Less Converter by Aggelos Orfanakos":https://gist.github.com/875693 : Jekyll plugin for converting less files with node.js and less.js
 # "MathJax Liquid Tags by Jessy Cowan-Sharp":https://gist.github.com/834610 : A simple liquid tag for Jekyll that converts {% m %} and {% em %} into inline math, and {% math %} and {% endmath %} into block equations, by replacing with the appropriate MathJax script tags.
 # "Non-JS Gist Tag by Brandon Tilley":https://gist.github.com/1027674 A Liquid tag for Jekyll sites that allows embedding Gists and showing code for non-JavaScript enabled browsers and readers.
 # "Growl Notification Generator by Tate Johnson":https://gist.github.com/490101
