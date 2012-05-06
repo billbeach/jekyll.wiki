@@ -457,5 +457,5 @@ It's interesting to see what designs and features others have come up with. Link
 * "Thatch Arce aka 希夷先生":http://blankego.github.com/ ("source":https://github.com/blankego/blankego.github.com) - An all-inclusive personal site, programming and hobbies, blog and aggregation of useful resources.（汝安知魚之樂，我知之濠上也） Just take peek!
 * "colaborativa corporate site":http://colaborativa.eu/ ("source":https://github.com/colaborativa/colaborativa.github.com) - A complete port of our previous Drupal corporate website using Jekyll, highly modular design and complex scss layout, let us know what do you think!
 * "incumbent":http://incumbent.org/ - a personal homepage (i *heart* Yuya Saito)
-The other side of * "{me...}":http://padlyrahman.tk/ - Personal homepage ("source":https://github.com/padlyrahman/padlyrahman.github.com)
+* The other side of "{me...}":http://padlyrahman.tk/ - Personal homepage ("source":https://github.com/padlyrahman/padlyrahman.github.com)
 * "Garrett Winder":http://garrettwinder.com/ ("source":https://github.com/garrettwinder/garrettwinder.com)
