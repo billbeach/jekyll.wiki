@@ -240,3 +240,4 @@ There are a few useful, prebuilt plugins at the following locations:
 # "flickr":http://jonasforsberg.se/2012/04/15/flickr-plugin-for-jekyll/ : Embed photos from flickr right into your posts.
 # "jekyll-devonly_tag":https://gist.github.com/2403522 : A block tag for including markup only during development.
 # "Jekyll plugins by Aucor":https://github.com/aucor/jekyll-plugins : Plugins for eg. trimming unwanted newlines/whitespace and sorting pages by weight attribute.
+# "Only first paragraph":https://github.com/sebcioz/jekyll-only_first_p : Show only first paragrpaph of page/post.
