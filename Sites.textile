@@ -459,4 +459,4 @@ It's interesting to see what designs and features others have come up with. Link
 * "incumbent":http://incumbent.org/ - a personal homepage (i *heart* Yuya Saito)
 * The other side of "{me...}":http://padlyrahman.tk/ - Personal homepage ("source":https://github.com/padlyrahman/padlyrahman.github.com)
 * "Garrett Winder":http://garrettwinder.com/ ("source":https://github.com/garrettwinder/garrettwinder.com)
-* "Patrick Mylund Nielsen":http://patrickmylund.com/
+* "Patrick Mylund Nielsen":http://patrickmylund.com/ -- A blog about astronomy, life, and miscellaneous geekery
