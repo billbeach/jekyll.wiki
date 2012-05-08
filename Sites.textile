@@ -461,3 +461,4 @@ It's interesting to see what designs and features others have come up with. Link
 * "Garrett Winder":http://garrettwinder.com/ ("source":https://github.com/garrettwinder/garrettwinder.com)
 * "Patrick Mylund Nielsen":http://patrickmylund.com/ -- A blog about astronomy, life, and miscellaneous geekery
 * "Miha Hribar":http://hribar.info - CTO of Toshl, professional hobbyist, "source code":https://github.com/mihahribar/hribar.info
+* "pH 7":ph-7.github.com - A personal website using jQuery, Twitter Bootstrap and of course Jekyll! It also uses Ajax to load pages. ("source code":https://github.com/pH-7/ph-7.github.com)
