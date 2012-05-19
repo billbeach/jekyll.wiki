@@ -465,3 +465,4 @@ It's interesting to see what designs and features others have come up with. Link
 * "Creating Code":http://creatingcode.com - A programming blog by Robert Greiner.
 * "neocotic":http://neocotic.com ("source":http://github.com/neocotic/neocotic.github.com)
 * "Hamsterboy":http://hamsterboy.dk
+* "Jake Harding":http://thejakeharding.com ("source":https://github.com/jharding/jharding.github.com)
