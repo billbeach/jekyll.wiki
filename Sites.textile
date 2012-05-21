@@ -6,7 +6,7 @@ It's interesting to see what designs and features others have come up with. Link
 * "Litany Against Fear":http://litanyagainstfear.com/ ("source":https://github.com/qrush/qrush.github.com)
 * "Git Ready":http://gitready.com/ ("source":http://github.com/gitready/gitready)
 * "Bilal Hussain":http://bilalh.github.com/ ("source":https://github.com/Bilalh/bilalh.github.com/tree/source) - Personal site and blog and projects details.
-* "Ping My Geek":http://pingmygeek.co.cc ("source":http://github.com/pranav913/pingmygeek/) - Personal blog on computers, hacking, technology and experimentation.
+* "Ping My Geek":http://pingmygeek.co.cc ("source":http://github.com/pranavk/pranavk.github.com/) - Personal blog on computers, hacking, technology and experimentation.
 * "Richard Huang":http://www.huangzhimin.com/ ("source":https://github.com/flyerhzm/flyerhzm.github.com) - Blog about ruby/rails and other web develop technology.
 * "Michael Ebens":http://nova-fusion.com/ ("source":http://github.com/BlackBulletIV/blackbulletiv.github.com) - Personal site with a tech blog on various topics, usually related to programming and web development, pages for Michael's projects, and other pages. Check out the source, it's got a lot in it.
 * "devsundar":http://devsundar.github.com/ ("source":http://github.com/devsundar/devsundar.github.com)
