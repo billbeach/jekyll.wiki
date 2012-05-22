@@ -26,7 +26,7 @@ It's interesting to see what designs and features others have come up with. Link
 * "Thomas Glasgow":http://www.thomasglasgow.com/ - Personnal website of a french engineer and entrepreneur.
 * "favrik.com":http://favrik.com/ ("source":http://github.com/favrik/favrik.com/)
 * "Mark Reid":http://mark.reid.name/ ("source":http://github.com/mreid/mark.reid.name/tree) - Jekyll used as CMS for personal site and running two blogs: "Inductio Ex Machina":http://mark.reid.name/iem/ (machine learning research) and "Structure & Process":http://mark.reid.name/sap/ (programming).
-* "tychoish":http://www.tychoish.com/ ("source":http://www.github.com/tychoish/tychoish.com/) - Large scale Jekyll site, based on metajack.im's fork, and using themes from Mark Reid's site (with a few modifications). 1300+ entries. 
+* "tychoish":http://www.tychoish.com/ - Large scale Jekyll site, based on metajack.im's fork, and using themes from Mark Reid's site (with a few modifications). 1300+ entries. 
 * "Cyborg Institute":http://www.cyborginstitute.com/ ("source":http://cyborginstitute.net/git/?p=cyborginstitute.com.git;a=summary) - Uses Jekyll to power the whole site (save the wiki). Uses the same version of the code as tychoish, above. 
 * "Buildr":http://buildr.apache.org/ ("source":http://github.com/assaf/buildr/tree/master) - Generate the site with Jekyll, and use PrinceXML to "generate PDF out of it":http://blog.labnotes.org/2009/03/14/buildr-how-we-generate-the-documentation-web-site-and-pdf/.
 * "Anil Wadghule":http://www.anilwadghule.com/ ("source":http://github.com/anildigital/anildigital.github.com/)
