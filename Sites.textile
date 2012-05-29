@@ -476,4 +476,4 @@ It's interesting to see what designs and features others have come up with. Link
 * "Reverland":http://thinkandaction.tk - A personal website ("source":https://github.com/reverland/reverland.github.com)
 * "SeedProd":http://www.seedprod.com - Built my entire Marketing Site with Jekyll
 * "Imaginal Torch":http://imaginaltor.ch - Blog visually inspired by William Morris and the Arts & Crafts movement
-* "Luvah: Journal of the Creative Imagination":http://mimes.is - Academic journal focused on exploring the intersections of religion and politics in a world that has lost touch with traditional ways of *knowing*.
+* "Luvah: Journal of the Creative Imagination":http://mimes.is - Academic journal focused on exploring the intersections of religion and politics in a world that has lost touch with traditional ways of **knowing**.
