@@ -21,3 +21,7 @@ h3. Diving In
 * Highlight code, include other files, and transform text with [[Liquid Extensions]].
 * Add your own Converters, Generators, and Tags with [[Plugins]]
 * Fork and [[Contribute]] your own modifications
+
+h3. Tips & Tricks
+
+* "A simple way to add draft posts.":https://gist.github.com/2870636  No plugins required.
