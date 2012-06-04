@@ -218,7 +218,7 @@ It's interesting to see what designs and features others have come up with. Link
 * "Justin Woodbridge":http://siberianfaucet.com/ - ("source":http://github.com/glitterfang/glitterfang.github.com)
 * "Greg Heartsfield":http://gregheartsfield.com/ - Personal blog.
 * "Matthias Endler":http://www.matthias-endler.de/ ("source":http://github.com/mre/mre.github.com) - Blog created by purple unicorns with lots of open source love.
-* "Jason's Tech Blog":http://jlwestsr.com/ ("source:":http://github.com/jlwestsr/jlwestsr.github.com) - A technical blog by Jason L. West, Sr.
+* "Jason West":http://jlwestsr.com/ ("source":http://github.com/jlwestsr/jlwestsr.github.com) - A technical blog by Jason L. West, Sr. that uses Jekyll-Bootstrap for it's layout.
 * "dotlesscss Project Site":http://www.dotlesscss.org/
 * "Romain Dorgueil":http://romain.dorgueil.net/ - Technical blog migrated to jekyll to keep control on my content.
 * "Mark Szymanski":http://mrminimalist.nfshost.com/
