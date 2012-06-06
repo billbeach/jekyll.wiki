@@ -182,7 +182,6 @@ It's interesting to see what designs and features others have come up with. Link
 * "grepthepipe":http://grepthepipe.com/ - Personal blog of @leifg.
 * "NiftySchool language school administration software blog":http://blog.niftyschool.com/ - Blog of the NiftySchool platform, includes disqus comments.
 * "Skroutz.gr Developer blog":http://team.skroutz.gr/ - Developer Blog of Skroutz.gr, the greek price comparison site.
-* "Dejan Simic":http://rors..org/ ("source":http://github.com/dejan/blog) - Personal blog.
 * "Fabrizio Fantini":http://www.fantini.name - Personal website and blog of Fabrizio Fantini.
 * "Ben Vinegar":http://benv.ca/
 * "Mihail Szabolcs":http://szabster.net/ ("source":http://github.com/icebreaker/icebreaker.github.com)
