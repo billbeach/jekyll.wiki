@@ -37,7 +37,7 @@ These are the partials that can be mixed and matched by your _layouts and _posts
 
 ### _layouts
 
-These are the templates which posts are inserted into. Layouts are defined on a post-by-post basis in the [[YAML front matter]], which is described in the next section. The liquid tag <code>{{ content }}</code> is used to inject data onto the page.
+These are the templates which posts are inserted into. Layouts are chosen on a post-by-post basis in the [[YAML front matter]], which is described in the next section. The liquid tag <code>{{ content }}</code> is used to inject data onto the page.
 
 
 ### _posts
