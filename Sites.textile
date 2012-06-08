@@ -476,3 +476,4 @@ It's interesting to see what designs and features others have come up with. Link
 * "SeedProd":http://www.seedprod.com - Built my entire Marketing Site with Jekyll
 * "Imaginal Torch":http://imaginaltor.ch - Blog visually inspired by William Morris and the Arts & Crafts movement
 * "Luvah: Journal of the Creative Imagination":http://mimes.is - Academic journal focused on exploring the intersections of religion and politics in a world that has lost touch with traditional ways of **knowing**.
+* "Maplebeats(枫叶饭团)":http://maplebeats.com - A personal website using jquery ajax and jekyll("source":https://github.com/maplebeats/maplebeats.github.com)
