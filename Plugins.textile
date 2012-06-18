@@ -243,3 +243,4 @@ There are a few useful, prebuilt plugins at the following locations:
 # "Only first paragraph":https://github.com/sebcioz/jekyll-only_first_p : Show only first paragrpaph of page/post.
 # "jekyll-pandoc-plugin":https://github.com/dsanson/jekyll-pandoc-plugin : use pandoc for rendering markdown.
 # "File compressor":https://gist.github.com/2758691 by "mytharcher":https://github.com/mytharcher : Compress HTML(*.html) and JavaScript(*.js) files when output.
+# "smilify":https://github.com/SaswatPadhi/jekyll_smilify by "SaswatPadhi":https://github.com/SaswatPadhi : Convert text emoticons in your content to themeable smiley pics. ["Demo":http://saswatpadhi.github.com/]
