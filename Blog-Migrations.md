@@ -40,6 +40,7 @@ resources might be of interest:
 - [A great article](http://vitobotta.com/how-to-migrate-from-wordpress-to-jekyll/) with
   a step by step guide on migrating an wordpress blog while keeping most of
   the structure and meta data.
+- [wpXml2Jekyll](https://github.com/theaob/wpXml2Jekyll) is an executable windows application for creating Markdown posts from your Wordpress XML file.
 
 ## [Drupal](https://github.com/mojombo/jekyll/blob/master/lib/jekyll/migrators/drupal.rb)
 
