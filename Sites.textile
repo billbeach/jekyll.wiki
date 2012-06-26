@@ -479,3 +479,4 @@ It's interesting to see what designs and features others have come up with. Link
 * "Indonesian Virtualizer":http://idvps.org - Personal website using Octopress jekyll framework.
 * "Fabio Souto":http://fabiosouto.me/ - Personal website and blog ("source":https://github.com/fsouto/fsouto.github.com)
 * "Gopal Venkatesan":http://g13n.github.com/blog/ - Technology blog using HTML5/CSS3 ("source":https://github.com/g13n/blog)
+* "Juan de Bravo":http://www.juandebravo.com ("source":https://www.github.com/juandebravo/juandebravo.github.com) - Personal tech blog.
