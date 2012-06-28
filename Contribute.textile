@@ -2,7 +2,7 @@ So you've got an awesome idea to throw into Jekyll. Great! Please keep the follo
 
 * *Contributions will not be accepted without tests.*
 * If you're creating a small fix or patch to an existing feature, just a simple test will do. Please stay in the confines of the current test suite and use "Shoulda":http://github.com/thoughtbot/shoulda/tree/master and "RR":http://github.com/btakita/rr/tree/master.
-* If it's a brand new feature, make sure to create a new "Cucumber":http://github.com/aslakhellesoy/cucumber/tree/master feature and reuse steps where appropriate. Also, whipping up some documentation in your fork's wiki would be appreciated, and once merged it will be transferred over to the main wiki.
+* If it's a brand new feature, make sure to create a new "Cucumber":https://github.com/cucumber/cucumber/ feature and reuse steps where appropriate. Also, whipping up some documentation in your fork's wiki would be appreciated, and once merged it will be transferred over to the main wiki.
 
 h2. Test Dependencies
 
