@@ -482,3 +482,4 @@ It's interesting to see what designs and features others have come up with. Link
 * "Juan de Bravo":http://www.juandebravo.com ("source":https://www.github.com/juandebravo/juandebravo.github.com) - Personal tech blog.
 * "Overworld Map":http://www.overworldmap.com/ - a weblog about video game cartography
 * "DemoJS":http://demojs.org - DemoJS demoparty infosite
+* "hzmook":http://hzmook.github.com/ ("source":https://github.com/hzmook/hzmook.github.com) - Personal blog(Chinese，中文).
