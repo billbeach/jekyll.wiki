@@ -484,3 +484,4 @@ It's interesting to see what designs and features others have come up with. Link
 * "DemoJS":http://demojs.org - DemoJS demoparty infosite
 * "hzmook":http://hzmook.github.com/ ("source":https://github.com/hzmook/hzmook.github.com) - Personal blog(Chinese，中文).
 * "Simply David Nelson":http://www.simplydavidnelson.com - Software Engineering And Architecture
+* "Tim Marinin":http://tim.tom.ru ("source":https://github.com/booley/booley.github.com) — personal blog (Russian)
