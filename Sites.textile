@@ -478,7 +478,7 @@ It's interesting to see what designs and features others have come up with. Link
 * "Maplebeats(枫叶饭团)":http://maplebeats.com - A personal website using jquery ajax and jekyll("source":https://github.com/maplebeats/maplebeats.github.com)
 * "Indonesian Virtualizer":http://idvps.org - Personal website using Octopress jekyll framework.
 * "Fabio Souto":http://fabiosouto.me/ - Personal website and blog ("source":https://github.com/fsouto/fsouto.github.com)
-* "Gopal Venkatesan":http://g13n.github.com/blog/ - Technology blog using HTML5/CSS3 ("source":https://github.com/g13n/blog)
+* "Gopal Venkatesan":http://blog.g13n.me/ - Technology blog using HTML5/CSS3 ("source":https://github.com/g13n/g13n.github.com.git)
 * "Juan de Bravo":http://www.juandebravo.com ("source":https://www.github.com/juandebravo/juandebravo.github.com) - Personal tech blog.
 * "Overworld Map":http://www.overworldmap.com/ - a weblog about video game cartography
 * "DemoJS":http://demojs.org - DemoJS demoparty infosite
