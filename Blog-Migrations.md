@@ -100,6 +100,8 @@ _An alternative Posterous migrator that maintains permalinks and attempts to imp
 
 ## Tumblr
 
+Importing from Tumblr also requires nokogiri: `gem install nokogiri`
+
     $ ruby -rubygems -e 'require "jekyll/migrators/tumblr"; Jekyll::Tumblr.process("http://www.your_blog_url.com", true)'
 
 A modified Tumblr migrator that exports posts as Markdown and also exports post tags lives [here](https://github.com/stephenmcd/jekyll/blob/master/lib/jekyll/migrators/tumblr.rb)
