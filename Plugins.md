@@ -238,3 +238,4 @@ There are a few useful, prebuilt plugins at the following locations:
 # "File compressor":https://gist.github.com/2758691 by "mytharcher":https://github.com/mytharcher : Compress HTML(*.html) and JavaScript(*.js) files when output.
 # "smilify":https://github.com/SaswatPadhi/jekyll_smilify by "SaswatPadhi":https://github.com/SaswatPadhi : Convert text emoticons in your content to themeable smiley pics. ["Demo":http://saswatpadhi.github.com/]
 # "excerpts":http://blog.darkrefraction.com/2012/jekyll-excerpt-plugin.html by "drawoc":https://github.com/drawoc : provides a nice way to implement page excerpts.
+# "jekyll-mapping":https://github.com/matthewowen/jekyll-mapping : A nice and easy way to set a location for a post or page, and then embed a map based on that location.
