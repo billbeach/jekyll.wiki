@@ -241,4 +241,4 @@ There are a few useful, prebuilt plugins at the following locations:
 # "jekyll-mapping":https://github.com/matthewowen/jekyll-mapping : A nice and easy way to set a location for a post or page, and then embed a map based on that location.
 # "jekyll-category-list":http://www.brousalis.com/blog/2012/07/08/jekyll-category-list-plugin/ : A CSS3 animated category list
 # "Garmin-tag":http://www.monkeysandtea.com/blog/2012/07/09/garmin-plugin-for-jekyll-slash-octopress/ : A tag for embedding Garmin activity iframes into your posts
-# "jekyll-json":https://github.com/matthewowen/jekyll-json : Turn namespaced YAML config into JSON, for easy use in JavaScript. Will take any sitewide defaults from _config.yml, and then apply page specific specifics over the top of this.
+# "jekyll-json":https://github.com/matthewowen/jekyll-json : Turn YAML config into JSON, for easy use in JavaScript. Will take sitewide defaults from _config.yml, and then apply page specific specifics over the top of this.
