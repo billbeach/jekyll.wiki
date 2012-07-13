@@ -488,3 +488,4 @@ It's interesting to see what designs and features others have come up with. Link
 * "Software hinter dem Netz":http://tammopape.de - Personal Website and Blog (German)
 * "Jeffrey Pratt":http://jeffreypratt.net/ - Personal blog and website.
 * "Crhis.org":http://crhis.org/ ("source":https://github.com/Crhistoph/crhis.org) - Personal blog.
+* "aadm.github.com":http://aadm.github.com/  - Personal blog on bikes, photography, hackintosh and other nerdy stuff.
