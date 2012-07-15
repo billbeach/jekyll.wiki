@@ -252,7 +252,6 @@ It's interesting to see what designs and features others have come up with. Link
 * "Neil Ang":http://neilang.com/ - Personal blog.
 * "Open Source Life":http://www.juev.ru/ ("source":https://github.com/Juev/juev.ru) - Personal site and technical blog in Russian.
 * "Denis Evsyukov":http://denis.evsyukov.org/ ("source":https://github.com/Juev/denis.evsyukov.org) - Personal Page.
-* "Satori Tea":http://satori-tea.ru/ - Tea Satori project.
 * "Victor Diaz":http://victordiaz.github.com/ - Portfolio.
 * "David Collantes":http://collantes.us/ - Personal weblog.
 * "Adam Coffman":http://thecoffman.com/ ("source":https://github.com/thecoffman/thecoffman.github.com) - Personal and technical blog.
