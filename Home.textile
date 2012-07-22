@@ -27,3 +27,4 @@ h3. Tips & Tricks
 * "A simple way to add draft posts.":https://gist.github.com/2870636  No plugins required.
 * "Tips for working with GitHub Pages Integration.":https://gist.github.com/2890453 Code example reuse, and keeping documentation up to date.
 * "Use Simple Form to integrate a simple contact form.":http://getsimpleform.com/ .
+* "Deploy to heroku without a third-party buildpack.":http://jonasforsberg.se/2012/07/22/jekyll-heroku-unicorn
