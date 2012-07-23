@@ -489,3 +489,4 @@ It's interesting to see what designs and features others have come up with. Link
 * "aadm.github.com":http://aadm.github.com/  - Personal blog on bikes, photography, hackintosh and other nerdy stuff.
 * "Sandeep Ravichandran":http://sandeepravi.github.com/ ("source":https://github.com/sandeepravi/sandeepravi.github.com) - Personal blog on Ruby, Rails, Best practices while coding & other geeky things.
 * "mgratzer's blog":http://mgratzer.com ("GalleryView plugin":https://github.com/mgratzer/GalleryView) - Personal blog on coding, photography and sports.
+* "rayyildiz.com":http://rayyildiz.com - Personal tech blog (Turkish)
