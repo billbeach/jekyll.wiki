@@ -493,3 +493,4 @@ It's interesting to see what designs and features others have come up with. Link
 * "rayyildiz.com":http://rayyildiz.com - Personal tech blog (Turkish)
 * "Mike Adolphs":http://fooforge.com ("source":https://github.com/fooforge/fooforge.com) - Portfolio of an infrastructure guy
 * "Mas Gorg Negre":http://www.gorgnegre.com - Farming & Stars: Astronomical ecotourism near Barcelona.
+* "Geography AS Notes":http://geographyas.info ("source":httpshttps://github.com/alexjohnj/geographyas) - A revision website/backup of my notes for students studying Geography in the UK. 
