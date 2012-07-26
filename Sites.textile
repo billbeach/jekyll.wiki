@@ -492,3 +492,4 @@ It's interesting to see what designs and features others have come up with. Link
 * "mgratzer's blog":http://mgratzer.com ("GalleryView plugin":https://github.com/mgratzer/GalleryView) - Personal blog on coding, photography and sports.
 * "rayyildiz.com":http://rayyildiz.com - Personal tech blog (Turkish)
 * "Mike Adolphs":http://fooforge.com ("source":https://github.com/fooforge/fooforge.com) - Portfolio of an infrastructure guy
+* "Mas Gorg Negre":http://www.gorgnegre.com - Farming & Stars: Astronomical ecotourism near Barcelona.
