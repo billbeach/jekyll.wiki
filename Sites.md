@@ -1,5 +1,6 @@
 It's interesting to see what designs and features others have come up with. Link to Jekyll-powered blogs and other sites here.
 
+* [Trying the Octopress](http://octo.thafaker.de) -  Trying the Octopress and playing around. _Krafft Prinzmetal_
 * "Erik Eng":http://erikeng.se/ ("source":http://github.com/ptz0n/ptz0n.github.com) - Personal site and blog
 * "Tom Preston-Werner":http://tom.preston-werner.com/ ("source":http://github.com/mojombo/mojombo.github.com)
 * "Koliseo Help Site":http://help.koliseo.com - Help site of a ticketing platform
