@@ -497,3 +497,4 @@ It's interesting to see what designs and features others have come up with. Link
 * "Geography AS Notes":http://geographyas.info ("source":httpshttps://github.com/alexjohnj/geographyas) - A revision website/backup of my notes for students studying Geography in the UK. 
 * "Highgroove Studios":http://highgroove.com/ - Web development professionals in Atlanta specializing in agile development with Ruby and Ruby on Rails.
 * "Tuccuay Project":http://project.tuccuay.com/ ("source":https://github.com/tuccuay/tuccuay.github.com)
+* "Tom Jakubowski":http://www.crystae.net/ ("source":http://github.com/tomjakubowski/tomjakubowski.github.com) - personal site
