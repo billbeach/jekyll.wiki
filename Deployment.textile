@@ -54,7 +54,7 @@ As sometimes you don't have anything else than FTP to deploy your site (not dedi
 
 h2. Rack-Jekyll
 
-Easy way to deploy your site on any server (EC2, Slicehost, Heroku, etc) with "rack-jekyll":http://github.com/bry4n/rack-jekyll/. It also can run with "shotgun":http://github.com/rtomakyo/shotgun/ , "rackup":http://github.com/rack/rack , "mongrel":http://github.com/mongrel/mongrel,  "unicorn":http://github.com/defunkt/unicorn/ , and more...
+Easy way to deploy your site on any server (EC2, Slicehost, Heroku, etc) with "rack-jekyll":http://github.com/adaoraul/rack-jekyll/. It also can run with "shotgun":http://github.com/rtomakyo/shotgun/ , "rackup":http://github.com/rack/rack , "mongrel":http://github.com/mongrel/mongrel,  "unicorn":http://github.com/defunkt/unicorn/ , and more...
 
 See rack-jekyll's "README":http://github.com/bry4n/rack-jekyll#readme
 
