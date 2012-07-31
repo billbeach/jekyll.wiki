@@ -498,3 +498,4 @@ It's interesting to see what designs and features others have come up with. Link
 * "Highgroove Studios":http://highgroove.com/ - Web development professionals in Atlanta specializing in agile development with Ruby and Ruby on Rails.
 * "Tuccuay Project":http://project.tuccuay.com/ ("source":https://github.com/tuccuay/tuccuay.github.com)
 * "Tom Jakubowski":http://www.crystae.net/ ("source":http://github.com/tomjakubowski/tomjakubowski.github.com) - personal site
+* "Eddie Hedges":http://edhedges.com ("source":https://github.com/edhedges/edhedges.github.com/tree/dev) - Personal website
