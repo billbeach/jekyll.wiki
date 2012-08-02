@@ -1,6 +1,6 @@
 Whether you are going to attend any business meeting or needs to attend any family function you always want the suits that goes best with your personality. Custom made suits is the perfect option to meet all the varied demands of the individual. These suits are designed according to the specification and measurement provided by the individual. A man wardrobe is always incomplete without a perfect fit suit.
 
-The type of suit wore by a person depicts his personality and behaviour. We are the [http://www.narry.com/](Best Tailors in Thailand) facilitates a person to choose the desired fabric, style and design for their suit and thus deliver the clothing that fit the best on their unique physique. The type and style of suit wore by the person shows his dedication towards work and often reflects how presentable a person is.
+The type of suit wore by a person depicts his personality and behaviour. We are the Best Tailors in Thailand that facilitates a person to choose the desired fabric, style and design for their suit and thus deliver the clothing that fit the best on their unique physique. The type and style of suit wore by the person shows his dedication towards work and often reflects how presentable a person is.
 
 
 Instructions-
