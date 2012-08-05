@@ -499,3 +499,4 @@ It's interesting to see what designs and features others have come up with. Link
 * "Eddie Hedges":http://edhedges.com ("source":https://github.com/edhedges/edhedges.github.com/tree/dev) - Personal website
 * "Trying the Octopress":http://octo.thafaker.de -  Trying the Octopress and playing around. _Krafft Prinzmetal_
 * "Erik Eng":http://erikeng.se/ ("source":http://github.com/ptz0n/ptz0n.github.com) - Personal site and blog
+* "Sina Samavati":http://s1n4.com/ ("source":https://github.com/s1n4/s1n4.github.com) - Personal blog
