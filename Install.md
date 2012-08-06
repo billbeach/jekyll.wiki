@@ -82,7 +82,7 @@ Or to use python2 for pygments:
 
     sudo apt-get install python-pygments
 
-### On Fedora:
+### On Fedora and CentOS:
 
     sudo yum install python-pygments
 
