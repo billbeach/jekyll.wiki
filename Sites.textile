@@ -502,3 +502,4 @@ It's interesting to see what designs and features others have come up with. Link
 * "Erik Eng":http://erikeng.se/ ("source":http://github.com/ptz0n/ptz0n.github.com) - Personal site and blog
 * "Sina Samavati":http://s1n4.com/ ("source":https://github.com/s1n4/s1n4.github.com) - Personal blog
 * "Alan Orozco":http://alanorozco.com - Personal site, deployed with Git workflow.
+* "Maya Richman":mayarichman.github.com - Personal Blog
