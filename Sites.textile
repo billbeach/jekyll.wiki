@@ -503,3 +503,4 @@ It's interesting to see what designs and features others have come up with. Link
 * "Sina Samavati":http://s1n4.com/ ("source":https://github.com/s1n4/s1n4.github.com) - Personal blog
 * "Alan Orozco":http://alanorozco.com - Personal site, deployed with Git workflow.
 * "Maya Richman":mayarichman.github.com - Personal Blog
+* "Chirag Chamoli":http://chiragchamoli.com/ - Personal blog
