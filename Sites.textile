@@ -504,4 +504,4 @@ It's interesting to see what designs and features others have come up with. Link
 * "Alan Orozco":http://alanorozco.com - Personal site, deployed with Git workflow.
 * "Maya Richman":mayarichman.github.com - Personal Blog
 * "Chirag Chamoli":http://chiragchamoli.com/ - Personal blog
-* "Roland Yonaba":http:yonaba.github.com/ - Development and Personal website
+* "Roland Yonaba":http:yonaba.github.com/ ("source":https://github.com/Yonaba/yonaba.github.com)  - Development and Personal website
