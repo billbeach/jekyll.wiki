@@ -246,4 +246,5 @@ There are a few useful, prebuilt plugins at the following locations:
 # "jekyll-sort":https://github.com/krazykylep/Jekyll-Sort : Sort lists (of hashes or primitives) under the site var and store the results back under the site var.
 # "jekyll-thumbnailer":https://github.com/mrdanadams/jekyll-thumbnailer : Image thumbnailing plugin for Jekyll / octopress
 # "jekyll-slideshow":https://github.com/matthewowen/jekyll-slideshow : Slideshows in Jekyll. Makes it super easy for you to include image slideshows within your content - includes the JavaScript for the slideshows, and produces the thumbnail images for you.
-* "jekyll-prism-plugin":http://github.com/gmurphey/jekyll-prism-plugin : Replaces Pygments syntax highlighting with PrismJS.
+# "jekyll-prism-plugin":http://github.com/gmurphey/jekyll-prism-plugin : Replaces Pygments syntax highlighting with PrismJS.
+# "jekyll-js-minify-plugin":https://github.com/lyoshenka/jekyll-js-minify-plugin : Minifies all Javascript files using Google Closure Compiler. Extremely simple, no configuration. Just drop it in.
