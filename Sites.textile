@@ -261,7 +261,6 @@ It's interesting to see what designs and features others have come up with. Link
 * "Kw’s Blog":http://kwpolska.co.cc/ ("source":https://github.com/Kwpolska/kwsblog) - The weblog of a Pole.
 * "Gueorgui Tcherednitchenko":http://gueorgui.net/ - Photographer, Web designer & developer.
 * "Russell Harmon":http://eatnumber1.com/ ("source":https://github.com/eatnumber1/eatnumber1.com) - Personal site and technical blog.
-* "Tom Bell":http://tomb.io ("source":http://github.com/tombell/tombell.github.com) - Personal site and blog.
 * "Mariusz Nosiński":http://marioosh.5dots.pl - Developer's blog (in polish).
 * "AtlasHost techblog":http://blog.atlashost.eu/ - On JIRA, Java, FreeBSD and open source.
 * "Gonzalo Rodríguez":http://nerian.es ("source":https://github.com/Nerian/nerian.github.com) - Freelance Ruby Developer.
