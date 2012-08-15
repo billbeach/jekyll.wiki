@@ -2,7 +2,7 @@ Jekyll is a simple, blog aware, static site generator. It takes a template direc
 
 h3. Getting Started
 
-* [[Install| ит]] the gem
+* [[Install]] the gem
 * Read up about its [[Usage]] and [[Configuration]]
 * Take a gander at some existing [[Sites]]
 * Have questions? Post them on the "Mailing List":http://groups.google.com/group/jekyll-rb or join us at #Jekyll on Freenode (chat.freenode.net)
