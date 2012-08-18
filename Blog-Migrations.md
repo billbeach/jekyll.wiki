@@ -41,6 +41,7 @@ resources might be of interest:
   a step by step guide on migrating an wordpress blog while keeping most of
   the structure and meta data.
 - [wpXml2Jekyll](https://github.com/theaob/wpXml2Jekyll) is an executable windows application for creating Markdown posts from your Wordpress XML file.
+- [WordPress to Jekyll Exporter](https://github.com/benbalter/wordpress-to-jekyll-exporter) is a one-click WordPress plugin that converts all posts, pages, taxonomies, metadata, and settings to Markdown and YAML which can be dropped into Jekyll. Fires `the_content` filters to export what users see, not what's in the database.
 
 ## [Drupal](https://github.com/mojombo/jekyll/blob/master/lib/jekyll/migrators/drupal.rb)
 
