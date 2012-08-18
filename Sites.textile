@@ -506,3 +506,4 @@ It's interesting to see what designs and features others have come up with. Link
 * "Chirag Chamoli":http://chiragchamoli.com/ - Personal blog
 * "Roland Yonaba":http:yonaba.github.com/ ("source":https://github.com/Yonaba/yonaba.github.com)  - Development and Personal website
 * "Groovy Skills International(Groovy Skills International - Feature without Request)":http://groovy-skills.com - web-technologies, operating-systems and application hints  (in German)
+* "Alex Holmes":http://grepalex.com ("source":https://github.com/alexholmes/blog)
