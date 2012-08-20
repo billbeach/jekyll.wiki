@@ -508,4 +508,4 @@ It's interesting to see what designs and features others have come up with. Link
 * "Groovy Skills International(Groovy Skills International - Feature without Request)":http://groovy-skills.com - web-technologies, operating-systems and application hints  (in German)
 * "Alex Holmes":http://grepalex.com ("source":https://github.com/alexholmes/blog)
 * "Zumba Engineering":http://engineering.zumba.com ("source":https://github.com/zumba/zumba.github.com) - Department site/blog about technology
-* "Leandro Facchinetti": http://leafac.com ("source":https://github.com/leafac/leafac.github.com) - Personal site and blog
+* "Leandro Facchinetti":http://leafac.com ("source":https://github.com/leafac/leafac.github.com) - Personal site and blog
