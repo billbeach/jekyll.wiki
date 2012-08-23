@@ -87,6 +87,8 @@ previous article didn't work out for him.
 
 [juniorz](https://github.com/juniorz) created [another importer](https://gist.github.com/1564581) that works for [Octopress](http://octopress.org). It is like [ngauthier](https://github.com/ngauthier)'s version but separates drafts from posts, imports tags and permalinks.
 
+[kcargile](https://github.com/kcargile) created a Windows-based command line [converter](https://github.com/kcargile/blogger2jekyll) that uses Blogger's XML archive format and XSLT to generate posts, tags, and permalinks.
+
 ## Posterous
 
 For your primary blog:
