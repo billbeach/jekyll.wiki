@@ -386,7 +386,7 @@ It's interesting to see what designs and features others have come up with. Link
 * "夜深blog":http://blog.lenage.com/ ("source":https://github.com/lenage/lenage.github.com) - Personal Blog(chinese) about archLinux and  Ruby.
 * "setImpl":http://lhzhang.com/ ("source":https://github.com/waynezhang/blog/tree/gh-pages) - Personal Blog.
 * "Giovanni Cappellotto's Focus the Web":http://www.focustheweb.com/ ("source":http://github.com/focustheweb/www.focustheweb.com)
-* "Lost Decade Games":http://www.lostdecadegames.com/ ("source":https://github.com/lostdecade/lostdecade.github.com) - HTML5 game development blog.
+* "Lost Decade Games":http://www.lostdecadegames.com/ ("source":https://github.com/lostdecade/manor) - HTML5 game development blog.
 * "Dave Peck":http://davepeck.org/ - Personal blog of a "github user":https://github.com/davepeck/
 * "Stephen McDonald":http://blog.jupo..org/ ("source":https://github.com/stephenmcd/stephenmcd.github.com) - Personal blog on Django and Python.
 * "Josh Suereth":http://jsuereth.com/ ("source":http://github.com/jsuereth/jsuereth.github.com) - Personal programming blog, mostly Scala related.  
