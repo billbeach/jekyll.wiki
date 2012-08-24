@@ -248,3 +248,4 @@ There are a few useful, prebuilt plugins at the following locations:
 # "jekyll-slideshow":https://github.com/matthewowen/jekyll-slideshow : Slideshows in Jekyll. Makes it super easy for you to include image slideshows within your content - includes the JavaScript for the slideshows, and produces the thumbnail images for you.
 # "jekyll-prism-plugin":http://github.com/gmurphey/jekyll-prism-plugin : Replaces Pygments syntax highlighting with PrismJS.
 # "jekyll-js-minify-plugin":https://github.com/lyoshenka/jekyll-js-minify-plugin : Minifies all Javascript files using Google Closure Compiler. Extremely simple, no configuration. Just drop it in.
+# "jekyll_press":https://github.com/stereobooster/jekyll_press : Minifies all html, js, css files. No Java required. Simple. Just drop it in.
