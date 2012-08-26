@@ -509,3 +509,4 @@ It's interesting to see what designs and features others have come up with. Link
 * "Alex Holmes":http://grepalex.com ("source":https://github.com/alexholmes/blog)
 * "Zumba Engineering":http://engineering.zumba.com ("source":https://github.com/zumba/zumba.github.com) - Department site/blog about technology
 * "Leandro Facchinetti":http://leafac.com ("source":https://github.com/leafac/leafac.github.com) - Personal site and blog
+* "Prose.io":http://prose.io ("source":https://github.com/prose/prose) - A content editor service for GitHub. ("Introductory blog post":http://developmentseed.org/blog/2012/june/25/prose-a-content-editor-for-github/)
