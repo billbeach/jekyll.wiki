@@ -250,3 +250,4 @@ There are a few useful, prebuilt plugins at the following locations:
 # "jekyll-js-minify-plugin":https://github.com/lyoshenka/jekyll-js-minify-plugin : Minifies all Javascript files using Google Closure Compiler. Extremely simple, no configuration. Just drop it in.
 # "jekyll_press":https://github.com/stereobooster/jekyll_press : Minifies all html, js, css files. No Java required. Simple. Just drop it in.
 # "jekyll-ditaa by Matthias Vogelgesang":https://github.com/matze/jekyll-ditaa : Generates diagram images from "ditaa":http://ditaa.sourceforge.net/ markup blocks.
+# "jekyll-vimeo-plugin":https://github.com/gummesson/jekyll-vimeo-plugin : Embed videos from Vimeo by using a Liquid tag.
