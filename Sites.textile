@@ -511,5 +511,5 @@ It's interesting to see what designs and features others have come up with. Link
 * "Leandro Facchinetti":http://leafac.com ("source":https://github.com/leafac/leafac.github.com) - Personal site and blog
 * "Prose.io":http://prose.io ("source":https://github.com/prose/prose) - A content editor service for GitHub. ("Introductory blog post":http://developmentseed.org/blog/2012/june/25/prose-a-content-editor-for-github/)
 * "Felipe Cabargas(juanpintoduran on rails)":http://blog.cabargas.com/ ("source":http://github.com/felipecabargas/felipecabargas.github.com)
-* "Dushunfan.com":http://dushunfan.com ("source":https://github.com/Perrydu/Perry) - A 16-year-old Chinese boy's personal blog. (中文Simplified Chinese)
+* "杜顺帆的个人博客":http://dushunfan.com ("source":https://github.com/Perrydu/Perry) - A 16-year-old Chinese boy's personal blog. (Simplified Chinese,简体中文)
 * "Eli's Bits":http://elilien.com ("source":https://github.com/elilien/elilien.github.com) - A blog belong to Eli Lien. Talks about my coding life, also something about Design and Art.
