@@ -515,3 +515,4 @@ It's interesting to see what designs and features others have come up with. Link
 * "Eli's Bits":http://elilien.com ("source":https://github.com/elilien/elilien.github.com) - A blog belong to Eli Lien. Talks about my coding life, also something about Design and Art.
 * "SupportBee Dev-Blog":https://supportbee.com/devblog ("source":https://github.com/SupportBee/devblog.supportbee.com) - A responsive blog built with "Jekyll Bootstrap":http://jekyllbootstrap.com/; Development stories from SupportBee
 * "Cainteoir Text-to-Speech":http://rhdunn.github.com/cainteoir/ ("source":https://github.com/rhdunn/cainteoir/tree/gh-pages) - Open Source text-to-speech engine.
+* "Ahmad Salman":http://as.sa ("source":https://github.com/ahmads/ahmads.github.com) - Personal Blog (Arabic).
