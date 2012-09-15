@@ -519,3 +519,4 @@ It's interesting to see what designs and features others have come up with. Link
 * "Panos Galatis":http://panosgalatis.com - Personal website and blog.
 * "Gaurav Koley":http://arkokoley.github.com - Personal website and blog.
 * "feedelli":http://feedelli.org/ - Personal website and blog.
+* "Notes from a Linguistic Mystic":http://linguisticmystic.com/ - Language Blog built with Jekyll
