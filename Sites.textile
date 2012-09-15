@@ -520,3 +520,4 @@ It's interesting to see what designs and features others have come up with. Link
 * "Gaurav Koley":http://arkokoley.github.com - Personal website and blog.
 * "feedelli":http://feedelli.org/ - Personal website and blog.
 * "Notes from a Linguistic Mystic":http://linguisticmystic.com/ - Language Blog built with Jekyll
+* "yianbin":http://yianbin.github.com/ ("source":https://github.com/yianbin/yianbin.github.com) - A Simple Personal site and blog and projects details(饮冰先生，中文).
