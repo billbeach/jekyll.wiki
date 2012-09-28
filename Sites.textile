@@ -225,7 +225,7 @@ It's interesting to see what designs and features others have come up with. Link
 * "Pradeep Gowda's Code Blog":http://code.btbytes.com/
 * "Hacker News Resources":http://hnresources.com/ ("source":http://github.com/yatsyk/HNResources/tree/gh-pages) - Directory of resources related to Hacker News.
 * "Ryan McGeary":http://ryan.mcgeary..org/ ("source":https://github.com/rmm5t/ryan.mcgeary.org) - Personal site and programming blog.
-* "宋文强":http://mochidino.github.com/ ("source":https://github.com/mochidino/mochidino.github.com) - CODING MACHINE.
+* "宋文强的部落格":http://chk5um.github.com/
 * "The prometheus Image Archive":http://prometheus-bildarchiv.de ("source":https://github.com/prometheus-ev/promhp)
 * "Bjorn Arneson":http://bjornarneson.com/ ("source":https://github.com/bjornarneson/bjornarneson.github.com) - Personal website
 * "Nutshell.com":http://www.nutshell.com/ - Nutshell CRM's company website. Uses Nutshell's "Less.js Jekyll Plugin":https://gist.github.com/642739 .
