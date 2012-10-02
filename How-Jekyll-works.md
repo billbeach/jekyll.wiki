@@ -56,3 +56,5 @@ end
 + write: call the `write` method of each post, page and static_file, copying them to the destination folder.
 
 This makes it easy to see that a plugin is hooked into Jekyll in the `generate` and `render` stages. As seen in the [[Plugins]] page, you only need to implement the correct methods and all is well.
+
+This page was based on [this blog post](http://onox.com.br/2012/10/02/how-jekyll-works.html).
