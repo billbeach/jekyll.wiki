@@ -523,3 +523,4 @@ It's interesting to see what designs and features others have come up with. Link
 * "Bèr `berkes` Kessels":http://berk.es - Multilingual (Dutch and English) personal blog.
 * "yianbin":http://yianbin.github.com/ ("source":https://github.com/yianbin/yianbin.github.com) - A Simple Personal site and blog and projects details(饮冰先生，中文).
 * "So Zetta Slow":http://onox.com.br ("source":https://github.com/agarie/so-zetta-slow) - My personal blog; I've used "LESS":http://lesscss.org/ to build the stylesheet.
+* "LuaDNS.com":http://www.luadns.com/ - Company website and blog. Uses "redcarpet":https://github.com/vmg/redcarpet gem with custom plugin to generate documentation.
