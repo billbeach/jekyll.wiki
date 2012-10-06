@@ -254,5 +254,4 @@ There are a few useful, prebuilt plugins at the following locations:
 # "Jekyll Combiner":https://github.com/matb33/jekyll-combiner : Compile LESS, combine/uglify JS, copy files -- Twitter Bootstrap friendly
 # "jekyll-soundcloud":https://github.com/cnunciato/jekyll-soundcloud : A simple plug-in for embedding SoundCloud sounds in your Liquid templates.
 # "jekyll-flickr":https://github.com/cnunciato/jekyll-flickr : A simple plug-in for embedding individual Flickr photos in your Liquid templates.  Grabs multiple sizes and EXIF data as well.
-# "jekyll-buildpack":https://github.com/dschnare/jekyll-buildpack : A set of hook-driven Jekyll plugins that help compile JS/LESS files and copy files to your site destination. Each plugin exposes hooks that are responsible for compiling, etc., making it easy customize key tasks of each plugin.
 # "jekyll_oembed":https://github.com/stereobooster/jekyll_oembed : Similar to oEmbed Tag by Tammo van Lessen, but supports additional params. For example, width for Vimeo.
