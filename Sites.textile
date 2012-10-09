@@ -12,6 +12,7 @@ It's interesting to see what designs and features others have come up with. Link
 * "Ping My Geek":http://pingmygeek.com ("source":http://github.com/pranavk/pranavk.github.com/) - Personal blog on computers, hacking, technology and experimentation.
 * "Richard Huang":http://www.huangzhimin.com/ ("source":https://github.com/flyerhzm/flyerhzm.github.com) - Blog about ruby/rails and other web develop technology.
 * "Michael Ebens":http://nova-fusion.com/ ("source":http://github.com/BlackBulletIV/blackbulletiv.github.com) - Personal site with a tech blog on various topics, usually related to programming and web development, pages for Michael's projects, and other pages. Check out the source, it's got a lot in it.
+* "Carl Boettiger's lab notebook":http://carlboettiger.info ("source":http://github.com/cboettig/labnotebook) with pandoc markdown, solarized colors, MathJax equations, & statically built feeds from twitter, github, & mendeley.
 * "devsundar":http://devsundar.github.com/ ("source":http://github.com/devsundar/devsundar.github.com)
 * "metajack.im":http://metajack.im/ ("source":http://github.com/metajack/metajack.im / "Jekyll fork":http://github.com/metajack/jekyll) - Custom fork with support for times, archives, custom script output etc. Tags implemented with Google search.
 * "Hop.ie":http://hop.ie/ ("source":https://github.com/donovanh/donovanh.github.com) - Blog about front-end development, Sinatra and Javascript.
