@@ -473,3 +473,4 @@ It's interesting to see what designs and features others have come up with. Link
 * "So Zetta Slow":http://onox.com.br ("source":https://github.com/agarie/so-zetta-slow) - "agarie's":https://github.com/agarie blog. It uses "LESS":http://lesscss.org/ to build the stylesheet.
 * "LuaDNS.com":http://www.luadns.com/ - Company website and blog. Uses "redcarpet":https://github.com/vmg/redcarpet gem with custom plugin to generate documentation.
 * "TiernanOToole.ie":http://tiernanotoole.ie ("source":https://github.com/tiernano/tiernanotoole.ie) - My personal blog, using git push deployment
+* "Franck Guadagnini":http://www.franckguadagnini.fr/ - Personal site. Mostly short proses, in French.
