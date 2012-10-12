@@ -6,7 +6,7 @@ So you've got an awesome idea to throw into Jekyll. Great! Please keep the follo
 
 h2. Test Dependencies
 
-To run the test suite and build the gem you'll to install Jekyll's dependencies. Jekyll uses Bundler, so running `bundle` will take care of that for you.
+To run the test suite and build the gem you'll need to install Jekyll's dependencies. Jekyll uses Bundler, so a quick run of the bundle command and you're all set!
 
 <pre>
 $ bundle
