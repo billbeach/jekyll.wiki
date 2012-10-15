@@ -24,6 +24,8 @@ On OSX, you may need to update RubyGems:
 
     sudo gem update --system
 
+You may also need to install Command Line Tools for Xcode if you see errors like `missing headers`. Download from [here](https://developer.apple.com/downloads/index.action).
+
 ## LaTeX to PNG
 
 Maruku comes with optional support for LaTeX to PNG rendering via blahtex (Version 0.6) which must be in your `$PATH` along with `dvips`.
