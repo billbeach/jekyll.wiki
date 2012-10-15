@@ -255,3 +255,4 @@ There are a few useful, prebuilt plugins at the following locations:
 # "jekyll-soundcloud":https://github.com/cnunciato/jekyll-soundcloud : A simple plug-in for embedding SoundCloud sounds in your Liquid templates.
 # "jekyll-flickr":https://github.com/cnunciato/jekyll-flickr : A simple plug-in for embedding individual Flickr photos in your Liquid templates.  Grabs multiple sizes and EXIF data as well.
 # "jekyll_oembed":https://github.com/stereobooster/jekyll_oembed : Similar to oEmbed Tag by Tammo van Lessen, but supports additional params. For example, width for Vimeo.
+# "jekyll-emoji":https://github.com/chriskempson/jekyll-emoji : Provides a Liquid filter for emojifying text via Gemmoji. See Emoji Cheat Sheet for a full listing of emoji codes.
