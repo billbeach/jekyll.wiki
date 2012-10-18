@@ -257,3 +257,4 @@ There are a few useful, prebuilt plugins at the following locations:
 # "jekyll_oembed":https://github.com/stereobooster/jekyll_oembed : Similar to oEmbed Tag by Tammo van Lessen, but supports additional params. For example, width for Vimeo.
 # "jekyll-emoji":https://github.com/chriskempson/jekyll-emoji : Provides a Liquid filter for emojifying text via Gemmoji. See Emoji Cheat Sheet for a full listing of emoji codes.
 # "jekyll-author":https://github.com/multunus/jekyll-author-plugin : Plugin to generate listing of posts by author. Also provides a Liquid filter for adding links for author to the listing page.
+# "epub-jekyll":https://github.com/lmullen/epub-jekyll/ : A script (not quite a plugin) to generate an EPUB e-book from Jekyll posts and pages.
