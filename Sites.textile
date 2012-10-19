@@ -478,4 +478,4 @@ It's interesting to see what designs and features others have come up with. Link
 * "branduren.com":http://branduren.com/ ("source":http://github.com/branduren/branduren.github.com) - Personal site with blog and projects
 * "Fengz":http://sync.sh/ ("source":https://github.com/ycf/ycf.github.com) - A Simple Personal site and blog(Fengz，中文).
 * "Joshua Gonzales":http://www.jfmgonzales.com/ ("source":https://github.com/jfmgonzales/jfmgonzales.github.com) - A personal blog
-* "Jason Shum":http://jshum.github.com/ - Personal blog
+* "Jason Shum":http://jshum.github.com ("source":https://github.com/jshum/blog) - Personal blog
