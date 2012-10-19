@@ -480,4 +480,4 @@ It's interesting to see what designs and features others have come up with. Link
 * "Joshua Gonzales":http://www.jfmgonzales.com/ ("source":https://github.com/jfmgonzales/jfmgonzales.github.com) - A personal blog
 * "Jason Shum":http://jshum.github.com ("source":https://github.com/jshum/blog/tree/gh-pages) - Personal blog
 * "Cabaladadá":http://cabaladada.org/ - Personal blog
-* "Made Mistakes":http://mademistakes.com/ - Personal design blog
+* "Made Mistakes":http://mademistakes.com/ - Personal website and design portfolio
