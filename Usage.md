@@ -64,7 +64,7 @@ Usually this is done through the `jekyll` executable, which is installed with th
 
 `jekyll --server` 
 
-You'll also want to use the `--auto` option to watch files which change, if you plan to use the jekyll server during ongoing front-end development.
+You'll also need the `--auto` option (provided either via command line parameters or the _config.yml) to watch files which change, if you plan to use the jekyll server during ongoing front-end development.
 
 and then browse to http://0.0.0.0:4000. There's plenty of [[configuration options|Configuration]] available to you as well.
 
