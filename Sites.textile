@@ -382,7 +382,7 @@ It's interesting to see what designs and features others have come up with. Link
 * "Matthew Scharley":http://matt.scharley.me/ ("source":http://github.com/mscharley/mscharley.github.com) - Personal blog of a web developer hosted as GitHub.
 * "闭门造轮子":http://mytharcher.github.com/ ("theme source":https://github.com/mytharcher/SimpleGray) 造轮子工程师的代码笔记 (Chinese, 中文).
 * "Rod Ebrahimi":http://innovatebig.com/ - Personal blog on business and tech, co-founder/ceo of ReadyForZero.
-* "Hong Xu":http://dev.hong.me/ ("source":https://github.com/xuhdev/homepage) - Personal Site and Blog.
+* "Hong Xu":http://www.topbug.net/ ("source":https://github.com/xuhdev/homepage) - Personal Site and Blog (Based on Octopress).
 * "Jilles Oldenbeuving":http://www.jilles.net/ ("source":https://github.com/ojilles/jilles.net) - Personal Blog.
 * "Lauri Lehmijoki":http://lauri.lehmijoki.net/ ("source":https://github.com/laurilehmijoki/lauri.lehmijoki.net) - Personal web site.
 * "Xiaoli":http://xiaoli.github.com/
