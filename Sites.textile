@@ -481,3 +481,4 @@ It's interesting to see what designs and features others have come up with. Link
 * "Jason Shum":http://jshum.github.com ("source":https://github.com/jshum/blog/tree/gh-pages) - Personal blog
 * "Cabaladadá":http://cabaladada.org/ - Personal blog
 * "Made Mistakes":http://mademistakes.com/ - Personal website and design portfolio
+* "Bica d'Azeite":http://bicadazeite.pt/ - Website for a restaurant in Portugal.
