@@ -485,3 +485,4 @@ It's interesting to see what designs and features others have come up with. Link
 * "Abhishek Munie":http://abhishekmunie.com/ ("source":https://github.com/abhishekmunie/abhishekmunie.github.com) - Personal website
 * "Code-block":http://wafiq.github.com - Personal coding blog
 * "Per Sandström":http://www.helloper.com ("source":https://github.com/persand/helloper) - Personal site
+* "Eric Farkas":http://ericfarkas.com ("source":https://github.com/speric/speric.github.com) - Personal site
