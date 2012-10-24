@@ -486,3 +486,4 @@ It's interesting to see what designs and features others have come up with. Link
 * "Code-block":http://wafiq.github.com - Personal coding blog
 * "Per Sandström":http://www.helloper.com ("source":https://github.com/persand/helloper) - Personal site
 * "Eric Farkas":http://ericfarkas.com ("source":https://github.com/speric/speric.github.com) - Personal site
+* "RHoK Trento":http://ict4g.github.com/rhok-trento/ ("source":https://github.com/ict4g/rhok-trento/) - Information about RHoK Trento
