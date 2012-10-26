@@ -488,3 +488,4 @@ It's interesting to see what designs and features others have come up with. Link
 * "Per Sandström":http://www.helloper.com ("source":https://github.com/persand/helloper) - Personal site
 * "Eric Farkas":http://ericfarkas.com ("source":https://github.com/speric/speric.github.com) - Personal site
 * "RHoK Trento":http://ict4g.github.com/rhok-trento/ ("source":https://github.com/ict4g/rhok-trento/) - Information about RHoK Trento
+* "Alex Bian":http://dbian.github.com ("source":https://github.com/dbian/dbian.github.com) - My personal blog, in Chinese.
