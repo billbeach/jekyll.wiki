@@ -19,6 +19,7 @@ It's interesting to see what designs and features others have come up with. Link
 * "Hop.ie":http://hop.ie/ ("source":https://github.com/donovanh/donovanh.github.com) - Blog about front-end development, Sinatra and Javascript.
 * "Julian Yap":http://julianyap.com/?pk_campaign=github ("source":https://github.com/jyap808/jyap808.github.com) - Personal blog and web site. Theme is based off of and customized from Tom Preston-Werner's.
 * "Corey Smith":http://www.coreynsmith.com/ - Personal blog, made with Octopress.
+* "Brett Hardin":http://bretthard.in/ - Personal blog, theme made from scratch.
 * "GitHub Rebase":http://rebase.github.com/ ("source":http://github.com/rebase/rebase.github.com)
 * "User Obsessed":http://userobsessed.net/ ("source":http://github.com/joefiorini/userobsessed) - Link (and non-link) blog with some nice automation and rsync deployment script.
 * "überduper":http://danhixon.github.com/ ("source":http://github.com/danhixon/danhixon.github.com)
