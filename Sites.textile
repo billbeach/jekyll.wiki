@@ -299,7 +299,7 @@ It's interesting to see what designs and features others have come up with. Link
 * "Alistair MacLeod":http://mm0hai.net/ ("source":https://github.com/anm/anm.github.com) - Programming, amateur radio, life. A minimal layout with disqus and sharing buttons.
 * "Jen Hanni":http://wickerbox.net/ ("source":https://github.com/wicker/wicker.github.com) - Over a hundred posts in the project portfolio and world travel photo gallery of an airplane and hardware geek.
 * "Prasanna N":http://www.nprasanna.com/ - Personal Blog (forked from "@holman":https://github.com/holman/holman.github.com).
-* "jnrbsn.com":http://jnrbsn.com/ ("source":https://github.com/jnrbsn/jnrbsn.com) - Personal website and blog of Jonathan Robson.
+* "jnrbsn.com":http://jnrbsn.com/ ("source":https://github.com/jnrbsn/jnrbsn.com) - Personal website and blog of Jonathan Robson. (Newly redesigned! Several plugins... and other fun stuff.)
 * "Princeton Roaring 20":http://www.princetonroaring20.com/ ("source":https://github.com/dskang/princetonroaring20.com) - Website of Roaring 20, a co-ed a cappella group at Princeton University. Built using compass and sass.
 * "YOLK":http://yolk.cc ("source":https://github.com/yyolk/yolkportfolio) - Portfolio of Joseph Chiocchi.
 * "Jonathan Cremin":http://crem.in ("source":https://github.com/kudos/crem.in) - Personal site of Jonathan Cremin.
