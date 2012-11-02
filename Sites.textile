@@ -1,5 +1,6 @@
 It's interesting to see what designs and features others have come up with. Link to Jekyll-powered blogs and other sites here...
 
+* "Hi,laser! @44ux.com":http://44ux.com/ ("source":https://github.com/jiguang/jiguang.github.com) - Personal blog, about front-end development.
 * "Yearofmoo":http://www.yearofmoo.com - A funky web development blog.
 * "Tom Preston-Werner":http://tom.preston-werner.com/ ("source":http://github.com/mojombo/mojombo.github.com)
 * "Koliseo Help Site":http://help.koliseo.com - Help site of a ticketing platform
@@ -476,7 +477,6 @@ It's interesting to see what designs and features others have come up with. Link
 * "LuaDNS.com":http://www.luadns.com/ - Company website and blog. Uses "redcarpet":https://github.com/vmg/redcarpet gem with custom plugin to generate documentation.
 * "TiernanOToole.ie":http://tiernanotoole.ie ("source":https://github.com/tiernano/tiernanotoole.ie) - My personal blog, using git push deployment
 * "Franck Guadagnini":http://www.franckguadagnini.fr/ - Personal site. Mostly short proses, in French.
-* "Hi,laser! @44ux.com":http://44ux.com/ ("source":https://github.com/jiguang/jiguang.github.com) - Personal blog, about front-end development.
 * "The Society for the Prevention of Cruelty to Vowels":http://savethevowels.org/ - Personal and Academic Webpage
 * "branduren.com":http://branduren.com/ ("source":http://github.com/branduren/branduren.github.com) - Personal site with blog and projects
 * "Fengz":http://sync.sh/ ("source":https://github.com/ycf/ycf.github.com) - A Simple Personal site and blog(Fengz，中文).
