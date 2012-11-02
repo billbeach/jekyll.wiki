@@ -67,3 +67,7 @@ If you want to maintain Jekyll inside your existing Rails app, "Jekyll-Admin":ht
 h2. Amazon S3
 
 If you want to host your site in Amazon S3, you can do so with "jekyll-s3":https://github.com/versapay/jekyll-s3 application.  It will push your site to Amazon S3 where it can be served like any web server, dynamically scaling to almost unlimited traffic.  This approach has the benefit of being about the cheapest hosting option available for low-volume blogs as you only pay for what you use.
+
+h2. Chef cookbook
+
+There's also a "Chef cookbook":https://github.com/fooforge/chef-cookbook_jekyll available. Though in an early stage it might come in handy if there's need to update some content at regular intervals. See its README for more information.
