@@ -492,3 +492,4 @@ It's interesting to see what designs and features others have come up with. Link
 * "ixti's personal scratchpad":http://ixti.net/ ("source":https://github.com/ixti/ixti.github.com) - Personal blog
 * "Pedro Fernandes":http://neuralshock.github.com ("source":https://github.com/neuralshock/neuralshock.github.com) - personal site
 * "Patrik Wibron":http://patrikwibron.se/ ("source":http://github.com/patrikwibron/patrikwibron.github.com) - Personal frontend blog
+* "James Chevalier":http://blog.jameschevalier.us ("source":https://github.com/JamesChevalier/blog.jameschevalier.us) - Personal blog
