@@ -495,3 +495,4 @@ It's interesting to see what designs and features others have come up with. Link
 * "Patrik Wibron":http://patrikwibron.se/ ("source":http://github.com/patrikwibron/patrikwibron.github.com) - Personal frontend blog
 * "James Chevalier":http://blog.jameschevalier.us ("source":https://github.com/JamesChevalier/blog.jameschevalier.us) - Personal blog
 * "Leon Radley":http://leon.radley.se ("source":https://github.com/leon/leon.github.com) - Personal blog, using github pages, less, tag cloud, custom sitemap and more.
+* "Jorge Ramírez":http://jramirez.me ("source":https://github.com/jorgeramirez/jorgeramirez.github.com) - Personal website and blog, built using Jekyll Bootstrap (with some customizations) and Twitter Bootstrap.
