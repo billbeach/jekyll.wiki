@@ -3,7 +3,6 @@ It's interesting to see what designs and features others have come up with. Link
 * "Tom Preston-Werner":http://tom.preston-werner.com/ ("source":http://github.com/mojombo/mojombo.github.com)
 * "Koliseo Help Site":http://help.koliseo.com - Help site of a ticketing platform
 * "The Tuft & Needle Blog":http://blog.tuftandneedle.com/ - A publication about changing the world through better sleep.
-* "Magpie Lab":http://www.magpielab.com ("source":https://github.com/magpielab/magpielab.com) - closed down
 * "Litany Against Fear":http://litanyagainstfear.com/ ("source":https://github.com/qrush/qrush.github.com)
 * "Git Ready":http://gitready.com/ ("source":http://github.com/gitready/gitready)
 * "GitWatcher Blog":http://gitwatcher.com/blog ("source":https://github.com/lgs/gitwatcher-blog) - The blog engine behind http://gitwatcher.com/blog 
