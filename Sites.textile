@@ -8,7 +8,6 @@ It's interesting to see what designs and features others have come up with. Link
 * "GitWatcher Blog":http://gitwatcher.com/blog ("source":https://github.com/lgs/gitwatcher-blog) - The blog engine behind http://gitwatcher.com/blog 
 * "Bilal Hussain":http://bilalh.github.com/ ("source":https://github.com/Bilalh/bilalh.github.com/tree/source) - Personal site and blog and projects details.
 * "m8ck":http://m8ck.us.to ("source":https://github.com/m8ck/m8ck.github.com) - Blog about various topics, for example Apple, web development and much more. 
-* "signifox":http://shawhu.org ("source":http://github.com/signifox/signifox.github.com/) -Personal blog <Chinese ,中文>, Modify Octopress back to Jekyll . 
 * "Ping My Geek":http://pingmygeek.com ("source":http://github.com/pranavk/pranavk.github.com/) - Personal blog on computers, hacking, technology and experimentation.
 * "Richard Huang":http://www.huangzhimin.com/ ("source":https://github.com/flyerhzm/flyerhzm.github.com) - Blog about ruby/rails and other web develop technology.
 * "Michael Ebens":http://nova-fusion.com/ ("source":http://github.com/BlackBulletIV/blackbulletiv.github.com) - Personal site with a tech blog on various topics, usually related to programming and web development, pages for Michael's projects, and other pages. Check out the source, it's got a lot in it.
@@ -496,3 +495,4 @@ It's interesting to see what designs and features others have come up with. Link
 * "Leon Radley":http://leon.radley.se ("source":https://github.com/leon/leon.github.com) - Personal blog, using github pages, less, tag cloud, custom sitemap and more.
 * "Jorge Ramírez":http://jramirez.me ("source":https://github.com/jorgeramirez/jorgeramirez.github.com) - Personal website and blog, built using Jekyll Bootstrap (with some customizations) and Twitter Bootstrap.
 * "railsdocs.org":http://railsdocs.org - Trying a new way to create Ruby on Rails reference docs.
+* "signifox":http://shawhu.org ("source":http://github.com/signifox/signifox.github.com/) -Personal blog <Chinese ,中文>
