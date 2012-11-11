@@ -497,3 +497,4 @@ It's interesting to see what designs and features others have come up with. Link
 * "railsdocs.org":http://railsdocs.org - Trying a new way to create Ruby on Rails reference docs.
 * "signifox":http://shawhu.org ("source":http://github.com/signifox/signifox.github.com/) -Personal blog <Chinese ,中文>
 * "CyberCrumbs":http://cybercrumbs.net ("source":https://github.com/fuzzytern/cybercrumbs.net) − Personal blog
+* "Ray Besiga":http://raybesiga.com ("source":https://github.com/raybesiga/raybesiga.github.com) - Personal website and blog
