@@ -496,3 +496,4 @@ It's interesting to see what designs and features others have come up with. Link
 * "Jorge Ramírez":http://jramirez.me ("source":https://github.com/jorgeramirez/jorgeramirez.github.com) - Personal website and blog, built using Jekyll Bootstrap (with some customizations) and Twitter Bootstrap.
 * "railsdocs.org":http://railsdocs.org - Trying a new way to create Ruby on Rails reference docs.
 * "signifox":http://shawhu.org ("source":http://github.com/signifox/signifox.github.com/) -Personal blog <Chinese ,中文>
+* "CyberCrumbs":http://cybercrumbs.net − ("source":https://github.com/fuzzytern/cybercrumbs.net) − Personal blog
