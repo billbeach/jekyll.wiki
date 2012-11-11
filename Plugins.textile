@@ -2,7 +2,7 @@ The Jekyll plugin system hooks allow you to create custom generated content spec
 
 h2. Installing a plugin
 
-In your site source root, make a _plugins directory. Place your plugins here. Any file ending in *.rb inside this directory will be required when Jekyll generates your site.
+In your site source root, make a _plugins directory. Place your plugins here. Any file ending in *.rb inside this directory will be required when Jekyll generates your site (unless the "configuration":configuration option @Safe@ is set).
 
 In general, plugins you make will fall into one of three categories:
 
