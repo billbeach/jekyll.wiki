@@ -184,7 +184,6 @@ It's interesting to see what designs and features others have come up with. Link
 * "David Sanson":http://www.davidsanson.com/ ("source":http://github.com/dsanson/dsanson.github.com) - Personal website and course webpages.
 * "Bauria":http://www.bauria.com/en/ - Small startup website.
 * "Tigraine's weblog":http://www.tigraine.at/ ("source":http://github.com/tigraine/www.tigraine.at) - My weblog about programming.
-* "BetterVPS.net":http://www.bettervps.net/ ("source":http://repo.no/better/site.git). Xen VPS hosting for geeks.
 * "Bullshit mode on":http://zahardzhan.github.com/ - Russian blog about Emacs and dynamic languages.
 * "zerothabhishek":http://zerothabhishek.github.com/ - ("source":http://github.com/zerothabhishek/zerothabhishek.github.com)
 * "Monkey Snatch Banana":http://www.monkeysnatchbanana.com/ - ("source":http://github.com/SeanTAllen/MonkeySnatchBanana.com) - Personal blog that integrates compass via rake.
