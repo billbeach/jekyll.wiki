@@ -341,7 +341,7 @@ It's interesting to see what designs and features others have come up with. Link
 * "Ganz-Sicher.Net":http://ganz-sicher.net/blog/ ("source":https://github.com/pylight/gsn) - Personal Blog (German) about Linux and OpenSource.
 * "夜深blog":http://blog.lenage.com/ ("source":https://github.com/lenage/lenage.github.com) - Personal Blog(chinese) about archLinux and  Ruby.
 * "setImpl":http://lhzhang.com/ ("source":https://github.com/waynezhang/blog/tree/gh-pages) - Personal Blog.
-* "Giovanni Cappellotto's Focus the Web":http://www.focustheweb.com/ ("source":http://github.com/focustheweb/www.focustheweb.com)
+* "Giovanni Cappellotto's Focus the Web":http://www.focustheweb.com/ ("source":http://github.com/focustheweb/www.focustheweb.com) - Personal Blog
 * "Lost Decade Games":http://www.lostdecadegames.com/ ("source":https://github.com/lostdecade/manor) - HTML5 game development blog.
 * "Dave Peck":http://davepeck.org/ - Personal blog of a "github user":https://github.com/davepeck/
 * "Stephen McDonald":http://blog.jupo.org/ ("source":https://github.com/stephenmcd/stephenmcd.github.com) - Personal blog on Django and Python.
@@ -500,4 +500,5 @@ It's interesting to see what designs and features others have come up with. Link
 * "Ray Besiga":http://raybesiga.com ("source":https://github.com/raybesiga/raybesiga.github.com) - Personal website and blog
 * "Matthew Isabel":http://www.matthewisabel.com - Personal site
 * "64 Notes":http://www.64notes.com ("source":https://github.com/64Notes/64notes.github.com) - Muti-blog site.
-* "King Sidharth":http//www.kingsidharth.com ("source":https://github.com/kingsidharth/kingsidharth.github.com) - Personal website of King Sidharth
+* "King Sidharth":http://www.kingsidharth.com ("source":https://github.com/kingsidharth/kingsidharth.github.com) - Personal website of King Sidharth
+* "Hackatron":http://hackatron.org ("source":https://github.com/hackatron/hackatron.github.com) - Hackatron team's blog, minimal, yellow, html5
