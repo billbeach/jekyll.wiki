@@ -11,7 +11,7 @@ Between the triple-dashed lines, you can set predefined variables (see below for
 
 *IMPORTANT! (Especially for Windows users)*
 
-When you use <code>UTF-8</code> encoding for your file, make sure that no <code>BOM</code> header chars exist in your file or everything will blow up!
+When you use <code>UTF-8</code> encoding for your file, make sure that no <code>BOM</code> header chars exist in your file or everything will blow up!  (Alternatively, you can run `chcp 65001` to set your codepage to UTF-8.  Note that there are issues with doing this in a batch file in Vista and earlier.)
 
 h2. Predefined Global Variables
 
