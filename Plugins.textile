@@ -260,3 +260,4 @@ There are a few useful, prebuilt plugins at the following locations:
 # "epub-jekyll":https://github.com/lmullen/epub-jekyll/ : A script (not quite a plugin) to generate an EPUB e-book from Jekyll posts and pages.
 # "jekyll-assets":https://github.com/ixti/jekyll-assets/ : Rails-alike assets pipelines for Jekyll
 # "jekyll-evernote_rss":https://github.com/fooforge/jekyll-evernote_rss : Plugin for public Evernote notebook integration
+# "Hierarchical Categories":https://github.com/KBalderson/Jekyll-Hierarchical-Categories" : Append a hierarchical list of categories and posts to the Site object
