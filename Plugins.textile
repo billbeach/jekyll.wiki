@@ -262,3 +262,4 @@ There are a few useful, prebuilt plugins at the following locations:
 # "jekyll-evernote_rss":https://github.com/fooforge/jekyll-evernote_rss : Plugin for public Evernote notebook integration
 # "Hierarchical Categories":https://github.com/KBalderson/Jekyll-Hierarchical-Categories : Append a hierarchical list of categories and posts to the Site object
 # "Time Ago In Words":https://github.com/stephenalexbrowne/liquid_time_ago_in_words : A filter for converting Time into a human-readable format, just like the helper method in rails by the same name.
+# "Jekyll Asset Pipeline":http://github.com/matthodan/jekyll-asset-pipeline : Powerful asset pipeline for Jekyll that collects, converts and compresses JavaScript and CSS assets
