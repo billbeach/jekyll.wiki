@@ -217,6 +217,7 @@ There are a few useful, prebuilt plugins at the following locations:
 # "jekyll-pagination":https://github.com/blackwinter/jekyll-pagination : Jekyll plugin to extend the pagination generator.
 # "jekyll-tagging":https://github.com/pattex/jekyll-tagging : Jekyll plugin to automatically generate a tag cloud and tag pages.
 # "Generate YouTube Embed (tag)":https://gist.github.com/1805814 by "joelverhagen":https://github.com/joelverhagen : Jekyll plugin which allows you to embed a YouTube video in your page with the YouTube ID. Optionally specify width and height dimensions. Like "oEmbed Tag" but just for YouTube.
+# "Lazy and responsive Youtube video":https://github.com/erossignon/jekyll-youtube-lazyloading :  a Jekill or Octopress plugin to embed YouTube video into your blog. Plugin has been optimized to delay the creation of <iframe>, allowing many embedded videos in a single page without performance lost.
 # "JSON Filter":https://gist.github.com/1850654 by "joelverhagen":https://github.com/joelverhagen : filter that takes input text and outputs it as JSON. Great for rendering JavaScript.
 # "jekyll-beastiepress":https://github.com/okeeblow/jekyll-beastiepress : FreeBSD utility tags for Jekyll sites.
 # "jsonball":https://gist.github.com/1895282 : reads json files and produces maps for use in jekylled files
