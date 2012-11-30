@@ -506,3 +506,4 @@ It's interesting to see what designs and features others have come up with. Link
 * "Svante Kvarnström":http://sjk.ankeborg.nu - Personal website and blog
 * "Jun's Blog":http://cnmahj.toolib.net ("source":https://github.com/cnmahj/cnmahj.github.com) - Personal blog. (中文)
 * "Donate to Barack Obama":https://contribute.barackobama.com ("details":http://kylerush.net/blog/meet-the-obama-campaigns-250-million-fundraising-platform/) - Fundraising site for the re-election campaign of Barack Obama
+* "Petru Madar":http://petrumadar.com ("source":https://github.com/petru/petrumadar.com) - Personal website. Jekyll + Twitter Bootstrap
