@@ -509,3 +509,4 @@ It's interesting to see what designs and features others have come up with. Link
 * "Petru Madar":http://petrumadar.com ("source":https://github.com/petru/petrumadar.com) - Personal website. Jekyll + Twitter Bootstrap
 * "Clojureworld by Harendra Pathak":http://clojureworld.com - Building Robust Systems with Clojure.
 * "Harendra Pathak":http://hpathak.in - Personal blog.
+* "Agile Stack":http://gary-rowe.com - Covering Dropwizard, Bitcoin and development techniques in Java.
