@@ -265,3 +265,4 @@ There are a few useful, prebuilt plugins at the following locations:
 # "Time Ago In Words":https://github.com/stephenalexbrowne/liquid_time_ago_in_words : A filter for converting Time into a human-readable format, just like the helper method in rails by the same name.
 # "Jekyll Asset Pipeline":http://github.com/matthodan/jekyll-asset-pipeline : Powerful asset pipeline for Jekyll that collects, converts and compresses JavaScript and CSS assets
 # "WP-to-Jekyll":https://github.com/gmgent/WP-to-jekyll : full conversion with WP-like stack - javascript search, auto archive and category pages, audio tag filter, even scripts to push to EC2 pretty easily. Also a rake task for deployment.
+# "jekyll-minibundle":https://github.com/tkareine/jekyll-minibundle : A minimalistic plugin for bundling and stamping assets, requiring only your bundling tool of choice, no other dependencies.
