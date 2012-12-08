@@ -42,6 +42,8 @@ h2. Rake
 
 Another way to deploy your jekyll site is to use rake, highline, and net-ssh. A more complex example that deals with multiple branches used in "gitready":https://github.com/gitready/gitready/blob/en/Rakefile.
 
+You can also deploy using a hybrid of Rake and rsync, using "this predefined rake task":https://github.com/KBalderson/Jekyll-Rake-RSync-Deploy
+
 h2. rsync
 
 Just generate the @_site@ and rsync it, e.g. with a @tasks/deploy@ "shell script":http://github.com/henrik/henrik.nyh.se/blob/master/tasks/deploy.
