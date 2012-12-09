@@ -510,3 +510,4 @@ It's interesting to see what designs and features others have come up with. Link
 * "Clojureworld by Harendra Pathak":http://clojureworld.com - Building Robust Systems with Clojure.
 * "Harendra Pathak":http://hpathak.in - Personal blog.
 * "Agile Stack":http://gary-rowe.com - Covering Dropwizard, Bitcoin and development techniques in Java.
+* "Matt's Blog":http://www.matthodan.com - Matt Hodan is an investor, entrepreneur and technologist. This is his blog.
