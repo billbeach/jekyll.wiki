@@ -511,3 +511,4 @@ It's interesting to see what designs and features others have come up with. Link
 * "Harendra Pathak":http://hpathak.in - Personal blog.
 * "Agile Stack":http://gary-rowe.com - Covering Dropwizard, Bitcoin and development techniques in Java.
 * "Matt's Blog":http://www.matthodan.com - Matt Hodan is an investor, entrepreneur and technologist. This is his blog.
+* "51Hosting Knowledge Base":http://kb.51hosting.com - Knowledge base for 51hosting.com (中文)
