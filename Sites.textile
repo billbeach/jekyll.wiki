@@ -512,3 +512,4 @@ It's interesting to see what designs and features others have come up with. Link
 * "Agile Stack":http://gary-rowe.com - Covering Dropwizard, Bitcoin and development techniques in Java.
 * "Matt's Blog":http://www.matthodan.com - Matt Hodan is an investor, entrepreneur and technologist. This is his blog.
 * "51Hosting Knowledge Base":http://kb.51hosting.com - Knowledge base for 51hosting.com (中文)
+* "Nikita Lebedev":http://nazz.me ("source":https://github.com/nazz-nazz/nazz-nazz.github.com) — Personal developer blog about html/css/js and ruby
