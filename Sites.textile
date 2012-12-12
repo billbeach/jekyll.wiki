@@ -117,7 +117,7 @@ It's interesting to see what designs and features others have come up with. Link
 * "Jim Myhrberg":http://jimeh.me/ ("source":http://github.com/jimeh/jimeh.me) - Personal site and blog, using two jekyll projects together. One for the site, and one for the blog. Building and deployment done via a few simple rake tasks.
 * "Sven Dahlstrand":http://svendahlstrand.se/ - Sven Dahlstrand’s personal blog in Swedish.
 * "skim":http://skim.la/ ("source":http://sl4m.github.com/) - Ruby, rails on windows environment.
-* "Zach Holman":http://zachholman.com/ ("source":http://github.com/holman/holman.github.com) - @holman blogs on Apple, Ruby, and startups. And bank robberies.
+* "Zach Holman":http://zachholman.com/ ("source":https://github.com/holman/left) - @holman blogs on Apple, Ruby, and startups. And bank robberies.
 * "MHFS":http://mhfs.com.br/ - Marcelo Silveira’s personal website/blog.
 * "Anti’s World":http://anti.cute-ninjas.com/ ("source":http://github.com/AndreasOM/anti.cute-ninjas.com) - @andreasOM is slowly importing 10 years worth of random blabbering to jekyll.
 * "GnuVision Blog":http://pramode.net/ - Pramode C.E’s personal website/blog.
