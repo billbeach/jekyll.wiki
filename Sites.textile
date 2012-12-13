@@ -514,4 +514,4 @@ It's interesting to see what designs and features others have come up with. Link
 * "51Hosting Knowledge Base":http://kb.51hosting.com - Knowledge base for 51hosting.com (中文)
 * "Nikita Lebedev":http://nazz.me ("source":https://github.com/nazz-nazz/nazz-nazz.github.com) — Personal developer blog about html/css/js and ruby (in russian)
 * "Reference Error":http://reference-error.org/ ("source":https://github.com/CMPITG/cmpitg.github.com) — cmpitg's personal web log about tech and open culture.
-* "Palak Mathur":http://palakmathur.github.com/ ("source":https://github.com/palakmathur/palakmathur.github.com/tree/source) - Personal site and blog and projects details.
+* "Palak Mathur":http://palakmathur.github.com/ ("source":https://github.com/palakmathur/palakmathur.github.com/) - Personal site and blog and projects details.
