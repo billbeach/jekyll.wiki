@@ -29,7 +29,7 @@ h2. Page
 | @page.categories@ | The list of categories to which this post belongs. Categories are derived from the directory structure above the ==_posts== directory. For example, a post at @/work/code/_posts/2008-12-24-closures.textile@ would have this field set to @['work', 'code']@. These can also be specified in the [[YAML Front Matter]] |
 | @page.tags@ | The list of tags to which this post belongs. These can be specified in the [[YAML Front Matter]] |
 | @page.next@ | The chronologically newer post |
-| @page.previous@ | The chronologicall older post |
+| @page.previous@ | The chronologically older post |
 
 Note: Any custom front matter that you specify will be available under @page@. For example, if you specify @custom_css: true@ in a page's front matter, that value will be available in templates as @page.custom_css@
 
