@@ -1,12 +1,11 @@
 It's interesting to see what designs and features others have come up with. Link to Jekyll-powered blogs and other sites here...
 
-* "Gaston Figueroa":http://gastonfig.com/ - Personal portfolio and blog
 * "Tom Preston-Werner":http://tom.preston-werner.com/ ("source":http://github.com/mojombo/mojombo.github.com)
+* "Litany Against Fear":http://litanyagainstfear.com/ ("source":https://github.com/qrush/qrush.github.com)
+* "Git Ready":http://gitready.com/ ("source":http://github.com/gitready/gitready)
 * "Koliseo Help Site":http://help.koliseo.com - Help site of a ticketing platform
 * "The Tuft & Needle Blog":http://blog.tuftandneedle.com/ - A publication about changing the world through better sleep.
 * "Zen Savona":http://zen.id.au/ ("source":https://github.com/zensavona/zensavona.github.com)
-* "Litany Against Fear":http://litanyagainstfear.com/ ("source":https://github.com/qrush/qrush.github.com)
-* "Git Ready":http://gitready.com/ ("source":http://github.com/gitready/gitready)
 * "GitWatcher Blog":http://gitwatcher.com/blog ("source":https://github.com/lgs/gitwatcher-blog) - The blog engine behind http://gitwatcher.com/blog 
 * "Bilal Hussain":http://bilalh.github.com/ ("source":https://github.com/Bilalh/bilalh.github.com/tree/source) - Personal site and blog and projects details.
 * "m8ck":http://m8ck.us.to ("source":https://github.com/m8ck/m8ck.github.com) - Blog about various topics, for example Apple, web development and much more. 
@@ -520,3 +519,4 @@ It's interesting to see what designs and features others have come up with. Link
 * "Anthony Ringoet":http://anthonyringoet.be - Web development blog.
 * "luoxin.net":http://luoxin.net - Personal site based on "octopress":https://github.com/imathis/octopress, and the theme is modified from "darkstripes":https://github.com/amelandri/darkstripes.
 * "五域通达":http://51hosting.com - XiangAo System Technology (Shanghai), Ltd. company site.
+* "Gaston Figueroa":http://gastonfig.com/ - Personal portfolio and blog
