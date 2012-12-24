@@ -439,7 +439,7 @@ h4. Jekyll sites without source
 * "Tuan Anh Tran":http://tuananh.us/ - Personal blog, web presence (a fork of "Julian Yap":http://julianyap.com/ with a theme, ported from Tumblr).
 * "onycloud.com":http://onycloud.com/ - onycloud company website, blog.
 * "chadround.co.uk":http://chadround.co.uk - Personal site and blog.
-* "BauCloud.com":http://www.baucloud.com/?pk_campaign=Github&pk_kwd=jekyll - Cloud computing for the construction management. Website hosted at github.
+* "BauCloud.com":http://www.baucloud.com/?utm_source=GitHub&utm_medium=Wiki&utm_campaign=Jekyll - Cloud computing for the construction management. Website hosted at github.
 * "Rodrigo Alves Vieira":http://www.rodrigoalvesvieira.com/ - Personal Blog.
 * "Prasanna N":http://www.nprasanna.com/ - Personal Blog (forked from "@holman":https://github.com/holman/holman.github.com).
 * "Philip Thrasher":http://philipthrasher.com/ - Personal blog.
