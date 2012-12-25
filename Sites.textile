@@ -2,6 +2,7 @@ It's interesting to see what designs and features others have come up with. Link
 
 h4. With Jekyll source
 * "Tom Preston-Werner":http://tom.preston-werner.com/ ("source":http://github.com/mojombo/mojombo.github.com)
+* "Brett Hardin":http://bretthard.in/ ("source":https://github.com/bhardin/bhardin.github.com) - Personal blog, theme made from scratch.
 * "Litany Against Fear":http://litanyagainstfear.com/ ("source":https://github.com/qrush/qrush.github.com)
 * "Git Ready":http://gitready.com/ ("source":http://github.com/gitready/gitready)
 * "Zen Savona":http://zen.id.au/ ("source":https://github.com/zensavona/zensavona.github.com)
@@ -354,7 +355,6 @@ h4. Jekyll sites without source
 * "Koliseo Help Site":http://help.koliseo.com - Help site of a ticketing platform
 * "The Tuft & Needle Blog":http://blog.tuftandneedle.com/ - A publication about changing the world through better sleep.
 * "Corey Smith":http://www.coreynsmith.com/ - Personal blog, made with Octopress.
-* "Brett Hardin":http://bretthard.in/ - Personal blog, theme made from scratch.
 * "tychoish":http://www.tychoish.com/ - Large scale Jekyll site, based on metajack.im's fork, and using themes from Mark Reid's site (with a few modifications). 1300+ entries. 
 * "Basil Shkara":http://oiledmachine.com/posts - Running Jekyll with a tag structure.
 * "Jens Neuhalfen":http://neuhalfen.name/
