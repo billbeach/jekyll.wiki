@@ -525,3 +525,4 @@ h4. Jekyll sites without source
 * "luoxin.net":http://luoxin.net - Personal site based on "octopress":https://github.com/imathis/octopress, and the theme is modified from "darkstripes":https://github.com/amelandri/darkstripes.
 * "五域通达":http://51hosting.com - XiangAo System Technology (Shanghai), Ltd. company site.
 * "Gaston Figueroa":http://gastonfig.com/ - Personal portfolio and blog
+* "Trường TX":http:tommytxtruong.github.com/ - Personal blog
