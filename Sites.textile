@@ -349,4 +349,4 @@ It's interesting to see what designs and features others have come up with. Link
 * "Madhur@Web:~# :(){ :|: & };":http://madhur.github.com/ ("source":https://github.com/madhur/madhur.github.com) - Personal / technology / coding blog by Madhur.
 * "Trường TX":http:tommytxtruong.github.com/ ("source":https://github.com/tommytxtruong/tommytxtruong.github.com) - Personal blog
 * "Ronan Berder":http://teddy.fr/ ("source":http://github.com/hunvreus/hunvreus.github.com)
-* "Sal Gentile":http://gnt.uni.me/ ("source":https://github.com/SalvoGentile/salvogentile.github.com)
+* "Sal Gentile":http://gnt.uni.me/ ("source":https://github.com/SalvoGentile/salvogentile.github.com) - Personal blog
