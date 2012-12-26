@@ -1,4 +1,4 @@
-It's interesting to see what designs and features others have come up with. Link to Jekyll-powered blogs and other sites here...
+It's interesting to see what designs and features others have come up with. Link to Jekyll-powered blogs and other sites here. Follow your link with a link to the source of the blog, or it will be removed. This page is about learning from the source of others' blogs.
 
 h4. With Jekyll source
 * "Tom Preston-Werner":http://tom.preston-werner.com/ ("source":http://github.com/mojombo/mojombo.github.com)
