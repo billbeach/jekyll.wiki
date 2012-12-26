@@ -45,7 +45,6 @@ It's interesting to see what designs and features others have come up with. Link
 * "Brandon Mathis":http://brandonmathis.com/ ("source":http://github.com/imathis/design-enthusiast/ using "Octopress blogging framework":http://github.com/imathis/octopress) - Personal blog on interactive design and my work portfolio.
 * "80KV":http://80kv.com/ ("source":http://github.com/crossblaim/80kv-jekyll/tree/master) - Personal blog of Claudio Perez Gamayo, english and spanish.
 * "George Ornbo":http://shapeshed.github.com/ ("source":http://github.com/shapeshed/shapeshed.github.com/) - An experimental site for George Ornbo’s open source code using HTML5, CSS3 and JSON. Integrates with Lighthouse for ticketing.
-* "BinaryAge":http://binaryage.com/ - Various open-source tools for web developers (uses submodules for shared content).
 * "Ali Polatel":http://alip.github.com/ ("source":http://github.com/alip/alip.github.com/tree/master)
 * "Under the hat, a weblog written by 10to1":http://blog.10to1.be ("source":http://github.com/10to1/10to1.github.com)
 * "Dmitry Belitsky":http://belitsky.info/ ("source":http://github.com/dab/belitsky.info/tree/master) - Worked on Jekyll with Compass.
@@ -87,7 +86,6 @@ It's interesting to see what designs and features others have come up with. Link
 * "Zach Holman":http://zachholman.com/ ("source":https://github.com/holman/left) - @holman blogs on Apple, Ruby, and startups. And bank robberies.
 * "Anti’s World":http://anti.cute-ninjas.com/ ("source":http://github.com/AndreasOM/anti.cute-ninjas.com) - @andreasOM is slowly importing 10 years worth of random blabbering to jekyll.
 * "Sideburns.eu":http://www.sideburns.eu/ ("source":http://github.com/julienXX/Sideburns.eu) - @julienXX blog on Ruby, NoSQL and random whatnot.
-* "Study Deutsch":http://studydeutsch.com/ - Resources to teach yourself German.
 * "27smiles":http://27smiles.com/ ("source":http://github.com/RichGuk/27smiles and "fork":http://github.com/RichGuk/jekyll) - Personal blog of @RichGuk.
 * "Ryan Clough":http://becomingaweso.me/ ("source":http://github.com/RyanCacophony/becomingaweso.me) - Personal Website and blog of Ryan Clough (on code, linux, music, and dance).
 * "Andrew Heiss":http://www.andrewheiss.com/ ("source":http://github.com/andrewheiss/ah-jekyll / "Jekyll fork":http://github.com/andrewheiss/jekyll) - Custom fork that allows for custom Ruby filters in /_lib/, making tag pages simple. Also has support for caching Pygments.Uses a rakefile for deploying and building.
@@ -155,7 +153,6 @@ It's interesting to see what designs and features others have come up with. Link
 * "Adam Coffman":http://thecoffman.com/ ("source":https://github.com/thecoffman/thecoffman.github.com) - Personal and technical blog.
 * "Sparanoid":http://sparanoid.com/ ("source":https://github.com/sparanoid/sparanoid.com) - Tunghsiao Liu (劉通曉) personal blog about web designs, freehand drawings and other interesting gadgets.
 * "Kw’s Blog":http://kwpolska.co.cc/ ("source":https://github.com/Kwpolska/kwsblog) - The weblog of a Pole.
-* "AtlasHost techblog":http://blog.atlashost.eu/ - On JIRA, Java, FreeBSD and open source.
 * "Gonzalo Rodríguez":http://nerian.es ("source":https://github.com/Nerian/nerian.github.com) - Freelance Ruby Developer.
 * "Coffee Comrade":http://coffeecomrade.com/ ("source":https://github.com/haircut/coffeecomrade.com) - Coffee reviews, tasting notes and commentary.
 * "Exolucere":http://exolucere.ca/ ("source":https://github.com/robru/robru.github.com) - Robert Park's photography portfolio.
