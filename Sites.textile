@@ -350,3 +350,4 @@ It's interesting to see what designs and features others have come up with. Link
 * "I'm a geek":http:tommytxtruong.github.com/ ("source":https://github.com/tommytxtruong/tommytxtruong.github.com) - Personal blog
 * "Ronan Berder":http://teddy.fr/ ("source":http://github.com/hunvreus/hunvreus.github.com)
 * "Sal Gentile":http://gnt.uni.me/ ("source":https://github.com/SalvoGentile/salvogentile.github.com) - Personal blog
+* "WeedyGarden":http://weedygarden.net/ ("source":https://github.com/erunyon/erunyon.github.com) - Blogging about web development by Erik Runyon
