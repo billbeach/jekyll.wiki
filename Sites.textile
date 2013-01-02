@@ -352,3 +352,4 @@ It's interesting to see what designs and features others have come up with. Link
 * "Sal Gentile":http://gnt.uni.me/ ("source":https://github.com/SalvoGentile/salvogentile.github.com) - Personal blog
 * "WeedyGarden":http://weedygarden.net/ ("source":https://github.com/erunyon/erunyon.github.com) - Blogging about web development by Erik Runyon
 * "Blind Alley Graffiti":http://darylyeo.com ("source":https://github.com/jianxioy/jianxioy.github.com) - Daryl Yeo's personal blog
+* "Marc-O. Ricard":http://ricardmo.github.com/("source":https://github.com/ricardmo/ricardmo.github.com) - Marc-Olivier Ricard's personal blog
