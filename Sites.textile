@@ -1,7 +1,6 @@
 It's interesting to see what designs and features others have come up with. Link to Jekyll-powered blogs and other sites here. Follow your link with a link to the source of the blog, or it will be removed. This page is about learning from the source of others' blogs.
 
 * "Tom Preston-Werner":http://tom.preston-werner.com/ ("source":http://github.com/mojombo/mojombo.github.com)
-* "Brett Hardin":http://bretthard.in/ ("source":https://github.com/bhardin/bhardin.github.com) - Personal blog, theme made from scratch.
 * "Litany Against Fear":http://litanyagainstfear.com/ ("source":https://github.com/qrush/qrush.github.com)
 * "Git Ready":http://gitready.com/ ("source":http://github.com/gitready/gitready)
 * "Zen Savona":http://zen.id.au/ ("source":https://github.com/zensavona/zensavona.github.com)
@@ -354,3 +353,4 @@ It's interesting to see what designs and features others have come up with. Link
 * "Blind Alley Graffiti":http://darylyeo.com ("source":https://github.com/jianxioy/jianxioy.github.com) - Daryl Yeo's personal blog
 * "Marc-O. Ricard":http://ricardmo.github.com/("source":https://github.com/ricardmo/ricardmo.github.com) - Marc-Olivier Ricard's personal blog
 * "Alessandro Di Martino":http://alessandrodimartino.com/ ("source":https://github.com/zeis/zeis.github.com) - Personal blog. Easy forkable and reusable Jekyll theme.
+* "Brett Hardin":http://bretthard.in/ ("source":https://github.com/bhardin/bhardin.github.com) - Personal blog, theme made from scratch.
