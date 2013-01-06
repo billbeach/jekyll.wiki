@@ -1,6 +1,6 @@
 *Jekyll* is a simple, blog aware, static site generator. 
 
-It takes a template directory (representing the raw form of a website), runs it through "Markdown":http://daringfireball.net/projects/markdown or "Textile":https://en.wikipedia.org/wiki/Textile_%28markup_language%29 and "Liquid":https://github.com/Shopify/liquid converters, and produces a static website suitable for any web server. 
+It takes a template directory (representing the raw form of a website), runs it through "Markdown":http://daringfireball.net/projects/markdown or "Textile":https://en.wikiped[Personel sağlık](http://www.sagliktanhaber.com)ia.org/wiki/Textile_%28markup_language%29 and "Liquid":https://github.com/Shopify/liquid converters, and produces a static website suitable for any web server. 
 
 Jekyll is also the engine behind "GitHub Pages":http://pages.github.com, which you can use to host a blog or repository page on GitHub.  See "Using Jekyll with Pages":https://help.github.com/articles/using-jekyll-with-pages.
 
