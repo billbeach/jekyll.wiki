@@ -357,3 +357,4 @@ It's interesting to see what designs and features others have come up with. Link
 * "Brett Hardin":http://bretthard.in/ ("source":https://github.com/bhardin/bhardin.github.com) - Personal blog, theme made from scratch.
 * "Adam Ralph":http://www.adamralph.com/ ("source":https://github.com/adamralph/adamralph.github.com) - Personal blog using Twitter bootstrap and a metro theme from Bootswatch.
 * "Thibault Laurens":http://thibaultlaurens.github.com/ ("source":https://github.com/ThibaultLaurens/thibaultlaurens.github.com) - Personal blog
+* "Vic Vijayakumar":http://vicvijayakumar.com/ ("source":https://github.com/needcaffeine/vicvijayakumar.com) - An experiment in documentation, using Initializr and Twitter Bootstrap.
