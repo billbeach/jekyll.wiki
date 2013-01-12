@@ -353,7 +353,7 @@ It's interesting to see what designs and features others have come up with. Link
 * "Sal Gentile":http://gnt.uni.me/ ("source":https://github.com/SalvoGentile/salvogentile.github.com) - Personal blog
 * "WeedyGarden":http://weedygarden.net/ ("source":https://github.com/erunyon/erunyon.github.com) - Blogging about web development by Erik Runyon
 * "Blind Alley Graffiti":http://darylyeo.com ("source":https://github.com/jianxioy/jianxioy.github.com) - Daryl Yeo's personal blog
-* "Marc-O. Ricard":http://ricardmo.github.com/("source":https://github.com/ricardmo/ricardmo.github.com) - Marc-Olivier Ricard's personal blog
+* "Fanfare Fantastique":http://fanfarefantastique.com/ ("source":https://github.com/ricardmo/ricardmo.github.com) - Marc-Olivier Ricard's personal blog
 * "Alessandro Di Martino":http://alessandrodimartino.com/ ("source":https://github.com/zeis/zeis.github.com) - Personal blog. Easy forkable and reusable Jekyll theme.
 * "Brett Hardin":http://bretthard.in/ ("source":https://github.com/bhardin/bhardin.github.com) - Personal blog, theme made from scratch.
 * "Adam Ralph":http://www.adamralph.com/ ("source":https://github.com/adamralph/adamralph.github.com) - Personal blog using Twitter bootstrap and a metro theme from Bootswatch.
