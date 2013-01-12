@@ -361,3 +361,4 @@ It's interesting to see what designs and features others have come up with. Link
 * "Dylan Vassallo":http://dylanv.org/ ("source":https://github.com/dylanvee/dylanvee.github.com) - Personal blog
 * "51hosting Knowledge Base":http://kb.51hosting.com ("source":https://github.com/naokij/kb.51hosting.com) - Knowledge base for 51hosting.com
 * "傅唯一的日志":http://onlyfu.github.com/logs ("source":https://github.com/onlyfu/logs) - Personal blog. (Simplified Chinese, 简体中文)
+* "柏栗赋":http://blv.im/ ("source":https://github.com/blvz/blvz.github.com) - Personal Simplified Chinese blog.
