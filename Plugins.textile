@@ -269,3 +269,4 @@ There are a few useful, prebuilt plugins at the following locations:
 # "jekyll_zeit":https://github.com/matthiasbeyer/jekyll_zeit : A plugin for including content from german newspaper "Die Zeit"/"Zeit online"
 # "gallery":https://github.com/avillafiorita/gallery : a script (not quite a plugin) to generate a photo gallery
 # "jekyll-swfobject":https://github.com/sectore/jekyll-swfobject : A plugin for embedding Flash files (*.swf) by using "SWFObject":http://code.google.com/p/swfobject/
+# "RSS Feed Relative URLs to Absolute filter":https://github.com/jessecrouch/jekyll-rss-absolute-urls : A plugin that converts relative URLs to absolute ones in href and src attributes.  For RSS feeds.
