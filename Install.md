@@ -4,7 +4,7 @@ The best way to install Jekyll is via RubyGems:
 
     gem install jekyll
 
-Jekyll requires the gems `directory_watcher`, `liquid`, `open4`, `maruku` and `classifier`. These are automatically installed by the gem install command.
+Jekyll requires the gems `directory_watcher`, `liquid`, `maruku` and `classifier`. These are automatically installed by the gem install command.
 
 If you encounter errors during gem installation, you may need to install the header files for compiling extension modules for ruby 1.9.1. This can be done on Debian systems by:
 
