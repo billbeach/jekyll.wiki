@@ -367,3 +367,4 @@ It's interesting to see what designs and features others have come up with. Link
 * "The Escaped":http://descaped.com/ ("source":https://github.com/theescaped/theescaped.github.com) - A Moroccan English based opinion site focusing on entrepreneurship, politics, and education.
 * "Jacques BH":http://jacques.sh/ ("source":https://github.com/jacquesbh/jacquesbh.github.com) - The blog of a Magento certified developer (french)
 * "wlair.us.to Blog":http://wlair.us.to/blog/ ("source":https://github.com/woddfellow2/wlblog) - Personal blog
+* "Tech Tak":http://tim.everyday-cn.com ("source":https://github.com/tim-tang/tim-tang.github.com) - Personal tech blog(Ruby|ROR|Vim|Mac|Linux).
