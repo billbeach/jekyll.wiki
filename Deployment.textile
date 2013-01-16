@@ -27,7 +27,9 @@ TMP_GIT_CLONE=$HOME/tmp/myrepo
 PUBLIC_WWW=/var/www/myrepo
 
 git clone $GIT_REPO $TMP_GIT_CLONE
+cd $TMP_GIT_CLONE
 jekyll --no-auto $TMP_GIT_CLONE $PUBLIC_WWW
+cd $HOME
 rm -Rf $TMP_GIT_CLONE
 exit
 </code></pre>
