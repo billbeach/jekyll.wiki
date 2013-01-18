@@ -12,7 +12,6 @@ It's interesting to see what designs and features others have come up with. Link
 * "Richard Huang":http://www.huangzhimin.com/ ("source":https://github.com/flyerhzm/flyerhzm.github.com) - Blog about ruby/rails and other web develop technology.
 * "Michael Ebens":http://nova-fusion.com/ ("source":http://github.com/BlackBulletIV/blackbulletiv.github.com) - Personal site with a tech blog on various topics, usually related to programming and web development, pages for Michael's projects, and other pages. Check out the source, it's got a lot in it.
 * "Carl Boettiger's lab notebook":http://carlboettiger.info ("source":http://github.com/cboettig/labnotebook) with pandoc markdown, solarized colors, MathJax equations, & statically built feeds from twitter, github, & mendeley.
-* "devsundar":http://devsundar.github.com/ ("source":http://github.com/devsundar/devsundar.github.com)
 * "metajack.im":http://metajack.im/ ("source":http://github.com/metajack/metajack.im / "Jekyll fork":http://github.com/metajack/jekyll) - Custom fork with support for times, archives, custom script output etc. Tags implemented with Google search.
 * "Hop.ie":http://hop.ie/ ("source":https://github.com/donovanh/donovanh.github.com) - Blog about front-end development, Sinatra and Javascript.
 * "Julian Yap":http://julianyap.com/?pk_campaign=github ("source":https://github.com/jyap808/jyap808.github.com) - Personal blog and web site. Theme is based off of and customized from Tom Preston-Werner's.
@@ -24,7 +23,6 @@ It's interesting to see what designs and features others have come up with. Link
 * "My Thoughts Are Yours":http://mythoughtsareyours.yolk.cc/ ("source":http://github.com/yyolk/mythoughtsareyours) - My Thoughts Are Yours - a project by "YOLK":http://yolk.cc/.
 * "Rails Developer London":http://www.jackkinsella.ie/ ("source":https://github.com/jackkinsella/Personal-Site-of-Jack-Kinsella) - Heroku ready and search engine optimised portfolio site and blog of Jack Kinsella.
 * "Tagaholic":http://tagaholic.me/ ("source":http://github.com/cldwalker/cldwalker.github.com) - Machine tags and js are used to organize posts and calculate related posts.
-* "Kismetik Interactive":http://www.kismetik.com/ ("source":http://github.com/spo11/kismetik-jekyll) - Jekyll-managed site deployed on Amazon S3 with tag pages, pagination, custom layouts.
 * "favrik.com":http://favrik.com/ ("source":http://github.com/favrik/favrik.com/)
 * "Mark Reid":http://mark.reid.name/ ("source":http://github.com/mreid/mark.reid.name/tree) - Jekyll used as CMS for personal site and running two blogs: "Inductio Ex Machina":http://mark.reid.name/iem/ (machine learning research) and "Structure & Process":http://mark.reid.name/sap/ (programming).
 * "Cyborg Institute":http://www.cyborginstitute.com/ ("source":http://cyborginstitute.net/git/?p=cyborginstitute.com.git;a=summary) - Uses Jekyll to power the whole site (save the wiki). Uses the same version of the code as tychoish, above. 
@@ -34,7 +32,6 @@ It's interesting to see what designs and features others have come up with. Link
 * "PseudoWeb.Net":http://pseudoweb.net/ ("source":http://github.com/icco/pseudoweb)
 * "Tate Johnson":http://tatey.com/ ("source":http://github.com/tatey/tatey.com/)
 * "zegoggl.es":http://zegoggl.es ("source":http://github.com/jberkel/zegoggl.es  / "Jekyll fork":http://github.com/jberkel/jekyll/) - Based on Henrik's "fork":http://github.com/henrik/jekyll and "blog":http://henrik.nyh.se/.
-* "Noah Watkins":http://noahdesu.com/ ("source":https://github.com/noahdesu/noahdesu.github.com) - Personal/academic blog.
 * "Uberobert":http://www.uberobert.com ("source":https://github.com/rbirnie/uberobert.com) - My blog, using twitter bootstrap.
 * "Crantastic Blog":http://blog.crantastic.org/ ("source":http://github.com/hadley/crantastic/tree/gh-pages)
 * "Tom Ward":http://tomafro.net/ ("source":http://github.com/tomafro/tomafro.net) - Fully featured blog using a Rakefile to generate index pages (of tags, years and months), custom tags to help display posts, and capistrano to publish.
@@ -79,14 +76,12 @@ It's interesting to see what designs and features others have come up with. Link
 * "Jesse Storimer’s Bloggings":http://jstorimer.com/ ("source":http://github.com/jstorimer/jstorimer.com) - Tech Blog.
 * "Jekyll + 960.gs":http://code.btbytes.com/jekyll_960/index.html ("source":http://github.com/btbytes/jekyll_960) - 960.gs based template for Jekyll. Uses good default fonts (Inconsolata for monospace and Droid for headings).
 * "Datakrup.com":http://www.datakrup.com/ - Ferhat Ziba’s personal blog ("source":http://github.com/fero46/datakrup.com) - Theme inspired by textmate theme ‘midnight’.
-* "dumb-bunny.com":http://www.dumb-bunny.com/ ("source":http://github.com/pui/pui.github.com) - Erica Kwan’s personal blog.
 * "Christopher Sexton":http://fuzzymonk.com/ ("source":http://github.com/csexton/bai_si_bu_jie)
 * "Codeography.com":http://codeography.com/ ("source":http://github.com/csexton/csexton.github.com)
 * "Jim Myhrberg":http://jimeh.me/ ("source":http://github.com/jimeh/jimeh.me) - Personal site and blog, using two jekyll projects together. One for the site, and one for the blog. Building and deployment done via a few simple rake tasks.
 * "skim":http://skim.la/ ("source":http://sl4m.github.com/) - Ruby, rails on windows environment.
 * "Zach Holman":http://zachholman.com/ ("source":https://github.com/holman/left) - @holman blogs on Apple, Ruby, and startups. And bank robberies.
 * "Anti’s World":http://anti.cute-ninjas.com/ ("source":http://github.com/AndreasOM/anti.cute-ninjas.com) - @andreasOM is slowly importing 10 years worth of random blabbering to jekyll.
-* "Sideburns.eu":http://www.sideburns.eu/ ("source":http://github.com/julienXX/Sideburns.eu) - @julienXX blog on Ruby, NoSQL and random whatnot.
 * "27smiles":http://27smiles.com/ ("source":http://github.com/RichGuk/27smiles and "fork":http://github.com/RichGuk/jekyll) - Personal blog of @RichGuk.
 * "Ryan Clough":http://becomingaweso.me/ ("source":http://github.com/RyanCacophony/becomingaweso.me) - Personal Website and blog of Ryan Clough (on code, linux, music, and dance).
 * "Andrew Heiss":http://www.andrewheiss.com/ ("source":http://github.com/andrewheiss/ah-jekyll / "Jekyll fork":http://github.com/andrewheiss/jekyll) - Custom fork that allows for custom Ruby filters in /_lib/, making tag pages simple. Also has support for caching Pygments.Uses a rakefile for deploying and building.
@@ -109,7 +104,6 @@ It's interesting to see what designs and features others have come up with. Link
 * "Michael Monteleone":http://michaelmonteleone.net/  ("source":http://github.com/mmonteleone/michaelmonteleone.net) - Personal site of Michael Monteleone, standing on all kinds of shoulders of jekyll giants.
 * "dhatNyeng blog":http://alinux.web.id ("source":http://github.com/alinuxwebid/alinuxwebid.github.com) - Personal blog of @alinuxwebid - based on Ascarter's "fork":http://github.com/ascarter/ascarter.github.com/.
 * "Mihail Szabolcs":http://szabster.net/ ("source":http://github.com/icebreaker/icebreaker.github.com)
-* "Harlan T Wood":http://www.harlantwood.net/ - Enlightened technology, spiritual transhumanism, open source screenplays...
 * "Lake Denman":http://lakedenman.com/ ("source":http://github.com/ldenman/lakedenman.com)
 * "Ben Hoskings":http://benhoskin.gs/ ("source":http://github.com/benhoskings/benhoskin.gs)
 * "Atompad":http://atompad.com/ ("source":http://github.com/johnantoni/johnantoni.github.com) - Based on mojombo's site, slowly adding to it other stuff, ported from red91.com.
@@ -170,11 +164,9 @@ It's interesting to see what designs and features others have come up with. Link
 * "Rioki's Corner":http://www.rioki.org/ ("source":https://github.com/rioki/www.rioki.org) - Sean "Rioki" Farrell's personal website and blog.
 * "music-as-data":http://mad.emotionull.com/ ("source":https://github.com/jonromero/music-as-data) - Website of the M.A.D. project, music generation in Clojure.
 * "A Day Without Chocolate":http://blog.hardikr.com/ ("source":https://github.com/hardikr/hardikr.github.com) - Personal Blog.
-* "Jisedai 次世代":http://jisedai.heroku.com/ ("source":https://github.com/Vayn/vayn.github.com) - Personal Blog.
 * "atomicules.co.uk":http://atomicules.co.uk/ ("source":https://github.com/atomicules/atomicules.github.com) - Personal Blog, with Tumblr-inspired post types and archive page. Uses default Jekyll on Github Pages.
 * "Stefano Verna":http://stefanoverna.com/ ("source":https://github.com/stefanoverna/stefanoverna.com) - Personal blog.
 * "Philippe Mongeau":http://phmongeau.github.com/ ("source":https://github.com/phmongeau/phmongeau.github.com) - Personal Blog and portfolio.
-* "Robert Seaton":http://www.rs.io ("source":https://github.com/robertseaton/rs.io) - Archive of written works.
 * "Kinnetica":http://www.kinnetica.com/ ("source":https://github.com/kinnetica/kinnetica.com) - Michael Levin's personal website and blog about web development.
 * "spoonfullofpoo.com":http://www.spoonfullofpoo.com/ ("source":https://github.com/kenmickles/spoonfullofpoo.com) - spoonfullofpoo.com produces lo-fi Internet TV for the discerning viewer. Jekyll produces our blog.
 * "The Setup":http://usesthis.com/ ("source":http://github.com/waferbaby/usesthis/) - A bunch of nerdy interviews.
@@ -218,7 +210,6 @@ It's interesting to see what designs and features others have come up with. Link
 * "Ellis Berner":http://ellisberner.com/ ("source":https://github.com/maletor/maletor.github.com) - Blog and portfolio.
 * "DirectStupid.net":http://directstupid.net("source":https://github.com/hongguang/hongguang.github.com) - A chemist thinks in open.
 * "danielsmiller.com":http://www.danielsmiller.com("source":https://github.com/jazzdan/danielsmiller.com) - Dan Miller's personal blog (modified from "Jekyll Skeleton":https://github.com/jeherve/jekyll-skeleton).
-* "The Setup":http://www.usesthis.com/ ("source":http://www.github.com/waferbaby/usesthis/) - Nerdy interviews with nerds to like to nerd it up nerdily.
 * "Fuse4X":http://fuse4x.org/ ("source":https://github.com/fuse4x/fuse4x.github.com) - Fuse API implementation for MacOSX.
 * "ArunRocks":http://arunrocks.com/ ("source":https://github.com/arocks/arunrocks) - Arun Ravindran's personal blog using tags for related pages.
 * "Jigar Patel":http://jigarpatel.in ("source":http://github.com/jagira/jagira.github.com) - Personal blog.
@@ -230,8 +221,7 @@ It's interesting to see what designs and features others have come up with. Link
 * "OpenideaL":http://www.openidealapp.com/ ("sorce":https://github.com/linnovate/openidealapp/tree/gh-pages) - Landing page of OpenideaL - an open source idea management system, powered on Drupal 7.
 * "abhidsm":http://abhidsm.github.com/ ("source":https://github.com/abhidsm/abhidsm.github.com) - Personal Blog.
 * "alt.pathawks.com":http://alt.pathawks.com/ ("source":https://github.com/pathawks/pathawks.github.com) - Personal blog. Hosted on GitHub. Pure Jekyll with custom template.
-* "MoveToArctic.com":http://movetoarctic.com/ ("source":https://github.com/kevinrenskers/movetoarctic.com/tree/gh-pages) - Personal blog about life in Iceland. Hosted on GitHub. Built with Bootstrap and Less.
-* "The Arcanaeum":http://www.arcanaeum.com/ ("source":https://github.com/spilth/arcanaeum) - The Arcanaeum contains all the books of Skyrim in a simple, clean format for easy reading on your iPad, iPhone, Android devices and laptop.
+iPhone, Android devices and laptop.
 * "Minimalist theme":http://stephan83.github.com/ ("source":https://github.com/stephan83/stephan83.github.com / "instructions":http://stephan83.github.com/12-07-2011/use-this-theme-on-github.html)
 * "Alexcp.com":http://alexcp.com/ ("source":https://github.com/alexcp/alexcp-blog) - Personal Blog.
 * Flatterline ("source":https://github.com/flatterline/flatterline.com) - A "Ruby on Rails development company":http://flatterline.com/ website and blog. Includes a few custom "Jekyll plugins":https://github.com/flatterline/jekyll-plugins written specifically for company websites (e.g., project portfolio, team page, etc.).
@@ -275,8 +265,6 @@ It's interesting to see what designs and features others have come up with. Link
 * "Amir Chaudhry":http://amirchaudhry.com/ ("source":https://github.com/amirmc/amirmc.github.com) - Personal Blog exported from Posterous and using Jekyll Bootstrap and (customised) Twitter Bootstrap theme. Included AddThis sharing buttons for posts.
 * "Xiaodong Xu":http://toy.linuxtoy.org/ ("source":https://github.com/xuxiaodong/xuxiaodong.github.com) - About Linux, Perl, Ruby and more.
 * "Mijndert Stuij":http://mijndertstuij.nl ("source":https://github.com/mijndert/mijndertstuij.nl) - Personal blog featuring various articles for sysadmins and people alike.
-* "PiZn":http://www.pizn.me/ ("source":https://github.com/pizn/pizn.github.com) - This blog use for fast recording my work, learning and life. 用来快速记录工作，学习，生活的一点一滴 
-* "Ivaylo Kuzev":http://ivo.tehif.eu ("source":https://github.com/ivoarch/ivoarch.github.com) - Sourcecode of my weblog (Bulgarian).
 * "Mort | Looking Glass":http://www.soimort.org/ ("source":https://github.com/soimort/soimort.github.com) - Personal website and blog.
 * "Giant Robot Battle":http://giantrobotbattle.com/ ("source":https://github.com/jwwest/jwwest.github.com) - Articles about bootstrapping startup companies.
 * "Paul W. Rankin's Website":http://www.paulrankinwebsite.com/ ("source":http://github.com/rnkn/rnkn.github.com) - Filmmaking portfolio.
@@ -296,8 +284,6 @@ It's interesting to see what designs and features others have come up with. Link
 * "Gopal Venkatesan":http://blog.g13n.me/ - Technology blog using HTML5/CSS3 ("source":https://github.com/g13n/g13n.github.com.git)
 * "Juan de Bravo":http://www.juandebravo.com ("source":https://www.github.com/juandebravo/juandebravo.github.com) - Personal tech blog.
 * "hzmook":http://hzmook.github.com/ ("source":https://github.com/hzmook/hzmook.github.com) - Personal blog(Chinese，中文).
-* "Tim Marinin":http://tim.tom.ru ("source":https://github.com/booley/booley.github.com) — personal blog (Russian)
-* "Crhis.org":http://crhis.org/ ("source":https://github.com/Crhistoph/crhis.org) - Personal blog.
 * "Sandeep Ravichandran":http://sandeepravi.github.com/ ("source":https://github.com/sandeepravi/sandeepravi.github.com) - Personal blog on Ruby, Rails, Best practices while coding & other geeky things.
 * "Mike Adolphs":http://fooforge.com ("source":https://github.com/fooforge/fooforge.com) - Portfolio of an infrastructure guy
 * "Geography AS Notes":http://geographyas.info ("source":httpshttps://github.com/alexjohnj/geographyas) - A revision website/backup of my notes for students studying Geography in the UK. 
@@ -306,7 +292,7 @@ It's interesting to see what designs and features others have come up with. Link
 * "Eddie Hedges":http://edhedges.com ("source":https://github.com/edhedges/edhedges.github.com/tree/dev) - Personal website
 * "Erik Eng":http://erikeng.se/ ("source":http://github.com/ptz0n/ptz0n.github.com) - Personal site and blog
 * "Sina Samavati":http://s1n4.com/ ("source":https://github.com/s1n4/s1n4.github.com) - Personal blog
-* "Roland Yonaba":http:yonaba.github.com/ ("source":https://github.com/Yonaba/yonaba.github.com)  - Development and Personal website
+* "Roland Yonaba":http://yonaba.github.com/ ("source":https://github.com/Yonaba/yonaba.github.com)  - Development and Personal website
 * "Alex Holmes":http://grepalex.com ("source":https://github.com/alexholmes/blog)
 * "Zumba Engineering":http://engineering.zumba.com ("source":https://github.com/zumba/zumba.github.com) - Department site/blog about technology
 * "Leandro Facchinetti":http://leafac.com ("source":https://github.com/leafac/leafac.github.com) - Personal site and blog
@@ -329,7 +315,6 @@ It's interesting to see what designs and features others have come up with. Link
 * "RHoK Trento":http://ict4g.github.com/rhok-trento/ ("source":https://github.com/ict4g/rhok-trento/) - Information about RHoK Trento
 * "Alex Bian":http://dbian.github.com ("source":https://github.com/dbian/dbian.github.com) - My personal blog, in Chinese.
 * "ixti's personal scratchpad":http://ixti.net/ ("source":https://github.com/ixti/ixti.github.com) - Personal blog
-* "Pedro Fernandes":http://neuralshock.github.com ("source":https://github.com/neuralshock/neuralshock.github.com) - personal site
 * "Patrik Wibron":http://patrikwibron.se/ ("source":http://github.com/patrikwibron/patrikwibron.github.com) - Personal frontend blog
 * "James Chevalier":http://blog.jameschevalier.us ("source":https://github.com/JamesChevalier/blog.jameschevalier.us) - Personal blog
 * "Leon Radley":http://leon.radley.se ("source":https://github.com/leon/leon.github.com) - Personal blog, using github pages, less, tag cloud, custom sitemap and more.
@@ -348,7 +333,7 @@ It's interesting to see what designs and features others have come up with. Link
 * "Palak Mathur":http://palakmathur.github.com/ ("source":https://github.com/palakmathur/palakmathur.github.com/) - Personal site and blog and projects details.
 * "Piotr Sarnacki":http://piotrsarnacki.com/ ("source":http://github.com/drogus/drogus.github.com) - Blog of Piotr Sarnacki
 * "Madhur@Web:~# :(){ :|: & };":http://madhur.github.com/ ("source":https://github.com/madhur/madhur.github.com) - Personal / technology / coding blog by Madhur.
-* "Funky Nerdy":http:tommytxtruong.github.com/ ("source":https://github.com/tommytxtruong/tommytxtruong.github.com) - Personal blog
+* "Funky Nerdy":http://tommytxtruong.github.com/ ("source":https://github.com/tommytxtruong/tommytxtruong.github.com) - Personal blog
 * "Ronan Berder":http://teddy.fr/ ("source":http://github.com/hunvreus/hunvreus.github.com)
 * "Sal Gentile":http://gnt.uni.me/ ("source":https://github.com/SalvoGentile/salvogentile.github.com) - Personal blog
 * "WeedyGarden":http://weedygarden.net/ ("source":https://github.com/erunyon/erunyon.github.com) - Blogging about web development by Erik Runyon
@@ -362,7 +347,6 @@ It's interesting to see what designs and features others have come up with. Link
 * "Dylan Vassallo":http://dylanv.org/ ("source":https://github.com/dylanvee/dylanvee.github.com) - Personal blog
 * "51hosting Knowledge Base":http://kb.51hosting.com ("source":https://github.com/naokij/kb.51hosting.com) - Knowledge base for 51hosting.com
 * "傅唯一的日志":http://blog.fuweiyi.com ("source":https://github.com/onlyfu/logs) - Personal blog. (Simplified Chinese, 简体中文)
-* "柏栗赋":http://blv.im/ ("source":https://github.com/blvz/blvz.github.com) - Personal Simplified Chinese blog.
 * "Charmeleon's Blog":http://charmeleon.github.com/ ("source":https://github.com/charmeleon/charmeleon.github.com) - Personal blog.
 * "The Escaped":http://descaped.com/ ("source":https://github.com/theescaped/theescaped.github.com) - A Moroccan English based opinion site focusing on entrepreneurship, politics, and education.
 * "Jacques BH":http://jacques.sh/ ("source":https://github.com/jacquesbh/jacquesbh.github.com) - The blog of a Magento certified developer (french)
