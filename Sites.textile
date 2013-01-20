@@ -353,3 +353,4 @@ iPhone, Android devices and laptop.
 * "Jacques BH":http://jacques.sh/ ("source":https://github.com/jacquesbh/jacquesbh.github.com) - The blog of a Magento certified developer (french)
 * "wlair.us.to Blog":http://wlair.us.to/blog/ ("source":https://github.com/woddfellow2/wlblog) - Personal blog
 * "Tech Tak":http://tim.everyday-cn.com ("source":https://github.com/tim-tang/tim-tang.github.com) - Personal tech blog(Ruby|ROR|Vim|Mac|Linux).
+* "imzhi":http://blog.imzhi.info ("source":https://guthub.com/yxzblue/blog) - Record trivial matters, loving script language.(Simplified Chinese, 简体中文)
