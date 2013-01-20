@@ -78,7 +78,10 @@ If your data is in postgres, you can do this:
 
 ## Blogger (Blogspot)
 
-See [Migrate from Blogger to Jekyll](http://coolaj86.info/articles/migrate-from-blogger-to-jekyll.html)
+See [Migrate from Blogger to Jekyll](http://blog.coolaj86.com/articles/migrate-from-blogger-to-jekyll.html)
+
+Jan 20th 2013: [coolaj86](https://github.com/coolaj86) created [blogger2jekyll](https://github.com/coolaj86/blogger2jekyll) (built with NodeJS) to work with the blogger export tool.
+It exports posts and comments and can be easily modified by hand for a specific jekyll, octopress, ruhoh, nanoc, etc setup.
 
 [kennym](https://github.com/kennym) created a [little migration script](https://gist.github.com/1115810), because the solutions in the
 previous article didn't work out for him.
