@@ -7,7 +7,6 @@ It's interesting to see what designs and features others have come up with. Link
 * "Zen Savona":http://zen.id.au/ ("source":https://github.com/zensavona/zensavona.github.com)
 * "GitWatcher Blog":http://gitwatcher.com/blog ("source":https://github.com/lgs/gitwatcher-blog) - The blog engine behind http://gitwatcher.com/blog 
 * "Bilal Hussain":http://bilalh.github.com/ ("source":https://github.com/Bilalh/bilalh.github.com/tree/source) - Personal site and blog and projects details.
-* "nampho.tk":http://nampho.tk ("source":https://github.com/nampho2/s3/) - Personal blog covering topics in health, science, technology, computation, and data analysis.
 * "m8ck":http://m8ck.us.to ("source":https://github.com/m8ck/m8ck.github.com) - Blog about various topics, for example Apple, web development and much more. 
 * "Ping My Geek":http://pingmygeek.com ("source":http://github.com/pranavk/pranavk.github.com/) - Personal blog on computers, hacking, technology and experimentation.
 * "Richard Huang":http://www.huangzhimin.com/ ("source":https://github.com/flyerhzm/flyerhzm.github.com) - Blog about ruby/rails and other web develop technology.
