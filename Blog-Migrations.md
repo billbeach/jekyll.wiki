@@ -119,4 +119,4 @@ If you want to export posts as Markdown, you will first need the json gem and Py
 
 Then add the format arg:
 
-    $ ruby -rubygems -e 'require "jekyll/migrators/tumblr"; Jekyll::Tumblr.process("http://www.your_blog_url.com", format="md")'
+    $ ruby -rubygems -e 'require "jekyll/migrators/tumblr"; Jekyll::Tumblr.process("http://www.your_blog_url.com", "md")'
