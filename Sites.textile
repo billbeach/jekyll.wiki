@@ -355,3 +355,4 @@ iPhone, Android devices and laptop.
 * "imzhi":http://blog.imzhi.info/ ("source":https://github.com/yxzblue/blog) - Record trivial matters, loving script language.(Simplified Chinese, 简体中文)
 * "CyberCrumbs":http://cybercrumbs.net ("source":https://github.com/fuzzytern/cybercrumbs.net) - Personal blog on simplicity and Web development
 * "Jacob Hauberg Hansen":http://www.jacobhauberg.dk ("source":https://github.com/shrt/shrt.github.com) - Personal blog, usually programming related posts.
+* "Clément Heliot":http://graph1ZzLle.github.com ("source":https//github.com/graph1ZzLle/graph1ZzLle.io-source) - Personal blog, write about programming
