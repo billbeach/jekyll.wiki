@@ -89,3 +89,9 @@ will not work.
 ### Deployment
 
 Since Jekyll simply generates a folder filled with HTML files, it can be served using practically any available web server out there. Please check the [[Deployment]] page for more information regarding specific scenarios.
+
+
+### Jekyll Blogging Reference and Workflow Guide
+A Jekyll User's post explaining how you can use jekyll for blogging and why he thinks jekyll is awesome.
+
+[Jekyll Blogging reference and perfect workflow guide](http://qubitlogs.com/Workflow/2013/01/22/jekyll-blogging-reference-and-perfect-workflow-guide/)
