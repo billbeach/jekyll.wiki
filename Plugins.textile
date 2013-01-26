@@ -4,11 +4,12 @@ h2. Installing a plugin
 
 In your site source root, make a _plugins directory. Place your plugins here. Any file ending in *.rb inside this directory will be required when Jekyll generates your site (unless the "configuration":configuration option @Safe@ is set).
 
-In general, plugins you make will fall into one of three categories:
+In general, plugins you make will fall into one of four categories:
 
 1. *Generators*
 2. *Converters*
 3. *Tags*
+4. *Filters*
 
 h2. Generators
 
