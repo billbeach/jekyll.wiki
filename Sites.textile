@@ -315,7 +315,7 @@ iPhone, Android devices and laptop.
 * "RHoK Trento":http://ict4g.github.com/rhok-trento/ ("source":https://github.com/ict4g/rhok-trento/) - Information about RHoK Trento
 * "Alex Bian":http://dbian.github.com ("source":https://github.com/dbian/dbian.github.com) - My personal blog, in Chinese.
 * "ixti's personal scratchpad":http://ixti.net/ ("source":https://github.com/ixti/ixti.github.com) - Personal blog
-* "Patrik Wibron":http://patrikwibron.se/ ("source":http://github.com/patrikwibron/patrikwibron.github.com) - Personal frontend blog
+* "Patrik Wibron":http://patrikwibron.se/ ("source":https://github.com/wibron/wibron.github.com) - Personal frontend blog
 * "James Chevalier":http://blog.jameschevalier.us ("source":https://github.com/JamesChevalier/blog.jameschevalier.us) - Personal blog
 * "Leon Radley":http://leon.radley.se ("source":https://github.com/leon/leon.github.com) - Personal blog, using github pages, less, tag cloud, custom sitemap and more.
 * "Jorge Ramírez":http://jramirez.me ("source":https://github.com/jorgeramirez/jorgeramirez.github.com) - Personal website and blog, built using Jekyll Bootstrap (with some customizations) and Twitter Bootstrap.
