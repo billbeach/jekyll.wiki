@@ -357,3 +357,4 @@ iPhone, Android devices and laptop.
 * "Jacob Hauberg Hansen":http://www.jacobhauberg.dk ("source":https://github.com/shrt/shrt.github.com) - Personal blog, usually programming related posts.
 * "Clément Heliot":http://graph1ZzLle.github.com ("source":https://github.com/graph1ZzLle/graph1ZzLle.io-source) - Personal blog, write about programming
 * "Alex Browne":http://blog.alexbrowne.info ("source":https://github.com/stephenalexbrowne/blog) - A personal blog designed to be blazing fast and cheap to maintain.
+* "JDStraughan":http://jdstraughan.com ("source":https://github.com/jdstraughan/jdstraughan.github.com) - Personal blog for Jason Straughan - topics include web development, ruby, open source, and legos.
