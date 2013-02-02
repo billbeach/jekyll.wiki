@@ -46,9 +46,9 @@ Or, in your `_config.yml` file put the following so you don’t have to specify 
 
     markdown: rdiscount
 
-## Pygments
+## Pygments Installation
 
-If you want syntax highlighting via the `{% highlight %}` tag in your posts, you’ll need to install [Pygments](http://pygments.org/).
+If you want syntax highlighting via the `{% highlight %}` tag in your posts, you’ll need to install [Pygments](http://pygments.org/) and then follow the Pygments Usage notes in the section below.
 
 ### On OS X Leopard, Snow Leopard:
 
@@ -91,3 +91,28 @@ Or to use python2 for pygments:
 ### On Gentoo:
 
     sudo emerge -av dev-python/pygments
+
+## Pygments Usage
+
+Pygments is designed to use an external CSS file to define the highlighting colors and styles. After you have installed Pygments, you must generate this CSS file. This is done with:
+
+    pygmentize -S default -f html > pygments.css
+
+The command will create a new style sheet named 'pygments.css' in your current directory. Move that stylesheet into your site's CSS directory and include a `<link rel="stylesheet" href="/path/to/pygments.css">` reference to it in your HTML layouts. Or, copy the contents into an existing CSS file that is already being called from your layouts. 
+
+Once the CSS is in place, the syntax for adding actual code highlighting blocks to your source documents is:
+
+    {% highlight ruby %}
+    ... your code ...
+    {% endhighlight %}
+
+The last step is to inform jekyll that it should use Pygments. This can be done by running the jekyll command with '--pygments'. For example:
+
+    jekyll --pygments
+
+Or, the `_config.yml` file can be used to turn on the Pygments flag with:
+
+    pygments: true
+
+More details about Pygments are available at the [Official Pygments site](http://pygments.org/).
+
