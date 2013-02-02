@@ -360,4 +360,4 @@ iPhone, Android devices and laptop.
 * "JDStraughan":http://jdstraughan.com ("source":https://github.com/jdstraughan/jdstraughan.github.com) - Personal blog for Jason Straughan - topics include web development, ruby, open source, and legos.
 * "l3kn":http://l3kn.de ("source":https://github.com/l3kn/Website) - A personal blog by @l3kn 
 * "code/signal":http://cs.prashanta.me ("source":https://github.com/prashanta/prashanta.github.com) - Personal blog, posts about programming and electronics
-* "dhruba's blog":http://dhrubajyoti-das.github.com("source":https://github.com/dhrubajyoti-das/dhrubajyoti-das.github.com) - Simple personal blog build from scratch
+* "dhruba's blog":http://dhrubajyoti-das.github.com ("source":https://github.com/dhrubajyoti-das/dhrubajyoti-das.github.com) - Simple personal blog build from scratch
