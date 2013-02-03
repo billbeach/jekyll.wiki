@@ -2,7 +2,6 @@ Examples and links to various extensions/hackings on Jekyll.
 
 h2. Integrating with Git
 * "Blogging with Git, Emacs and Jekyll":http://metajack.im/2009/01/23/blogging-with-git-emacs-and-jekyll/
-* "Using Git to maintain your blog":http://matedriven.com.ar/2009/04/28/using-git-to-maintain-your-blog.html (step by step guide)
 
 h2. Other hacks
 * "Integrating Twitter with Jekyll":http://www.justkez.com/integrating-twitter-with-jekyll/: "Having migrated Justkez.com to be based on Jekyll, I was pondering how I might include my recent twitterings on the front page of the site. In the Wordpress world, this would have been done via a plugin which may or may not have hung the loading of the page, might have employed caching, but would certainly have had some overheads. ... Not in Jekyll."
