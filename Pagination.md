@@ -1,4 +1,4 @@
-Note: Pagination does not work with markdown files, it only works in **index.html** file .
+**Important Note**: Pagination only works when your file is named `index.html`. It does not work with markdown files or HTML files with a different name.
 
 Just follow these steps to add pagination to your blog:
 
