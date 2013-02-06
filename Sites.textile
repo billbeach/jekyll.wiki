@@ -363,3 +363,4 @@ iPhone, Android devices and laptop.
 * "Autumn Perrault":http://destellae.net ("source":https://github.com/noxgirl/noxgirl.github.com) - Personal blog
 * "Hamsterboy":http://hamsterboy.dk ("source":https://github.com/hamsterboy/hamsterboy.dk) - Home of Daniel Aakjær Sørensen - a freelance webdesigner and creative soul decorating virtual homes near you.
 * "Ryan Kirkman":http://ryankirkman.com/ ("source":http://github.com/ryankirkman/ryankirkman.github.com) - A full stack web development blog
+* "_kud.blog":http://www.kud.fr/blog/ ("source":https://github.com/kud/blog) - Frontend dev blog
