@@ -105,6 +105,6 @@ Jekyll does not produce a page1 folder so using the above code will not work whe
 </div>
 ```
 
-## A note about paginating more specific groups of posts
+## Paginating more specific groups of posts
 
-The pagination feature only supports paginating over the entirety of <code>site.posts</code>. Pagination does not support paginating over e.g <code>site.categories.CATEGORY</code>, <code>site.tags.TAG</code> or similar. Third party plugins exist to provide this functionality.
+The pagination feature only supports paginating over the full array of <code>site.posts</code> regardless of any grouping of posts defined by the user in categories or tags. Third party plugins exist to add this functionality.
