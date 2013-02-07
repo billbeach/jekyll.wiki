@@ -1,4 +1,4 @@
-**Important Note**: Pagination only works when your file is named `index.html`. It does not work with markdown files or HTML files with a different name.
+**Important Note**: Pagination only works when your file is named `index.html`. It does not work with markdown files or HTML files with a different name. 
 
 Just follow these steps to add pagination to your blog:
 
@@ -104,3 +104,7 @@ Jekyll does not produce a page1 folder so using the above code will not work whe
 
 </div>
 ```
+
+## A note about paginating more specific groups of posts
+
+The pagination feature only supports paginating over the entirety of <code>site.posts</code>. Pagination does not support paginating over e.g <code>site.categories.CATEGORY</code>, <code>site.tags.TAG</code> or similar. Third party plugins exist to provide this functionality.
