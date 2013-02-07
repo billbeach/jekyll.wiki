@@ -67,7 +67,7 @@ on your site, you can use the <code>include</code> tag.
 
 Jekyll expects all include files to be placed in an @_includes@ directory at the root of your source dir. So this will embed the contents of @/path/to/proto/site/_includes/sig.textile@ into the calling file.
 
-Note that Jekyll's implementation of <code>include</code> does _not_ support use of <code>with</code> or <code>for</code>, for passing of objects into the include file's variable scope.
+Note that Jekyll's implementation of <code>include</code> does _not_ support use of <code>with</code> or <code>for</code> used for passing objects into the include's variable scope.
 
 h3. Code Highlighting
 
