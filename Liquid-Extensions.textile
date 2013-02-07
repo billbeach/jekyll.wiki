@@ -67,6 +67,8 @@ on your site, you can use the <code>include</code> tag.
 
 Jekyll expects all include files to be placed in an @_includes@ directory at the root of your source dir. So this will embed the contents of @/path/to/proto/site/_includes/sig.textile@ into the calling file.
 
+Note that Jekyll's implementation of <code>include</code> does _not_ support use of <code>with</code> or <code>for</code>, for passing of objects into the include file's variable scope.
+
 h3. Code Highlighting
 
 Jekyll has built in support for syntax highlighting of over "100 languages":http://pygments.org/languages/ via "Pygments":http://pygments.org/. In order to take advantage of this you'll need to have Pygments installed, and the pygmentize binary must be in your path. When you run Jekyll, make sure you run it with [[Pygments support|configuration]]
