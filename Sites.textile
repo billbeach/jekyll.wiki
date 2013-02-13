@@ -367,3 +367,4 @@ iPhone, Android devices and laptop.
 * "the Office of Kristian Bjornard":http://www.ookb.co/ ("source":https://github.com/bjornmeansbear/bjornmeansbear.github.com) - Building a resting place for essays and writing on design as well as a portfolio solution.
 * "Hugo Melo":http://hugomelo.com/ ("source":https://github.com/squanto/squanto.github.com) - A blog by an apprentice developer.
 * "JSLint Error Explanations":http://jslinterrors.com/ ("source":https://github.com/jamesallardice/jslint-error-explanations) - A site giving details of the error messages and warning produced by JSLint and JSHint
+* "java-adventures.com":http://www.java-adventures.com/ ("source":https://github.com/scheuchzer/scheuchzer.github.com) - A blog about Java and other stuff
