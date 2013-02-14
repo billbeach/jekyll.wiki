@@ -368,3 +368,4 @@ iPhone, Android devices and laptop.
 * "Hugo Melo":http://hugomelo.com/ ("source":https://github.com/squanto/squanto.github.com) - A blog by an apprentice developer.
 * "JSLint Error Explanations":http://jslinterrors.com/ ("source":https://github.com/jamesallardice/jslint-error-explanations) - A site giving details of the error messages and warning produced by JSLint and JSHint
 * "java-adventures.com":http://www.java-adventures.com/ ("source":https://github.com/scheuchzer/scheuchzer.github.com) - A blog about Java and other stuff
+* "Philip I. Thomas":http://www.philipithomas.com/ ("source":https://github.com/philipithomas/www.philipithomas.com) - Personal website
