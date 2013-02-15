@@ -369,3 +369,4 @@ iPhone, Android devices and laptop.
 * "JSLint Error Explanations":http://jslinterrors.com/ ("source":https://github.com/jamesallardice/jslint-error-explanations) - A site giving details of the error messages and warning produced by JSLint and JSHint
 * "java-adventures.com":http://www.java-adventures.com/ ("source":https://github.com/scheuchzer/scheuchzer.github.com) - A blog about Java and other stuff
 * "Philip I. Thomas":http://www.philipithomas.com/ ("source":https://github.com/philipithomas/www.philipithomas.com) - Personal website
+* "Brave Location Blog":http://blog.bravelocation.com/ ("source":https://github.com/bravelocation/bravelocation.github.com) - Fairly eclectic technical blog written using Bootstrap
