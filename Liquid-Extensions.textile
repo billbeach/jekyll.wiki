@@ -107,6 +107,6 @@ If you would like to include a link to a post on your site, you can use the <cod
 
 There is no need to include the extension.
 
-To create a link, do:
+You can reuse this Liquid tag in markdown too:
 
 <pre>[Name of Link]({% post_url 2010-07-21-name-of-post %})</pre>
