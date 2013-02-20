@@ -371,3 +371,4 @@ iPhone, Android devices and laptop.
 * "Philip I. Thomas":http://www.philipithomas.com/ ("source":https://github.com/philipithomas/www.philipithomas.com) - Personal website
 * "Brave Location Blog":http://blog.bravelocation.com/ ("source":https://github.com/bravelocation/bravelocation.github.com) - Fairly eclectic technical blog written using Bootstrap
 * "Mark Bahnman":http://markbahnman.github.com/ ("source":https://github.com/markbahnman/markbahnman.github.com) - Developer Blog built with bootstrap
+* "Ant's Log":http://blog.ownlinux.net/ ("source":https://github.com/nourlcn/nourlcn.github.com) - A programmer's personal log.
