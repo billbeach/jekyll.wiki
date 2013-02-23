@@ -373,3 +373,4 @@ iPhone, Android devices and laptop.
 * "Mark Bahnman":http://markbahnman.github.com/ ("source":https://github.com/markbahnman/markbahnman.github.com) - Developer Blog built with bootstrap
 * "Ant's Log":http://blog.ownlinux.net/ ("source":https://github.com/nourlcn/nourlcn.github.com) - A programmer's personal log.
 * "自己的园地":http://joshua-leung.me/ ("source":https://github.com/joshualeung/joshualeung.github.com) - A programmer's personal blog too.
+* "Josh Sherman":http://joshtronic.com/ ("source":http://github.com/joshtronic/joshtronic.github.com) - Blog, mostly tech rants, minimalist design
