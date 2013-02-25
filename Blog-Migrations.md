@@ -11,7 +11,7 @@ These [migrators are part of the Jekyll gem](https://github.com/mojombo/jekyll/t
 
 ## WordPress 
 
-### Using Jekyll + Mysql server connection
+### Using Jekyll + MySQL server connection
 
     $ ruby -rubygems -e 'require "jekyll/migrators/wordpress"; Jekyll::WordPress.process("database", "user", "pass")'
 
@@ -19,17 +19,17 @@ If you are using Webfaction and have to set an [SSH tunnel](http://docs.webfacti
 
     $ ruby -rubygems -e 'require "jekyll/migrators/wordpress"; Jekyll::WordPress.process("database", "user", "pass", "127.0.0.1")'
 
-### Using Jekyll + Wordpress export file (works with wordpress.com)
+### Using Jekyll + WordPress export file (works with wordpress.com)
 
 If hpricot is not already installed, `gem install hpricot`. Export your blog: https://YOUR-USER-NAME.wordpress.com/wp-admin/export.php. Assuming that file is called wordpress.xml:
 
     $ ruby -rubygems -e 'require "jekyll/migrators/wordpressdotcom"; Jekyll::WordpressDotCom.process("wordpress.xml")'
 
 
-### Further Wordpress + alternatives
+### Further WordPress + alternatives
 
 While the above methods usually works they do not import very much of the meta
-data that usually is stored in wordpress posts and pages. If you need to keep
+data that usually is stored in WordPress posts and pages. If you need to keep
 more of pages, tags, custom fields, image attachments and so on the following
 resources might be of interest:
 
