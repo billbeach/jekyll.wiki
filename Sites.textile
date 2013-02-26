@@ -376,3 +376,4 @@ iPhone, Android devices and laptop.
 * "Josh Sherman":http://joshtronic.com/ ("source":http://github.com/joshtronic/joshtronic.github.com) - Blog, mostly tech rants, minimalist design
 * "Dan Kim":http://dankim.org/blog/ ("source":https://github.com/lateplate/blog) - Personal blog. Learning to code again through The Starter League.
 * "Pablo Elices":http://pabloelic.es ("source":https://github.com/pabloelices/pabloelic.es) - My Personal Blog.
+* "Lem Lordje Ko":http://lemonkoala.com/ ("source":https://github.com/lemonkoala/lemonkoala.github.com)
