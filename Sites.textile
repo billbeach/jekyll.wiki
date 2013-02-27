@@ -378,3 +378,4 @@ iPhone, Android devices and laptop.
 * "Pablo Elices":http://pabloelic.es ("source":https://github.com/pabloelices/pabloelic.es) - My Personal Blog.
 * "Lem Lordje Ko":http://lemonkoala.com/ ("source":https://github.com/lemonkoala/lemonkoala.github.com) - Personal Website
 * "Nathan Staines":http://nathanstaines.com/ ("source":https://github.com/nathanstaines/nathanstaines.github.com)
+* "Joel Kirchartz":http://jkirchartz.com/ ("source":https://github.com/jkirchartz/jkirchartz.github.com) - A web monkey's blog
