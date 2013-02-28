@@ -379,4 +379,4 @@ iPhone, Android devices and laptop.
 * "Lem Lordje Ko":http://lemonkoala.com/ ("source":https://github.com/lemonkoala/lemonkoala.github.com) - Personal Website
 * "Nathan Staines":http://nathanstaines.com/ ("source":https://github.com/nathanstaines/nathanstaines.github.com)
 * "Joel Kirchartz":http://jkirchartz.com/ ("source":https://github.com/jkirchartz/jkirchartz.github.com) - A web monkey's blog
-* "天外天": http://blog.evercoding.net ("Source": https://github.com/iEverX/ieverx.github.com) - Blog about coding and my own life. In Chinese.
+* "天外天":http://blog.evercoding.net ("Source":https://github.com/iEverX/ieverx.github.com) - Blog about coding and my own life. In Chinese.
