@@ -380,3 +380,4 @@ iPhone, Android devices and laptop.
 * "Nathan Staines":http://nathanstaines.com/ ("source":https://github.com/nathanstaines/nathanstaines.github.com)
 * "Joel Kirchartz":http://jkirchartz.com/ ("source":https://github.com/jkirchartz/jkirchartz.github.com) - A web monkey's blog
 * "天外天":http://blog.evercoding.net ("Source":https://github.com/iEverX/ieverx.github.com) - Blog about coding and my own life. In Chinese.
+* "windwild":http://windwild.github.com ("Source":https://github.com/windwild/windwild.github.com) - Blog about Python and Hadoop. In Chinese.
