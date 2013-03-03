@@ -383,3 +383,4 @@ iPhone, Android devices and laptop.
 * "windwild":http://windwild.github.com ("Source":https://github.com/windwild/windwild.github.com) - Blog about Python and Hadoop. In Chinese.
 * "Korben's Blog":http://korben.mabetle.com ("Source":https://github.com/korbenzhang/korbenzhang.github.com) - Blog about Korben Zhang.
 * "ruby-lang.github.com":http://ruby-lang.github.com ("source":https://github.com/postmodern/www.ruby-lang.org) - Jekyll port of www.ruby-lang.org
+* "Modern-Day Grifter":http://frank.lovecch.io ("source":https://github.com/franklovecchio/frank.lovecch.io) - Personal blog / project site.
