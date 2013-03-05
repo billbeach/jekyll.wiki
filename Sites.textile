@@ -1,6 +1,5 @@
 It's interesting to see what designs and features others have come up with. Link to Jekyll-powered blogs and other sites here. Follow your link with a link to the source of the blog, or it will be removed. This page is about learning from the source of others' blogs.
 
-* "Michael Lancaster":http://bymichaellancaster.com/ ("source":http://git.io/wREmWw)
 * "Tom Preston-Werner":http://tom.preston-werner.com/ ("source":http://github.com/mojombo/mojombo.github.com)
 * "Litany Against Fear":http://litanyagainstfear.com/ ("source":https://github.com/qrush/qrush.github.com)
 * "Git Ready":http://gitready.com/ ("source":http://github.com/gitready/gitready)
@@ -385,3 +384,4 @@ iPhone, Android devices and laptop.
 * "Korben's Blog":http://korben.mabetle.com ("Source":https://github.com/korbenzhang/korbenzhang.github.com) - Blog about Korben Zhang.
 * "ruby-lang.github.com":http://ruby-lang.github.com ("source":https://github.com/postmodern/www.ruby-lang.org) - Jekyll port of www.ruby-lang.org
 * "Modern-Day Grifter":http://frank.lovecch.io ("source":https://github.com/franklovecchio/frank.lovecch.io) - Personal blog / project site.
+* "Michael Lancaster":http://bymichaellancaster.com/ ("source":http://git.io/wREmWw)
