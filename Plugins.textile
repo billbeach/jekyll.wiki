@@ -253,7 +253,7 @@ There are a few useful, prebuilt plugins at the following locations:
 # "jekyll-press":https://github.com/stereobooster/jekyll-press : Minifies all html, js, css files. No Java required. Simple. Just drop it in.
 # "jekyll-ditaa by Matthias Vogelgesang":https://github.com/matze/jekyll-ditaa : Generates diagram images from "ditaa":http://ditaa.sourceforge.net/ markup blocks.
 # "jekyll-vimeo-plugin":https://github.com/gummesson/jekyll-vimeo-plugin : Embed videos from Vimeo by using a Liquid tag.
-# "Jekyll Buildpack":https://github.com/matb33/jekyll-buildpack : Compile LESS, combine/uglify JS, copy files -- Twitter Bootstrap friendly
+# "Jekyll Tools":https://github.com/dschnare/jekyll-tools : Compile LESS, combine/uglify JS, copy files -- Twitter Bootstrap friendly
 # "jekyll-soundcloud":https://github.com/cnunciato/jekyll-soundcloud : A simple plug-in for embedding SoundCloud sounds in your Liquid templates.
 # "jekyll-flickr":https://github.com/cnunciato/jekyll-flickr : A simple plug-in for embedding individual Flickr photos in your Liquid templates.  Grabs multiple sizes and EXIF data as well.
 # "jekyll_oembed":https://github.com/stereobooster/jekyll_oembed : Similar to oEmbed Tag by Tammo van Lessen, but supports additional params. For example, width for Vimeo.
