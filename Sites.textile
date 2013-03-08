@@ -386,3 +386,4 @@ iPhone, Android devices and laptop.
 * "Modern-Day Grifter":http://frank.lovecch.io ("source":https://github.com/franklovecchio/frank.lovecch.io) - Personal blog / project site.
 * "Michael Lancaster":http://bymichaellancaster.com/ ("source":http://git.io/wREmWw)
 * "Ted Serbinski":http://tedserbinski.com/ ("source":https://github.com/tedserbinski/www) - Personal website of an entrepreneur & open source hacker turned early stage VC living in Detroit.
+* "Denny's Blog":http://denny2trasy.github.com/ ("source":http://github.com/denny2trasy/denny2trasy.github.com/tree/source) - My personal blog about Ruby,Study and Life
