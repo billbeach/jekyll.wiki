@@ -385,3 +385,4 @@ iPhone, Android devices and laptop.
 * "ruby-lang.github.com":http://ruby-lang.github.com ("source":https://github.com/postmodern/www.ruby-lang.org) - Jekyll port of www.ruby-lang.org
 * "Modern-Day Grifter":http://frank.lovecch.io ("source":https://github.com/franklovecchio/frank.lovecch.io) - Personal blog / project site.
 * "Michael Lancaster":http://bymichaellancaster.com/ ("source":http://git.io/wREmWw)
+* "Ted Serbinski":http://tedserbinski.com/ ("source":https://github.com/tedserbinski/www) - Personal website of an entrepreneur & open source hacker turned early stage VC living in Detroit.
