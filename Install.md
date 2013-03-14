@@ -108,9 +108,11 @@ Once the CSS is in place, the syntax for adding actual code highlighting blocks 
 
 Or if using the `redcarpet` markdown parser, you can instead use the "fenced code blocks" formatting identical to [Github flavored markdown](http://github.github.com/github-flavored-markdown/):
 
+```    
     ```ruby
     .... your code ...
     ```
+```
 
 In either case you will configure Pygments as described here.  Note that the markdown parser can be set to redcarpet using the `jekyll --redcarpet` flag or adding to your `_config.yml`:
 
