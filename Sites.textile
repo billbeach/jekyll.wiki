@@ -389,3 +389,4 @@ iPhone, Android devices and laptop.
 * "Denny's Blog":http://denny2trasy.github.com/ ("source":http://github.com/denny2trasy/denny2trasy.github.com/tree/source) - My personal blog about Ruby,Study and Life
 * "Rodrigo Lazoti's Blog":http://rodrigolazoti.com.br ("source":https://github.com/rlazoti/rlazoti.github.com) - Blog about programming languages (Java, Scala, Ruby, Obj-C and JS), software development and technology.
 * "GLFW":http://www.glfw.org/ ("source":https://github.com/elmindreda/glfw.www) - Project site
+* "Lost In Permutation":http://jacob.jkrall.net/ ("source":https://github.com/krallja/krallja.github.com) - Jacob Krall's blog with retro Mac OS theme
