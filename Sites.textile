@@ -390,3 +390,4 @@ iPhone, Android devices and laptop.
 * "Rodrigo Lazoti's Blog":http://rodrigolazoti.com.br ("source":https://github.com/rlazoti/rlazoti.github.com) - Blog about programming languages (Java, Scala, Ruby, Obj-C and JS), software development and technology.
 * "GLFW":http://www.glfw.org/ ("source":https://github.com/elmindreda/glfw.www) - Project site
 * "Lost In Permutation":http://jacob.jkrall.net/ ("source":https://github.com/krallja/krallja.github.com) - Jacob Krall's blog with retro Mac OS theme
+* "Anup Jadhav's Blog":http://anupjadhav.com/ ("source":https://github.com/anupj/anupj.github.com/tree/source) - Personal blog about Force.com, programming, and Cloud Computing
