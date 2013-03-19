@@ -42,7 +42,7 @@ These are the templates which posts are inserted into. Layouts are chosen on a p
 
 ### _posts
 
-Your dynamic content, so to speak. The format of these files is important, as named as `YEAR-MONTH-DAY-title.MARKUP`. The [[Permalinks|permalinks]] can be adjusted very flexibly for each post, but the date and markup language are determined solely by the file name. Note: individual permalinks do not behave the same way that the permalink template does for sites, i.e. special tokens like `:title` will not be replaced with a post's title.
+Your dynamic content, so to speak. The format of these files is important, as named as `YEAR-MONTH-DAY-title.MARKUP`. The [[Permalinks|permalinks]] can be adjusted very flexibly for each post, but the date and markup language are determined solely by the file name. **Note: individual permalinks do not behave the same way that the permalink template does for sites, i.e. special tokens like `:title` will not be replaced with a post's title.**
 
 ### _site
 
