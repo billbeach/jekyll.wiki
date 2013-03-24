@@ -395,3 +395,4 @@ iPhone, Android devices and laptop.
 * "Anup Jadhav's Blog":http://anupjadhav.com/ ("source":https://github.com/anupj/anupj.github.com/) - Personal blog about Force.com, programming, and Cloud Computing
 * "Dereck Curry's Blog":http://thedereck.github.com/ ("source":https://github.com/thedereck/thedereck.github.com) - Personal blog
 * "GH-Pages-Blog":http://thedereck.github.com/gh-pages-blog/ ("source":http://github.com/thedereck/gh-pages-blog/) - A project to make it easy to get up and running with a responsive website design for a GitHub:Pages blog.
+* "Jai Luthra's Blog":http://www.jailuthra.in/ ("source":http://github.com/jailuthra/jailuthra.github.com)
