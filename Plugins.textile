@@ -275,3 +275,4 @@ There are a few useful, prebuilt plugins at the following locations:
 # "liquid-smartypants":https://github.com/mmorearty/liquid-smartypants : With this plugin, you can do @{{ page.title | smart }}@ to get smart quotes in blog post titles.
 # "jekyll-filename":https://github.com/developmentseed/jekyll-filename#usage : Adds `post.filename` for access to the name of a post's file
 # "jekyll-lunr-js-search":https://github.com/slashdotdash/jekyll-lunr-js-search : Add simple, full-text client-side search to your Jekyll site using "lunr.js":http://lunrjs.com/ with this plugin.
+# "jekyll_version":https://gist.github.com/zoni/5232081 : Adds a jekyll_version template tag which returns the version number of Jekyll.
