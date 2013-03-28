@@ -381,3 +381,4 @@ iPhone, Android devices and laptop.
 * "GH-Pages-Blog":http://thedereck.github.com/gh-pages-blog/ ("source":http://github.com/thedereck/gh-pages-blog/) - A project to make it easy to get up and running with a responsive website design for a GitHub:Pages blog.
 * "Jai Luthra's Blog":http://www.jailuthra.in/ ("source":http://github.com/jailuthra/jailuthra.github.com)
 * "Eight Roads":http://hupili.github.com ("source":https://github.com/hupili/hupili.github.com) - Personal blog on techs and thoughts. Mostly in Chinese.
+* "Joe Armstrong's Erlang and other stuff":http://joearms.github.com ("source":https://github.com/joearms/joearms.github.com) - My Erlang blog (and other stuff)
