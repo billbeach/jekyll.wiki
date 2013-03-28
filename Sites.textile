@@ -380,4 +380,4 @@ iPhone, Android devices and laptop.
 * "Dereck Curry's Blog":http://thedereck.github.com/ ("source":https://github.com/thedereck/thedereck.github.com) - Personal blog
 * "GH-Pages-Blog":http://thedereck.github.com/gh-pages-blog/ ("source":http://github.com/thedereck/gh-pages-blog/) - A project to make it easy to get up and running with a responsive website design for a GitHub:Pages blog.
 * "Jai Luthra's Blog":http://www.jailuthra.in/ ("source":http://github.com/jailuthra/jailuthra.github.com)
-* [Eight Roads](http://hupili.github.com) ([source](https://github.com/hupili/hupili.github.com))
+* "Eight Roads":http://hupili.github.com ("source":https://github.com/hupili/hupili.github.com) - Personal blog on techs and thoughts. Mostly in Chinese.
