@@ -74,7 +74,7 @@ On Debian or Ubuntu, you may need to add `/var/lib/gems/1.8/bin/` to your path.
 
 If you are using base-url option like 
 
-`jekyll serve --baseurl '/blog'`
+`jekyll serve --base-url '/blog'`
 
 then make sure that you access the site at 
 
