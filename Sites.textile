@@ -384,3 +384,4 @@ iPhone, Android devices and laptop.
 * "Eight Roads":http://hupili.github.com ("source":https://github.com/hupili/hupili.github.com) - Personal blog on techs and thoughts. Mostly in Chinese.
 * "Joe Armstrong's Erlang and other stuff":http://joearms.github.com ("source":https://github.com/joearms/joearms.github.com) - My Erlang blog (and other stuff)
 * "Ryan Uber's blog":http://ryanuber.com ("source":https://github.com/ryanuber/ryanuber.github.com) - Personal website and blog
+* "Micubiculo.com":http://micubiculo.com ("source":https://github.com/rafadc/rafadc.github.com) - Personal blog. Mostly about programming.
