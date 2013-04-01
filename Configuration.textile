@@ -21,7 +21,7 @@ h2. Configuration Settings
 | LSI | <pre>lsi: [boolean]</pre> | @--lsi@ | Produces an index for related posts. |
 | Permalink | <pre>permalink: [style]</pre> | @--permalink=[style]@ | Controls the URLs that posts are generated with. Please refer to the [[Permalinks]] page for more info. |
 | Pagination| <pre>paginate: [per_page]</pre> | @--paginate [per_page]@ | Splits your posts up over multiple subdirectories called "page2", "page3", ... "pageN" |
-| Exclude | <pre>exclude: [dir1, file1, dir2]</pre> | | A list of directories (including trailing slash) and files to exclude from the conversion |
+| Exclude | <pre>exclude: [dir1, file1, dir2]</pre> | | A list of directories and files to exclude from the conversion. |
 | Include | <pre>include: [dir1, file1, dir2]</pre> | | A list of directories and files to specifically include in the conversion. @.htaccess@ is a good example since dotfiles are excluded by default. |
 | Limit Posts | <pre>limit_posts: [max_posts]</pre> | <pre> @--limit_posts=[max_posts]@</pre> | Limits the number of posts to parse and publish |
 
