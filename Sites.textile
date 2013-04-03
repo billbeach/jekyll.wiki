@@ -385,3 +385,4 @@ iPhone, Android devices and laptop.
 * "Micubiculo.com":http://micubiculo.com ("source":https://github.com/rafadc/rafadc.github.com) - Personal blog. Mostly about programming.
 * "CSS Wizardry":http://csswizardry.com/ ("source":https://github.com/csswizardry/csswizardry.github.com)
 * "Taurean.io":http://taurean.io/ ("source":https://github.com/taurean/taurean.io)
+* "netzfisch's ...wikibrain and blogtaker":http://netzfisch.github.com ("source":https://github.com/netzfisch/netzfisch.github.com) - Personal website and blog, about things that matter - mostly tech stuff
