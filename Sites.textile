@@ -387,3 +387,4 @@ iPhone, Android devices and laptop.
 * "Taurean.io":http://taurean.io/ ("source":https://github.com/taurean/taurean.io)
 * "netzfisch's ...wikibrain and blogtaker":http://netzfisch.github.com ("source":https://github.com/netzfisch/netzfisch.github.com) - Personal website and blog, about things that matter - mostly tech stuff
 * "Daniel Groves Website":http://danielgroves.net ("source":https://github.com/danielgroves/danielgroves.net) - Personal website and portfolio. I blog here, mostly about web development but bikes and other technology may occasionally creep in
+* "Happy Plan":https://github.com/kud/happy-plan - A static file generator using jekyll, sass and grunt.
