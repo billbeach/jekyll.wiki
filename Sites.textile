@@ -317,7 +317,7 @@ iPhone, Android devices and laptop.
 * "Palak Mathur":http://palakmathur.github.com/ ("source":https://github.com/palakmathur/palakmathur.github.com/) - Personal site and blog and projects details.
 * "Piotr Sarnacki":http://piotrsarnacki.com/ ("source":http://github.com/drogus/drogus.github.com) - Blog of Piotr Sarnacki
 * "Madhur@Web:~# :(){ :|: & };":http://madhur.github.com/ ("source":https://github.com/madhur/madhur.github.com) - Personal / technology / coding blog by Madhur.
-* "Funky Nerdy":http://tommytxtruong.github.com/ ("source":https://github.com/tommytxtruong/tommytxtruong.github.com) - Personal blog
+* "Trường TX":http://tommytxtruong.github.com/ ("source":https://github.com/tommytxtruong/tommytxtruong.github.com) - Personal blog
 * "Ronan Berder":http://teddy.fr/ ("source":http://github.com/hunvreus/hunvreus.github.com)
 * "Sal Gentile":http://gnt.uni.me/ ("source":https://github.com/SalvoGentile/salvogentile.github.com) - Personal blog
 * "WeedyGarden":http://weedygarden.net/ ("source":https://github.com/erunyon/erunyon.github.com) - Blogging about web development by Erik Runyon
