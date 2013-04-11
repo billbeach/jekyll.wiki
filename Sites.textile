@@ -391,3 +391,4 @@ iPhone, Android devices and laptop.
 * "Daniel Groves Website":http://danielgroves.net ("source":https://github.com/danielgroves/danielgroves.net) - Personal website and portfolio. I blog here, mostly about web development but bikes and other technology may occasionally creep in
 * "Eric Liang's Notebook":http://ericliang.info ("source":https://github.com/ericliang/ericliang.github.com) - For everything interesting, including but not limited to outdoor running, swimming, hiking and horse riding, and also hacking XD
 * "Vijay Parsi":http://vijayparsi.com/ ("source":https://github.com/vijayparsi/vijayparsi.github.com) - Personal blog with a few geeky stuff strewn around.
+* "Scott Ware":http://sdubs.org/ ("source":https://github.com/scottdware/scottdware.github.io) - Personal blog.
