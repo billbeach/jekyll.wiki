@@ -279,3 +279,4 @@ There are a few useful, prebuilt plugins at the following locations:
 # "jekyll-slim by Reda Lemeden":https://github.com/kaishin/jekyll-slim : A plugin gem that adds slim-lang support to Jekyll. Works with pages. includes and templates.
 # "md5":https://github.com/pathawks/md5 : Render md5 hash of input. Can be used to generate Gravatar image URLs.
 # "jekyll-exiftag":https://github.com/benib/jekyll-exiftag : A flexible LiquidTag to get Exif Tags using EXIFR
+# "jekyll-icheckmovies":https://github.com/maartenvg/jekyll-icheckmovies : A liquid tag to show the X recently checked movies (with posters & synopsis) from your icheckmovies.com profile.
