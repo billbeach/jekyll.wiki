@@ -87,7 +87,7 @@ It's interesting to see what designs and features others have come up with. Link
 * "Which Ruby CMS Should I Use?":http://whichrubycmsshouldiuse.com/ ("source":http://github.com/ychaker/whichrubycmsshouldiuse.com) - A project to help understand the Ruby CMS ecosystem.
 * "Ronin":http://ronin-ruby.github.com/ ("source":http://github.com/ronin-ruby/ronin-ruby.github.com/) - Project website for Ronin, a Ruby platform for exploit development and security research.
 * "Kodfabrik Blog":http://io.kodfabrik.com/ ("source":http://github.com/azer/io.kodfabrik.com, "posts":http://github.com/azer/posts)
-* "ESWAT":http://eswat.ca/ ("source":http://github.com/eswat/eswat.github.com) - Simple blog and stuff about me.
+* "ESWAT":http://eswat.ca/ ("source":http://github.com/eswat/deunan) - Simple blog and stuff about me (my site has changed but I forked the original theme in the source link).
 * "Provence Linux User Group":http://plugfr.org/ ("source":http://github.com/plug/plugfr.org/) - Website of a french LUG with posts, categories, RSS feed, sitemap, Googe CSE...
 * "Squeryl":http://squeryl.org/ ("source":http://github.com/max-l/Squeryl/tree/gh-pages) - A Scala DSL for interacting with databases (Scala Query Language)
 * "Jeff Kreeftmeijer":http://jeffkreeftmeijer.com/  ("source":http://github.com/jeffkreeftmeijer/jeffkreeftmeijer.com)
