@@ -278,3 +278,4 @@ There are a few useful, prebuilt plugins at the following locations:
 # "jekyll_version":https://gist.github.com/zoni/5232081 : Adds a jekyll_version template tag which returns the version number of Jekyll.
 # "jekyll-slim by Reda Lemeden":https://github.com/kaishin/jekyll-slim : A plugin gem that adds slim-lang support to Jekyll. Works with pages. includes and templates.
 # "md5":https://github.com/pathawks/md5 : Render md5 hash of input. Can be used to generate Gravatar image URLs.
+# "jekyll-exiftag":https://github.com/benib/jekyll-exiftag : A flexible LiquidTag to get Exif Tags using EXIFR
