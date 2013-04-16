@@ -393,5 +393,4 @@ iPhone, Android devices and laptop.
 * "Vijay Parsi":http://vijayparsi.com/ ("source":https://github.com/vijayparsi/vijayparsi.github.com) - Personal blog with a few geeky stuff strewn around.
 * "Scott Ware":http://sdubs.org/ ("source":https://github.com/scottdware/scottdware.github.io) - Personal blog.
 * "Sebastian Teumert":http://teumert.net/ ("source":http://github.com/NetzwergX/netzwergx.github.com) - personal tech / dev blog - blogging about Java, PHP, git, jekyll and more
-
-* "WSJ design":http://intentionjs.com/ ("source":https://github.com/wsjdesign/intentionjs) -Intentionjs Site
+* "WSJ design":http://intentionjs.com/ ("source":https://github.com/wsjdesign/intentionjs) - Intentionjs Site
