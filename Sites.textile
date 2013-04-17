@@ -369,7 +369,7 @@ iPhone, Android devices and laptop.
 * "天外天":http://blog.evercoding.net ("Source":https://github.com/iEverX/ieverx.github.com) - Blog about coding and my own life. In Chinese.
 * "windwild":http://windwild.github.com ("Source":https://github.com/windwild/windwild.github.com) - Blog about Python and Hadoop. In Chinese.
 * "Korben's Blog":http://korben.mabetle.com ("Source":https://github.com/korbenzhang/korbenzhang.github.com) - Blog about Korben Zhang.
-* "ruby-lang.github.com":http://ruby-lang.github.com ("source":https://github.com/postmodern/www.ruby-lang.org) - Jekyll port of www.ruby-lang.org
+* "www.ruby-lang.org":http://www.ruby-lang.org ("source":https://github.com/ruby/www.ruby-lang.org) - The official Ruby site
 * "Modern-Day Grifter":http://frank.lovecch.io ("source":https://github.com/franklovecchio/frank.lovecch.io) - Personal blog / project site.
 * "Michael Lancaster":http://bymichaellancaster.com/ ("source":http://git.io/wREmWw)
 * "Ted Serbinski":http://tedserbinski.com/ ("source":https://github.com/tedserbinski/www) - Personal website of an entrepreneur & open source hacker turned early stage VC living in Detroit.
