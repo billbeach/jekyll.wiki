@@ -394,3 +394,4 @@ iPhone, Android devices and laptop.
 * "Scott Ware":http://sdubs.org/ ("source":https://github.com/scottdware/scottdware.github.io) - Personal blog.
 * "Sebastian Teumert":http://teumert.net/ ("source":http://github.com/NetzwergX/netzwergx.github.com) - personal tech / dev blog - blogging about Java, PHP, git, jekyll and more
 * "WSJ design":http://intentionjs.com/ ("source":https://github.com/wsjdesign/intentionjs) - Intentionjs Site
+* "SubOptimal's - spare time projects":http://suboptimal.github.io/ ("source":https://github.com/SubOptimal/suboptimal.github.com/tree/jekyll_generate) - Frank Dietrich - projects entry page on github.com
