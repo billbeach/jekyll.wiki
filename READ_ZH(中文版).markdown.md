@@ -12,7 +12,7 @@ Jekyll是一个简单的静态网站生成器。
 
 Jekyll使用Textile、Markdown、Liquid converts等编译工具，来生成一个完整的静态网站，可以给Apache、Nginx等的服务器使用。
 
-这就是人家利用*Github Pages*来建立自己的博客是一样的！
+这就是人家利用`Github Pages`来建立自己的博客是一样的！
 
 ## 入门
 
