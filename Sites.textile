@@ -1,6 +1,5 @@
 It's interesting to see what designs and features others have come up with. Link to Jekyll-powered blogs and other sites here. Follow your link with a link to the source of the blog, or it will be removed. This page is about learning from the source of others' blogs.
 
-* "LinWeb Blog":http://blog.linweb.tk/ ("source":http://github.com/sumitsarkar/jekyll_clean_theme)
 * "Tom Preston-Werner":http://tom.preston-werner.com/ ("source":http://github.com/mojombo/mojombo.github.io)
 * "Litany Against Fear":http://litanyagainstfear.com/ ("source":https://github.com/qrush/qrush.github.com)
 * "David Blayney":http://davblayn.com ("source":https://github.com/davblayn/davblayn.github.io) - Personal website which links to various social media profiles, serves as a creative portfolio.
@@ -396,3 +395,5 @@ iPhone, Android devices and laptop.
 * "Sebastian Teumert":http://teumert.net/ ("source":http://github.com/NetzwergX/netzwergx.github.com) - personal tech / dev blog - blogging about Java, PHP, git, jekyll and more
 * "WSJ design":http://intentionjs.com/ ("source":https://github.com/wsjdesign/intentionjs) - Intentionjs Site
 * "SubOptimal's - spare time projects":http://suboptimal.github.io/ ("source":https://github.com/SubOptimal/suboptimal.github.com/tree/jekyll_generate) - Frank Dietrich - projects entry page on github.com
+
+* "LinWeb Blog":http://blog.linweb.tk/ ("source":http://github.com/sumitsarkar/jekyll_clean_theme)
