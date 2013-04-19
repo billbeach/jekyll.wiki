@@ -8,9 +8,11 @@ By Tom Preston-Werner, Nick Quaranto, and many awesome contributors!
 
 Jekyll是一个简单的静态网站生成器。
 
-它需要一个模板目录（相当于一个网站的原始形式），通过Textile、Markdown、Liquid converts来编译并生成一个完整的、适合Apache或者你最喜欢的web服务器的静态网站。
+它需要一个模板，也就是说未经过编译的原文件，例如你使用markdown语法来写文档(未编译成html）的源文件
 
-这也是Github页面（你能用来显示你的项目主页或者博客的页面）背后的引擎。
+Jekyll使用Textile、Markdown、Liquid converts等编译工具，来生成一个完整的静态网站，可以给Apache、Nginx等的服务器使用。
+
+这就是人家利用*Github Pages*来建立自己的博客是一样的！
 
 ## 入门
 
