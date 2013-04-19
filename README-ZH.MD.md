@@ -1,7 +1,8 @@
 # Jekyll
 
-!https://travis-ci.org/mojombo/jekyll.png?branch=master!:https://travis-ci.org/mojombo/jekyll
-"!https://codeclimate.com/github/mojombo/jekyll.png!":https://codeclimate.com/github/mojombo/jekyll
+![](https://travis-ci.org/mojombo/jekyll.png?branch=master)
+
+![](https://codeclimate.com/github/mojombo/jekyll.png)
 
 By Tom Preston-Werner, Nick Quaranto, and many awesome contributors!
 
