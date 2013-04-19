@@ -17,12 +17,12 @@ h2. Getting Started
 
 h2. Diving In
 
-* "迁移":http://wiki.github.com/mojombo/jekyll/blog-migrations 你之前的项目
-* 学习 "YAML Front Matter":http://wiki.github.com/mojombo/jekyll/yaml-front-matter 是怎么工作的
-* 使用 "Template Data":http://wiki.github.com/mojombo/jekyll/template-data 来发布信息到你的网站上
+* "迁移":http://wiki.github.com/mojombo/jekyll/blog-migrations你之前的项目
+* 学习 "YAML Front Matter":http://wiki.github.com/mojombo/jekyll/yaml-front-matter是怎么工作的
+* 使用 "Template Data":http://wiki.github.com/mojombo/jekyll/template-data来发布信息到你的网站上
 * 自定义 "Permalinks":http://wiki.github.com/mojombo/jekyll/permalinks your posts are generated with
-* 使用嵌入的 "Liquid Extensions":http://wiki.github.com/mojombo/jekyll/liquid-extensions 插件来是你的生活更简单
-* 使用自定义的 "插件":http://wiki.github.com/mojombo/jekyll/Plugins 来生成网站特定的内容
+* 使用嵌入的 "Liquid Extensions":http://wiki.github.com/mojombo/jekyll/liquid-extensions插件来是你的生活更简单
+* 使用自定义的 "插件":http://wiki.github.com/mojombo/jekyll/Plugins来生成网站特定的内容
 
 h2. 运行环境依赖
 
