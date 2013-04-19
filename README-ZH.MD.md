@@ -12,7 +12,7 @@ Jekyll是一个简单的静态网站生成器。
 
 这也是Github页面（你能用来显示你的项目主页或者博客的页面）背后的引擎。
 
-## Getting Started
+## 入门
 
 * [安装](http://wiki.github.com/mojombo/jekyll/install)这个GEM
 * 仔细阅读[用法教程](http://wiki.github.com/mojombo/jekyll/usage)和[Configuration](http://wiki.github.com/mojombo/jekyll/configuration)
@@ -20,7 +20,7 @@ Jekyll是一个简单的静态网站生成器。
 * 拷贝和[贡献](http://wiki.github.com/mojombo/jekyll/contribute)你的修改
 * 如果有问题，可以到[邮件列表](http://groups.google.com/group/jekyll-rb)里提问
 
-## Diving In
+## 更深入的了解
 
 * [迁移](http://wiki.github.com/mojombo/jekyll/blog-migrations)你之前的项目
 * 学习[YAML Front Matter](http://wiki.github.com/mojombo/jekyll/yaml-front-matter)是怎么工作的
@@ -45,6 +45,6 @@ Jekyll是一个简单的静态网站生成器。
 * RR: Mocking (Ruby)
 * Shoulda: Test framework (Ruby)
 
-h2. License
+## License
 
-See "LICENSE":https://github.com/mojombo/jekyll/blob/master/LICENSE.
+See [LICENSE](https://github.com/mojombo/jekyll/blob/master/LICENSE).
