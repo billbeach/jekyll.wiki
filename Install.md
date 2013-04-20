@@ -1,10 +1,10 @@
 ## Install
 
-最好的方式是通过Rubygems来安装`jekyll`:
+The best way to install Jekyll is via RubyGems:
 
     gem install jekyll
 
-在Debian(或Ubuntu)系统你需要root权限来安装 
+On Debian systems (Ubuntu etc.) you need to install as root
 
     sudo gem install jekyll
 
