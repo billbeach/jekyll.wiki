@@ -280,3 +280,4 @@ There are a few useful, prebuilt plugins at the following locations:
 # "md5":https://github.com/pathawks/md5 : Render md5 hash of input. Can be used to generate Gravatar image URLs.
 # "jekyll-exiftag":https://github.com/benib/jekyll-exiftag : A flexible LiquidTag to get Exif Tags using EXIFR
 # "jekyll-icheckmovies":https://github.com/maartenvg/jekyll-icheckmovies : A liquid tag to show the X recently checked movies (with posters & synopsis) from your icheckmovies.com profile.
+# "jekyll-table-of-contents":https://github.com/xuhdev/jekyll-table-of-contents : A generator plugin which generates Tables of Contents.
