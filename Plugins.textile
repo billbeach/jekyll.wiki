@@ -5,13 +5,13 @@ h2. Installing a plugin
 In your site source root, make a _plugins directory. Place your plugins here. Any file ending in *.rb inside this directory will be required when Jekyll generates your site (unless the "configuration":configuration option @Safe@ is set).
 
 In general, plugins you make will fall into one of four categories:
+<a id="top"></a>
+1. "*Generators*":#gen
+2. "*Converters*":#con
+3. "*Tags*":#tag
+4. "*Filters*":#fil
 
-1. *Generators*
-2. *Converters*
-3. *Tags*
-4. *Filters*
-
-h2. Generators
+h2. Generators <a id="gen"></a> "^":#top
 
 You can create a generator when you need Jekyll to create additional content based on your own rules. For example, a generator might look like this:
 
@@ -55,7 +55,7 @@ Generators are only required to implement one method:
 
 1. *generate*: string output of the content being generated
 
-h2. Converters
+h2. Converters <a id="con"></a> "^":#top
 
 If you have a new markup language you'd like to include in your site, you can include it by implementing your own converter. Both the markdown and textile markup languages are implemented using this method. *Please note that Jekyll will only convert files that also have a YAML header at the top*. If there is no YAML header at the top of the file, Jekyll will ignore it and not send it through the converter.
 
@@ -91,7 +91,7 @@ Converters should implement at a minimum 3 methods:
 
 In our example, UpcaseConverter#matches checks if our filename ends in the word 'upcase', and will render using the converter if it does. It will call UpcaseConverter#convert to process the content - in our simple converter we're simply capitalizing the entire content string. Finally, when it saves the page, it will do so with the .html extension.
 
-h2. Tags
+h2. Tags <a id="tag"></a> "^":#top
 
 If you'd like to include custom liquid tags in your site, you can do so by hooking into the tagging system. Built-in examples from jekyll include the 'highlight' and the 'include' tag.
 
@@ -135,7 +135,7 @@ And we would get something like this on the page:
 
 <pre>page rendered at: Tue June 22 23:38:47 -0500 2010</pre>
 
-h2. Liquid filters
+h2. Liquid filters <a id="fil"></a> "^":#top
 
 You can add your own filters to the liquid system much like you can add tags above. Filters are simply modules that export their methods to liquid. All methods will have to take at least one parameter which represents the input of the filter. The return value will be the output of the filter. 
 
@@ -162,7 +162,7 @@ There are two flags to be aware of when writing a plugin:
 
 <a id="available-plugins"></a>
 
-h2. Available Plugins
+h2. Available Plugins <a id="con"></a> "^":#top
 
 There are a few useful, prebuilt plugins at the following locations:
 
