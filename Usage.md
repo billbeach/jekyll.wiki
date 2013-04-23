@@ -5,6 +5,8 @@ Creating a Jekyll site usually involves the following, [[once jekyll is installe
 3. Run your site locally to see how it looks
 4. Deploy your site
 
+To get up and running quickly checkout the [Jekyll bootstrap tutorial](http://jekyllbootstrap.com/index.html#start-now).
+
 ## Basic Structure
 
 Jekyll at its core is a text transformation engine. The concept behind the system is this: you give it text written in your favorite markup language, be that Markdown, Textile, or just plain HTML, and it churns that through a layout or series of layout files. Throughout that process you can tweak how you want the site URLs to look, what data gets displayed on the layout and more. This is all done through strictly editing files, and the web interface is the final product.
