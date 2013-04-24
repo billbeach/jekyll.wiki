@@ -401,3 +401,4 @@ iPhone, Android devices and laptop.
 * "Daniel Jones":http://djones.co/ ("source":https://github.com/tortxof/djones.co-www) - Personal website.
 * "Akash Kothawale":http://decached.com/ ("source":https://github.com/decached/decached.github.com) - Personal website.
 * "David Ketcheson's lab notebook":http://davidketcheson.info/ ("source":https://github.com/ketch/labnotebook) - Open science notebook and blog of an applied mathematician.
+* "Pradeep Nayak":http://pradeepnayak.in/ ("source":https://github.com/pradeep1288/pradeep1288.github.com) - Personal Website
