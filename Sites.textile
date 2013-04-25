@@ -402,3 +402,4 @@ iPhone, Android devices and laptop.
 * "Akash Kothawale":http://decached.com/ ("source":https://github.com/decached/decached.github.com) - Personal website.
 * "David Ketcheson's lab notebook":http://davidketcheson.info/ ("source":https://github.com/ketch/labnotebook) - Open science notebook and blog of an applied mathematician.
 * "Pradeep Nayak":http://pradeepnayak.in/ ("source":https://github.com/pradeep1288/pradeep1288.github.com) - Personal Website
+* "Christian Fei":http://christian-fei.com/ ("source":https://github.com/christian-fei/christian-fei.github.com) - Portfolio, and personal design and tutorials blog
