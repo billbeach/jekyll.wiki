@@ -64,7 +64,7 @@ Any files in these directories will be parsed and transformed, according to the 
 
 Usually this is done through the `jekyll` executable, which is installed with the gem. In order to get a server up and running with your Jekyll site, run:
 
-`jekyll --server` 
+`jekyll --serve` 
 
 You'll also need the `--auto` option (provided either via command line parameters or the _config.yml) to watch files which change, if you plan to use the jekyll server during ongoing front-end development.
 
