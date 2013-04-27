@@ -1,4 +1,4 @@
-Jekyll uses "Liquid":http://www.liquidmarkup.org/ to process templates. Along with the "standard liquid tags and filters":http://wiki.github.com/shopify/liquid/liquid-for-designers, Jekyll adds a few of its own:
+Jekyll uses "Liquid":https://github.com/Shopify/liquid/wiki to process templates. Along with the "standard liquid tags and filters":http://wiki.github.com/shopify/liquid/liquid-for-designers, Jekyll adds a few of its own:
 
 h2. Filters
 
