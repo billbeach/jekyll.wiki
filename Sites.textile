@@ -1,5 +1,6 @@
 It's interesting to see what designs and features others have come up with. Link to Jekyll-powered blogs and other sites here. Follow your link with a link to the source of the blog, or it will be removed. This page is about learning from the source of others' blogs.
 
+* "Leonardo Korndorfer":http://leok.me ("source":https://github.com/leonardok/leonardok.github.com) - Personal website and a simple blog
 * "Diego Calderon":http://diegocalderon.info ("source":https://github.com/dcalderon/dcalderon.github.com) - Personal website, with blog component highlighting interests and providing small technical tutorials.
 * "Arduino Minas":http://arduino-minas.github.com/("source":https://github.com/Arduino-Minas/arduino-minas.github.com) - A Arduino Communit in Minas Gerais, Brazil.
 * "HQingYi Blog":http://hqingyi.github.io/("source":https://github.com/HQingYi/hqingyi.github.com) - personal reading and thoughts. Mostly in Chinese.
