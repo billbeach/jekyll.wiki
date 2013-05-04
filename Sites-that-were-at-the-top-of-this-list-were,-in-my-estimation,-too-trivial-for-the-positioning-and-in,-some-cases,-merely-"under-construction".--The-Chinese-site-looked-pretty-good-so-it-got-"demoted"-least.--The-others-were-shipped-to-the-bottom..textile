@@ -1,10 +1,5 @@
 It's interesting to see what designs and features others have come up with. Link to Jekyll-powered blogs and other sites here. Follow your link with a link to the source of the blog, or it will be removed. This page is about learning from the source of others' blogs.
 
-* "Jan Zheng Blog & Portfolio":http://janzheng.com ("source":https://github.com/janzheng/janzheng.github.com) - Fully customized and responsive portfolio and blog on user experience, design, and game design.
-* "Leonardo Korndorfer":http://leok.me ("source":https://github.com/leonardok/leonardok.github.com) - Personal website and a simple blog
-* "Diego Calderon":http://diegocalderon.info ("source":https://github.com/dcalderon/dcalderon.github.com) - Personal website, with blog component highlighting interests and providing small technical tutorials.
-* "Arduino Minas":http://arduino-minas.github.com/("source":https://github.com/Arduino-Minas/arduino-minas.github.com) - A Arduino Communit in Minas Gerais, Brazil.
-* "HQingYi Blog":http://hqingyi.github.io/("source":https://github.com/HQingYi/hqingyi.github.com) - personal reading and thoughts. Mostly in Chinese.
 * "Tom Preston-Werner":http://tom.preston-werner.com/ ("source":http://github.com/mojombo/mojombo.github.io)
 * "Litany Against Fear":http://litanyagainstfear.com/ ("source":https://github.com/qrush/qrush.github.com)
 * "David Blayney":http://davblayn.com ("source":https://github.com/davblayn/davblayn.github.io) - Personal website which links to various social media profiles, serves as a creative portfolio.
@@ -22,6 +17,7 @@ It's interesting to see what designs and features others have come up with. Link
 * "metajack.im":http://metajack.im/ ("source":http://github.com/metajack/metajack.im / "Jekyll fork":http://github.com/metajack/jekyll) - Custom fork with support for times, archives, custom script output etc. Tags implemented with Google search.
 * "Hop.ie":http://hop.ie/ ("source":https://github.com/donovanh/donovanh.github.com) - Blog about front-end development, Sinatra and Javascript.
 * "Julian Yap":http://julianyap.com/?pk_campaign=github ("source":https://github.com/jyap808/jyap808.github.com) - Personal blog and web site. Theme is based off of and customized from Tom Preston-Werner's.
+* "HQingYi Blog":http://hqingyi.github.io/("source":https://github.com/HQingYi/hqingyi.github.com) - personal reading and thoughts. Mostly in Chinese.
 * "Daniel Sposito":http://danielsposito.com ("source":https://github.com/dsposito/dsposito.github.com) - Personal blog and website.  Theme based off of Jekyll Bootstrap.
 * "GitHub Rebase":http://rebase.github.com/ ("source":http://github.com/rebase/rebase.github.com)
 * "User Obsessed":http://userobsessed.net/ ("source":http://github.com/joefiorini/userobsessed) - Link (and non-link) blog with some nice automation and rsync deployment script.
@@ -411,3 +407,7 @@ iPhone, Android devices and laptop.
 * "Wonderyl's blog":http://wonderyl.github.io/ ("source":https://github.com/wonderyl/wonderyl.github.com) - Personal Blog
 * "Gosha Arinich":http://goshakkk.name ("source":https://github.com/goshakkk/goshakkk.github.io) — Personal Website
 * "Made Mistakes":http://mademistakes.com ("source":https://github.com/mmistakes/made-mistakes) — Personal website and portfolio
+* "Jan Zheng Blog & Portfolio":http://janzheng.com ("source":https://github.com/janzheng/janzheng.github.com) - Fully customized and responsive portfolio and blog on user experience, design, and game design.
+* "Leonardo Korndorfer":http://leok.me ("source":https://github.com/leonardok/leonardok.github.com) - Personal website and a simple blog
+* "Diego Calderon":http://diegocalderon.info ("source":https://github.com/dcalderon/dcalderon.github.com) - Personal website, with blog component highlighting interests and providing small technical tutorials.
+* "Arduino Minas":http://arduino-minas.github.com/("source":https://github.com/Arduino-Minas/arduino-minas.github.com) - A Arduino Communit in Minas Gerais, Brazil.
