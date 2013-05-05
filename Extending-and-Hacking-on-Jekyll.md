@@ -1,0 +1,1 @@
+This page has moved to the docs site under the header [Resources](http://jekyllrb.com/docs/resources/).
