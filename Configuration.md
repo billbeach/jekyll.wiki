@@ -1,0 +1,1 @@
+This documentation has moved to the docs site under the header [Configuration](http://jekyllrb.com/docs/configuration/).
