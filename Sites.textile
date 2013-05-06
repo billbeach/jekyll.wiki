@@ -4,6 +4,7 @@ It's interesting to see what designs and features others have come up with. Link
 * "Litany Against Fear":http://litanyagainstfear.com/ ("source":https://github.com/qrush/qrush.github.com)
 * "David Blayney":http://davblayn.com ("source":https://github.com/davblayn/davblayn.github.io) - Personal website which links to various social media profiles, serves as a creative portfolio.
 * "Git Ready":http://gitready.com/ ("source":http://github.com/gitready/gitready)
+* "Leonardo Korndorfer":http://leok.me ("source":https://github.com/leonardok/leonardok.github.com) - Personal website and a simple blog
 * "Andre Costa":http://andrec.org?pk_campaign=github ("source":https://github.com/andrezip/andrezip.github.com) - Personal blog and web site.
 * "Zen Savona":http://zen.id.au/ ("source":https://github.com/zensavona/zensavona.github.com)
 * "GitWatcher Blog":http://gitwatcher.com/blog ("source":https://github.com/lgs/gitwatcher-blog) - The blog engine behind http://gitwatcher.com/blog 
@@ -408,7 +409,6 @@ iPhone, Android devices and laptop.
 * "Gosha Arinich":http://goshakkk.name ("source":https://github.com/goshakkk/goshakkk.github.io) — Personal Website
 * "Made Mistakes":http://mademistakes.com ("source":https://github.com/mmistakes/made-mistakes) — Personal website and portfolio
 * "Jan Zheng Blog & Portfolio":http://janzheng.com ("source":https://github.com/janzheng/janzheng.github.com) - Fully customized and responsive portfolio and blog on user experience, design, and game design.
-* "Leonardo Korndorfer":http://leok.me ("source":https://github.com/leonardok/leonardok.github.com) - Personal website and a simple blog
 * "Diego Calderon":http://diegocalderon.info ("source":https://github.com/dcalderon/dcalderon.github.com) - Personal website, with blog component highlighting interests and providing small technical tutorials.
 * "Arduino Minas":http://arduino-minas.github.com/("source":https://github.com/Arduino-Minas/arduino-minas.github.com) - A Arduino Communit in Minas Gerais, Brazil.
 * "Magic Hat Brewing Company":http://magichat.net/ - Jekyll and Foundation 3 team up to showcase our portfolio of beers.
