@@ -415,3 +415,4 @@ iPhone, Android devices and laptop.
 * "Magic Hat Brewing Company":http://magichat.net/ - Jekyll and Foundation 3 team up to showcase our portfolio of beers.
 * "Alif Rachmawadi":http://subosito.com ("source":https://github.com/subosito/subosito.github.io) - Personal blog about Ruby and web development.
 * "MakePlans":http://makeplans.net/ - Online appointment booking application.
+* "Christoph Schiessl's Blog":http://www.csinaction.com - Ruby on Rails and HTML5 developer from Munich, Germany.
