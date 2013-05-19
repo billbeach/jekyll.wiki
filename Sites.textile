@@ -402,7 +402,7 @@ iPhone, Android devices and laptop.
 * "SubOptimal's - spare time projects":http://suboptimal.github.io/ ("source":https://github.com/SubOptimal/suboptimal.github.com/tree/jekyll_generate) - Frank Dietrich - projects entry page on github.com
 * "LinWeb Blog":http://blog.linweb.tk/ ("source":http://github.com/sumitsarkar/jekyll_clean_theme)
 * "Daniel Jones":http://djones.co/ ("source":https://github.com/tortxof/djones.co-www) - Personal website.
-* "Akash Kothawale":http://decached.com/ ("source":https://github.com/decached/decached.github.com) - Personal website.
+* "Akash Kothawale":http://decached.com/ ("source":https://github.com/decached/decached.github.io) - Personal website.
 * "David Ketcheson's lab notebook":http://davidketcheson.info/ ("source":https://github.com/ketch/labnotebook) - Open science notebook and blog of an applied mathematician.
 * "Pradeep Nayak":http://pradeepnayak.in/ ("source":https://github.com/pradeep1288/pradeep1288.github.com) - Personal Website
 * "Christian Fei":http://christian-fei.com/ ("source":https://github.com/christian-fei/christian-fei.github.com) - Portfolio, and personal design and tutorials blog
