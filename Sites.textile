@@ -419,4 +419,3 @@ iPhone, Android devices and laptop.
 * "Christoph Schiessl's Blog":http://www.csinaction.com - Ruby on Rails and HTML5 developer from Munich, Germany.
 * "codepiano's Blog":http://codepiano.github.io("source":https://github.com/codepiano/codepiano.github.com) - Personal blog,Chinese,中文博客
 * "Teo Ljungberg":http://teoljungberg.com ("source":http://github.com/metamorfos/metamorfos.github.io) - Personal blog about code related matters in Ruby, Rails, vim, tmux etc
-* "Nathan Clark":http://nathanclark.me — A personal blog.
