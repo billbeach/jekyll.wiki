@@ -1,28 +1,7 @@
 It's interesting to see what designs and features others have come up with. Link to Jekyll-powered blogs and other sites here. Follow your link with a link to the source of the blog, or it will be removed. This page is about learning from the source of others' blogs.
 
-* "Dobila":http://dobila.info/ ("source":https://github.com/eorza/eorza.github.com) - I will walk back along the rails.
-* "justjavac（迷渡）":http://justjavac.com/ ("source":https://github.com/justjavac/justjavac.github.com)- (迷津欲有问, 中文博客).
 * "Tom Preston-Werner":http://tom.preston-werner.com/ ("source":http://github.com/mojombo/mojombo.github.io)
 * "Litany Against Fear":http://litanyagainstfear.com/ ("source":https://github.com/qrush/qrush.github.com)
-* "David Blayney":http://davblayn.com ("source":https://github.com/davblayn/davblayn.github.io) - Personal website which links to various social media profiles, serves as a creative portfolio.
-* "Git Ready":http://gitready.com/ ("source":http://github.com/gitready/gitready)
-* "Leonardo Korndorfer":http://leok.me ("source":https://github.com/leonardok/leonardok.github.com) - Personal website and a simple blog
-* "Andre Costa":http://andrec.org?pk_campaign=github ("source":https://github.com/andrezip/andrezip.github.com) - Personal blog and web site.
-* "Zen Savona":http://zen.id.au/ ("source":https://github.com/zensavona/zensavona.github.com)
-* "GitWatcher Blog":http://gitwatcher.com/blog ("source":https://github.com/lgs/gitwatcher-blog) - The blog engine behind http://gitwatcher.com/blog 
-* "Bilal Hussain":http://bilalh.github.com/ ("source":https://github.com/Bilalh/bilalh.github.com/tree/source) - Personal site and blog and projects details.
-* "MacYard":http://macyard.com - yet another weblog
-* "m8ck":http://m8ck.us.to 
-* "MortgageBloom Mortgage Blog":http://mortgagebloom.com/blog ("source":https://github.com/nikhilbobb/mortgage-blog) - Ultra clean and simple. See "Style Guide":http://nikhilbobb.github.com/mortgage-blog/design/.
-* "Ping My Geek":http://pingmygeek.com ("source":http://github.com/pranavk/pranavk.github.com/) - Personal blog on computers, hacking, technology and experimentation.
-* "Richard Huang":http://www.huangzhimin.com/ ("source":https://github.com/flyerhzm/flyerhzm.github.com) - Blog about ruby/rails and other web develop technology.
-* "Michael Ebens":http://nova-fusion.com/ ("source":http://github.com/BlackBulletIV/blackbulletiv.github.com) - Personal site with a tech blog on various topics, usually related to programming and game development. Check out the source, it's got a lot in it.
-* "Carl Boettiger's lab notebook":http://carlboettiger.info ("source":http://github.com/cboettig/labnotebook) with pandoc markdown, solarized colors, MathJax equations, & statically built feeds from twitter, github, & mendeley.
-* "metajack.im":http://metajack.im/ ("source":http://github.com/metajack/metajack.im / "Jekyll fork":http://github.com/metajack/jekyll) - Custom fork with support for times, archives, custom script output etc. Tags implemented with Google search.
-* "Hop.ie":http://hop.ie/ ("source":https://github.com/donovanh/donovanh.github.com) - Blog about front-end development, Sinatra and Javascript.
-* "Julian Yap":http://julianyap.com/?pk_campaign=github ("source":https://github.com/jyap808/jyap808.github.com) - Personal blog and web site. Theme is based off of and customized from Tom Preston-Werner's.
-* "HQingYi Blog":http://hqingyi.github.io/("source":https://github.com/HQingYi/hqingyi.github.com) - personal reading and thoughts. Mostly in Chinese.
-* "Daniel Sposito":http://danielsposito.com ("source":https://github.com/dsposito/dsposito.github.com) - Personal blog and website.  Theme based off of Jekyll Bootstrap.
 * "GitHub Rebase":http://rebase.github.com/ ("source":http://github.com/rebase/rebase.github.com)
 * "User Obsessed":http://userobsessed.net/ ("source":http://github.com/joefiorini/userobsessed) - Link (and non-link) blog with some nice automation and rsync deployment script.
 * "überduper":http://danhixon.github.com/ ("source":http://github.com/danhixon/danhixon.github.com)
@@ -421,3 +400,22 @@ iPhone, Android devices and laptop.
 * "Christoph Schiessl's Blog":http://www.csinaction.com - Ruby on Rails and HTML5 developer from Munich, Germany.
 * "codepiano's Blog":http://codepiano.github.io("source":https://github.com/codepiano/codepiano.github.com) - Personal blog,Chinese,中文博客
 * "Teo Ljungberg":http://teoljungberg.com ("source":http://github.com/metamorfos/metamorfos.github.io) - Personal blog about code related matters in Ruby, Rails, vim, tmux etc
+* "David Blayney":http://davblayn.com ("source":https://github.com/davblayn/davblayn.github.io) - Personal website which links to various social media profiles, serves as a creative portfolio.
+* "Git Ready":http://gitready.com/ ("source":http://github.com/gitready/gitready)
+* "Leonardo Korndorfer":http://leok.me ("source":https://github.com/leonardok/leonardok.github.com) - Personal website and a simple blog
+* "Andre Costa":http://andrec.org?pk_campaign=github ("source":https://github.com/andrezip/andrezip.github.com) - Personal blog and web site.
+* "Zen Savona":http://zen.id.au/ ("source":https://github.com/zensavona/zensavona.github.com)
+* "GitWatcher Blog":http://gitwatcher.com/blog ("source":https://github.com/lgs/gitwatcher-blog) - The blog engine behind http://gitwatcher.com/blog 
+* "Bilal Hussain":http://bilalh.github.com/ ("source":https://github.com/Bilalh/bilalh.github.com/tree/source) - Personal site and blog and projects details.
+* "MacYard":http://macyard.com - yet another weblog
+* "m8ck":http://m8ck.us.to 
+* "MortgageBloom Mortgage Blog":http://mortgagebloom.com/blog ("source":https://github.com/nikhilbobb/mortgage-blog) - Ultra clean and simple. See "Style Guide":http://nikhilbobb.github.com/mortgage-blog/design/.
+* "Ping My Geek":http://pingmygeek.com ("source":http://github.com/pranavk/pranavk.github.com/) - Personal blog on computers, hacking, technology and experimentation.
+* "Richard Huang":http://www.huangzhimin.com/ ("source":https://github.com/flyerhzm/flyerhzm.github.com) - Blog about ruby/rails and other web develop technology.
+* "Michael Ebens":http://nova-fusion.com/ ("source":http://github.com/BlackBulletIV/blackbulletiv.github.com) - Personal site with a tech blog on various topics, usually related to programming and game development. Check out the source, it's got a lot in it.
+* "Carl Boettiger's lab notebook":http://carlboettiger.info ("source":http://github.com/cboettig/labnotebook) with pandoc markdown, solarized colors, MathJax equations, & statically built feeds from twitter, github, & mendeley.
+* "metajack.im":http://metajack.im/ ("source":http://github.com/metajack/metajack.im / "Jekyll fork":http://github.com/metajack/jekyll) - Custom fork with support for times, archives, custom script output etc. Tags implemented with Google search.
+* "Hop.ie":http://hop.ie/ ("source":https://github.com/donovanh/donovanh.github.com) - Blog about front-end development, Sinatra and Javascript.
+* "Julian Yap":http://julianyap.com/?pk_campaign=github ("source":https://github.com/jyap808/jyap808.github.com) - Personal blog and web site. Theme is based off of and customized from Tom Preston-Werner's.
+* "HQingYi Blog":http://hqingyi.github.io/("source":https://github.com/HQingYi/hqingyi.github.com) - personal reading and thoughts. Mostly in Chinese.
+* "Daniel Sposito":http://danielsposito.com ("source":https://github.com/dsposito/dsposito.github.com) - Personal blog and website.  Theme based off of Jekyll Bootstrap.
