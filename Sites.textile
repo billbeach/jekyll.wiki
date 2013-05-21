@@ -421,3 +421,4 @@ iPhone, Android devices and laptop.
 * "Julian Yap":http://julianyap.com/?pk_campaign=github ("source":https://github.com/jyap808/jyap808.github.com) - Personal blog and web site. Theme is based off of and customized from Tom Preston-Werner's.
 * "HQingYi Blog":http://hqingyi.github.io/("source":https://github.com/HQingYi/hqingyi.github.com) - personal reading and thoughts. Mostly in Chinese.
 * "Daniel Sposito":http://danielsposito.com ("source":https://github.com/dsposito/dsposito.github.com) - Personal blog and website.  Theme based off of Jekyll Bootstrap.
+* "LYM's Blog":http://lym406365619.github.io/ ("source":https://github.com/lym406365619/lym406365619.github.com) - Personal blog.(Chinese)
