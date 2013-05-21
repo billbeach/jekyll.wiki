@@ -422,3 +422,4 @@ iPhone, Android devices and laptop.
 * "HQingYi Blog":http://hqingyi.github.io/("source":https://github.com/HQingYi/hqingyi.github.com) - personal reading and thoughts. Mostly in Chinese.
 * "Daniel Sposito":http://danielsposito.com ("source":https://github.com/dsposito/dsposito.github.com) - Personal blog and website.  Theme based off of Jekyll Bootstrap.
 * "LYM's Blog":http://lym406365619.github.io/ ("source":https://github.com/lym406365619/lym406365619.github.com) - Personal blog.(Chinese)
+* "Mohit Jain's Blog":http://codebeerstartups.com/ ("source":http://codebeerstartups.com/ ) - A ruby on rails blog using jekyll and octopress.
