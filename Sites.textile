@@ -423,3 +423,4 @@ iPhone, Android devices and laptop.
 * "Daniel Sposito":http://danielsposito.com ("source":https://github.com/dsposito/dsposito.github.com) - Personal blog and website.  Theme based off of Jekyll Bootstrap.
 * "LYM's Blog":http://lym406365619.github.io/ ("source":https://github.com/lym406365619/lym406365619.github.com) - Personal blog.(Chinese)
 * "Mohit Jain's Blog":http://codebeerstartups.com/ ("source":http://codebeerstartups.com/ ) - A ruby on rails blog using jekyll and octopress.
+* "Kinoskopie":http://www.kinoskopie.de ("source":https://github.com/lnwdr/kinoskopie.de) - A podcast publication with iTunes compatible Feed.
