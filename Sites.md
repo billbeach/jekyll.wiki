@@ -425,3 +425,4 @@ iPhone, Android devices and laptop.
 * "Mohit Jain's Blog":http://codebeerstartups.com/ ("source":http://codebeerstartups.com/ ) - A ruby on rails blog using jekyll and octopress.
 * "Kinoskopie":http://www.kinoskopie.de ("source":https://github.com/lnwdr/kinoskopie.de) - A podcast publication with iTunes compatible Feed.
 * "MrZhang.me":http://mrzhang.me ("source":https://github.com/jsw0528/MrZhang.me) - @wo_is神仙 的博客
+* "AndreasMcDermott.com":http://andreasmcdermott.com ("source":https://github.com/andreasmcdermott/andreasmcdermott.github.io) - A personal website and blog about web development (mostly .Net, jQuery and RavenDB), Ludum Dare games and more.
