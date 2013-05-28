@@ -426,3 +426,4 @@ iPhone, Android devices and laptop.
 * "Kinoskopie":http://www.kinoskopie.de ("source":https://github.com/lnwdr/kinoskopie.de) - A podcast publication with iTunes compatible Feed.
 * "MrZhang.me":http://mrzhang.me ("source":https://github.com/jsw0528/MrZhang.me) - @wo_is神仙 的博客
 * "AndreasMcDermott.com":http://andreasmcdermott.com ("source":https://github.com/andreasmcdermott/andreasmcdermott.github.io) - A personal website and blog about web development (mostly .Net, jQuery and RavenDB), Ludum Dare games and more.
+* "Minimal Mistakes":http://mmistakes.github.io/minimal-mistakes/ ("source":https://github.com/mmistakes/minimal-mistakes) - A responsive Jekyll theme with large full page images and clean typography.
