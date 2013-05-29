@@ -1,1 +1,0 @@
-This page has moved to the docs site under the header [Templates](http://jekyllrb.com/docs/templates/).
