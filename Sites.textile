@@ -428,3 +428,4 @@ iPhone, Android devices and laptop.
 * "AndreasMcDermott.com":http://andreasmcdermott.com ("source":https://github.com/andreasmcdermott/andreasmcdermott.github.io) - A personal website and blog about web development (mostly .Net, jQuery and RavenDB), Ludum Dare games and more.
 * "Minimal Mistakes":http://mmistakes.github.io/minimal-mistakes/ ("source":https://github.com/mmistakes/minimal-mistakes) - A responsive Jekyll theme with large full page images and clean typography.
 * "Mikael Konutgan":http://kmikael.com ("source":https://github.com/kmikael/kmikael.github.io) - Just a personal site and blog
+* "Fabien Penso":http://blog.penso.info ("source":https://github.com/penso/blog.penso.info) - Personal blog
