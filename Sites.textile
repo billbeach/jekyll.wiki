@@ -430,3 +430,4 @@ iPhone, Android devices and laptop.
 * "Mikael Konutgan":http://kmikael.com ("source":https://github.com/kmikael/kmikael.github.io) - Just a personal site and blog
 * "Fabien Penso":http://blog.penso.info ("source":https://github.com/penso/blog.penso.info) - Personal blog
 * "Kusaeni - fanadir.in":http://fanadir.in ("source":https://github.com/kuspoes/kuspoes.github.com) - Fana Directory
+* "hackBytes":http://hackbytes.com ("source":https://github.com/byronsanchez/hackbytes.com)
