@@ -429,4 +429,4 @@ iPhone, Android devices and laptop.
 * "Minimal Mistakes":http://mmistakes.github.io/minimal-mistakes/ ("source":https://github.com/mmistakes/minimal-mistakes) - A responsive Jekyll theme with large full page images and clean typography.
 * "Mikael Konutgan":http://kmikael.com ("source":https://github.com/kmikael/kmikael.github.io) - Just a personal site and blog
 * "Fabien Penso":http://blog.penso.info ("source":https://github.com/penso/blog.penso.info) - Personal blog
-* "Kusaeni - fanadir.in":http://fanadir.in ("source":https://github.com/kusaeni/kuspoes.github.com) - Fana Directory
+* "Kusaeni - fanadir.in":http://fanadir.in ("source":https://github.com/kuspoes/kuspoes.github.com) - Fana Directory
