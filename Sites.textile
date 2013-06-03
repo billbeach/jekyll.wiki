@@ -431,3 +431,4 @@ iPhone, Android devices and laptop.
 * "Fabien Penso":http://blog.penso.info ("source":https://github.com/penso/blog.penso.info) - Personal blog
 * "Kusaeni - fanadir.in":http://fanadir.in ("source":https://github.com/kuspoes/kuspoes.github.com) - Fana Directory
 * "hackBytes":http://hackbytes.com ("source":https://github.com/byronsanchez/hackbytes.com)
+* "thordog":http://www.thordog.com ("source":https://github.com/cdellinger/cdellinger.github.com) - Personal blog
