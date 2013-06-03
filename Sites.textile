@@ -432,3 +432,4 @@ iPhone, Android devices and laptop.
 * "hackBytes":http://hackbytes.com ("source":https://github.com/byronsanchez/hackbytes.com)
 * "thordog":http://www.thordog.com ("source":https://github.com/cdellinger/cdellinger.github.com) - Personal blog
 * "Tony Scelfo":http://blog.tonyscelfo.com ("source":https://github.com/scelfo/scelfo.github.io) - Personal blog
+* "Alexander Zaytsev":http://nqst.net/blog/ ("source":https://github.com/nqst/nqst.github.io) — Personal blog (in Russian)
