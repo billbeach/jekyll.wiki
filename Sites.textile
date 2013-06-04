@@ -433,4 +433,4 @@ iPhone, Android devices and laptop.
 * "thordog":http://www.thordog.com ("source":https://github.com/cdellinger/cdellinger.github.com) - Personal blog
 * "Tony Scelfo":http://blog.tonyscelfo.com ("source":https://github.com/scelfo/scelfo.github.io) - Personal blog
 * "Alexander Zaytsev":http://nqst.net/blog/ ("source":https://github.com/nqst/nqst.github.io) — Personal blog (in Russian)
-* "qiangtou's blog":http://qiangtou.github.io/ ("source":https://github.com/qiangtou/qiangtou.github.io) — Personal blog (in Chinese),个人博客，中文内容
+* "qiangtou's blog":http://qiangtou.github.io/ ("source":https://github.com/qiangtou/qiangtou.github.com) — Personal blog (个人博客中文内容)
