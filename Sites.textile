@@ -435,3 +435,4 @@ iPhone, Android devices and laptop.
 * "Alexander Zaytsev":http://nqst.net/blog/ ("source":https://github.com/nqst/nqst.github.io) — Personal blog (in Russian)
 * "qiangtou's blog":http://qiangtou.github.io/ ("source":https://github.com/qiangtou/qiangtou.github.com) — Personal blog (个人博客中文内容)
 * "Treeptik developer's blog":http://blog.treeptik.fr/ ("source":https://github.com/Treeptik/blog.treeptik.fr) - A jekyll powered blog by Treeptik
+* "van9ogh's blog":http://forestgump.me ("source":https://github.com/van9ogh/van9ogh.github.com) - Keep It Simple and Stupid! (by van9ogh)
