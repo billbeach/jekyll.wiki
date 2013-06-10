@@ -437,3 +437,4 @@ iPhone, Android devices and laptop.
 * "Treeptik developer's blog":http://blog.treeptik.fr/ ("source":https://github.com/Treeptik/blog.treeptik.fr) - A jekyll powered blog by Treeptik
 * "van9ogh's blog":http://forestgump.me ("source":https://github.com/van9ogh/van9ogh.github.com) - Keep It Simple and Stupid! (by van9ogh)
 * "pengx17's blog":http://pengx17.me/ ("source":https://github.com/pengx17/pengx17.github.io) - pengx17的个人博客
+* "Allthelucky's blog":http://allthelucky.com ("source":https://github.com/allthelucky/allthelucky.github.com) - Allthelucky's blog<Chinese,中文博客>
