@@ -350,7 +350,6 @@ iPhone, Android devices and laptop.
 * "Josh Sherman":http://joshtronic.com/ ("source":http://github.com/joshtronic/joshtronic.github.com) - Blog, mostly tech rants, minimalist design
 * "Dan Kim":http://dankim.org/blog/ ("source":https://github.com/lateplate/blog) - Personal blog. Learning to code again through The Starter League.
 * "Pablo Elices":http://pabloelic.es ("source":https://github.com/pabloelices/pabloelic.es) - My Personal Blog.
-* "Lem Lordje Ko":http://lemonkoala.com/ ("source":https://github.com/lemonkoala/lemonkoala.github.com) - Personal Website
 * "Nathan Staines":http://nathanstaines.com/ ("source":https://github.com/nathanstaines/nathanstaines.github.com)
 * "Joel Kirchartz":http://jkirchartz.com/ ("source":https://github.com/jkirchartz/jkirchartz.github.com) - A web monkey's blog
 * "天外天":http://blog.evercoding.net ("Source":https://github.com/iEverX/ieverx.github.com) - Blog about coding and my own life. In Chinese.
