@@ -438,3 +438,4 @@ iPhone, Android devices and laptop.
 * "pengx17's blog":http://pengx17.me/ ("source":https://github.com/pengx17/pengx17.github.io) - pengx17的个人博客
 * "Allthelucky's blog":http://allthelucky.com ("source":https://github.com/allthelucky/allthelucky.github.com) - Allthelucky's blog<Chinese,中文博客>
 * "唐久军的技术博客":http://tangjiujun.github.io ("source":https://github.com/tangjiujun/tangjiujun.github.io) - TangJiujun's Blog <zh-CN,中文博客>
+* "Manav Dhiman":http://manavdhiman.com ("source":https://github.com/manavdhiman/manavdhiman.github.com) - Personal website of King Sidharth
