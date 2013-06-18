@@ -439,3 +439,4 @@ iPhone, Android devices and laptop.
 * "Allthelucky's blog":http://allthelucky.com ("source":https://github.com/allthelucky/allthelucky.github.com) - Allthelucky's blog<Chinese,中文博客>
 * "唐久军的技术博客":http://tangjiujun.github.io ("source":https://github.com/tangjiujun/tangjiujun.github.io) - TangJiujun's Blog <zh-CN,中文博客>
 * "Manav Dhiman":http://manavdhiman.com ("source":https://github.com/manavdhiman/manavdhiman.github.com) - Sticks & Stones, Manav Dhiman's Portfolio and Blog.
+* "Colton Fent":http://colto.github.com ("sauce":https://github.com/colto/colto.github.com) - Colto's Blog
