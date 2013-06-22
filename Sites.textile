@@ -442,3 +442,4 @@ iPhone, Android devices and laptop.
 * "Colton Fent":http://colto.github.com ("sauce":https://github.com/colto/colto.github.com) - Colto's Blog
 * "Pratik Agrawal":http://pratik98.github.io/ ("source":https://github.com/pratik98/pratik98.github.com)
 * "Kshitij Aranke":http://xaranke.github.io/  ("source":https://github.com/xaranke/xaranke.github.io) - Personal blog, modified from the Minimal Mistakes theme
+* "Gaston Figueroa":http://gastonfig.com/ - Gaston Figueroa's portfolio and blog.
