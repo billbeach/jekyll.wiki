@@ -443,3 +443,4 @@ iPhone, Android devices and laptop.
 * "Pratik Agrawal":http://pratik98.github.io/ ("source":https://github.com/pratik98/pratik98.github.com)
 * "Kshitij Aranke":http://xaranke.github.io/  ("source":https://github.com/xaranke/xaranke.github.io) - Personal blog, modified from the Minimal Mistakes theme
 * "Utterson":http://www.utterson.me - A hosted Jekyll blog that you post to via email
+* "Marc Anguera Insa":http://marcanguera.net/  ("source":https://github.com/markets/markets.github.io) - Personal site and blog
