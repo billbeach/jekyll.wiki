@@ -419,8 +419,7 @@ iPhone, Android devices and laptop.
 * "Julian Yap":http://julianyap.com/?pk_campaign=github ("source":https://github.com/jyap808/jyap808.github.com) - Personal blog and web site. Theme is based off of and customized from Tom Preston-Werner's.
 * "HQingYi Blog":http://hqingyi.github.io/("source":https://github.com/HQingYi/hqingyi.github.com) - personal reading and thoughts. Mostly in Chinese.
 * "Daniel Sposito":http://danielsposito.com ("source":https://github.com/dsposito/dsposito.github.com) - Personal blog and website.  Theme based off of Jekyll Bootstrap.
-* "LYM's Blog":http://lym406365619.github.io/ ("source":https://github.com/lym406365619/lym406365619.github.com) - Personal blog.(Chinese)
-* "Mohit Jain's Blog":http://codebeerstartups.com/ ("source":http://codebeerstartups.com/ ) - A ruby on rails blog using jekyll and octopress.
+* "LYM's Blog":http://lym406365619.github.io/ ("source":https://github.com/lym406365619/lym406365619.github.com) - Personal blog. (Chinese)
 * "Kinoskopie":http://www.kinoskopie.de ("source":https://github.com/lnwdr/kinoskopie.de) - A podcast publication with iTunes compatible Feed.
 * "MrZhang.me":http://mrzhang.me ("source":https://github.com/jsw0528/MrZhang.me) - @wo_is神仙 的博客
 * "AndreasMcDermott.com":http://andreasmcdermott.com ("source":https://github.com/andreasmcdermott/andreasmcdermott.github.io) - A personal website and blog about web development (mostly .Net, jQuery and RavenDB), Ludum Dare games and more.
@@ -442,5 +441,4 @@ iPhone, Android devices and laptop.
 * "Colton Fent":http://colto.github.com ("sauce":https://github.com/colto/colto.github.com) - Colto's Blog
 * "Pratik Agrawal":http://pratik98.github.io/ ("source":https://github.com/pratik98/pratik98.github.com)
 * "Kshitij Aranke":http://xaranke.github.io/  ("source":https://github.com/xaranke/xaranke.github.io) - Personal blog, modified from the Minimal Mistakes theme
-* "Utterson":http://www.utterson.me - A hosted Jekyll blog that you post to via email
 * "Marc Anguera Insa":http://marcanguera.net/  ("source":https://github.com/markets/markets.github.io) - Personal site and blog
