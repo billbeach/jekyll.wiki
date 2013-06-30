@@ -443,4 +443,4 @@ iPhone, Android devices and laptop.
 * "Kshitij Aranke":http://xaranke.github.io/  ("source":https://github.com/xaranke/xaranke.github.io) - Personal blog, modified from the Minimal Mistakes theme
 * "Marc Anguera Insa":http://marcanguera.net/  ("source":https://github.com/markets/markets.github.io) - Personal site and blog
 * "So Simple Theme":http://mmistakes.github.io/so-simple-theme/ ("source":https://github.com/mmistakes/so-simple-theme) - A simple and clean responsive Jekyll theme for words and photos.
-* "Chris Yin":http://chrisyin.com/ ("source":https://github.com/ChrisEYin/chriseyin) - Personal Site
+* "Chris Yin":http://chrisyin.com/ ("source":https://github.com/ChrisEYin/chriseyin) - Chris Yin's Personal Site and Blog
