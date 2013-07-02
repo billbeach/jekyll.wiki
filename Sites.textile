@@ -446,3 +446,4 @@ iPhone, Android devices and laptop.
 * "Chris Yin":http://chrisyin.com/ ("source":https://github.com/ChrisEYin/chriseyin) - Chris Yin's Personal Site and Blog. Startup, life, and self improvement.
 * "Jacob Bednarz":http://jacobbednarz.com/blog ("source":https://github.com/jacobbednarz/blog) - Jacob Bednarz's personal blog on all things Ruby and PHP related.
 * "Juan Lasheras":http://blog.juanl.org/ ("source":http://github.com/jlas/jlas.github.io)
+* "Robpol86's Website":http://robpol86.com/ ("source":https://github.com/Robpol86/robpol86.github.io) - Personal website using So Simple Theme.
