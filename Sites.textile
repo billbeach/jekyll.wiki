@@ -449,3 +449,4 @@ iPhone, Android devices and laptop.
 * "Robpol86's Website":http://robpol86.com/ ("source":https://github.com/Robpol86/robpol86.github.io) - 
 Personal website using So Simple Theme.
 * "Rajjan's Blog":http://rajjan.com/ ("source":https://github.com/rajjan/rajjan.github.com) - A personal blog using Jekyll Bootstrap, windows metro theme by BootMetro and live tiles by MetroJS. 
+* "Ronalds Vilcins":http://ronv.github.com/ ("source":https://github.com/ronv/ronv.github.com) - Blog.
