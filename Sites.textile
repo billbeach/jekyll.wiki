@@ -453,3 +453,4 @@ Personal website using So Simple Theme.
 * "Home of Liam Z.":http://liamz.co/ ("source":https://github.com/liamzebedee/liamz.co)
 * "Allan Pope":http://allanpope.com/ ("source":https://github.com/allanpope/allanpope.github.io) - Allan Pope's Portfolio and Blog.
 * "Martin Bean":http://martinbean.co.uk/ ("source":http://github.com/martinbean/martinbean.github.io)
+* "Tao Zhang":http://ztpala.com/ ("source":https://github.com/pala/pala.github.com) - A personal blog written in Chinese.（中文）
