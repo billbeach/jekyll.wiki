@@ -454,4 +454,4 @@ Personal website using So Simple Theme.
 * "Allan Pope":http://allanpope.com/ ("source":https://github.com/allanpope/allanpope.github.io) - Allan Pope's Portfolio and Blog.
 * "Martin Bean":http://martinbean.co.uk/ ("source":http://github.com/martinbean/martinbean.github.io)
 * "Tao Zhang":http://ztpala.com/ ("source":https://github.com/pala/pala.github.com) - A personal blog written in Chinese.（中文）
-* "DeviFashion":http://devifashion.co.in/ - A indian fashion store website.
+* "Seb Spain":http://sebspain.co.uk/ ("source":http://github.com/sebspain/sebspain.github.io) - personal website with various tweaks and kludges on the standard jekyll layouts
