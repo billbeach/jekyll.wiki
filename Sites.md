@@ -455,3 +455,4 @@ Personal website using So Simple Theme.
 * "Martin Bean":http://martinbean.co.uk/ ("source":http://github.com/martinbean/martinbean.github.io)
 * "Tao Zhang":http://ztpala.com/ ("source":https://github.com/pala/pala.github.com) - A personal blog written in Chinese.（中文）
 * "Seb Spain":http://sebspain.co.uk/ ("source":http://github.com/sebspain/sebspain.github.io) - personal website with various tweaks and kludges on the standard jekyll layouts
+* "Jiaqing.me":http://jiaqing.me/ - personal blog in Chinese(中文)
