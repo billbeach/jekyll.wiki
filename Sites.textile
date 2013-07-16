@@ -1,6 +1,6 @@
 It's interesting to see what designs and features others have come up with. Link to Jekyll-powered blogs and other sites here. Enter your site with a link to the source of the blog, or it will be removed. This page is about learning from the source of others' blogs.
 
-*New entries go at the end.*
+*New entries go at the end, and sites without sources will be removed.*
 
 * "Tom Preston-Werner":http://tom.preston-werner.com/ ("source":http://github.com/mojombo/mojombo.github.io)
 * "Litany Against Fear":http://litanyagainstfear.com/ ("source":https://github.com/qrush/qrush.github.com)
@@ -396,9 +396,7 @@ iPhone, Android devices and laptop.
 * "Arduino Minas":http://arduino-minas.github.com/("source":https://github.com/Arduino-Minas/arduino-minas.github.com) - A Arduino Communit in Minas Gerais, Brazil.
 * "Magic Hat Brewing Company":http://magichat.net/ - Jekyll and Foundation 3 team up to showcase our portfolio of beers.
 * "Alif Rachmawadi":http://subosito.com ("source":https://github.com/subosito/subosito.github.io) - Personal blog about Ruby and web development.
-* "MakePlans":http://makeplans.net/ - Online appointment booking application.
-* "Christoph Schiessl's Blog":http://www.csinaction.com - Ruby on Rails and HTML5 developer from Munich, Germany.
-* "codepiano's Blog":http://codepiano.github.io("source":https://github.com/codepiano/codepiano.github.com) - Personal blog,Chinese,中文博客
+* "codepiano's Blog":http://codepiano.github.io ("source":https://github.com/codepiano/codepiano.github.com) - Personal blog,Chinese,中文博客
 * "Teo Ljungberg":http://teoljungberg.com ("source":http://github.com/metamorfos/metamorfos.github.io) - Personal blog about code related matters in Ruby, Rails, vim, tmux etc
 * "David Blayney":http://davblayn.com ("source":https://github.com/davblayn/davblayn.github.io) - Personal website which links to various social media profiles, serves as a creative portfolio.
 * "Git Ready":http://gitready.com/ ("source":http://github.com/gitready/gitready)
@@ -407,8 +405,6 @@ iPhone, Android devices and laptop.
 * "Zen Savona":http://zen.id.au/ ("source":https://github.com/zensavona/zensavona.github.com)
 * "GitWatcher Blog":http://gitwatcher.com/blog ("source":https://github.com/lgs/gitwatcher-blog) - The blog engine behind http://gitwatcher.com/blog 
 * "Bilal Hussain":http://bilalh.github.com/ ("source":https://github.com/Bilalh/bilalh.github.com/tree/source) - Personal site and blog and projects details.
-* "MacYard":http://macyard.com - yet another weblog
-* "m8ck":http://m8ck.us.to 
 * "MortgageBloom Mortgage Blog":http://mortgagebloom.com/blog ("source":https://github.com/nikhilbobb/mortgage-blog) - Ultra clean and simple. See "Style Guide":http://nikhilbobb.github.com/mortgage-blog/design/.
 * "Ping My Geek":http://pingmygeek.com ("source":http://github.com/pranavk/pranavk.github.com/) - Personal blog on computers, hacking, technology and experimentation.
 * "Richard Huang":http://www.huangzhimin.com/ ("source":https://github.com/flyerhzm/flyerhzm.github.com) - Blog about ruby/rails and other web develop technology.
