@@ -60,7 +60,6 @@ It's interesting to see what designs and features others have come up with. Link
 * "alpinegizmo.com":http://alpinegizmo.com/ ("source":http://github.com/alpinegizmo/alpinegizmo.com) - David Anderson’s personal blog.
 * "Neil Grogan":http://neil.grogan.ie/ ("source":http://github.com/dueyfinster/dueyfinster.github.com) - Neil Grogan’s personal blog.
 * "Golf Application Server Documentation":http://golf.github.com/ ("source":http://github.com/golf/golf.github.com) - Documentation for Golf app developers.
-* "Passing Curiosity":http://passingcuriosity.com/ ("source":http://github.com/thsutton/passingcuriosity.com/) - Personal blog with content about development and a smattering of scepticism, reading, and education.
 * "Michael Bensoussan":http://mickeyben.com/ ("source":http://github.com/mickey/mickeyben) - Personal blog.
 * "Jesse Storimer’s Bloggings":http://jstorimer.com/ ("source":http://github.com/jstorimer/jstorimer.com) - Tech Blog.
 * "Jekyll + 960.gs":http://code.btbytes.com/jekyll_960/index.html ("source":http://github.com/btbytes/jekyll_960) - 960.gs based template for Jekyll. Uses good default fonts (Inconsolata for monospace and Droid for headings).
