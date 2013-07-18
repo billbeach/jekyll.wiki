@@ -452,3 +452,4 @@ Personal website using So Simple Theme.
 * "Seb Spain":http://sebspain.co.uk/ ("source":http://github.com/sebspain/sebspain.github.io) - personal website with various tweaks and kludges on the standard jekyll layouts
 * "a boy":http://www.a-boy.tk/ ("source":http://github.com/a-boy/a-boy.github.com) - personal website on programming, poem, original music, math...
 * "Chad Kruse":http://www.chadkruse.com ("source":https://github.com/chadokruse/chadokruse.github.com) - A personal site template for visually showcasing projects, jobs, portfolio, etc
+* "Babble By Vernacchia":http://babble.byvernacchia.com/ ("source":https://github.com/vernak2539/babble.byvernacchia) - A small personal blog that I moved to after getting fed up with Wordpress. Tech ramblings. Uses Twitter Bootstrap
