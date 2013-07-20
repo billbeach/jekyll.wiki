@@ -454,3 +454,4 @@ Personal website using So Simple Theme.
 * "Chad Kruse":http://www.chadkruse.com ("source":https://github.com/chadokruse/chadokruse.github.com) - A personal site template for visually showcasing projects, jobs, portfolio, etc
 * "Babble By Vernacchia":http://babble.byvernacchia.com/ ("source":https://github.com/vernak2539/babble.byvernacchia) - A small personal blog that I moved to after getting fed up with Wordpress. Tech ramblings. Uses Twitter Bootstrap
 * "Sahil Diwan":http://sahildiwan.github.io/ ("source":https://github.com/sahildiwan/sahildiwan.github.com) - Personal blog of Sahil Diwan.
+* "John Zimmerman":http://johnzimmerman.org/ ("source":https://github.com/johnzimmerman/johnzimmerman.github.io) - The blog of @JohnZimmerman
