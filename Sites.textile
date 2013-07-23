@@ -459,3 +459,4 @@ Personal website using So Simple Theme.
 * "Jekyll Version of Pattern Primer":http://patternprimer.oliverpattison.org/ ("source":https://github.com/opattison/Pattern-Primer-Jekyll) - a design communication tool based on the Pattern-Primer project by adactio
 * "Devi Fashion":http://devifashion.co.in/ - An Indian fashion store website.
 * "Catherine Zhao - The Crazy Thinker":http://cathvoilet.github.io/ ("sources":https://github.com/cathvoilet/cathvoilet.github.com)- a Chinese girl 's tech blog
+* "David Ensinger":http://davidensinger.com/ ("source":https://github.com/davidensinger/davidensinger.github.io) - Personal blog
