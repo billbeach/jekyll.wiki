@@ -291,7 +291,7 @@ iPhone, Android devices and laptop.
 * "James Chevalier":http://blog.jameschevalier.us ("source":https://github.com/JamesChevalier/blog.jameschevalier.us) - Personal blog
 * "Leon Radley":http://leon.radley.se ("source":https://github.com/leon/leon.github.com) - Personal blog, using github pages, less, tag cloud, custom sitemap and more.
 * "Jorge Ramírez":http://jramirez.me ("source":https://github.com/jorgeramirez/jorgeramirez.github.com) - Personal website and blog, built using Jekyll Bootstrap (with some customizations) and Twitter Bootstrap.
-* "signifox":http://shawhu.org ("source":http://github.com/signifox/signifox.github.com/) -Personal blog <Chinese ,中文>
+* "signifox":http://shawhu.org ("source":http://github.com/signifox/signifox.github.io/) -Personal blog <Chinese ,中文>
 * "CyberCrumbs":http://cybercrumbs.net ("source":https://github.com/fuzzytern/cybercrumbs.net) − Personal blog
 * "Ray Besiga":http://raybesiga.com ("source":https://github.com/raybesiga/raybesiga.github.com) - Personal website and blog
 * "64 Notes":http://www.64notes.com ("source":https://github.com/64Notes/64notes.github.com) - Muti-blog site.
