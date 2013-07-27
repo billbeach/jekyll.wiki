@@ -460,3 +460,4 @@ Personal website using So Simple Theme.
 * "Devi Fashion":http://devifashion.co.in/ - An Indian fashion store website.
 * "Catherine Zhao - The Crazy Thinker":http://cathvoilet.github.io/ ("sources":https://github.com/cathvoilet/cathvoilet.github.com)- a Chinese girl 's tech blog
 * "David Ensinger":http://davidensinger.com/ ("source":https://github.com/davidensinger/davidensinger.github.io) - Personal blog
+* "Art Chaidarun":http://chaidarun.com/ ("source":https://github.com/artnc/personal-website) - Personal website
