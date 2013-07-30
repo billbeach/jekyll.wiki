@@ -464,3 +464,4 @@ Personal website using So Simple Theme.
 * "/dev/ttyUSB0":http://devttyusb0.com/ ("source":https://github.com/kabrooski/kabrooski.github.io) - Electronics and programming personal blog, with posts built with personal "post creator":https://gist.github.com/kabrooski/6107707
 * "Csongor Bartus":http://its-csongor.com ("source":https://github.com/metamn/cs) - A freelance web designer & developer portfolio
 * "eyeshalfclosed.com":http://eyeshalfclosed.com ("source":https://github.com/emaadmanzoor/blog) - Blog: responsive, minimal, black&white, LaTeX-enabled, tags page, design based on "Medium":http://medium.com.
+* "apptamers":http://apptamers.com ("source":https://github.com/apptamers/apptamers.com) - Company web site: Ruby on Rails applications, web services, api, mobile apps
