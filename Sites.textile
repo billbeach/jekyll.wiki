@@ -465,3 +465,4 @@ Personal website using So Simple Theme.
 * "Csongor Bartus":http://its-csongor.com ("source":https://github.com/metamn/cs) - A freelance web designer & developer portfolio
 * "eyeshalfclosed.com":http://eyeshalfclosed.com ("source":https://github.com/emaadmanzoor/blog) - Blog: responsive, minimal, black&white, LaTeX-enabled, tags page, design based on "Medium":http://medium.com.
 * "apptamers":http://apptamers.com ("source":https://github.com/apptamers/apptamers.com) - Company web site: Ruby on Rails applications, web services, api, mobile apps
+* "Balzac":http://jekyll.gtat.me/ ("source":http://github.com/coletownsend/balzac-for-jekyll) — An awesome, responsive blog theme for Jekyll.
