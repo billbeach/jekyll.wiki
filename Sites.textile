@@ -467,3 +467,5 @@ Personal website using So Simple Theme.
 * "apptamers":http://apptamers.com ("source":https://github.com/apptamers/apptamers.com) - Company web site: Ruby on Rails applications, web services, api, mobile apps
 * "Balzac":http://jekyll.gtat.me/ ("source":http://github.com/coletownsend/balzac-for-jekyll) — An awesome, responsive blog theme for Jekyll.
 * "Bits and Beeps":http://andyroo2000.github.io ("source":http://github.com/andyroo2000/andyroo2000.github.io) — Coding Journal by: Andrew Landry
+* "Aniket Pant":http://aniketpant.com
+("source":https://github.com/aniketpant/aniketpant.github.com) — Blog
