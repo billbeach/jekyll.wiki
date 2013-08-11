@@ -468,3 +468,4 @@ Personal website using So Simple Theme.
 * "Balzac":http://jekyll.gtat.me/ ("source":http://github.com/coletownsend/balzac-for-jekyll) — An awesome, responsive blog theme for Jekyll.
 * "Bits and Beeps":http://andyroo2000.github.io ("source":http://github.com/andyroo2000/andyroo2000.github.io) — Coding Journal by: Andrew Landry
 * "Aniket Pant":http://aniketpant.com ("source":https://github.com/aniketpant/aniketpant.github.com) — Blog
+* "Robbert Korving":http://robkorv.com ("source":https://github.com/robkorv/robkorv.github.io) — Personal Blog
