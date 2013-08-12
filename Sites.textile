@@ -457,7 +457,7 @@ Personal website using So Simple Theme.
 * "John Zimmerman":http://johnzimmerman.org/ ("source":https://github.com/johnzimmerman/johnzimmerman.github.io) - The blog of @JohnZimmerman
 * "Vincent Barr":http://vincentbarr.github.io/ ("source":https://github.com/vincentbarr/vincentbarr.github.com) - Vincent Barr's personal website.
 * "Jekyll Version of Pattern Primer":http://patternprimer.oliverpattison.org/ ("source":https://github.com/opattison/Pattern-Primer-Jekyll) - a design communication tool based on the Pattern-Primer project by adactio
-* "Devi Fashion":http://devifashion.co.in/ - An Indian fashion store website.
+* "Devi Fashion":http://devifashion.co.in/ ("source":https://github.com/madhur/devifashion/tree/gh-pages) - An Indian fashion store website.
 * "Catherine Zhao - The Crazy Thinker":http://cathvoilet.github.io/ ("sources":https://github.com/cathvoilet/cathvoilet.github.com)- a Chinese girl 's tech blog
 * "David Ensinger":http://davidensinger.com/ ("source":https://github.com/davidensinger/davidensinger.github.io) - Personal blog
 * "Art Chaidarun":http://chaidarun.com/ ("source":https://github.com/artnc/personal-website) - Personal website
