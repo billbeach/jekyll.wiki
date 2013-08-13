@@ -470,3 +470,4 @@ Personal website using So Simple Theme.
 * "Aniket Pant":http://aniketpant.com ("source":https://github.com/aniketpant/aniketpant.github.com) — Blog
 * "Robbert Korving":http://robkorv.com ("source":https://github.com/robkorv/robkorv.github.io) — Personal Blog
 * "Martin Seeler":http://martinseeler.github.io/ ("source":https://github.com/MartinSeeler/MartinSeeler.github.io) — minimal handcrafted blog about coding adventures and curiosities
+* "Jay Rainey":http://jawrainey.me ("source":https://github.com/jawrainey/jawrainey.github.io) — Minimalistic personal website.
