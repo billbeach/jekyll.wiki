@@ -469,3 +469,4 @@ Personal website using So Simple Theme.
 * "Bits and Beeps":http://andyroo2000.github.io ("source":http://github.com/andyroo2000/andyroo2000.github.io) — Coding Journal by: Andrew Landry
 * "Aniket Pant":http://aniketpant.com ("source":https://github.com/aniketpant/aniketpant.github.com) — Blog
 * "Robbert Korving":http://robkorv.com ("source":https://github.com/robkorv/robkorv.github.io) — Personal Blog
+* "Martin Seeler":http://martinseeler.github.io/ ("source":https://github.com/MartinSeeler/MartinSeeler.github.io) — minimal handcrafted blog about coding adventures and curiosities
