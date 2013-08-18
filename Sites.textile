@@ -473,3 +473,4 @@ Personal website using So Simple Theme.
 * "Jay Rainey":http://jawrainey.me ("source":https://github.com/jawrainey/jawrainey.github.io) — Minimalistic personal website.
 * "sodevious":http://sodevious.me ("source":https://github.com/sodevious/sodevious-blog) — Nicole Dominguez's personal blog on design, tech & nyc.
 * "Tim Smith":http://ttimsmith.com ("source":https://github.com/ttimsmith/ttimsmith.com) — Personal blog & portfolio of Tim Smith.
+* "Maxfan Zone":http://maxfan.org ("source":https/github.com/Maxfan-zone/maxfan.org) — Mathematics and programming - 数学与编程
