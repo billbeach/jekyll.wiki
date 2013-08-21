@@ -476,3 +476,4 @@ Personal website using So Simple Theme.
 * "Maxfan Zone":http://maxfan.org ("source":https://github.com/Maxfan-zone/maxfan.org) — Mathematics and programming - 数学与编程
 * "Alex Kalicki":http://alexkalicki.com ("source":https://github.com/akalicki/akalicki.github.io) - Personal portfolio and Jekyll-powered blog.  Jekyll-generated category pages, tag cloud, RSS feed, sitemap
 * "Tao":http://taoxiaolei.cn ("source":https://github.com/lingyunyumo/lingyunyumo.github.com) - Personal blog of Tao. (Chinese, 中文)
+* "Dan Klco":http://danklco.com ("source":https://github.com/klcodanr/danklco.com-site) - Personal blog and CV
