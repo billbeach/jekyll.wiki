@@ -477,3 +477,4 @@ Personal website using So Simple Theme.
 * "Alex Kalicki":http://alexkalicki.com ("source":https://github.com/akalicki/akalicki.github.io) - Personal portfolio and Jekyll-powered blog.  Jekyll-generated category pages, tag cloud, RSS feed, sitemap
 * "Tao":http://taoxiaolei.cn ("source":https://github.com/lingyunyumo/lingyunyumo.github.com) - Personal blog of Tao. (Chinese, 中文)
 * "Dan Klco":http://danklco.com ("source":https://github.com/klcodanr/danklco.com-site) - Personal blog and CV
+* "Acai Cart":http://example.acairetail.com ("source":https://github.com/crowleymarine/acai-jekyll-example) - Shopping Cart based on Jekyll
