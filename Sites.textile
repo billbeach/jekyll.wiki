@@ -478,3 +478,4 @@ Personal website using So Simple Theme.
 * "Tao":http://taoxiaolei.cn ("source":https://github.com/lingyunyumo/lingyunyumo.github.com) - Personal blog of Tao. (Chinese, 中文)
 * "Dan Klco":http://danklco.com ("source":https://github.com/klcodanr/danklco.com-site) - Personal blog and CV
 * "Acai Cart":http://example.acairetail.com ("source":https://github.com/crowleymarine/acai-jekyll-example) - Shopping Cart based on Jekyll
+* "Havanna":http://ihavanna.org ("source":https://github.com/Ihavanna/ihavanna.github.io) - Havanna's Space. (Chinese, 中文)
