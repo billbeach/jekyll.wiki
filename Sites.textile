@@ -480,3 +480,4 @@ Personal website using So Simple Theme.
 * "Acai Cart":http://example.acairetail.com ("source":https://github.com/crowleymarine/acai-jekyll-example) - Shopping Cart based on Jekyll
 * "Havanna":http://ihavanna.org ("source":https://github.com/Ihavanna/ihavanna.github.io) - Havanna's Space. (Chinese, 中文)
 * "Sanket Parmar":http://sanketparmar.in ("source":https://github.com/sanketsparmar/sanketparmar.in) — Personal blog & portfolio 
+* "/sBin":http://slashsbin.com ("source":https://github.com/slashsBin/slashsBin.github.io) - Personal website of Mohammad Shokri.
