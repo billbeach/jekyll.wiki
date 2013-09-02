@@ -487,3 +487,4 @@ Personal website using So Simple Theme.
 * "Chris Down":http://chrisdown.name ("source":https://github.com/cdown/chrisdown.name) - Personal website
 * "HPSTR":http://mmistakes.github.io/hpstr-jekyll-theme ("source":https://github.com/mmistakes/hpstr-jekyll-theme) - A Jekyll theme with modern design sensibilities, responsive layouts, support for large feature images, Disqus commenting, Pygments and Coderay syntax highlighting styles, Grunt build script, sample 404 page, and more.
 * "Hardik Pandya":http://hardik.co - Personal website (with clean minimalist theme)
+* "StrathSEDS":http://www.strathseds.org ("source":https://github.com/strathseds/strathseds.org) - Students for the Exploration and Development of Space at the University of Strathclyde
