@@ -489,3 +489,4 @@ Personal website using So Simple Theme.
 * "Hardik Pandya":http://hardik.co - Personal website (with clean minimalist theme)
 * "StrathSEDS":http://www.strathseds.org ("source":https://github.com/strathseds/strathseds.org) - Students for the Exploration and Development of Space at the University of Strathclyde
 * "I'm Troy":http://troy.im ("source":https://github.com/troyswanson/troyswanson.github.io) - The personal website/blog of Troy Swanson
+* "Tamas Nagy":http://tamaslnagy.github.io ("source":https://github.com/tamaslnagy/tamaslnagy.github.io) - Tamas Nagy's personal blog on science, technology, open-source, and minimalism.
