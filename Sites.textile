@@ -490,3 +490,4 @@ Personal website using So Simple Theme.
 * "StrathSEDS":http://www.strathseds.org ("source":https://github.com/strathseds/strathseds.org) - Students for the Exploration and Development of Space at the University of Strathclyde
 * "I'm Troy":http://troy.im ("source":https://github.com/troyswanson/troyswanson.github.io) - The personal website/blog of Troy Swanson
 * "Tamas Nagy":http://tamasnagy.me ("source":https://github.com/tamaslnagy/tamaslnagy.github.io) - Tamas Nagy's personal blog on science, technology, open-source, and minimalism.
+* "Bruce Hauman":http://rigsomelight.com ("source":https://github.com/bhauman/bhauman.github.com) - a blog about programming and other stuff
