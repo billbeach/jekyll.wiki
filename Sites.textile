@@ -493,3 +493,4 @@ Personal website using So Simple Theme.
 * "Bruce Hauman":http://rigsomelight.com ("source":https://github.com/bhauman/bhauman.github.com) - a blog about programming and other stuff
 * "Educative-Games.org":http://educative-games.org ("source":https://github.com/kernc/educative-games.org) - a single page site using Jekyll's front matter as a neat, light database (which should soon prove to be in fact a large and shitty scaling issue).
 * "Zen Wrench":http://blog.zenwrench.com ("source":https://github.com/hexafoil/zenwrench) - Motorcycle maintenance and repair blog.  Styled with Bootstrap 3 and served by nginx.
+* "MMCafé Dashboards" ("source": http://chrisbenseler.github.io/mmcafe_dashboards/) - Dashboards using HTML5 and javascript
