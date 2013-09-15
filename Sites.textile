@@ -495,3 +495,4 @@ Personal website using So Simple Theme.
 * "Zen Wrench":http://blog.zenwrench.com ("source":https://github.com/hexafoil/zenwrench) - Motorcycle maintenance and repair blog.  Styled with Bootstrap 3 and served by nginx.
 * "MMCafé Dashboards":http://chrisbenseler.github.io/mmcafe_dashboards/ ("source":http://chrisbenseler.github.io/mmcafe_dashboards/) - Dashboards using HTML5 and javascript
 * "dotbootstrap":http://dotbootstrap.x2q.net/ ("source":https://github.com/x2q/dotbootstrap) - Simple Jekyll blog served using unicorn
+* "Frank Fusion":http://fusion.dominicwatson.co.uk/ ("source":https://github.com/DominicWatson/frankfusion) - Web development blog using Jekyll, self designed.
