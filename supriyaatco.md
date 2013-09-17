@@ -1,1 +1,0 @@
-Find [mcb manufacturers](http://www.atcomaart.com/pd/484848484852788454/mcb/modular-mcb.aspx) online in India from Atcomaart.com, a premium online industrial portal to buy industrial products and equipments.
