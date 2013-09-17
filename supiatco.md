@@ -1,1 +1,0 @@
-Find [Glass Handling Equipment](http://www.atcomaart.com/pd/69565170694967486965/truck-mounted-crane/truck-mounted-crane.aspx) online in India from Atcomaart.com, a premium online industrial portal to buy industrial products and equipments.
