@@ -399,7 +399,7 @@ iPhone, Android devices and laptop.
 * "David Blayney":http://davblayn.com ("source":https://github.com/davblayn/davblayn.github.io) - Personal website which links to various social media profiles, serves as a creative portfolio.
 * "Git Ready":http://gitready.com/ ("source":http://github.com/gitready/gitready)
 * "Leonardo Korndorfer":http://leok.me ("source":https://github.com/leonardok/leonardok.github.com) - Personal website and a simple blog
-* "Andre Costa":http://andrec.org?pk_campaign=github ("source":https://github.com/andrezip/andrezip.github.com) - Personal blog and web site.
+* "Andre Costa @andreczip":http://andreczip.github.io?pk_campaign=github ("source":https://github.com/andrezip/andreczip.github.com) - Personal blog and web site.
 * "Zen Savona":http://zen.id.au/ ("source":https://github.com/zensavona/zensavona.github.com)
 * "GitWatcher Blog":http://gitwatcher.com/blog ("source":https://github.com/lgs/gitwatcher-blog) - The blog engine behind http://gitwatcher.com/blog 
 * "Bilal Hussain":http://bilalh.github.com/ ("source":https://github.com/Bilalh/bilalh.github.com/tree/source) - Personal site and blog and projects details.
