@@ -497,3 +497,4 @@ Personal website using So Simple Theme.
 * "dotbootstrap":http://dotbootstrap.x2q.net/ ("source":https://github.com/x2q/dotbootstrap) - Simple Jekyll blog served using unicorn
 * "Frank Fusion":http://fusion.dominicwatson.co.uk/ ("source":https://github.com/DominicWatson/frankfusion) - Web development blog using Jekyll, self designed.
 * "Elomar's Random Thoughts":http://blog.elomarns.com/ ("source":http://github.com/elomarns/blog.elomarns.com/) - The place where I post any thought that I care enough to type it.
+* "ZJQ`s slice":http://zjq.in/ ("source":http://github.com/alairs/alairs.github.com/) - ZhaoJinquan`s slice -Learned, ignorance, reticent, lust
