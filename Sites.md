@@ -497,5 +497,5 @@ Personal website using So Simple Theme.
 * "dotbootstrap":http://dotbootstrap.x2q.net/ ("source":https://github.com/x2q/dotbootstrap) - Simple Jekyll blog served using unicorn
 * "Frank Fusion":http://fusion.dominicwatson.co.uk/ ("source":https://github.com/DominicWatson/frankfusion) - Web development blog using Jekyll, self designed.
 * "Elomar's Random Thoughts":http://blog.elomarns.com/ ("source":http://github.com/elomarns/blog.elomarns.com/) - The place where I post any thought that I care enough to type it.
-* "Alair`s Slice":http://alair.me/ ("source":http://github.com/alairs/alairs.github.com/) - Alair`s Personal Site
+* "Alair\`s Slice":http://alair.me/ ("source":http://github.com/alairs/alairs.github.com/) - Alair\`s Personal Site
 * "Hacktoolkit":http://hacktoolkit.com ("source":https://github.com/hacktoolkit/hacktoolkit/tree/gh-pages) - Hacktoolkit, a new open source project for hackathon enthusiasts and programming hobbyists.
