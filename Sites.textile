@@ -453,7 +453,6 @@ Personal website using So Simple Theme.
 * "Chad Kruse":http://www.chadkruse.com ("source":https://github.com/chadokruse/chadokruse.github.com) - A personal site template for visually showcasing projects, jobs, portfolio, etc
 * "Babble By Vernacchia":http://babble.byvernacchia.com/ ("source":https://github.com/vernak2539/babble.byvernacchia) - A small personal blog that I moved to after getting fed up with Wordpress. Tech ramblings. Uses Twitter Bootstrap
 * "Sahil Diwan":http://sahildiwan.github.io/ ("source":https://github.com/sahildiwan/sahildiwan.github.com) - Personal blog of Sahil Diwan.
-* "John Zimmerman":http://johnzimmerman.org/ ("source":https://github.com/johnzimmerman/johnzimmerman.github.io) - The blog of @JohnZimmerman
 * "Vincent Barr":http://vincentbarr.github.io/ ("source":https://github.com/vincentbarr/vincentbarr.github.com) - Vincent Barr's personal website.
 * "Jekyll Version of Pattern Primer":http://patternprimer.oliverpattison.org/ ("source":https://github.com/opattison/Pattern-Primer-Jekyll) - a design communication tool based on the Pattern-Primer project by adactio
 * "Devi Fashion":http://devifashion.co.in/ ("source":https://github.com/madhur/devifashion/tree/gh-pages) - An Indian fashion store website.
