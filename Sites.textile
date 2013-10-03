@@ -344,7 +344,7 @@ iPhone, Android devices and laptop.
 * "Brave Location Blog":http://blog.bravelocation.com/ ("source":https://github.com/bravelocation/bravelocation.github.com) - Fairly eclectic technical blog written using Bootstrap
 * "Mark Bahnman":http://markbahnman.github.com/ ("source":https://github.com/markbahnman/markbahnman.github.com) - Developer Blog built with bootstrap
 * "Ant's Log":http://blog.ownlinux.net/ ("source":https://github.com/nourlcn/nourlcn.github.com) - A programmer's personal log.
-* "自己的园地":http://joshua-leung.me/ ("source":https://github.com/joshualeung/joshualeung.github.com) - A programmer's personal blog too.
+* "自己的园地":http://joshualeung.github.io/ ("source":https://github.com/joshualeung/joshualeung.github.com) - 无关代码的生活博客.
 * "Josh Sherman":http://joshtronic.com/ ("source":http://github.com/joshtronic/joshtronic.github.com) - Blog, mostly tech rants, minimalist design
 * "Dan Kim":http://dankim.org/blog/ ("source":https://github.com/lateplate/blog) - Personal blog. Learning to code again through The Starter League.
 * "Pablo Elices":http://pabloelic.es ("source":https://github.com/pabloelices/pabloelic.es) - My Personal Blog.
