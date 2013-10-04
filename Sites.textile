@@ -498,6 +498,6 @@ Personal website using So Simple Theme.
 * "Elomar's Random Thoughts":http://blog.elomarns.com/ ("source":http://github.com/elomarns/blog.elomarns.com/) - The place where I post any thought that I care enough to type it.
 * "Alair`s Slice":http://alair.me/ ("source":http://github.com/alairs/alairs.github.com/) - Alair`s Personal Site
 * "Hacktoolkit":http://hacktoolkit.com ("source":https://github.com/hacktoolkit/hacktoolkit/tree/gh-pages) - Hacktoolkit, a new open source project for hackathon enthusiasts and programming hobbyists.
-* "Zhan Zhuang Chi Kung | A Arte do Cultivo da Quietude":http://chikung.in ("source":https://github.com/devagar/chikung/tree/gh-pages) - Creating Chi Kung training habits in a consistent and regular way - in Portuguese. 
+* "Zhan Zhuang Chi Kung | A Arte do Cultivo da Quietude":http://devagar.org ("source":https://github.com/devagar/chikung/tree/gh-pages) - Creating Chi Kung training habits in a consistent and regular way - in Portuguese. 
 * "unitedshapes.com":http://unitedshapes.com ("source":https://github.com/Aptary/unitedshapes) - A blog about how to make shapes using SVG and javascript
 * "Something Isn't Write":http://reppardwalker.com/ ("source":http://github.com/reppard/jekyll-blog) - Personal blog of useless ramblings
