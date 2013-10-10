@@ -501,3 +501,4 @@ Personal website using So Simple Theme.
 * "Zhan Zhuang Chi Kung | A Arte do Cultivo da Quietude":http://devagar.org ("source":https://github.com/devagar/chikung/tree/gh-pages) - Creating Chi Kung training habits in a consistent and regular way - in Portuguese. 
 * "unitedshapes.com":http://unitedshapes.com ("source":https://github.com/Aptary/unitedshapes) - A blog about how to make shapes using SVG and javascript
 * "Something Isn't Write":http://reppardwalker.com/ ("source":http://github.com/reppard/jekyll-blog) - Personal blog of useless ramblings
+* "Jesse Herrick's Blog":http://www.jessegrant.net/ ("source":http://github.com/JesseHerrick/jesseherrick.github.com)
