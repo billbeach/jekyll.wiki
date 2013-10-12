@@ -504,3 +504,4 @@ Personal website using So Simple Theme.
 * "Jesse Herrick's Blog":http://www.jessegrant.net/ ("source":http://github.com/JesseHerrick/jesseherrick.github.com)
 * "Pablo Molina":http://pablomolina.me ("source":https://github.com/p2kmgcl/p2kmgcl.github.com/) - Personal website with projects and thinking.
 * "Ashwin kumar":http://ashwinkumar.me/ ("source":https://github.com/ashwin-kumar/ashwinkumar.me) - Personal website.
+* "Kai 'kaidez' Gittens":http://kaidez.com/ ("source":https://github.com/kaidez/kaidez.com/) - Tutorials &amp; articles about web development from Kai Gittens, a web developer at Revlon.
