@@ -505,3 +505,4 @@ Personal website using So Simple Theme.
 * "Pablo Molina":http://pablomolina.me ("source":https://github.com/p2kmgcl/p2kmgcl.github.com/) - Personal website with projects and thinking.
 * "Ashwin kumar":http://ashwinkumar.me/ ("source":https://github.com/ashwin-kumar/ashwinkumar.me) - Personal website.
 * "Kai 'kaidez' Gittens":http://kaidez.com/ ("source":https://github.com/kaidez/kaidez.com/) - Tutorials &amp; articles about web development from Kai Gittens, a web developer at Revlon.
+* "The Bike Pit!":http://bikepitdenver.com/ ("source":https://github.com/bikepit/bikepit) - Website for a free, volunteer-run community bicycle shop in Denver, CO
