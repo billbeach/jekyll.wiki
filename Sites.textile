@@ -508,3 +508,4 @@ Personal website using So Simple Theme.
 * "The Bike Pit!":http://bikepitdenver.com/ ("source":https://github.com/bikepit/bikepit) - Website for a free, volunteer-run community bicycle shop in Denver, CO
 * "Dungeon World in Italiano":http://dungeonworld.it/ = Website for the free (as in beer ans as in speech) translation of the game Dungeon World.
 * "Ibrahim Muhammad":http://ibrahimmuhammad.com ("source":https://github.com/whistler/whistler.github.com) - Personal blog and portfolio
+* "Mango Information Systems":http://mango-is.com/blog ("source":https://github.com/Mango-information-systems/mango-is-blog) - Company blog about analytics and data visualizations
