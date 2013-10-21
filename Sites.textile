@@ -3,7 +3,6 @@ It's interesting to see what designs and features others have come up with. Link
 *New entries go at the end, and sites without sources will be removed.*
 
 * "Tom Preston-Werner":http://tom.preston-werner.com/ ("source":http://github.com/mojombo/mojombo.github.io)
-* "Litany Against Fear":http://litanyagainstfear.com/ ("source":https://github.com/qrush/qrush.github.com)
 * "GitHub Rebase":http://rebase.github.com/ ("source":http://github.com/rebase/rebase.github.com)
 * "User Obsessed":http://userobsessed.net/ ("source":http://github.com/joefiorini/userobsessed) - Link (and non-link) blog with some nice automation and rsync deployment script.
 * "überduper":http://danhixon.github.com/ ("source":http://github.com/danhixon/danhixon.github.com)
