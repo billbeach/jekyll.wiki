@@ -510,3 +510,4 @@ Personal website using So Simple Theme.
 * "Mango Information Systems":http://mango-is.com/blog ("source":https://github.com/Mango-information-systems/mango-is-blog) - Company blog about analytics and data visualizations
 * "Jonathan Gross":http://www.unm.edu/~jagross/ ("source":https://github.com/jarthurgross/website) - Physics graduate student website with blog and information about courses taught.
 * "The Remote Manifesto":http://remotemanifesto.com ("source":https://github.com/logotwentyfour/remote-manifesto) - Personal blog on design, travel and thoughts.
+* "Eaternity":http://eaternity.ch ("source":https://github.com/mklarmann/eaternity-website/) - We are a Swiss Start-Up to facilitate cooks to make smart decisions on CO₂ and ressources.
