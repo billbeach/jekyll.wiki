@@ -513,3 +513,4 @@ Personal website using So Simple Theme.
 * "Eaternity":http://eaternity.ch ("source":https://github.com/mklarmann/eaternity-website/) - We are a Swiss Start-Up to facilitate cooks to make smart decisions on CO₂ and ressources.
 * "Jonathan McGlone":http://jmcglone.com ("source":https://github.com/jmcglone/jmcglone.github.io) - Personal website/blog for Jonathan McGlone, a librarian, front-end web developer, and digital publisher.
 * "P_Chou Tech Space":http://pchou.info ("source":https://github.com/PChou/NRemedy) - Personal Technology  website/blog (Chinese, 中文)
+* "Homeostasie":https://www.homeostasie.eu ("source":https://github.com/homeostasie/homeostasie-site) - Personal website/blog about science and fiction. ("Balzac":https://github.com/ColeTownsend/Balzac-for-Jekyll theme with minor adapation:(French)
