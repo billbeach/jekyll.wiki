@@ -516,3 +516,4 @@ Personal website using So Simple Theme.
 * "Homeostasie":https://www.homeostasie.eu ("source":https://github.com/homeostasie/homeostasie-site) - Personal website/blog about science and fiction. ("Balzac":https://github.com/ColeTownsend/Balzac-for-Jekyll theme with minor adaptation) (French)
 * "Kaitu":http://dbkaiser.github.io ("source":https://github.com/dbkaiser/dbkaiser.github.io) - Personal blog of tech and scribble. (Chinese, 中文)
 * "Alex Bilbie":http://alexbilbie.com ("source":https://github.com/alexbilbie/alexbilbie.github.com) - Personal blog
+* "The Evil Genius":http://www.evil-genius.tk/ - The personal blog of Hossain Mohd. Faysal, a doctoral candidate in Electrical Engineering at University of Pennsylvania. Based on So Simple Theme by "mmistakes":https://github.com/mmistakes/so-simple-theme
