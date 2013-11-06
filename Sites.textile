@@ -517,4 +517,4 @@ Personal website using So Simple Theme.
 * "Kaitu":http://dbkaiser.github.io ("source":https://github.com/dbkaiser/dbkaiser.github.io) - Personal blog of tech and scribble. (Chinese, 中文)
 * "Alex Bilbie":http://alexbilbie.com ("source":https://github.com/alexbilbie/alexbilbie.github.com) - Personal blog
 * "The Evil Genius":http://www.evil-genius.tk/ - The personal blog of Hossain Mohd. Faysal, a doctoral candidate in Electrical Engineering at University of Pennsylvania. Based on So Simple Theme by "mmistakes":https://github.com/mmistakes/so-simple-theme
-* "Zanshin.net":http://zanshin.net ("source":https://github.com/zanshin/zanshin) - Personal website focused on technology with occasional forays into the world outside computers. Based on "Minimal":https://github.com/orderedlist/minimal theme by Steve Smith
+* "Zanshin.net":http://zanshin.net ("source":https://github.com/zanshin/zanshin) - Personal website focused on technology and life. Based on "Minimal":https://github.com/orderedlist/minimal theme by Steve Smith
