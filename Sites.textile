@@ -519,3 +519,4 @@ Personal website using So Simple Theme.
 * "The Evil Genius":http://www.evil-genius.tk/ - The personal blog of Hossain Mohd. Faysal, a doctoral candidate in Electrical Engineering at University of Pennsylvania. Based on So Simple Theme by "mmistakes":https://github.com/mmistakes/so-simple-theme
 * "Zanshin.net":http://zanshin.net ("source":https://github.com/zanshin/zanshin) - Personal website focused on technology and life. Based on "Minimal":https://github.com/orderedlist/minimal theme by Steve Smith
 * "ZDroid":http://zdroid.github.io ("source":https://github.com/ZDroid/zdroid.github.io) - Personal website
+* "Earo Wang":http://earo.me ("source":https://github.com/EaroWang/earowang.github.com) - Personal website focused on technology and Econometrics
