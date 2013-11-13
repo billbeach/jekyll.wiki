@@ -521,3 +521,4 @@ Personal website using So Simple Theme.
 * "ZDroid":http://zdroid.github.io ("source":https://github.com/ZDroid/zdroid.github.io) - Personal website
 * "Earo Wang":http://earo.me ("source":https://github.com/EaroWang/earowang.github.com) - Personal website focused on technology and Econometrics
 * "Eureland":http://eureland.tk ("source":https://github.com/Eureka22/eureka22.github.io) - My personal website about tech.(Chinese，中文)
+* "the workshop":http://workshop.avatarnewyork.com ("source":https://github.com/avatarnewyork/avatarnewyork.github.com) - Avatar New York's attempt to help MoveTheWebForward.  Repository of open source projects and knowledge base.
