@@ -1,6 +1,6 @@
 Introduce
 
-This APP is for emergence situation. It can automatic send information to Sina weibo.
+This APP is for emergence situation. It can automatic send information for user.
 
 
 Download address
