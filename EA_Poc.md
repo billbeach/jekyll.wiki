@@ -1,3 +1,5 @@
+Introduce
+This APP is for emergence situation.
 
 
 Download address:
