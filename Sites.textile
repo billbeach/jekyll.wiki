@@ -524,3 +524,4 @@ Personal website using So Simple Theme.
 * "Rhizome Labs":http://labs.rhizome.org ("source":https://github.com/rhizomedotorg/rhizomedotorg.github.io) - Dev blog for NYC based arts nonprofit Rhizome.
 * "Tony Pujals":http://tonypujals.io ("source":https://github.com/tonypujals/tonypujals.github.io) - Personal blog, primarily focused on Node and MongoDB.
 * "Yannick Ihmels":http://yannickihmels.de ("source":http://github.com/ynnckhmls/yannickihmels.de)
+* "Bootstrapee":http://bootstrapee.com ("source":http://github.com/reardestani/bootstrapee) - Free, Sleek, High Quality, and Developer Friendly Web Resources
