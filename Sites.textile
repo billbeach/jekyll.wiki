@@ -525,3 +525,4 @@ Personal website using So Simple Theme.
 * "Tony Pujals":http://tonypujals.io ("source":https://github.com/tonypujals/tonypujals.github.io) - Personal blog, primarily focused on Node and MongoDB.
 * "Yannick Ihmels":http://yannickihmels.de ("source":http://github.com/ynnckhmls/yannickihmels.de)
 * "Bootstrapee":http://bootstrapee.com ("source":http://github.com/reardestani/bootstrapee) - Free, Sleek, High Quality, and Developer Friendly Web Resources
+* "Max Chadwick":http://mpchadwick.github.io("source":https://github.com/mpchadwick/mpchadwick.github.io) - Personal portfolio site
