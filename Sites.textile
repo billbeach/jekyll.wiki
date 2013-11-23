@@ -526,4 +526,4 @@ Personal website using So Simple Theme.
 * "Yannick Ihmels":http://yannickihmels.de ("source":http://github.com/ynnckhmls/yannickihmels.de)
 * "Bootstrapee":http://bootstrapee.com ("source":http://github.com/reardestani/bootstrapee) - Free, Sleek, High Quality, and Developer Friendly Web Resources
 * "Max Chadwick":http://mpchadwick.github.io("source":https://github.com/mpchadwick/mpchadwick.github.io) - Personal portfolio site
-* "rubylove.io":http://rubylove.io("source":https://github.com/rubylove/rubylove.github.io) - Ruby Blog about Idiomatic, Functional, Testable, Beautiful Ruby
+* "rubylove.io":http://rubylove.io ("source":https://github.com/rubylove/rubylove.github.io) - Ruby Blog about Idiomatic, Functional, Testable, Beautiful Ruby
