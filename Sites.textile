@@ -527,3 +527,4 @@ Personal website using So Simple Theme.
 * "Bootstrapee":http://bootstrapee.com ("source":http://github.com/reardestani/bootstrapee) - Free, Sleek, High Quality, and Developer Friendly Web Resources
 * "Max Chadwick":http://mpchadwick.github.io("source":https://github.com/mpchadwick/mpchadwick.github.io) - Personal portfolio site
 * "rubylove.io":http://rubylove.io ("source":https://github.com/rubylove/rubylove.github.io) - Ruby Blog about Idiomatic, Functional, Testable, Beautiful Ruby
+* "Kardesler Organization":http://kardesler.github.io/blog/ ("source":https://github.com/kardesler/blog) - Software engineering organization blog, about programming, Turkish articles
