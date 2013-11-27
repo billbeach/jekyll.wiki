@@ -529,3 +529,4 @@ Personal website using So Simple Theme.
 * "rubylove.io":http://rubylove.io ("source":https://github.com/rubylove/rubylove.github.io) - Ruby Blog about Idiomatic, Functional, Testable, Beautiful Ruby
 * "Kardesler Organization":http://kardesler.github.io/blog/ ("source":https://github.com/kardesler/blog) - Software engineering organization blog, about programming, Turkish articles
 * "Gustavo Kuklinski":http://kuklinski.com.br/ ("source":https://github.com/gustavokuklinski/gustavokuklinski.github.io) - Personal web site in brazilian portuguese build with "my own CSS framework, Scrath2":https://github.com/gustavokuklinski/Scrath2
+* "Stevenlordiam.com":http://stevenlordiam.com ("source":https://github.com/stevenlordiam/stevenlordiam.github.io) - Personal blog of stevenlordiam, a Python/Ruby coder and iOS developer in New York City
