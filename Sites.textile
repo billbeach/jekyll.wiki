@@ -532,5 +532,5 @@ Personal website using So Simple Theme.
 * "Stevenlordiam.com":http://stevenlordiam.com ("source":https://github.com/stevenlordiam/stevenlordiam.github.io) - Personal blog of stevenlordiam, a Python/Ruby coder and iOS developer in New York City
 * "Matty Collins":http://mattycollins.com.au ("source":https://github.com/Piderman/mattycollins.com.au) - Personal blog about front end development
 * "Helen Tran":http://helentran.com ("source":https://github.com/tranhelen/helentran)
-* "Seita":http://seita.me ("source":https://github.com/SeitaAkaGuzi/seitaakaguzi.github.io) - A blog for sharing things that I have a chemistry in. Also as notes for programming studies.
+* "Seita":http://seita.me ("source":https://github.com/seitazen/seitazen.github.io) - A blog for sharing things that I have a chemistry in. Also as notes for programming studies.
 * "Shuyang Lin":http://shuyang.github.io/ ("source":https://github.com/Shuyang/Shuyang.github.io) - Personal website and blog.
