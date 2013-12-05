@@ -534,3 +534,4 @@ Personal website using So Simple Theme.
 * "Helen Tran":http://helentran.com ("source":https://github.com/tranhelen/helentran)
 * "Seita":http://seita.me ("source":https://github.com/seitazen/seitazen.github.io) - A blog for sharing things that I have a chemistry in. Also as notes for programming studies.
 * "Shuyang Lin":http://shuyang.github.io/ ("source":https://github.com/Shuyang/Shuyang.github.io) - Personal website and blog.
+* "Quantum Lunch Melbourne":http://silky.github.io/quantum-lunch/ ("source":https://github.com/silky/quantum-lunch/tree/gh-pages) - Quantum lunch website.
