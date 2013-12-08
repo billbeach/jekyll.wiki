@@ -537,3 +537,4 @@ Personal website using So Simple Theme.
 * "Quantum Lunch Melbourne":http://silky.github.io/quantum-lunch/ ("source":https://github.com/silky/quantum-lunch/tree/gh-pages) - Quantum lunch website.
 * "Cristen Jones":http://cristen.thejonesgroup.org/ ("source":https://github.com/thecristen/thewebsite) - Personal website with blog, projects, and art via flickr
 * "James Zhang":http://jzhang.io/ ("source":https://github.com/jamesfzhang/jamesfzhang.github.com) - Personal blog: Life & Tech. Cambridge, MA
+* "The Evil-Genius":http://www.theevilgenius.tk/ - Personal Blog of Hossain Mohd. Faysal, a Ph.D. candidate at University of Pennsylvania.
