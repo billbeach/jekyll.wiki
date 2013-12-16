@@ -544,4 +544,5 @@ Personal website using So Simple Theme.
 * "Cloud Commander":http://cloudcmd.io ("source":http://github.com/coderaiser/cloudcmd-io) - cloud file manager with console and editor.
 * "Cloud Commander blog":http://blog.cloudcmd.io/ ("source":http://github.com/cloudcmd/cloudcmd.github.io) - blog about cloud file manager with console and editor.
 * "iOS Cowboy":http://ioscowboy.com/ ("source":https://github.com/iOSCowboy/iOSCowboy.github.io) - personal blog on iOS programming by Hector Zarate
-* "Will Kearney":http://people.bu.edu/wkearn/ ("source":https://github.com/wkearn/public) - Personal website 
+* "Will Kearney":http://people.bu.edu/wkearn/ ("source":https://github.com/wkearn/public) - Personal website
+* "Doug Johnston":http://www.dojosto.com ("source":https://github.com/dougjohnston/dougjohnston.github.io) - Personal blog 
