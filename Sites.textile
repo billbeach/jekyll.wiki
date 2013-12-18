@@ -547,3 +547,4 @@ Personal website using So Simple Theme.
 * "Will Kearney":http://people.bu.edu/wkearn/ ("source":https://github.com/wkearn/public) - Personal website
 * "Doug Johnston":http://www.dojosto.com ("source":https://github.com/dougjohnston/dougjohnston.github.io) - Personal blog 
 * "HMFAYSAL V2 Theme":http://v2.theevilgenius.tk ("source":https://github.com/hmfaysal/Jekyll-HMFAYSAL-V2-Theme) - HMFAYSAL V2 is a responsive, minimal theme by Engineer Hossain Mohd Faysal, featuring big feature images and a slide out drawer menu in mobile browsers.
+* "Sven Andersson":http://svenandersson.se/ ("source":https://github.com/andsve/andsve.github.io) - Personal site, CV and blog on computer graphics.
