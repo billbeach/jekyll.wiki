@@ -123,7 +123,7 @@ It's interesting to see what designs and features others have come up with. Link
 * "Dave Lim":http://dlimiter.net/ ("source":https://github.com/dlimiter/dlimiter.net)
 * "Open Source Life":http://www.juev.ru/ ("source":https://github.com/Juev/juev.ru) - Personal site and technical blog in Russian.
 * "Denis Evsyukov":http://denis.evsyukov.org/ ("source":https://github.com/Juev/denis.evsyukov.org) - Personal Page.
-* "David Collantes":http://david.collantes.us/ ("source":https://github.com/davidcollantes/davidcollantes.github.com) - Personal weblog.
+* "David Collantes":http://collantes.us/ ("source":https://github.com/davidcollantes/davidcollantes.github.io) - Personal weblog.
 * "Sparanoid":http://sparanoid.com/ ("source":https://github.com/sparanoid/sparanoid.com) - Tunghsiao Liu (劉通曉) personal blog about web designs, freehand drawings and other interesting gadgets.
 * "Gonzalo Rodríguez":http://nerian.es ("source":https://github.com/Nerian/nerian.github.com) - Freelance Ruby Developer.
 * "Exolucere":http://exolucere.ca/ ("source":https://github.com/robru/robru.github.com) - Robert Park's photography portfolio.
