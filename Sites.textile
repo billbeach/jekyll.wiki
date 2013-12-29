@@ -533,7 +533,7 @@ Personal website using So Simple Theme.
 * "Matty Collins":http://mattycollins.com.au ("source":https://github.com/Piderman/mattycollins.com.au) - Personal blog about front end development
 * "Helen Tran":http://helentran.com ("source":https://github.com/tranhelen/helentran)
 * "Seita":http://seita.me ("source":https://github.com/seitazen/seitazen.github.io) - A blog for sharing things that I have a chemistry in. Also as notes for programming studies.
-* "Shuyang Lin":http://shuyang.github.io/ ("source":https://github.com/Shuyang/Shuyang.github.io) - Personal website and blog.
+* "Shuyang Lin":http://linshuyang.com/ ("source":https://github.com/Shuyang/Shuyang.github.io) - Personal website and blog.
 * "Quantum Lunch Melbourne":http://silky.github.io/quantum-lunch/ ("source":https://github.com/silky/quantum-lunch/tree/gh-pages) - Quantum lunch website.
 * "Cristen Jones":http://cristen.thejonesgroup.org/ ("source":https://github.com/thecristen/thewebsite) - Personal website with blog, projects, and art via flickr
 * "James Zhang":http://jzhang.io/ ("source":https://github.com/jamesfzhang/jamesfzhang.github.com) - Personal blog: Life & Tech. Cambridge, MA
