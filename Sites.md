@@ -555,3 +555,4 @@ Personal website using So Simple Theme.
 * "Perpetual beta":http://johannes.nagl.name ("source":https://github.com/johannesnagl/johannesnagl.github.io) - Personal Blog
 * "CodePwn":http://www.codepwn.com ("source":https://github.com/pank4j/pank4j.github.com) - Security Blog
 * "likebeta's Blog":http://blog.ixxoo.me/ ("source":https://github.com/likebeta/blog) Personal blog (Chinese, 中文).
+* "onepoint":http://onepoint.tk/ ("source":https://github.com/one-point/one-point.github.io) Personal website (Chinese, 中文).
