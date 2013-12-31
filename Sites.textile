@@ -554,3 +554,4 @@ Personal website using So Simple Theme.
 * "Tom Nascimento":http://havoki.github.io/ ("source":https://github.com/havoki/havoki.github.io) - Personal website
 * "Perpetual beta":http://johannes.nagl.name ("source":https://github.com/johannesnagl/johannesnagl.github.io) - Personal Blog
 * "CodePwn":http://www.codepwn.com ("source":https://github.com/pank4j/pank4j.github.com) - Security Blog
+* "likebeta's Blog":http://blog.ixxoo.me/ ("source":https://github.com/likebeta/blog) Personal blog (Chinese, 中文).
