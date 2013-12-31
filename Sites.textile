@@ -556,3 +556,4 @@ Personal website using So Simple Theme.
 * "CodePwn":http://www.codepwn.com ("source":https://github.com/pank4j/pank4j.github.com) - Security Blog
 * "likebeta's Blog":http://blog.ixxoo.me/ ("source":https://github.com/likebeta/blog) Personal blog (Chinese, 中文).
 * "onepoint":http://one-point.github.io/ ("source":https://github.com/one-point/one-point.github.io) Personal website (Chinese, 中文).
+* "My Notes":http://ogaclejapan.com/ ("source":https://github.com/ogaclejapan/my-notes) Personal blog. (Japanese) 
