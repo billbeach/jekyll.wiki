@@ -558,3 +558,5 @@ Personal website using So Simple Theme.
 * "onepoint":http://one-point.github.io/ ("source":https://github.com/one-point/one-point.github.io) Personal website (Chinese, 中文).
 * "My Notes":http://ogaclejapan.com/ ("source":https://github.com/ogaclejapan/my-notes) Personal blog. (Japanese) 
 * "Glenn Scott":http://glennsc.com ("source":https://github.com/glennsc/glennsc.github.io) - Software, Music
+* "Hawksworx":http://hawksworx.com ("source":https://github.com/philhawksworth/hawksworx.com )- Phil Hawksworth's Blog
+* "PawsBuddy":http://pawsbuddy.co.uk ("source":https://github.com/philhawksworth/pawsbuddy.co.uk) - Pet sitting services in St Albans, UK
