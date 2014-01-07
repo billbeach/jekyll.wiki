@@ -354,7 +354,7 @@ iPhone, Android devices and laptop.
 * "Korben's Blog":http://korben.mabetle.com ("Source":https://github.com/korbenzhang/korbenzhang.github.com) - Blog about Korben Zhang.
 * "www.ruby-lang.org":http://www.ruby-lang.org ("source":https://github.com/ruby/www.ruby-lang.org) - The official Ruby site
 * "Modern-Day Grifter":http://frank.lovecch.io ("source":https://github.com/franklovecchio/frank.lovecch.io) - Personal blog / project site.
-* "Michael Lancaster":http://bymichaellancaster.com/ ("source":http://git.io/wREmWw)
+* "Michael Lancaster":http://bymichaellancaster.com/ ("source":https://github.com/weblancaster/michaellancaster)
 * "Ted Serbinski":http://tedserbinski.com/ ("source":https://github.com/tedserbinski/www) - Personal website of an entrepreneur & open source hacker turned early stage VC living in Detroit.
 * "Denny's Blog":http://denny2trasy.github.com/ ("source":http://github.com/denny2trasy/denny2trasy.github.com/tree/source) - My personal blog about Ruby,Study and Life
 * "Rodrigo Lazoti's Blog":http://rodrigolazoti.com.br ("source":https://github.com/rlazoti/rlazoti.github.com) - Blog about programming languages (Java, Scala, Ruby, Obj-C and JS), software development and technology.
