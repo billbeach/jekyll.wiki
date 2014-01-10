@@ -564,3 +564,4 @@ Personal website using So Simple Theme.
 * "Jerome Martinez":http://jromeem.github.io/ ("source":https://github.com/jromeem/jromeem.github.com) - Personal blog + other works
 * "libfeihu":http://feihu.me ("source":https://github.com/biluncloud/biluncloud.github.io) Personal technique website (Chinese, 中文).
 * "Arek Stryjski":http://stryjski.net/ ("source":https://github.com/arekstryjski/arekstryjski.github.io) - Personal website about sailing (Polish).
+* "smaxtrædition": http://smaxed.com ("source": https://github.com/smaxtastic/smaxtastic.github.io) - Personal blog on almost everything leaning slightly towards music, travelling and geeky stuff
