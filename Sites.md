@@ -563,3 +563,4 @@ Personal website using So Simple Theme.
 * "Mohammad Naghavi":http://naghavi.me ("source":https://github.com/mohamnag/mohamnag.github.io) - Personal blog and portfolio
 * "Jerome Martinez":http://jromeem.github.io/ ("source":https://github.com/jromeem/jromeem.github.com) - Personal blog + other works
 * "libfeihu":http://feihu.me ("source":https://github.com/biluncloud/biluncloud.github.io) Personal technique website (Chinese, 中文).
+* "Arek Stryjski":http://stryjski.net/ ("source":https://github.com/arekstryjski/arekstryjski.github.io) - Personal website about sailing (Polish).
