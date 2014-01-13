@@ -564,7 +564,7 @@ Personal website using So Simple Theme.
 * "Jerome Martinez":http://jromeem.github.io/ ("source":https://github.com/jromeem/jromeem.github.com) - Personal blog + other works
 * "libfeihu":http://feihu.me ("source":https://github.com/biluncloud/biluncloud.github.io) Personal technique website (Chinese, 中文).
 * "Arek Stryjski":http://stryjski.net/ ("source":https://github.com/arekstryjski/arekstryjski.github.io) - Personal website about sailing (Polish).
-* "smaxtrædition": http://smaxed.com ("source": https://github.com/smaxtastic/smaxtastic.github.io) - Personal blog on almost everything leaning slightly towards music, travelling and geeky stuff
+* "smaxtraedition": http://smaxed.com ("source": https://github.com/smaxtastic/smaxtastic.github.io) - Personal blog on almost everything leaning slightly towards music, travelling and geeky stuff
 * "OMEGA Theme by hmfaysal":http://hmfaysal.github.io/hmfaysal-omega-theme/ ("source":https://github.com/hmfaysal/hmfaysal-omega-theme) - HMFAYSAL OMEGA is a minimalist, beautiful, responsive theme for Jekyll by Engineer Hossain Mohd Faysal designed for writers who want their content to take front and center.
 * "RubensDEV Things I learned": http://rubensdev.com ("source":https://github.com/rubensdev/rubensdev.github.io) - A blog about a developer and his stories about programming and conclusions about life.
 * "Corey Watts": http://corwatts.com ("source":https://github.com/CorWatts/website) - Personal website/blog/resume
