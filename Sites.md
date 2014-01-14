@@ -568,3 +568,4 @@ Personal website using So Simple Theme.
 * "OMEGA Theme by hmfaysal":http://hmfaysal.github.io/hmfaysal-omega-theme/ ("source":https://github.com/hmfaysal/hmfaysal-omega-theme) - HMFAYSAL OMEGA is a minimalist, beautiful, responsive theme for Jekyll by Engineer Hossain Mohd Faysal designed for writers who want their content to take front and center.
 * "RubensDEV Things I learned": http://rubensdev.com ("source":https://github.com/rubensdev/rubensdev.github.io) - A blog about a developer and his stories about programming and conclusions about life.
 * "Corey Watts": http://corwatts.com ("source":https://github.com/CorWatts/website) - Personal website/blog/resume
+* "Nii Adjetey Sowah": http://nadjetey.github.io/ ("source":https://github.com/nadjetey/nadjetey.github.io) - Personal Blog (Shotgun theme) 
