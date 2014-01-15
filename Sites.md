@@ -570,3 +570,4 @@ Personal website using So Simple Theme.
 * "Corey Watts": http://corwatts.com ("source":https://github.com/CorWatts/website) - Personal website/blog/resume
 * "Nii Adjetey Sowah": http://nadjetey.github.io/ ("source":https://github.com/nadjetey/nadjetey.github.io) - Personal Blog (Shotgun theme) 
 * [Evgeniy Alekseev](http://arcan1s.github.io/) ([source](https://github.com/arcan1s/arcan1s.github.io/))
+* [Tony Pitale](http://tpitale.com) ([source](https://github.com/tpitale/tpitale.github.com/))
