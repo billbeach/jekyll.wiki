@@ -569,3 +569,4 @@ Personal website using So Simple Theme.
 * "RubensDEV Things I learned": http://rubensdev.com ("source":https://github.com/rubensdev/rubensdev.github.io) - A blog about a developer and his stories about programming and conclusions about life.
 * "Corey Watts": http://corwatts.com ("source":https://github.com/CorWatts/website) - Personal website/blog/resume
 * "Nii Adjetey Sowah": http://nadjetey.github.io/ ("source":https://github.com/nadjetey/nadjetey.github.io) - Personal Blog (Shotgun theme) 
+* [Evgeniy Alekseev](http://arcan1s.github.io/) ([source](https://github.com/arcan1s/arcan1s.github.io/))
