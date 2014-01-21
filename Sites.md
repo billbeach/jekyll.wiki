@@ -572,3 +572,4 @@ Personal website using So Simple Theme.
 * [Evgeniy Alekseev](http://arcan1s.github.io/) ([source](https://github.com/arcan1s/arcan1s.github.io/))
 * [Tony Pitale](http://tpitale.com) ([source](https://github.com/tpitale/tpitale.github.com/))
 * [Maps for Antenna Mate](http://maps.antennamate.com) ([source](https://github.com/tatey/maps.antennamate.com/)) - Jekyll + AngularJS
+* "Ahad (Addy) Bokhari":http://lsla.net/ ("source":https://github.com/ahadb/ahadb.github.io)
