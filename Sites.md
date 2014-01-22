@@ -573,3 +573,4 @@ Personal website using So Simple Theme.
 * [Tony Pitale](http://tpitale.com) ([source](https://github.com/tpitale/tpitale.github.com/))
 * [Maps for Antenna Mate](http://maps.antennamate.com) ([source](https://github.com/tatey/maps.antennamate.com/)) - Jekyll + AngularJS
 * "Ahad (Addy) Bokhari":http://lsla.net/ ("source":https://github.com/ahadb/ahadb.github.io)
+* "azalea says": http://azaleasays.com ("source":https://github.com/azalea/azalea.github.io) - Personal blog about bioinformatics (A mixture of Chinese and English)
