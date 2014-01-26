@@ -575,4 +575,4 @@ Personal website using So Simple Theme.
 * [Ahad (Addy) Bokhari](http://lsla.net/) ([source](https://github.com/ahadb/ahadb.github.io))
 * [azalea says]( http://azaleasays.com) ([source](https://github.com/azalea/azalea.github.io)) - Personal blog about bioinformatics (A mixture of Chinese and English)
 * [hushaw](http://hushaw.github.io/) ([source](https://github.com/hushaw/hushaw.github.io)) - Just another chinese minimal jekyll theme.
-* [bret.io](http://bret.io) ([source](https://github.com/bcomnes/bcomnes.github.io)) - A jekyll blog done up in safe mode.  Features Tags, Post index, sitemap.xml, pubsubhubub (PuSH) atom feeds.
+* [bret.io](http://bret.io) ([source](https://github.com/bcomnes/bcomnes.github.io)) - A jekyll blog done up in safe mode.  Features Pagination, DRY post/page templates, Tags, Post index, sitemap.xml, pubsubhubub (PuSH) atom feeds.
