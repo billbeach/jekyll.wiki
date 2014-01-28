@@ -578,3 +578,4 @@ Personal website using So Simple Theme.
 * [bret.io](http://bret.io) ([source](https://github.com/bcomnes/bcomnes.github.io)) - A jekyll blog done up in safe mode.  Features Pagination, DRY post/page templates, Tags, Post index, sitemap.xml, pubsubhubub (PuSH) atom feeds.
 * [tsagi.me](http://tsagi.me)([source](https://github.com/tsagi/tsagi.github.com))
 * [ericfontaine.io](http://ericfontaine.io)([source](https://github.com/ericfont/ericfont.github.io)) - A jekyll blog for his open source projects
+* [jannikweyrich.com](http://jannikweyrich.com/) ([source](https://github.com/j7nn7k/j7nn7k.github.io)) - My personal website
