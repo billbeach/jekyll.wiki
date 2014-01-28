@@ -234,7 +234,7 @@ iPhone, Android devices and laptop.
 * [Daniel Nyström](http://www.danielnystrom.se/) ([source](https://github.com/xazax/xazax.github.com)) - Personal Blog.
 * [Marcin Świerczyński](http://blog.swierczynski.net/) ([source](https://github.com/MarcinOS/marcinos.github.com)) - Personal Blog.
 * [ddatsh](http://ddatsh.com/) ([source](https://github.com/zhangthe9/blog)) - Personal blog (Chinese, 中文).
-* [Amir Chaudhry](http://amirchaudhry.com/) ([source](https://github.com/amirmc/amirmc.github.com)) - Personal Blog exported from Posterous and using Jekyll Bootstrap and (customised) Twitter Bootstrap theme. Included AddThis sharing buttons for posts.
+* [Amir Chaudhry](http://amirchaudhry.com/) ([source](https://github.com/amirmc/amirmc.github.com)) - Personal Blog exported from Posterous and using Jekyll Bootstrap and (customised) Zurb Foundation theme. Included AddThis sharing buttons for posts.
 * [Xiaodong Xu](http://toy.linuxtoy.org/) ([source](https://github.com/xuxiaodong/xuxiaodong.github.com)) - About Linux, Perl, Ruby and more.
 * [Mijndert Stuij](http://mijndertstuij.nl) ([source](https://github.com/mijndert/mijndertstuij.nl)) - Personal blog featuring various articles for sysadmins and people alike.
 * [Mort | Looking Glass](http://www.soimort.org/) ([source](https://github.com/soimort/soimort.github.com)) - Personal website and blog.
