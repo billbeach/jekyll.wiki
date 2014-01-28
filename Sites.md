@@ -577,3 +577,4 @@ Personal website using So Simple Theme.
 * [hushaw](http://hushaw.github.io/) ([source](https://github.com/hushaw/hushaw.github.io)) - Just another chinese minimal jekyll theme.
 * [bret.io](http://bret.io) ([source](https://github.com/bcomnes/bcomnes.github.io)) - A jekyll blog done up in safe mode.  Features Pagination, DRY post/page templates, Tags, Post index, sitemap.xml, pubsubhubub (PuSH) atom feeds.
 * [tsagi.me](http://tsagi.me)([source](https://github.com/tsagi/tsagi.github.com))
+* [ericfontaine.io](http://ericfontaine.io)([source](https://github.com/ericfont/ericfont.github.io)) - A jekyll blog for his open source projects
