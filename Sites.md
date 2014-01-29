@@ -269,7 +269,7 @@ iPhone, Android devices and laptop.
 * [Leandro Facchinetti](http://leafac.com) ([source](https://github.com/leafac/leafac.github.com)) - Personal site and blog
 * [Prose.io](http://prose.io) ([source](https://github.com/prose/prose)) - A content editor service for GitHub. ([Introductory blog post](http://developmentseed.org/blog/2012/june/25/prose-a-content-editor-for-github/))
 * [Felipe Cabargas (juanpintoduran on rails)](http://blog.cabargas.com/) ([source](http://github.com/felipecabargas/felipecabargas.github.com))
-* [杜顺帆的个人博客](http://dushunfan.com) ([source](https://github.com/Perrydu/Perry)) - A 16-year-old Chinese boy's personal blog. (Simplified Chinese, 简体中文)
+* [杜顺帆的个人博客](http://dushunfan.com) - A IT zealot's personal blog. (Simplified Chinese, 简体中文)
 * [eli lien blog](http://elilien.com) ([source](https://github.com/elilien/elilien.github.com)) - A blog belong to Eli Lien. Talks about my coding life, also something about Design and Art.
 * [SupportBee Dev-Blog](https://supportbee.com/devblog) ([source](https://github.com/SupportBee/devblog.supportbee.com)) - A responsive blog built with [Jekyll Bootstrap](http://jekyllbootstrap.com/); Development stories from SupportBee
 * [Cainteoir Text-to-Speech](http://rhdunn.github.com/cainteoir/) ([source](https://github.com/rhdunn/cainteoir/tree/gh-pages)) - Open Source text-to-speech engine.
