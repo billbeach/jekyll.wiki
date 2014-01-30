@@ -523,7 +523,6 @@ Personal website using So Simple Theme.
 * [the workshop](http://workshop.avatarnewyork.com) ([source](https://github.com/avatarnewyork/avatarnewyork.github.com)) - Avatar New York's attempt to help MoveTheWebForward.  Repository of open source projects and knowledge base.
 * [Rhizome Labs](http://labs.rhizome.org) ([source](https://github.com/rhizomedotorg/rhizomedotorg.github.io)) - Dev blog for NYC based arts nonprofit Rhizome.
 * [Tony Pujals](http://tonypujals.io) ([source](https://github.com/tonypujals/tonypujals.github.io)) - Personal blog, primarily focused on Node and MongoDB.
-* [Yannick Ihmels](http://yannickihmels.de) ([source](http://github.com/ynnckhmls/yannickihmels.de))
 * [Bootstrapee](http://bootstrapee.com) ([source](http://github.com/reardestani/bootstrapee)) - Free, Sleek, High Quality, and Developer Friendly Web Resources
 * [Max Chadwick](http://mpchadwick.github.io) ([source](https://github.com/mpchadwick/mpchadwick.github.io)) - Personal portfolio site
 * [rubylove.io](http://rubylove.io) ([source](https://github.com/rubylove/rubylove.github.io)) - Ruby Blog about Idiomatic, Functional, Testable, Beautiful Ruby
