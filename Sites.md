@@ -140,6 +140,7 @@ It's interesting to see what designs and features others have come up with. Link
 * [atomicules.co.uk](http://atomicules.co.uk/) ([source](https://github.com/atomicules/atomicules.github.com)) - Personal Blog, with Tumblr-inspired post types and archive page. Uses default Jekyll on Github Pages.
 * [Stefano Verna](http://stefanoverna.com/) ([source](https://github.com/stefanoverna/stefanoverna.com)) - Personal blog.
 * [Philippe Mongeau](http://phmongeau.github.com/) ([source](https://github.com/phmongeau/phmongeau.github.com)) - Personal Blog and portfolio.
+* [Patrick Mulder](http://thinkingonthinking.com/) ([source](https://github.com/mulderp/mulderp.github.com))
 * [Kinnetica](http://www.kinnetica.com/) ([source](https://github.com/kinnetica/kinnetica.com)) - Michael Levin's personal website and blog about web development.
 * [spoonfullofpoo.com](http://www.spoonfullofpoo.com/) ([source](https://github.com/kenmickles/spoonfullofpoo.com)) - spoonfullofpoo.com produces lo-fi Internet TV for the discerning viewer. Jekyll produces our blog.
 * [The Setup](http://usesthis.com/) ([source](http://github.com/waferbaby/usesthis/)) - A bunch of nerdy interviews.
