@@ -583,3 +583,4 @@ Personal website using So Simple Theme.
 * [Matt Biggin](http://mattbiggin.co.uk) ([source](https://github.com/ultraflynn/mattbiggin)) - My personal website which focuses on my professional work. Uses Bootstrap extensively.
 * [ultraflynn.com](http://ultraflynn.com) ([source](https://github.com/ultraflynn/ultraflynn.github.com)) - My personal blog which focuses on PC modding, gaming and running. Uses Bootstrap extensively and includes a tag cloud and categories.
 * [huntout.me](http://huntout.me) ([source](https://github.com/huntout/huntout.github.io)) (zh_CN, 中文)
+* [Derek Myers](http://derekmyers.com) ([source](http://github.com/dmyers/dmyers.github.io)) - Personal blog
