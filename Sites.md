@@ -501,7 +501,8 @@ Personal website using So Simple Theme.
 * [Zhan Zhuang Chi Kung | A Arte do Cultivo da Quietude](http://devagar.org) ([source](https://github.com/devagar/chikung/tree/gh-pages)) - Creating Chi Kung training habits in a consistent and regular way - in Portuguese. 
 * [unitedshapes.com](http://unitedshapes.com) ([source](https://github.com/Aptary/unitedshapes)) - A blog about how to make shapes using SVG and javascript
 * [Something Isn't Write](http://reppardwalker.com/) ([source](http://github.com/reppard/jekyll-blog)) - Personal blog of useless ramblings
-* [Jesse Herrick's Blog](http://www.jessegrant.net/) ([source](http://github.com/JesseHerrick/jesseherrick.github.com))
+* [Jesse Herrick's Blog](http://www.jessegrant.net/) ([source])
+(http://github.com/JesseHerrick/jesseherrick.github.com))
 * [Pablo Molina](http://pablomolina.me) ([source](https://github.com/p2kmgcl/p2kmgcl.github.com/)) - Personal website with projects and thinking.
 * [Ashwin kumar](http://ashwinkumar.me/) ([source](https://github.com/ashwin-kumar/ashwinkumar.me)) - Personal website.
 * [Kai 'kaidez' Gittens](http://kaidez.com/) ([source](https://github.com/kaidez/kaidez.com/)) - Tutorials &amp; articles about web development from Kai Gittens, a web developer at Revlon.
@@ -584,3 +585,4 @@ Personal website using So Simple Theme.
 * [ultraflynn.com](http://ultraflynn.com) ([source](https://github.com/ultraflynn/ultraflynn.github.com)) - My personal blog which focuses on PC modding, gaming and running. Uses Bootstrap extensively and includes a tag cloud and categories.
 * [huntout.me](http://huntout.me) ([source](https://github.com/huntout/huntout.github.io)) (zh_CN, 中文)
 * [Derek Myers](http://derekmyers.com) ([source](http://github.com/dmyers/dmyers.github.io)) - Personal blog
+* [Chris Finazzo](http://www.chrisfinazzo.com) ([source](https://github.com/chrisfinazzo/chrisfinazzo.com))
