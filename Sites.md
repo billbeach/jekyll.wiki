@@ -586,4 +586,4 @@ Personal website using So Simple Theme.
 * [huntout.me](http://huntout.me) ([source](https://github.com/huntout/huntout.github.io)) (zh_CN, 中文)
 * [Derek Myers](http://derekmyers.com) ([source](http://github.com/dmyers/dmyers.github.io)) - Personal blog
 * [Chris Finazzo](http://www.chrisfinazzo.com) ([source](https://github.com/chrisfinazzo/chrisfinazzo.com))
-* [Fabrício Ronchi](http://www.fabricioronchi.com) ([source](https://github.com/FabricioRonchi/Blog)) - AngularJS, Jekyll and Arduino.
+* [Fabrício Ronchi](http://fabricioronchi.com) ([source](https://github.com/FabricioRonchi/Blog)) - AngularJS, Jekyll and Arduino.
