@@ -587,3 +587,4 @@ Personal website using So Simple Theme.
 * [Derek Myers](http://derekmyers.com) ([source](http://github.com/dmyers/dmyers.github.io)) - Personal blog
 * [Chris Finazzo](http://www.chrisfinazzo.com) ([source](https://github.com/chrisfinazzo/chrisfinazzo.com))
 * [Fabrício Ronchi](http://fabricioronchi.com) ([source](https://github.com/FabricioRonchi/Blog)) - AngularJS, Jekyll and Arduino.
+* [Srikar Gudipati](http://srikarg.github.io/) ([source](https://github.com/srikarg/srikarg.github.io)) - Personal blog about web and software development.
