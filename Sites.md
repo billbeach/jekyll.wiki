@@ -1,7 +1,7 @@
 It's interesting to see what designs and features others have come up with. Link to Jekyll-powered blogs and other sites here. Enter your site with a link to the source of the blog, or it will be removed. This page is about learning from the source of others' blogs.
 
 *New entries go at the end, and sites without sources will be removed.*
-
+* [Cino's blog](http://codewu.com) ([source](https://github.com/cinowu/cinowu.github.io)) - (Chinese blog, @Beijing, 中文博客).
 * [Tom Preston-Werner](http://tom.preston-werner.com/) ([source](http://github.com/mojombo/mojombo.github.io))
 * [GitHub Rebase](http://rebase.github.com/) ([source](http://github.com/rebase/rebase.github.com))
 * [User Obsessed](http://userobsessed.net/) ([sourcs and features others havee](http://github.com/joefiorini/userobsessed)) - Link (and non-link) blog with some nice automation and rsync deployment script.
