@@ -589,3 +589,4 @@ Personal website using So Simple Theme.
 * [Fabrício Ronchi](http://fabricioronchi.com) ([source](https://github.com/FabricioRonchi/Blog)) - AngularJS, Jekyll and Arduino.
 * [Srikar Gudipati](http://srikarg.github.io/) ([source](https://github.com/srikarg/srikarg.github.io)) - Personal blog about web and software development.
 * [Rohit K Viswanath](http://kvrohit.github.io/) ([source](https://github.com/kvrohit/kvrohit.github.io.git)) - Handcrafted personal website/blog; powered by Jekyll and ZURB Foundation 5 framework.
+* [Stephen Lange](http://stephenlange.org) ([source](https://github.com/stvlange/stvlange.github.com)) - Personal blog using variation of klepas.org design.
