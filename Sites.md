@@ -590,3 +590,4 @@ Personal website using So Simple Theme.
 * [Srikar Gudipati](http://srikarg.github.io/) ([source](https://github.com/srikarg/srikarg.github.io)) - Personal blog about web and software development.
 * [Rohit K Viswanath](http://kvrohit.github.io/) ([source](https://github.com/kvrohit/kvrohit.github.io.git)) - Handcrafted personal website/blog; powered by Jekyll and ZURB Foundation 5 framework.
 * [Stephen Lange](http://stephenlange.org) ([source](https://github.com/stvlange/stvlange.github.com)) - Personal blog using variation of klepas.org design.
+* [Humble Pied](http://humblepied.com) ([source](https://github.com/migreyes/humblepied)) — A responsive site hosting an archive of short video interviews with inspring people from the creative industry. The site makes heavy use of YAML front-matter.
