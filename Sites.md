@@ -519,7 +519,7 @@ Personal website using So Simple Theme.
 * [Kaitu](http://dbkaiser.github.io) ([source](https://github.com/dbkaiser/dbkaiser.github.io)) - Personal blog of tech and scribble. (Chinese, 中文)
 * [Alex Bilbie](http://alexbilbie.com) ([source](https://github.com/alexbilbie/alexbilbie.github.com)) - Personal blog
 * [Zanshin.net](http://zanshin.net) ([source](https://github.com/zanshin/zanshin)) - Personal website focused on technology and life. Based on [Minimal](https://github.com/orderedlist/minimal) theme by Steve Smith
-* [ZDroid](http://zdroid.github.io) ([source](https://github.com/ZDroid/zdroid.github.io)) - Personal website
+* [ZDroid](http://zdroid.github.io) ([source](https://github.com/ZDroid/zdroid.github.io)) - Personal site
 * [Earo Wang](http://earo.me) ([source](https://github.com/EaroWang/earowang.github.com)) - Personal website focused on technology and Econometrics
 * [Eureland](http://eureland.tk) ([source](https://github.com/Eureka22/eureka22.github.io)) - My personal website about tech.(Chinese，中文)
 * [the workshop](http://workshop.avatarnewyork.com) ([source](https://github.com/avatarnewyork/avatarnewyork.github.com)) - Avatar New York's attempt to help MoveTheWebForward.  Repository of open source projects and knowledge base.
