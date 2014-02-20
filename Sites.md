@@ -594,3 +594,4 @@ Personal website using So Simple Theme.
 * [Yunspace](http://yunspace.com) ([source](https://github.com/yunspace/yunspace.github.io)) — Yun Zhi Lin's dev blog on java, web services and cloud
 * [Mig Reyes](http://mig.io) ([source](https://github.com/migreyes/migreyes)) — The personal site and portfolio of Mig Reyes, Designer at Basecamp.
 * [Cino's blog](http://codewu.com) ([source](https://github.com/cinowu/cinowu.github.io)) - (Chinese blog, @Beijing, 中文博客).
+* [超哥的个人网站](http://chenlichao.com) ([source](https://github.com/clc3123/chenlichao.com)) - clc3123's personal site using Jekyll.
