@@ -595,4 +595,4 @@ Personal website using So Simple Theme.
 * [Mig Reyes](http://mig.io) ([source](https://github.com/migreyes/migreyes)) — The personal site and portfolio of Mig Reyes, Designer at Basecamp.
 * [Cino's blog](http://codewu.com) ([source](https://github.com/cinowu/cinowu.github.io)) - (Chinese blog, @Beijing, 中文博客).
 * [超哥的个人网站](http://chenlichao.com) ([source](https://github.com/clc3123/chenlichao.com)) - clc3123's personal site using Jekyll.
-* [ WebMen Blog ](http://blog.wenmen.ir)([source](https://github.com/ALYREZA/blog)) وبلاگی در مورد تکنولوژی های وب به زبان فارس  
+* [ WebMen Blog ](http://blog.wenmen.ir)([source](https://github.com/ALYREZA/blog)) وبلاگ سایت WebMen از ایران -تهران 
