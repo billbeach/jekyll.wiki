@@ -197,6 +197,7 @@ iPhone, Android devices and laptop.
 * [Minimalist theme](http://stephan83.github.com/) ([source](https://github.com/stephan83/stephan83.github.com) / [instructions](http://stephan83.github.com/12-07-2011/use-this-theme-on-github.html))
 * [Alexcp.com](http://alexcp.com/) ([source](https://github.com/alexcp/alexcp-blog)) - Personal Blog.
 * Flatterline ([source](https://github.com/flatterline/flatterline.com)) - A [Ruby on Rails development company](http://flatterline.com/) website and blog. Includes a few custom [Jekyll plugins](https://github.com/flatterline/jekyll-plugins) written specifically for company websites (e.g., project portfolio, team page, etc.).
+* [似水流年blog](http://codewu.com) ([source](https://github.com/cinowu/cinowu.github.io)) - (Personal Blog , Chiness blog, 中文博客).
 * [ImPua's blog](http://impua.info) ([source](https://github.com/pua/pua.github.com)) - (Geeks get laid, Chiness blog, 中文博客).
 * [Ganz-Sicher.Net](http://ganz-sicher.net/blog/) ([source](https://github.com/pylight/gsn)) - Personal Blog (German) about Linux and OpenSource.
 * [夜深blog](http://blog.lenage.com/) ([source](https://github.com/lenage/lenage.github.com)) - Personal Blog(chinese) about archLinux and  Ruby.
