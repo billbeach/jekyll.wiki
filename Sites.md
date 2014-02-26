@@ -598,4 +598,4 @@ Personal website using So Simple Theme.
 * [超哥的个人网站](http://chenlichao.com) ([source](https://github.com/clc3123/chenlichao.com)) - clc3123's personal site using Jekyll.
 * [ WebMen Blog ](http://blog.wenmen.ir)([source](https://github.com/ALYREZA/blog)) وبلاگ سایت وِب مَن `From Iran -> Tehran`
 * [Webdesigner DGBRT](http://www.dgbrt.fr)([source](https://github.com/dagobertrenouf/dgbrt.fr)) The personal site and portfolio of Dagobert Renouf, freelance webdesigner from France.
-* [Public House](http://thepublichouse.net) ([source](https://github.com/thepru/publichouse)) A Comic Strip by the Rodney Pruitt (@thepru)
+* [Public House](http://thepublichouse.net) ([source](https://github.com/thepru/publichouse)) A Comic Strip by Rodney Pruitt (@thepru)
