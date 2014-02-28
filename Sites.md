@@ -600,3 +600,4 @@ Personal website using So Simple Theme.
 * [Webdesigner DGBRT](http://www.dgbrt.fr)([source](https://github.com/dagobertrenouf/dgbrt.fr)) The personal site and portfolio of Dagobert Renouf, freelance webdesigner from France.
 * [Public House](http://thepublichouse.net) ([source](https://github.com/thepru/publichouse)) A Comic Strip by Rodney Pruitt (@thepru)
 * [Robins Patel] (http://robinspatel.com) ([source](https://github.com/arnp/personal-site)) - The personal site of Robins Patel
+* [Stefan Glase](http://www.stefanglase.de) ([source](https://github.com/codescape/codescape.github.com)) - The personal blog of Stefan Glase
