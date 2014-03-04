@@ -601,3 +601,4 @@ Personal website using So Simple Theme.
 * [Public House](http://thepublichouse.net) ([source](https://github.com/thepru/publichouse)) A Comic Strip by Rodney Pruitt (@thepru)
 * [Robins Patel] (http://robinspatel.com) ([source](https://github.com/arnp/personal-site)) - The personal site of Robins Patel
 * [Stefan Glase](http://www.stefanglase.de) ([source](https://github.com/codescape/codescape.github.com)) - The personal blog of Stefan Glase
+* [RedTeamDesign](http://www.red-team-design.com) ([source](https://github.com/catalinred/catalinred.github.com)) - Front-end development stuff and more
