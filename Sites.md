@@ -605,3 +605,4 @@ Personal website using So Simple Theme.
 (https://github.com/catalinred/catalinred.github.com)) - Front-end development stuff and more
 * [Tuan Anh Tran](http://tuananh.org) ([source]
 (https://github.com/poole/lanyon)) - The personal blog of Tuan Anh Tran - using Lanyon theme by Mark Otto.
+* [Thiago Perrotta](http://thiagowfx.github.io/) ([source](https://github.com/thiagowfx/thiagowfx.github.io))- Personal Website.
