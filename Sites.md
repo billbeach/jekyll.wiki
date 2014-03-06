@@ -429,7 +429,7 @@ iPhone, Android devices and laptop.
 * [Treeptik developer's blog](http://blog.treeptik.fr/) ([source](https://github.com/Treeptik/blog.treeptik.fr)) - A jekyll powered blog by Treeptik
 * [van9ogh's blog](http://forestgump.me) ([source](https://github.com/van9ogh/van9ogh.github.com)) - Keep It Simple and Stupid! (by van9ogh)
 * [pengx17's blog](http://pengx17.me/) ([source](https://github.com/pengx17/pengx17.github.io)) - pengx17的个人博客
-* [Allthelucky's blog](http://allthelucky.com) ([source](https://github.com/allthelucky/allthelucky.github.com)) - Allthelucky's blog<Chinese,中文博客>
+* [Steven Pan's blog](http://www.stevenpan.me/) ([source](https://github.com/allthelucky/allthelucky.github.com)) - Steven Pan's personal blog, based on Jekyll.<Chinese,中文>
 * [TangJiujun's blog](http://tangjiujun.github.io) ([source](https://github.com/tangjiujun/tangjiujun.github.io)) - TangJiujun's Techblog <zh-CN,中文博客>
 * [Manav Dhiman](http://manavdhiman.com) ([source](https://github.com/manavdhiman/manavdhiman.github.com)) - Sticks & Stones, Manav Dhiman's Portfolio and Blog.
 * [Colton Fent](http://colto.github.com) ([sauce](https://github.com/colto/colto.github.com)) - Colto's Blog
