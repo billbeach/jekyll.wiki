@@ -607,4 +607,4 @@ Personal website using So Simple Theme.
 (https://github.com/poole/lanyon)) - The personal blog of Tuan Anh Tran - using Lanyon theme by Mark Otto.
 * [Thiago Perrotta](http://thiagowfx.github.io/) ([source](https://github.com/thiagowfx/thiagowfx.github.io))- Personal Website.
 * [Monique Jagroe](http://www.anothersight.com.au) - ([source] (https://github.com/Mo-Nicky/anothersight.com.au)) - My first ever built and designed website on vegan things
-* [Merryclean theme by Gilles Bertaux](http://github.com/gillesbertaux/merryclean) - Clean, responsive blogging theme for Jekyll.
+* [Merryclean theme by Gilles Bertaux](http://gillesbertaux.github.io/Merryclean) - ([Source](http://github.com/gillesbertaux/merryclean)) - Clean, responsive blogging theme for Jekyll.
