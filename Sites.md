@@ -88,7 +88,7 @@ It's interesting to see what designs and features others have come up with. Link
 * [Mihail Szabolcs](http://szabster.net/) ([source](http://github.com/icebreaker/icebreaker.github.com))
 * [Lake Denman](http://lakedenman.com/) ([source](http://github.com/ldenman/lakedenman.com))
 * [Ben Hoskings](http://benhoskin.gs/) ([source](http://github.com/benhoskings/benhoskin.gs))
-* [Atompad](http://atompad.com/) ([source](http://github.com/johnantoni/johnantoni.github.com)) - Based on mojombo's site, slowly adding to it other stuff, ported from red91.com.
+* [John Griffiths](http://red91.com/) ([source](https://github.com/johnantoni/red91.com))
 * [Brighter Planet](http://brighterplanet.com/) - Runs its blog [Safety in Numbers](http://numbers.brighterplanet.com/) ([source](http://github.com/brighterplanet/numbers)) and its static [developer site](http://brighterplanet.github.com/) ([source](http://github.com/brighterplanet/brighterplanet.github.com)) with Jekyll.
 * [unwiredcouch.com](http://unwiredcouch.com/) ([source](http://github.com/mrtazz/blog))
 * [Scott Tesoriere](http://tesoriere.com/) ([source](http://github.com/scottkf/tesoriere.com)) - Tags with spaces.
