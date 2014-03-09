@@ -323,7 +323,7 @@ iPhone, Android devices and laptop.
 * [Jacques BH](http://jacques.sh/) ([source](https://github.com/jacquesbh/jacquesbh.github.com)) - The blog of a Magento certified developer (french)
 * [wlair.us.to Blog](http://wlair.us.to/blog/) ([source](https://github.com/woddfellow2/wlblog)) - Personal blog
 * [Tech Talk](http://timtang.me) ([source](https://github.com/tim-tang/tim-tang.github.com)) - Personal tech blog(Ruby|ROR|Vim|Mac|Linux).
-* [imzhi](http://blog.imzhi.me/) ([source](https://github.com/yxzblue/yxzblue.github.com)) - Personal blog, Record trivial matters.(Simplified Chinese, 简体中文)
+* [IMZHI BLOG](http://blog.imzhi.me/) ([source](https://github.com/yxzblue/yxzblue.github.io)) - Personal blog.(Simplified Chinese, 简体中文)
 * [CyberCrumbs](http://cybercrumbs.net) ([source](https://github.com/fuzzytern/cybercrumbs.net)) - Personal blog on simplicity and Web development
 * [Jacob Hauberg Hansen](http://www.jacobhauberg.dk) ([source](https://github.com/shrt/shrt.github.com)) - Personal blog, usually programming related posts.
 * [Clément Heliot](http://graph1ZzLle.github.com) ([source](https://github.com/graph1ZzLle/graph1ZzLle.io-source)) - Personal blog, write about programming
