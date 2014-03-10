@@ -609,4 +609,4 @@ Personal website using So Simple Theme.
 * [Monique Jagroe](http://www.anothersight.com.au) - ([source] (https://github.com/Mo-Nicky/anothersight.com.au)) - My first ever built and designed website on vegan things
 * [Merryclean theme by Gilles Bertaux](http://gillesbertaux.github.io/Merryclean) - ([Source](http://github.com/gillesbertaux/merryclean)) - Clean, responsive blogging theme for Jekyll.
 * [Blog de Miguel Casal](http://miguelcasal.es) ([source](https://github.com/miquecg/miquecg.github.io)) - Simple blog focused on content and designed to be pleasant to read on any device.
-* [DEADTYPE](http://deadtype.ca) ([source](https://github.com/deadtype/deadtype.github.io)) - Visual and interactive design studio. Template makes extensive use of categories to create focused news, project, archive and cover project pages.
+* [DEADTYPE](http://deadtype.ca) ([source](https://github.com/deadtype/deadtype.github.io)) - Visual and interactive design studio. Template makes extensive use of categories to create focused news, project, archive and site ‘cover’ pages.
