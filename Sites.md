@@ -612,4 +612,4 @@ Personal website using So Simple Theme.
 * [Science VS, Romance](http://jasonlv.cn)-Jason Lyu personal blog.
 * [DEADTYPE](http://deadtype.ca) ([source](https://github.com/deadtype/deadtype.github.io)) - Visual and interactive design studio. Template makes extensive use of categories to create focused news, project, archive and site ‘cover’ pages.
 * [H@ckety Flippy](http://hacketyflippy.be/) ([source](https://github.com/Stijn-Flipper/Hackety-Flippy) ) - Personal blog of Stijn 'Flipper' Wouters
-* [Kp Labs] (http://kp25.github.io) ([source](https://github.com/kp25/kp25.github.com) ) - The personal blog of Prasanth Karri
+* [Kp Labs] (http://kp25.github.io) ([source](https://github.com/kp25/kp25.github.com) ) - Prasanth Karri personal blog
