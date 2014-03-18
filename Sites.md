@@ -615,3 +615,4 @@ Personal website using So Simple Theme.
 * [Kp Labs] (http://kp25.github.io) ([source](https://github.com/kp25/kp25.github.com) ) - Prasanth Karri personal blog
 * [Face of Time] (http://fuqcool.me) ([source](https://github.com/fuqcool/fuqcool.github.io)) - Qiang Fu's personal blog about front-end hacking and life.
 * [Hugo Davoust] (http://hugo.io) ([source](https://github.com/superhugo/superhugo.github.io))
+* [Thomas Jeatt] (http://jea.tt) ([source](https://github.com/jeatt/jeatt.github.io)) - personal blog and portfolio of Thomas Jeatt, an unknown English web designer.
