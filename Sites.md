@@ -618,3 +618,4 @@ Personal website using So Simple Theme.
 * [Thomas Jeatt] (http://jea.tt) ([source](https://github.com/jeatt/jeatt.github.io)) - personal blog and portfolio of Thomas Jeatt, an unknown English web designer.
 * [Tejbir Wason] (http://tejbirwason.com) ([source](https://github.com/tejbirwason/tejbirwason.github.io)) - Personal website
 * [Bitcoin] (https://bitcoin.org) ([source](https://github.com/bitcoin/bitcoin.org)) - The original Bitcoin website
+* [Awesome Inc] (http://www.awesomeinc.org) ([source](https://github.com/ainc/awesomeinc2013)) - startup incubator and coding school in Lexington, Kentucky, USA
