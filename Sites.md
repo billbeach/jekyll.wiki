@@ -622,3 +622,4 @@ Personal website using So Simple Theme.
 * [Derek Graham] (http://deejaygraham.github.io/) ([source](https://github.com/deejaygraham/deejaygraham.github.io)) - Personal website
 * [flannelJesus] (http://flanneljesus.github.io/) ([source](https://github.com/flannelJesus/flannelJesus.github.io)) - Jekyll experiment / Personal Blog
 * [{Young}ist youth media organization](http://www.youngist.org/) - ([source](https://github.com/youngist/clean-blog/tree/gh-pages) ) - multi-collaborator blog for news organization
+* [james12802] (http://james12802.co.uk) ([source](http://github.com/james12802/james12802.github.io)) - personal blog of James Oliver
