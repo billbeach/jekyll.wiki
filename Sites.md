@@ -621,4 +621,4 @@ Personal website using So Simple Theme.
 * [Awesome Inc] (http://www.awesomeinc.org) ([source](https://github.com/ainc/awesomeinc2013)) - startup incubator and coding school in Lexington, Kentucky, USA
 * [Derek Graham] (http://deejaygraham.github.io/) ([source](https://github.com/deejaygraham/deejaygraham.github.io)) - Personal website
 * [flannelJesus] (http://flanneljesus.github.io/) ([source](https://github.com/flannelJesus/flannelJesus.github.io)) - Jekyll experiment / Personal Blog
-* [{Young}ist youth media organization](https://youngist.org/) - [source](https://github.com/youngist/clean-blog/tree/gh-pages) - multi-collaborator blog for news organization 
+* [{Young}ist youth media organization](https://youngist.org/) - ([source](https://github.com/youngist/clean-blog/tree/gh-pages) - multi-collaborator blog for news organization )
