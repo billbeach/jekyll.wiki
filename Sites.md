@@ -624,4 +624,4 @@ Personal website using So Simple Theme.
 * [{Young}ist youth media organization](http://www.youngist.org/) - ([source](https://github.com/youngist/clean-blog/tree/gh-pages) ) - multi-collaborator blog for news organization
 * [james12802] (http://james12802.co.uk) ([source](http://github.com/james12802/james12802.github.io)) - personal blog of James Oliver
 * [Savjee.be] (http://www.savjee.be) ([source](https://github.com/Savjee/savjee.be)) - Personal blog (Howto's & guides)
-* [The Heretic] (http://theheretic.me/) ([source](https://github.com/pfinette/theheretic.me)) - An opinionated newsletter for entrepreneurs)
+* [The Heretic] (http://theheretic.me/) ([source](https://github.com/pfinette/theheretic.me)) - An opinionated newsletter for entrepreneurs
