@@ -626,4 +626,4 @@ Personal website using So Simple Theme.
 * [Savjee.be] (http://www.savjee.be) ([source](https://github.com/Savjee/savjee.be)) - Personal blog (Howto's & guides)
 * [The Heretic] (http://theheretic.me/) ([source](https://github.com/pfinette/theheretic.me)) - An opinionated newsletter for entrepreneurs
 * [Cedced19] (http://cedced19.github.io/) ([source](https://github.com/cedced19/cedced19.github.io)) - Personal blog of Cedced19
-* [進撃のSHEN](http://lushen.name) Personal blog for bioinformatics and programming.
+* [進撃のSHEN](http://lushen.name) ([source](https://github.com/lushen)Personal blog for bioinformatics and programming.
