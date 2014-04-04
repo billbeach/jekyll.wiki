@@ -625,4 +625,4 @@ Personal website using So Simple Theme.
 * [james12802] (http://james12802.co.uk) ([source](http://github.com/james12802/james12802.github.io)) - personal blog of James Oliver
 * [Savjee.be] (http://www.savjee.be) ([source](https://github.com/Savjee/savjee.be)) - Personal blog (Howto's & guides)
 * [The Heretic] (http://theheretic.me/) ([source](https://github.com/pfinette/theheretic.me)) - An opinionated newsletter for entrepreneurs
-* [Cedced19] (http://http://cedced19.github.io/) ([source](https://github.com/cedced19/cedced19.github.io)) - Personal blog of Cedced19
+* [Cedced19] (http://cedced19.github.io/) ([source](https://github.com/cedced19/cedced19.github.io)) - Personal blog of Cedced19
