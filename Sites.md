@@ -626,5 +626,5 @@ Personal website using So Simple Theme.
 * [Savjee.be] (http://www.savjee.be) ([source](https://github.com/Savjee/savjee.be)) - Personal blog (Howto's & guides)
 * [The Heretic] (http://theheretic.me/) ([source](https://github.com/pfinette/theheretic.me)) - An opinionated newsletter for entrepreneurs
 * [Cedced19] (http://cedced19.github.io/) ([source](https://github.com/cedced19/cedced19.github.io)) - Personal blog of Cedced19
-* [進撃のSHEN](http://lushen.name) ([source](https://github.com/lushen)) Personal blog for bioinformatics and programming.
+* [SHEN LU | 陆燊](http://lushen.name) ([source](https://github.com/lushen)) Personal blog for bioinformatics and programming.
 * [po.bourgeois.me](http://po.bourgeois.me) ([source](https://github.com/bourgeois/bourgeois.github.io)) Pierre-Olivier's personal blog and portfolio.
