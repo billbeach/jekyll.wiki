@@ -628,3 +628,4 @@ Personal website using So Simple Theme.
 * [Cedced19] (http://cedced19.github.io/) ([source](https://github.com/cedced19/cedced19.github.io)) - Personal blog of Cedced19
 * [SHEN LU | 陆燊](http://lushen.name) ([source](https://github.com/lushen)) Personal blog for bioinformatics and programming.
 * [po.bourgeois.me](http://po.bourgeois.me) ([source](https://github.com/bourgeois/bourgeois.github.io)) Pierre-Olivier's personal blog and portfolio.
+* [Plausible Thought](http://plausiblethought.net/) ([source](https://github.com/marcjenkins/plausiblethought)) Personal blog.
