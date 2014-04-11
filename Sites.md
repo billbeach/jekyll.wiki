@@ -631,4 +631,4 @@ Personal website using So Simple Theme.
 * [Plausible Thought](http://plausiblethought.net/) ([source](https://github.com/marcjenkins/plausiblethought)) Personal blog.
 * [taigeair](http://taigeair.com/) ([source](https://github.com/taigeair/taigeair.github.io)) Personal blog: Thoughts about tech, startups, travel, and live.
 * [ForADesigner](http://foradesigner.com/) ([source](https://github.com/tjacobdesign/tjacobdesign.github.io)) Blog about making code more designer friendly
-* [minddust](http://www.minddust.com/) ([source](https://github.com/minddust/minddust.github.io)) Stephan Groß's personal blog and portfolio website.
+* [minddust.com](http://www.minddust.com/) ([source](https://github.com/minddust/minddust.github.io)) Stephan Groß's personal blog and portfolio website.
