@@ -632,3 +632,4 @@ Personal website using So Simple Theme.
 * [taigeair](http://taigeair.com/) ([source](https://github.com/taigeair/taigeair.github.io)) Personal blog: Thoughts about tech, startups, travel, and live.
 * [ForADesigner](http://foradesigner.com/) ([source](https://github.com/tjacobdesign/tjacobdesign.github.io)) Blog about making code more designer friendly
 * [minddust.com](http://www.minddust.com/) ([source](https://github.com/minddust/minddust.github.io)) Stephan Groß's personal blog and portfolio website.
+* [yegor256.com](http://www.yegor256.com) ([source](https://github.com/yegor256/blog)) Yegor Bugayenko's personal blog about software "quality and quantity"
