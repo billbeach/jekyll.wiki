@@ -633,3 +633,4 @@ Personal website using So Simple Theme.
 * [minddust.com](http://www.minddust.com/) ([source](https://github.com/minddust/minddust.github.io)) Stephan Groß's personal blog and portfolio website.
 * [yegor256.com](http://www.yegor256.com) ([source](https://github.com/yegor256/blog)) Yegor Bugayenko's personal blog about software "quality and quantity"
 * [xdsd.org](http://www.xdsd.org) ([sources](https://github.com/yegor256/xdsd)) eXtremely Distributed Software Development, articles
+* [IndieFire Creative](http://www.indiefirecreative.com/) ([source](https://github.com/indiefirecreative/indiefire)) Creative Startup Website, Built with Grunt and SASS
