@@ -625,7 +625,6 @@ Personal website using So Simple Theme.
 * [james12802] (http://james12802.co.uk) ([source](http://github.com/james12802/james12802.github.io)) - personal blog of James Oliver
 * [Savjee.be] (http://www.savjee.be) ([source](https://github.com/Savjee/savjee.be)) - Personal blog (Howto's & guides)
 * [The Heretic] (http://theheretic.me/) ([source](https://github.com/pfinette/theheretic.me)) - An opinionated newsletter for entrepreneurs
-* [Cedced19] (http://cedced19.github.io/) ([source](https://github.com/cedced19/cedced19.github.io)) - Personal blog of Cedced19
 * [SHEN LU | 陆燊](http://lushen.name) ([source](https://github.com/lushen)) Personal blog for bioinformatics and programming.
 * [Plausible Thought](http://plausiblethought.net/) ([source](https://github.com/marcjenkins/plausiblethought)) Personal blog.
 * [taigeair](http://taigeair.com/) ([source](https://github.com/taigeair/taigeair.github.io)) Personal blog: Thoughts about tech, startups, travel, and live.
@@ -634,3 +633,4 @@ Personal website using So Simple Theme.
 * [yegor256.com](http://www.yegor256.com) ([source](https://github.com/yegor256/blog)) Yegor Bugayenko's personal blog about software "quality and quantity"
 * [xdsd.org](http://www.xdsd.org) ([sources](https://github.com/yegor256/xdsd)) eXtremely Distributed Software Development, articles
 * [IndieFire Creative](http://www.indiefirecreative.com/) ([source](https://github.com/indiefirecreative/indiefire)) Creative Startup Website, Built with Grunt and SASS
+* [Cedced19] (http://cedced19.github.io/) ([source](https://github.com/cedced19/cedced19.github.io)) - Personal's blog of Cedced19.
