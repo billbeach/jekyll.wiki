@@ -634,3 +634,4 @@ Personal website using So Simple Theme.
 * [xdsd.org](http://www.xdsd.org) ([sources](https://github.com/yegor256/xdsd)) eXtremely Distributed Software Development, articles
 * [IndieFire Creative](http://www.indiefirecreative.com/) ([source](https://github.com/indiefirecreative/indiefire)) Creative Startup Website, Built with Grunt and SASS
 * [Cedced19] (http://cedced19.github.io/) ([source](https://github.com/cedced19/cedced19.github.io)) - Personal's blog of Cedced19.
+* [anandu.info] (http://anandu.info/) ([source](https://github.com/anandubajith/anandubajith.github.io)) - Personal's blog of Anandu B Ajith.
