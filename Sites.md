@@ -625,7 +625,7 @@ Personal website using So Simple Theme.
 * [james12802] (http://james12802.co.uk) ([source](http://github.com/james12802/james12802.github.io)) - personal blog of James Oliver
 * [Savjee.be] (http://www.savjee.be) ([source](https://github.com/Savjee/savjee.be)) - Personal blog (Howto's & guides)
 * [The Heretic] (http://theheretic.me/) ([source](https://github.com/pfinette/theheretic.me)) - An opinionated newsletter for entrepreneurs
-* [SHEN LU | 陆燊](http://lushen.name) ([source](https://github.com/lushen)) Personal blog for bioinformatics and programming.
+* [Rosalind Solution](http://shenlu.tk) ([source](https://github.com/lushen)) Personal blog for bioinformatics and programming.
 * [Plausible Thought](http://plausiblethought.net/) ([source](https://github.com/marcjenkins/plausiblethought)) Personal blog.
 * [taigeair](http://taigeair.com/) ([source](https://github.com/taigeair/taigeair.github.io)) Personal blog: Thoughts about tech, startups, travel, and live.
 * [ForADesigner](http://foradesigner.com/) ([source](https://github.com/tjacobdesign/tjacobdesign.github.io)) Blog about making code more designer friendly
