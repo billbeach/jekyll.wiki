@@ -636,3 +636,4 @@ Personal website using So Simple Theme.
 * [Cedced19] (http://cedced19.github.io/) ([source](https://github.com/cedced19/cedced19.github.io)) - Personal's blog of Cedced19.
 * [anandu.info] (http://anandu.info/) ([source](https://github.com/anandubajith/anandubajith.github.io)) - Personal blog of Anandu B Ajith.
 * [sylvain.durand.tf] (http://sylvain.durand.tf/) ([source](https://github.com/sylvaindurand/sylvain.durand.tf)) - Personal website, fully multilingual, with a minimalist design and code. Some articles about Jekyll.
+* [Jeremias Menichelli] (http://jeremenichelli.github.io) ([source](https://github.com/jeremenichelli/http://jeremenichelli.github.io)) - Personal website and blog about front end development.
