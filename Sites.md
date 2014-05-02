@@ -637,3 +637,4 @@ Personal website using So Simple Theme.
 * [sylvain.durand.tf] (http://sylvain.durand.tf/) ([source](https://github.com/sylvaindurand/sylvain.durand.tf)) - Personal website, fully multilingual, with a minimalist design and code. Some articles about Jekyll.
 * [Jeremias Menichelli] (http://jeremenichelli.github.io) ([source](https://github.com/jeremenichelli/jeremenichelli.github.io)) - Personal website and blog about front end development.
 * [Ghink](http://ghink.cc/) ([source](https://github.com/celso/ghink)) is a Github Pages, plus Jekyll, plus [InK](http://ink.sapo.pt/) boilerplate. An easy way to start a beautiful, responsive, self-hosted, blog or website.
+* [Squared Theme](http://anandu.info/squared/) ([source](https://github.com/anandubajith/squared)) is a minimalistic yet beautiful Jekyll theme.
