@@ -2,7 +2,7 @@ It's interesting to see what designs and features others have come up with. Link
 
 *New themes go at the end.*
 
-* Squared Theme - ([Live Demo](http://http://anandu.info/squared) / [source](https://github.com/anandubajith/squared))
+* Squared Theme - ([Live Demo](http://anandu.info/squared) / [source](https://github.com/anandubajith/squared))
 * Jekyll bootstrap - ([Live Demo](http://nhoss2.github.com/jekyll-bootstrap) / [source](https://github.com/nhoss2/jekyll-bootstrap))
 * Simple Gray - ([Live Demo](#) / [source](https://github.com/mytharcher/SimpleGray))
 * Minimal Theme - ([Live Demo](http://orderedlist.github.com/minimal/) / [source](https://github.com/orderedlist/minimal))
@@ -12,4 +12,7 @@ It's interesting to see what designs and features others have come up with. Link
 * gereksiz - ([Live Demo](http://bugsofberk.net/) / [source](https://github.com/berkoz/gereksiz))
 * Incorporated - ([Live Demo](http://blog.sendtoinc.com/) / [source](http://incorporated.sendtoinc.com/))
 * Wangana - ([Live Demo](http://nadjetey.github.io/) / [source](https://github.com/nadjetey/wangana))
+* brume - ([Live Demo](http://aigarsdz.github.io/brume) / [source](https://github.com/aigarsdz/brume))
+Hikari - ([Live Demo](http://m3xm.github.io/hikari-for-Jekyll/) / [source](https://github.com/m3xm/hikari-for-Jekyll))
+
 
