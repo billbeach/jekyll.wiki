@@ -13,6 +13,6 @@ It's interesting to see what designs and features others have come up with. Link
 * Incorporated - ([Live Demo](http://blog.sendtoinc.com/) / [source](http://incorporated.sendtoinc.com/))
 * Wangana - ([Live Demo](http://nadjetey.github.io/) / [source](https://github.com/nadjetey/wangana))
 * brume - ([Live Demo](http://aigarsdz.github.io/brume) / [source](https://github.com/aigarsdz/brume))
-Hikari - ([Live Demo](http://m3xm.github.io/hikari-for-Jekyll/) / [source](https://github.com/m3xm/hikari-for-Jekyll))
+* Hikari - ([Live Demo](http://m3xm.github.io/hikari-for-Jekyll/) / [source](https://github.com/m3xm/hikari-for-Jekyll))
 
 
