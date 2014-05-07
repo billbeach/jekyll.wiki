@@ -641,3 +641,4 @@ Personal website using So Simple Theme.
 * [Avi Aryan](http://aviaryan.github.io) ([source](https://github.com/aviaryan/aviaryan.github.com)) - Personal Website, used for hosting author's programming works plus his blog.
 * [Signalkuppe](http://www.signalkuppe.com) ([source](https://github.com/signalkuppe/blog)) - Personal Blog, hosted on S3 and Cloudfront.
 * [Masteruby](http://masteruby.github.io) ([source](https://github.com/masteruby/masteruby.github.io)) - Personal Blog with Tutorials and Learning Resources for Ruby
+* [Codice Insicuro](https://codiceinsicuro.it) ([source])(https://github.com/thesp0nge/codiceinsicuro.github.io)) - A technical blog talking about application security, written in Italian.
