@@ -642,3 +642,4 @@ Personal website using So Simple Theme.
 * [Signalkuppe](http://www.signalkuppe.com) ([source](https://github.com/signalkuppe/blog)) - Personal Blog, hosted on S3 and Cloudfront.
 * [Masteruby](http://masteruby.github.io) ([source](https://github.com/masteruby/masteruby.github.io)) - Personal Blog with Tutorials and Learning Resources for Ruby
 * [Codice Insicuro](https://codiceinsicuro.it) ([source])(https://github.com/thesp0nge/codiceinsicuro.github.io)) - A technical blog talking about application security, written in Italian.
+* [Maxime Heckel](http://maximeheckel.com) - Personal Website, Blog and Portfolio.
