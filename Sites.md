@@ -643,3 +643,4 @@ Personal website using So Simple Theme.
 * [Masteruby](http://masteruby.github.io) ([source](https://github.com/masteruby/masteruby.github.io)) - Personal Blog with Tutorials and Learning Resources for Ruby
 * [Codice Insicuro](https://codiceinsicuro.it) ([source])(https://github.com/thesp0nge/codiceinsicuro.github.io)) - A technical blog talking about application security, written in Italian.
 * [Maxime Heckel](http://maximeheckel.com) - Personal Website, Blog and Portfolio.
+* [Eric Lagegren](http://www.ericlagergren.com) - ([source](https://github.com/EricLagerg/EricLagerg.github.io) & [template](https://github.com/EricLagerg/mytemplate)) Personal website, blog, portfolio, etc.
