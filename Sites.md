@@ -647,4 +647,4 @@ Personal website using So Simple Theme.
 * [Femme Food](http://www.femmefood.com/) - Food Blog with delicious recipes - focus on lactose-free, gluten-free and sugar-free cooking  
 * [ShellDone](http://shelldone.com) ([source](https://github.com/shelldonegao/blog)) - Personal Blog(Chinese,中文)  
 * [靠谱-ing](http://www.mazhuang.org) ([source](https://github.com/mzlogin/mzlogin.github.io)) - Personal Website, about coding and life.(in Chinese)  
-* [靠谱-ing](http://anandu.info/block-log) ([source](https://github.com/anandubajith/block-log)) - a responsive Jekyll theme focused on minimalism for personal blogs. 
+* [Block-log](http://anandu.info/block-log) ([source](https://github.com/anandubajith/block-log)) - a responsive Jekyll theme focused on minimalism for personal blogs. 
