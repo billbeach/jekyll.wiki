@@ -645,4 +645,5 @@ Personal website using So Simple Theme.
 * [Maxime Heckel](http://maximeheckel.com) - Personal Website, Blog and Portfolio.
 * [Eric Lagegren](http://www.ericlagergren.com) - ([source](https://github.com/EricLagerg/EricLagerg.github.io) & [template](https://github.com/EricLagerg/mytemplate)) Personal website, blog, portfolio, etc.
 * [Femme Food](http://www.femmefood.com/) - Food Blog with delicious recipes - focus on lactose-free, gluten-free and sugar-free cooking  
-* [ShellDone](http://shelldone.com) ([source](https://github.com/shelldonegao/blog)) - Personal Blog(Chinese,中文)
+* [ShellDone](http://shelldone.com) ([source](https://github.com/shelldonegao/blog)) - Personal Blog(Chinese,中文)  
+* [靠谱-ing](http://www.mazhuang.org) ([source](https://github.com/mzlogin/mzlogin.github.io)) - Personal Website, about coding and life.(in Chinese)  
