@@ -648,4 +648,4 @@ Personal website using So Simple Theme.
 * [ShellDone](http://shelldone.com) ([source](https://github.com/shelldonegao/blog)) - Personal Blog(Chinese,中文)  
 * [靠谱-ing](http://www.mazhuang.org) ([source](https://github.com/mzlogin/mzlogin.github.io)) - Personal Website, about coding and life.(in Chinese)  
 * [Block-log](http://anandu.info/block-log) ([source](https://github.com/anandubajith/block-log)) - a responsive Jekyll theme focused on minimalism for personal blogs. 
-* [Klaus Ganser](http://kganser.com) - Personal website
+* [Klaus Ganser](http://kganser.com) ([source](https://github.com/kganser/kganser.github.com)) - Personal website
