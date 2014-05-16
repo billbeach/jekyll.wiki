@@ -14,5 +14,4 @@ It's interesting to see what designs and features others have come up with. Link
 * Wangana - ([Live Demo](http://nadjetey.github.io/) / [source](https://github.com/nadjetey/wangana))
 * brume - ([Live Demo](http://aigarsdz.github.io/brume) / [source](https://github.com/aigarsdz/brume))
 * Hikari - ([Live Demo](http://m3xm.github.io/hikari-for-Jekyll/) / [source](https://github.com/m3xm/hikari-for-Jekyll))
-
-
+* Block-log - ([Live Demo](http://anandu.info/block-log) / [source](https://github.com/anandubajith/block-log))
