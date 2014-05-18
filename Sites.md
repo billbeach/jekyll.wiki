@@ -649,3 +649,4 @@ Personal website using So Simple Theme.
 * [靠谱-ing](http://www.mazhuang.org) ([source](https://github.com/mzlogin/mzlogin.github.io)) - Personal Website, about coding and life.(in Chinese)  
 * [Block-log](http://anandu.info/block-log) ([source](https://github.com/anandubajith/block-log)) - a responsive Jekyll theme focused on minimalism for personal blogs. 
 * [Klaus Ganser](http://kganser.com) ([source](https://github.com/kganser/kganser.github.com)) - Personal website
+* [Jeffrey's Ruminations](http://www.jeffreyrandow.org) ([source](https://github.com/jeffreycentex/jeffreycentex.github.io)) - Personal Blog based on modified Bootstrap forked from Jordan Thornquist's theme
