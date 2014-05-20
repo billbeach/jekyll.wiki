@@ -650,3 +650,4 @@ Personal website using So Simple Theme.
 * [Block-log](http://anandu.info/block-log) ([source](https://github.com/anandubajith/block-log)) - a responsive Jekyll theme focused on minimalism for personal blogs. 
 * [Klaus Ganser](http://kganser.com) ([source](https://github.com/kganser/kganser.github.com)) - Personal website
 * [Jeffrey's Ruminations](http://www.jeffreyrandow.org) ([source](https://github.com/jeffreycentex/jeffreycentex.github.io)) - Personal Blog based on modified Bootstrap forked from Jordan Thornquist's theme
+* [Yousef Raffa's Personal Blog](http://yraffah.com) ([source](https://github.com/yraffah/yraffah.github.io)) - A personal blog on entrepreneurship, photography, web, and running in Saudi Arabia.
