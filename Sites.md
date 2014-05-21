@@ -651,3 +651,4 @@ Personal website using So Simple Theme.
 * [Klaus Ganser](http://kganser.com) ([source](https://github.com/kganser/kganser.github.com)) - Personal website
 * [Jeffrey's Ruminations](http://www.jeffreyrandow.org) ([source](https://github.com/jeffreycentex/jeffreycentex.github.io)) - Personal Blog based on modified Bootstrap forked from Jordan Thornquist's theme
 * [Yousef Raffa's Personal Blog](http://yraffah.com) ([source](https://github.com/yraffah/yraffah.github.io)) - A personal blog on entrepreneurship, photography, web, and running in Saudi Arabia.
+* [Maxwell Bernstein's personal website](http://bernsteinbear.com) ([source](https://github.com/tekknolagi/tekknolagi.github.com)) — A personal website and blog on programming, photography, and my personal projects.
