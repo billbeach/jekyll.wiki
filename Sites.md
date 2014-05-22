@@ -89,7 +89,7 @@ It's interesting to see what designs and features others have come up with. Link
 * [Ben Hoskings](http://benhoskin.gs/) ([source](http://github.com/benhoskings/benhoskin.gs))
 * [John Griffiths](http://red91.com/) ([source](https://github.com/johnantoni/red91.com))
 * [Brighter Planet](http://brighterplanet.com/) - Runs its blog [Safety in Numbers](http://numbers.brighterplanet.com/) ([source](http://github.com/brighterplanet/numbers)) and its static [developer site](http://brighterplanet.github.com/) ([source](http://github.com/brighterplanet/brighterplanet.github.com)) with Jekyll.
-* [unwiredcouch.com](http://unwiredcouch.com/) ([source](http://github.com/mrtazz/blog))
+* [unwiredcouch.com](http://unwiredcouch.com/) ([source](https://github.com/mrtazz/mrtazz.github.com))
 * [Scott Tesoriere](http://tesoriere.com/) ([source](http://github.com/scottkf/tesoriere.com)) - Tags with spaces.
 * [Danish Khan](http://danishkhan.org/) ([source](http://github.com/danishkhan/danishkhan.github.com)) - I blog about ruby, rails, sinatra and startup culture. I am using the octopress blogging framework.
 * [Crowd Interactive's Tech Blog](http://blog.crowdint.com/) - ([source](http://github.com/crowdint/blog.crowdint.com)) - A Blog about Ruby, Rails, gems and git.
