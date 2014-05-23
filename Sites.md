@@ -191,7 +191,6 @@ It's interesting to see what designs and features others have come up with. Link
 * [Stéphane R. Richard](http://www.zanshine.com/) ([source](https://zanshine@github.com/zanshine/zanshine-jekyll-website)) - French CG Artist, Musician and Programmer.
 * [OpenideaL](http://www.openidealapp.com/) ([source](https://github.com/linnovate/openidealapp/tree/gh-pages)) - Landing page of OpenideaL - an open source idea management system, powered on Drupal 7.
 * [abhidsm](http://abhidsm.github.com/) ([source](https://github.com/abhidsm/abhidsm.github.com)) - Personal Blog.
-* [alt.pathawks.com](http://alt.pathawks.com/) ([source](https://github.com/pathawks/pathawks.github.com)) - Personal blog. Hosted on GitHub. Pure Jekyll with custom template.
 iPhone, Android devices and laptop.
 * [Minimalist theme](http://stephan83.github.com/) ([source](https://github.com/stephan83/stephan83.github.com) / [instructions](http://stephan83.github.com/12-07-2011/use-this-theme-on-github.html))
 * [Alexcp.com](http://alexcp.com/) ([source](https://github.com/alexcp/alexcp-blog)) - Personal Blog.
