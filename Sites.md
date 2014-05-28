@@ -652,5 +652,5 @@ Personal website using So Simple Theme.
 * [Yousef Raffa's Personal Blog](http://yraffah.com) ([source](https://github.com/yraffah/yraffah.github.io)) - A personal blog on entrepreneurship, photography, web, and running in Saudi Arabia.
 * [Maxwell Bernstein's personal website](http://bernsteinbear.com) ([source](https://github.com/tekknolagi/tekknolagi.github.com)) — A personal website and blog on programming, photography, and my personal projects.
 * [CodeInventory](http://codeinventory.com/) ([source](https://github.com/codeinventory/codeinventory.github.io)) -A technical blog about programming i did, stuck and resolved problems, by [Amey Jadiye](https://github.com/ameyjadiye)
-* [TB Hartman's personal website](http://tbhartman.org/) ([source](https://github.com/tbhartman/tbhartman.github.io)) -A website which will one day serve as my professional landing page.
+* [TB Hartman's personal website](http://tbhartman.org/) ([source](https://github.com/tbhartman/tbhartman.org)) -A website which will one day serve as my professional landing page.
 * [Pertimm website](http://www.pertimm.com/) - Corporate site of Pertimm, Search Based Commerce.
