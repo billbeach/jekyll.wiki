@@ -655,3 +655,4 @@ Personal website using So Simple Theme.
 * [TB Hartman's personal website](http://tbhartman.org/) ([source](https://github.com/tbhartman/tbhartman.org)) -A website which will one day serve as my professional landing page.
 * [Pertimm website](http://www.pertimm.com/) - Corporate site of Pertimm, Search Based Commerce.
 * [TMCharly] (http://tmcharly.github.io/) ([source](https://github.com/tmcharly/tmcharly.github.io)) - Personal's blog of TMCharly with foundation.
+* [9in9 Blog](http://fauzieuy.github.io/)([source](https://github.com/fauzieuy/fauzieuy.github.com)) - Personal Blog
