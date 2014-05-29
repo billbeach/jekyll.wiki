@@ -654,4 +654,4 @@ Personal website using So Simple Theme.
 * [CodeInventory](http://codeinventory.com/) ([source](https://github.com/codeinventory/codeinventory.github.io)) -A technical blog about programming i did, stuck and resolved problems, by [Amey Jadiye](https://github.com/ameyjadiye)
 * [TB Hartman's personal website](http://tbhartman.org/) ([source](https://github.com/tbhartman/tbhartman.org)) -A website which will one day serve as my professional landing page.
 * [Pertimm website](http://www.pertimm.com/) - Corporate site of Pertimm, Search Based Commerce.
-* [TMCharly] (https://tmcharly.github.io/) ([source](https://github.com/tmcharly/tmcharly.github.io)) - Personal's blog of TMCharly with foundation.
+* [TMCharly] (http://tmcharly.github.io/) ([source](https://github.com/tmcharly/tmcharly.github.io)) - Personal's blog of TMCharly with foundation.
