@@ -656,3 +656,4 @@ Personal website using So Simple Theme.
 * [Pertimm website](http://www.pertimm.com/) - Corporate site of Pertimm, Search Based Commerce.
 * [TMCharly] (http://tmcharly.github.io/) ([source](https://github.com/tmcharly/tmcharly.github.io)) - Personal's blog of TMCharly with foundation.
 * [9in9 Blog](http://fauzieuy.github.io/)([source](https://github.com/fauzieuy/fauzieuy.github.com)) - Personal Blog
+* [Jon Todd's Tech Blog](http://dev.jontodd.com) - A technical blog with code and architecture topics
