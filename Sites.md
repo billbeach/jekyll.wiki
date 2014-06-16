@@ -108,6 +108,7 @@ It's interesting to see what designs and features others have come up with. Link
 * [Jason Graham](http://jason.the-graham.com/) ([source](https://github.com/jasongraham/blog)) - Personal blog.  Uses the [kramdown](http://kramdown.rubyforge.org/) Markdown interpreter.
 * [Christopher H. Laco](http://chrislaco.com/) ([source](https://github.com/claco/claco.github.com)) - Converted from MT txt file w/converted comments to Disqus + Jekyll/Jekyll.vim/Liquid patches.
 * [A Developer's Diary](http://foobarnbaz.com/) ([source](https://github.com/semk/semk.github.com)) - A jekyll powered blog by Sreejith Kesavan
+* [Andrei Zvonimir Crnkovic](http://andreicek.eu/) ([source](https://github.com/andreicek/andreicek.github.com)) - Personal website
 * [Brian Clapper's blog](http://brizzled.clapper.org/) ([source](https://github.com/bmc/brizzled)) - [personal web site](http://www.clapper.org/) and [company web site](http://www.ardentex.com/)).
 * [saberma](http://saberma.me/) ([source](https://github.com/saberma/saberma.github.com)) - (马海波) Personal blog in China.
 * [Clint Shryock's super awesome 'site/blog'](http://ctshryock.com/) ([source](https://github.com/ctshryock/ctshryock.com))
