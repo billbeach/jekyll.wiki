@@ -663,3 +663,4 @@ Personal website using So Simple Theme.
 * [$ touch 'Maciej A. Czyzewski'](http://maciejczyzewski.github.io/) ([source](https://github.com/MaciejCzyzewski/MaciejCzyzewski.github.io)) - Developer, hacker, and design enthusiast.
 * [Frank Lucht](http://digigoodz.github.io) ([source](https://github.com/Digigoodz/digigoodz.github.io)) - (German) Personal Blog about PHP, Unit Testing and Software Engineering
 * [A.R. Shajii](http://ars.me) ([source](https://github.com/arshajii/arshajii.github.io)) - Personal website
+* [Charlie Griefer's Tech Blog](http://charliegriefer.github.io) ([source](https://github.com/charliegriefer/charliegriefer.github.io)) - Personal site, tech blog. Using [Minimal Mistakes theme](https://github.com/mmistakes/minimal-mistakes)
