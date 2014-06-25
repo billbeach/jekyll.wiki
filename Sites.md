@@ -664,4 +664,4 @@ Personal website using So Simple Theme.
 * [Frank Lucht](http://digigoodz.github.io) ([source](https://github.com/Digigoodz/digigoodz.github.io)) - (German) Personal Blog about PHP, Unit Testing and Software Engineering
 * [A.R. Shajii](http://ars.me) ([source](https://github.com/arshajii/arshajii.github.io)) - Personal website
 * [Charlie Griefer's Tech Blog](http://charliegriefer.github.io) ([source](https://github.com/charliegriefer/charliegriefer.github.io)) - Personal site, tech blog. Using [Minimal Mistakes theme](https://github.com/mmistakes/minimal-mistakes)
-* [xeoLabs](http://xeolabs.com) ([source](https://github.com/xeolabs/xeolabs.github.io)) - Personal site, 3D graphics tech blog. Using [Minimal Mistakes theme](https://github.com/mmistakes/minimal-mistakes)
+* [xeoLabs](http://xeolabs.com) ([source](https://github.com/xeolabs/xeolabs.github.com)) - Personal site, 3D graphics (WebGL) tech blog. Using [Minimal Mistakes theme](https://github.com/mmistakes/minimal-mistakes)
