@@ -665,3 +665,4 @@ Personal website using So Simple Theme.
 * [Charlie Griefer's Tech Blog](http://charliegriefer.github.io) ([source](https://github.com/charliegriefer/charliegriefer.github.io)) - Personal site, tech blog. Using [Minimal Mistakes theme](https://github.com/mmistakes/minimal-mistakes)
 * [xeoLabs](http://xeolabs.com) ([source](https://github.com/xeolabs/xeolabs.github.com)) - Personal site, 3D graphics (SceneJS/WebGL) tech blog. Using [Minimal Mistakes theme](https://github.com/mmistakes/minimal-mistakes)
 * [David Stephens](http://www.davidstephens.uk) ([source](https://github.com/davestephens/davestephens.github.io)) - Personal blog of David Stephens, a technologist from London.
+* [Radhika Morabia](http://rmorabia.com) ([source](https://github.com/rmorabia/rmorabia.github.io)) - Personal blog, makes extensive use of categories
