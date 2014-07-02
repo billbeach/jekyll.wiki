@@ -1,6 +1,7 @@
 It's interesting to see what designs and features others have come up with. Link to Jekyll-powered blogs and other sites here. Enter your site with a link to the source of the blog, or it will be removed. This page is about learning from the source of others' blogs.
 
 *New entries go at the end, and sites without sources will be removed.*
+* [Willog Timeline](http://now.willin.wang/) ([source](http://github.com/willin/now))
 * [Tom Preston-Werner](http://tom.preston-werner.com/) ([source](http://github.com/mojombo/mojombo.github.io))
 * [GitHub Rebase](http://rebase.github.com/) ([source](http://github.com/rebase/rebase.github.com))
 * [überduper](http://danhixon.github.com/) ([source](http://github.com/danhixon/danhixon.github.com))
