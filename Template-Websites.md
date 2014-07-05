@@ -3,3 +3,4 @@ Link to website templates based on various web frameworks here. This list is to 
 Please keep this list ordered alphabetically so people can find specific frameworks easily.
 
 * [Foundation 5/RequireJS](https://github.com/mscharley/template-jekyll-foundation5)
+* [JekyllKB](https://github.com/AJAlabs/jekyllkb) - Knowledge Base framework using Bootstrap and Font Awesome
