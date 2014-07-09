@@ -669,4 +669,4 @@ Personal website using So Simple Theme.
 * [David Stephens](http://www.davidstephens.uk) ([source](https://github.com/davestephens/davestephens.github.io)) - Personal blog of David Stephens, a technologist from London.
 * [Radhika Morabia](http://rmorabia.com) ([source](https://github.com/rmorabia/rmorabia.github.io)) - Personal blog, makes extensive use of categories
 * [Eren Öğrül](http://eogrul.github.io) ([source](https://github.com/eogrul/eogrul.github.io)) - Personal site, mostly about economy, unix, linux and art.
-* [Curious](http://vipsyvipul.github.io/) ([Source](http://vipsyvipul.github.io/)) - Personal Blog. Articles ranging from life philosophy to electrical systems to algorithms.
+* [Curious](http://vipsyvipul.github.io/) ([Source](https://github.com/vipsyvipul/vipsyvipul.github.io)) - Personal Blog. Articles ranging from life philosophy to electrical systems to algorithms.
