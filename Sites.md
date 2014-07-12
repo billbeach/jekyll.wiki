@@ -671,3 +671,4 @@ Personal website using So Simple Theme.
 * [Eren Öğrül](http://eogrul.github.io) ([source](https://github.com/eogrul/eogrul.github.io)) - Personal site, mostly about economy, unix, linux and art.
 * [Curious](http://vipsyvipul.github.io/) ([Source](https://github.com/vipsyvipul/vipsyvipul.github.io)) - Personal Blog. Articles ranging from life philosophy to electrical systems to algorithms.
 * [iCCM](http://iccm.cc/) ([source](https://github.com/ccmien/ccmien.github.io)) - Personal learning notes about statistical learning and relevant tools (Chinese, 中文).
+* [Domenico Luciani | DLion ~ Blog](http://dlion.it) ([Source](https://github.com/dlion/dlion.github.io)) - Personal blog about programming, security, raspberry and computer science. (ITA - ENG)
