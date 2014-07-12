@@ -670,3 +670,4 @@ Personal website using So Simple Theme.
 * [Radhika Morabia](http://rmorabia.com) ([source](https://github.com/rmorabia/rmorabia.github.io)) - Personal blog, makes extensive use of categories
 * [Eren Öğrül](http://eogrul.github.io) ([source](https://github.com/eogrul/eogrul.github.io)) - Personal site, mostly about economy, unix, linux and art.
 * [Curious](http://vipsyvipul.github.io/) ([Source](https://github.com/vipsyvipul/vipsyvipul.github.io)) - Personal Blog. Articles ranging from life philosophy to electrical systems to algorithms.
+* [iCCM](http://iccm.cc/) ([source](https://github.com/ccmien/ccmien.github.io)) - Personal learning notes about statistical learning and relevant tools (Chinese, 中文).
