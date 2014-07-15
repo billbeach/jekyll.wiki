@@ -672,3 +672,4 @@ Personal website using So Simple Theme.
 * [Curious](http://vipsyvipul.github.io/) ([Source](https://github.com/vipsyvipul/vipsyvipul.github.io)) - Personal Blog. Articles ranging from life philosophy to electrical systems to algorithms.
 * [iCCM](http://iccm.cc/) ([source](https://github.com/ccmien/ccmien.github.io)) - Personal learning notes about statistical learning and relevant tools (Chinese, 中文).
 * [Domenico Luciani | DLion ~ Blog](http://dlion.it) ([Source](https://github.com/dlion/dlion.github.io)) - Personal blog about programming, security, raspberry and computer science. (ITA - ENG)
+* [WEBSECTOR.DE](http://websector.de/) ([Source](https://github.com/sectore/websector.de)) - Portfolio and Blog of Jens Krause.
