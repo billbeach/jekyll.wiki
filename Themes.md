@@ -2,7 +2,7 @@ It's interesting to see what designs and features others have come up with. Link
 
 *New themes go at the end.*
 
-* Squared Theme - ([Live Demo](http://anandu.info/squared) / [source](https://github.com/anandubajith/squared))
+* Squared Theme - ([source](https://github.com/anandubajith/squared))
 * Jekyll bootstrap - ([Live Demo](http://nhoss2.github.com/jekyll-bootstrap) / [source](https://github.com/nhoss2/jekyll-bootstrap))
 * Simple Gray - ([Live Demo](#) / [source](https://github.com/mytharcher/SimpleGray))
 * Minimal Theme - ([Live Demo](http://orderedlist.github.com/minimal/) / [source](https://github.com/orderedlist/minimal))
