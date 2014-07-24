@@ -226,7 +226,7 @@ iPhone, Android devices and laptop.
 * [TJ VanToll](http://tjvantoll.com/) ([source](http://github.com/tjvantoll/tjvantoll.github.com)) - Personal Site and Blog.
 * [NoFeed ~ No Music for the Masses](http://nofeed.org/) ([source](https://github.com/ngw/ngw.github.com)) - Personal Blog hosted on Github.
 * [Matthew Scharley](http://matt.scharley.me/) ([source](http://github.com/mscharley/mscharley.github.com)) - Personal blog of a web developer hosted as GitHub.
-* [闭门造轮子](http://mytharcher.github.com/) ([theme source](https://github.com/mytharcher/SimpleGray)) 造轮子工程师的代码笔记 (Chinese, 中文).
+* [严俊羿](http://yanjunyi.com/) ([Blog theme source](https://github.com/mytharcher/SimpleGray)) Personal brand site (Chinese, 中文).
 * [Hong Xu](http://www.topbug.net/) ([source](https://github.com/xuhdev/homepage)) - Personal Site and Blog (Based on Octopress).
 * [Jilles Oldenbeuving](http://www.jilles.net/) ([source](https://github.com/ojilles/jilles.net)) - Personal Blog.
 * [Lauri Lehmijoki](http://lauri.lehmijoki.net/) ([source](https://github.com/laurilehmijoki/lauri.lehmijoki.net)) - Personal web site.
