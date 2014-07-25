@@ -297,7 +297,7 @@ iPhone, Android devices and laptop.
 * [64 Notes](http://www.64notes.com) ([source](https://github.com/64Notes/64notes.github.com)) - Muti-blog site.
 * [King Sidharth](http://www.kingsidharth.com) ([source](https://github.com/kingsidharth/kingsidharth.github.com)) - Personal website of King Sidharth
 * [Hackatron](http://hackatron.org) ([source](https://github.com/hackatron/hackatron.github.com)) - Hackatron team's blog, minimal, yellow, html5
-* [TJ Maynes](http://www.tjmaynes.com) ([source](https://www.github.com/tjmaynes/tjmaynes.github.com)) - Personal Blog - Photographer. Film-Dude. Dev.
+* [TJ Maynes](http://www.tjmaynes.com) ([source](https://www.github.com/tjmaynes/tjmaynes.github.io)) - Personal Blog - Programmer & Cinephile.
 * [Jun's Blog](http://cnmahj.toolib.net) ([source](https://github.com/cnmahj/cnmahj.github.com)) - Personal blog. (中文)
 * [Petru Madar](http://petrumadar.com) ([source](https://github.com/petru/petrumadar.com)) - Personal website. Jekyll + Twitter Bootstrap
 * [Nikita Lebedev](http://nazz.me) ([source](https://github.com/nazz-nazz/nazz.me)) — Personal developer blog about html/css/js and ruby (in russian)
