@@ -677,3 +677,4 @@ Personal website using So Simple Theme.
 * [Listenin.gs](http://listenin.gs) ([Source](http://github.com/bswinnerton/listenin.gs)) - Ruby / Rails blog
 * [Ray Writes Code](http://www.raywritescode.com) ([Source](https://github.com/raywritescode/raywritescode.github.io)) - Personal blog about Software Development, Software Testing, and Computer-related Technology.
 * [NonCasualDev](http://noncasualdev.com) ([Source](https://github.com/Vavix/vavix.github.io)) - Personal technology-focused blog
+* [samueljohnson](http://samueljohnson.io) A personal web site with blog ([Source](https://github.com/samueljohnson/samueljohnson.github.com))
