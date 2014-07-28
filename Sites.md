@@ -678,3 +678,4 @@ Personal website using So Simple Theme.
 * [Ray Writes Code](http://www.raywritescode.com) ([Source](https://github.com/raywritescode/raywritescode.github.io)) - Personal blog about Software Development, Software Testing, and Computer-related Technology.
 * [NonCasualDev](http://noncasualdev.com) ([Source](https://github.com/Vavix/vavix.github.io)) - Personal technology-focused blog
 * [Samuel Johnson IO](http://samueljohnson.io) - A personal web site with blog ([Source](https://github.com/samueljohnson/samueljohnson.github.com))
+* [Tabletop Whale](http://tabletopwhale.com/) - An original science illustration and infographic blog ([Source](https://github.com/TabletopWhale/TabletopWhale.github.io))
