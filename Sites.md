@@ -32,7 +32,7 @@ It's interesting to see what designs and features others have come up with. Link
 * [Paolo Dona: not (yet) entrepreneur](http://paolodona.com/) ([source](http://github.com/paolodona/paolodona.com))
 * [Brandon Mathis](http://brandonmathis.com/) ([source](http://github.com/imathis/design-enthusiast/)) using [Octopress blogging framework](http://github.com/imathis/octopress) - Personal blog on interactive design and my work portfolio.
 * [80KV](http://80kv.com/) ([source](http://github.com/crossblaim/80kv-jekyll/tree/master)) - Personal blog of Claudio Perez Gamayo, english and spanish.
-* [ZE3kr](http://www.ze3kr.com)([source]()) - A blog to generate iTunes compatible Feed to make podcast. 简体中文
+* [ZE3kr](http://www.ze3kr.com) ([source]()) - A blog to generate iTunes compatible Feed to make podcast. Edit form default Jekyll theme. 简体中文
 * [George Ornbo](http://shapeshed.github.com/) ([source](http://github.com/shapeshed/shapeshed.github.com/)) - An experimental site for George Ornbo’s open source code using HTML5, CSS3 and JSON. Integrates with Lighthouse for ticketing.
 * [Ali Polatel](http://alip.github.com/) ([source](http://github.com/alip/alip.github.com/tree/master))
 * [Under the hat, a weblog written by 10to1](http://blog.10to1.be) ([source](http://github.com/10to1/10to1.github.com))
