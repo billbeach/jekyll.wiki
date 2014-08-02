@@ -682,3 +682,5 @@ Personal website using So Simple Theme.
 * [Tabletop Whale](http://tabletopwhale.com/) - An original science illustration and infographic blog ([Source](https://github.com/TabletopWhale/TabletopWhale.github.io))
 * [Abdel Raoof Olakara](http://abdelraoof.com) ([Source](https://github.com/olakara/olakara.github.io)) - My Personal Site and Blog using [Jekyll Metro Theme](https://github.com/olakara/JekyllMetro)
 * [phocks](http://phocks.github.io) ([Source](https://github.com/phocks/phocks.github.io)) - Minimalist designed personal musings.
+* [Jekyll Now](http://www.jekyllnow.com) ([Source](https://github.com/barryclark/jekyll-now)) - A theme and workflow for building your Jekyll blog in minutes, without touching the command line.
+* [Barry Clark](http://www.barryclark.co) ([Source](https://github.com/barryclark/barryclark.co-jekyll-theme)) - My personal site, featuring articles about how to get hired as a web developer.
