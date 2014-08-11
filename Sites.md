@@ -632,7 +632,7 @@ Personal website using So Simple Theme.
 * [ForADesigner](http://foradesigner.com/) ([source](https://github.com/tjacobdesign/tjacobdesign.github.io)) Blog about making code more designer friendly
 * [minddust.com](http://www.minddust.com/) ([source](https://github.com/minddust/minddust.github.io)) Stephan Groß's personal blog and portfolio website.
 * [yegor256.com](http://www.yegor256.com) ([source](https://github.com/yegor256/blog)) Yegor Bugayenko's personal blog about software "quality and quantity"
-* [xdsd.org](http://www.xdsd.org) ([sources](https://github.com/yegor256/xdsd)) eXtremely Distributed Software Development, articles
+* [xdsd.org](http://www.xdsd.org) ([sources](https://github.com/teamed/xdsd)) eXtremely Distributed Software Development, articles
 * [IndieFire Creative](http://www.indiefirecreative.com/) ([source](https://github.com/indiefirecreative/indiefire)) Creative Startup Website, Built with Grunt and SASS
 * [Cedced19] (http://cedced19.github.io/) ([source](https://github.com/cedced19/cedced19.github.io)) - Personal's blog of Cedced19.
 * [anandu.info] (http://anandu.info/) ([source](https://github.com/anandubajith/anandubajith.github.io)) - Personal blog of Anandu B Ajith.
@@ -686,3 +686,5 @@ Personal website using So Simple Theme.
 * [Barry Clark](http://www.barryclark.co) ([Source](https://github.com/barryclark/barryclark.co-jekyll-theme)) - My personal site, featuring articles about how to get hired as a web developer.
 * [allenlsy - Simple, Not Easy](http://allenlsy.com) ([Source](https://github.com/allenlsy/allenlsy.github.com)) - allenlsy's blog, about Ruby, Java, Android, C and Linux. 支持中文
 * [Coding Tidbits](http://blog.cuberoot.in) ([Source](https://github.com/cuberoot-sw/cuberoot-sw.github.com)) - Cube Root Software Blog - Ruby, Rails and ReactJS
+* [TechnoParkCorp.com](http://www.technoparkcorp.com) ([source](https://github.com/teamed/technoparkcorp.com)) Corporate website of a custom software development company
+* [Teamed.io](http://www.teamed.io) ([source](https://github.com/teamed/teamed.io)) Software development in distributed teams, corporate website
