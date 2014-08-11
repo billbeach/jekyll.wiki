@@ -685,3 +685,4 @@ Personal website using So Simple Theme.
 * [Jekyll Now](http://www.jekyllnow.com) ([Source](https://github.com/barryclark/jekyll-now)) - A theme and workflow for building your Jekyll blog in minutes, without touching the command line.
 * [Barry Clark](http://www.barryclark.co) ([Source](https://github.com/barryclark/barryclark.co-jekyll-theme)) - My personal site, featuring articles about how to get hired as a web developer.
 * [allenlsy - Simple, Not Easy](http://allenlsy.com) ([Source](https://github.com/allenlsy/allenlsy.github.com)) - allenlsy's blog, about Ruby, Java, Android, C and Linux. 支持中文
+* [Coding Tidbits](http://blog.cuberoot.in) ([Source](https://github.com/cuberoot-sw/cuberoot-sw.github.com)) - Cube Root Software Blog - Ruby, Rails and ReactJS
