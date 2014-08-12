@@ -688,4 +688,4 @@ Personal website using So Simple Theme.
 * [Coding Tidbits](http://blog.cuberoot.in) ([Source](https://github.com/cuberoot-sw/cuberoot-sw.github.com)) - Cube Root Software Blog - Ruby, Rails and ReactJS
 * [TechnoParkCorp.com](http://www.technoparkcorp.com) ([source](https://github.com/teamed/technoparkcorp.com)) Corporate website of a custom software development company
 * [Teamed.io](http://www.teamed.io) ([source](https://github.com/teamed/teamed.io)) Software development in distributed teams, corporate website
-* [hmfaysal.github.io](http://hmfaysal.github.io) ([source](https://github.com/hmfaysal/hmfaysal.github.io) An Engineer's Diary, built with Zurb Foundation 5
+* [hmfaysal.github.io](http://hmfaysal.github.io) ([source](https://github.com/hmfaysal/hmfaysal.github.io)) An Engineer's Diary, built with Zurb Foundation 5
