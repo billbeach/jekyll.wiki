@@ -689,4 +689,4 @@ Personal website using So Simple Theme.
 * [TechnoParkCorp.com](http://www.technoparkcorp.com) ([source](https://github.com/teamed/technoparkcorp.com)) Corporate website of a custom software development company
 * [Teamed.io](http://www.teamed.io) ([source](https://github.com/teamed/teamed.io)) Software development in distributed teams, corporate website
 * [hmfaysal.github.io](http://hmfaysal.github.io) ([source](https://github.com/hmfaysal/hmfaysal.github.io)) An Engineer's Diary, built with Zurb Foundation 5
-* [Firebase](https:www.firebase.com) The Realtime App Platform
+* [Firebase](https://www.firebase.com) The Realtime App Platform
