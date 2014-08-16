@@ -689,3 +689,4 @@ Personal website using So Simple Theme.
 * [TechnoParkCorp.com](http://www.technoparkcorp.com) ([source](https://github.com/teamed/technoparkcorp.com)) Corporate website of a custom software development company
 * [Teamed.io](http://www.teamed.io) ([source](https://github.com/teamed/teamed.io)) Software development in distributed teams, corporate website
 * [hmfaysal.github.io](http://hmfaysal.github.io) ([source](https://github.com/hmfaysal/hmfaysal.github.io)) An Engineer's Diary, built with Zurb Foundation 5
+* [The Best of Youth](http://thebestofyouth.com/) ([source](https://github.com/baishui2004/baishui2004.github.io)) - Simple layout and Source (Chinese,中文).
