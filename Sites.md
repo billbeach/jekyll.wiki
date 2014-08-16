@@ -16,10 +16,10 @@ It's interesting to see what designs and features others have come up with. Link
 * [Cyborg Institute](http://www.cyborginstitute.com/) ([source](http://cyborginstitute.net/git/?p=cyborginstitute.com.git;a=summary)) - Uses Jekyll to power the whole site (save the wiki). Uses the same version of the code as tychoish, above. 
 * [Buildr](http://buildr.apache.org/) ([source](https://github.com/assaf/buildr/tree/master/doc)) - Generate the site with Jekyll, and use PrinceXML to [generate PDF out of it](http://blog.labnotes.org/2009/03/14/buildr-how-we-generate-the-documentation-web-site-and-pdf/).
 * [Anil Wadghule](http://www.anilwadghule.com/) ([source](http://github.com/anildigital/anildigital.github.com/))
+* [Winfirm's blog](http://www.winfirm.cn/) ([source](https://github.com/winfirm/winfirm.github.com)) -Personal blog by Jekyll, Mobile Valid.(Chinese,中文)
 * [Elijah Miller / jqr](http://jqr.github.com/) ([source](http://github.com/jqr/jqr.github.com))
 * [PseudoWeb.Net](http://pseudoweb.net/) ([source](http://github.com/icco/pseudoweb))
 * [Tate Johnson](http://tatey.com/) ([source](http://github.com/tatey/tatey.com/))
-* [Winfirm's blog](http://www.winfirm.cn/) ([source](https://github.com/winfirm/winfirm.github.com)) -Personal blog, based on Jekyll.(Chinese,中文)
 * [zegoggl.es](http://zegoggl.es) ([source](http://github.com/jberkel/zegoggl.es)  / [Jekyll fork](http://github.com/jberkel/jekyll/)) - Based on Henrik's [fork](http://github.com/henrik/jekyll) and [blog](http://henrik.nyh.se/).
 * [Uberobert](http://www.uberobert.com) ([source](https://github.com/rbirnie/uberobert.com))- My blog, using twitter bootstrap.
 * [ChenJun(Zhu8)'s Web](http://chenjun.com) ([source](https://github.com/zhu8/zhu8.github.io))- Zhu8's Website, using bootstrap &  Themed with minimal with Mobile vision (中文用户可参考，已优化中文使用).
