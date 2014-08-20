@@ -691,3 +691,5 @@ Personal website using So Simple Theme.
 * [hmfaysal.github.io](http://hmfaysal.github.io) ([source](https://github.com/hmfaysal/hmfaysal.github.io)) An Engineer's Diary, built with Zurb Foundation 5
 * [The Best of Youth](http://thebestofyouth.com/) ([source](https://github.com/baishui2004/baishui2004.github.io)) - Simple layout and Source (Chinese,中文).
 * [Ivan Tse's Blog](http://ivantsepp.github.io) ([source](https://github.com/ivantsepp/ivantsepp.github.io)) - Personal blog about my journey with Ruby and JavaScript.
+* [Andy Lau's Blog](http://liusongx.com)([source](https://github.com/andylauCN/andylauCN.github.io))
+- Personal blog on fiction and computer science(both simplified Chinese and English)
