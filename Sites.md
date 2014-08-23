@@ -693,3 +693,4 @@ Personal website using So Simple Theme.
 * [Ivan Tse's Blog](http://ivantsepp.github.io) ([source](https://github.com/ivantsepp/ivantsepp.github.io)) - Personal blog about my journey with Ruby and JavaScript.
 * [Andy Lau's Blog](http://liusongx.com)([source](https://github.com/andylauCN/andylauCN.github.io))- Personal blog on fiction and computer science(both simplified Chinese and English)
 * [Debashis Barman](http://www.debashisbarman.in) ([source](https://github.com/debashisbarman/debashisbarman.github.io)) Personal website and blog with a clean and minimal content focused layout; using [Bootstrap](http://getbootstrap.com/), built on [Jekyll](http://jekyllrb.com) and hosted on [GitHub Pages](http://pages.github.com).
+* [Code This Way](http://codethisway.com) Personal portfolio, blog and website using Jekyll collections hosted on GitHub Pages. [Source Available](https://github.com/notrab/notrab.github.io)
