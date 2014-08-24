@@ -695,4 +695,5 @@ Personal website using So Simple Theme.
 * [Debashis Barman](http://www.debashisbarman.in) ([source](https://github.com/debashisbarman/debashisbarman.github.io)) Personal website and blog with a clean and minimal content focused layout; using [Bootstrap](http://getbootstrap.com/), built on [Jekyll](http://jekyllrb.com) and hosted on [GitHub Pages](http://pages.github.com).
 * [Code This Way](http://codethisway.com) Personal portfolio, blog and website using Jekyll collections hosted on GitHub Pages. [Source Available](https://github.com/notrab/notrab.github.io)
 * [TweetPressFr](http://tweetpressfr.github.io/blog) Personal blog, WordPress and now Jekyll's stuffs. Built on [Jekyll](http://jekyllrb.com) and hosted on [GitHub Pages](http://pages.github.com).
-* [Pexcn Blog](http://pexcn.tk) [Source](https://gitcafe.com/pexcn/pexcn) Powered by [Jekyll](http://jekyllrb.com/). Theme Modified From [JekyllPure](http://liyouhai.com/project/opensource-jekyll-theme-jekyllpure.html) (Chinese, 中文)
+* [Pexcn Blog](http://pexcn.tk) ([Source](https://gitcafe.com/pexcn/pexcn))  
+Powered by [Jekyll](http://jekyllrb.com/). Theme Modified From [JekyllPure](http://liyouhai.com/project/opensource-jekyll-theme-jekyllpure.html) (Chinese, 中文)
