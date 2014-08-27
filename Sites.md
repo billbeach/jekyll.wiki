@@ -692,7 +692,7 @@ Personal website using So Simple Theme.
 * [The Best of Youth](http://thebestofyouth.com/) ([source](https://github.com/baishui2004/baishui2004.github.io)) - Simple layout and Source (Chinese,中文).
 * [Ivan Tse's Blog](http://ivantsepp.github.io) ([source](https://github.com/ivantsepp/ivantsepp.github.io)) - Personal blog about my journey with Ruby and JavaScript.
 * [Andy Lau's Blog](http://liusongx.com)([source](https://github.com/andylauCN/andylauCN.github.io))- Personal blog on fiction and computer science(both simplified Chinese and English)
-* [Debashis Barman](http://www.debashisbarman.in) ([source](https://github.com/debashisbarman/debashisbarman.github.io)) Personal website and blog with a clean and minimal content focused layout; using [Bootstrap](http://getbootstrap.com/), built on [Jekyll](http://jekyllrb.com) and hosted on [GitHub Pages](http://pages.github.com).
+* [Debashis Barman](http://www.debashisbarman.in) ([source](https://github.com/debashisbarman/debashisbarman.github.io)) Personal website and blog with a clean and minimal content focused layout, built on [Jekyll](http://jekyllrb.com) and hosted on [GitHub Pages](http://pages.github.com).
 * [Code This Way](http://codethisway.com) Personal portfolio, blog and website using Jekyll collections hosted on GitHub Pages. [Source Available](https://github.com/notrab/notrab.github.io)
 * [TweetPressFr](http://tweetpressfr.github.io/blog) Personal blog, WordPress and now Jekyll's stuffs. Built on [Jekyll](http://jekyllrb.com) and hosted on [GitHub Pages](http://pages.github.com).
 * [Pexcn Blog](http://pexcn.tk) ([Source](https://gitcafe.com/pexcn/pexcn))  
