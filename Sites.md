@@ -697,3 +697,4 @@ Personal website using So Simple Theme.
 * [TweetPressFr](http://tweetpressfr.github.io/blog) Personal blog, WordPress and now Jekyll's stuffs. Built on [Jekyll](http://jekyllrb.com) and hosted on [GitHub Pages](http://pages.github.com).
 * [Pexcn Blog](http://pexcn.tk) ([Source](https://gitcafe.com/pexcn/pexcn))  
 Powered by [Jekyll](http://jekyllrb.com/). Theme Modified From [JekyllPure](http://liyouhai.com/project/opensource-jekyll-theme-jekyllpure.html) (Chinese, 中文)
+* [minhaj.io](http://minhaj.io) - Powered by Jekyll using the Minimal Mistakes theme hosted on github
