@@ -698,3 +698,4 @@ Personal website using So Simple Theme.
 * [Pexcn Blog](http://pexcn.tk) ([Source](https://gitcafe.com/pexcn/pexcn))  
 Powered by [Jekyll](http://jekyllrb.com/). Theme Modified From [JekyllPure](http://liyouhai.com/project/opensource-jekyll-theme-jekyllpure.html) (Chinese, 中文)
 * [minhaj.io](http://minhaj.io) - Powered by Jekyll using the Minimal Mistakes theme hosted on github
+* [bitwiser.in](http://bitwiser.in) ([Source](https://github.com/brijeshb42/brijeshb42.github.io))- Powered by Jekyll using a custom self made theme([Bitwiser](https://github.com/brijeshb42/bitwiser)). Built on [Jekyll](http://jekyllrb.com) and hosted on [GitHub Pages](http://pages.github.com).
