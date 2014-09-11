@@ -701,3 +701,4 @@ Powered by [Jekyll](http://jekyllrb.com/). Theme Modified From [JekyllPure](http
 * [bitwiser.in](http://bitwiser.in) ([Source](https://github.com/brijeshb42/brijeshb42.github.io))- Powered by Jekyll using a custom self made theme([Bitwiser](https://github.com/brijeshb42/bitwiser)). Built on [Jekyll](http://jekyllrb.com) and hosted on [GitHub Pages](http://pages.github.com).
 * [scotte.github.io](https://scotte.github.io) ([Source](https://github.com/scotte/scotte.github.io)) my personal site and blog, built with my [Jekyll Clean theme](https://github.com/scotte/jekyll-clean) and hosted on GitHub Pages.
 * [zenorocha.com](http://zenorocha.com) ([Source](https://github.com/zenorocha/zenorocha.com)) - Brazilian Front-End Engineer personal site
+* [code.Antrikshy](http://blog.antrikshy.com) ([Source](https://github.com/Antrikshy/antrikshy.github.io)) - Blog documenting Antriksh Yadav's programming adventures
