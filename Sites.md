@@ -702,3 +702,4 @@ Powered by [Jekyll](http://jekyllrb.com/). Theme Modified From [JekyllPure](http
 * [scotte.github.io](https://scotte.github.io) ([Source](https://github.com/scotte/scotte.github.io)) my personal site and blog, built with my [Jekyll Clean theme](https://github.com/scotte/jekyll-clean) and hosted on GitHub Pages.
 * [zenorocha.com](http://zenorocha.com) ([Source](https://github.com/zenorocha/zenorocha.com)) - Brazilian Front-End Engineer personal site
 * [code.Antrikshy](http://blog.antrikshy.com) ([Source](https://github.com/Antrikshy/antrikshy.github.io)) - Blog documenting Antriksh Yadav's programming adventures
+* [Benoit Frigon](http://www.bfrigon.com) ([Source](https://github.com/bfrigon/bfrigon.github.io)) - Electronic, VOIP telephony with Asterisk and programming.
