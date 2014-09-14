@@ -28,7 +28,6 @@ It's interesting to see what designs and features others have come up with. Link
 * [Cory Ondrejka](http://cory.github.com/) ([source](http://github.com/cory/cory.github.com/tree/master)) - My regularly updated personal blog, talks, open source projects, etc...
 * [Alex Payne](http://al3x.net/) ([source](http://github.com/al3x/al3x.github.com/tree/master))
 * [Jason Rudolph](http://jasonrudolph.com/) ([source](http://github.com/jasonrudolph/jasonrudolph.com)) - Tags implemented with JavaScript to build URL for Google Custom Search Engine.
-* [Paolo Dona: not (yet) entrepreneur](http://paolodona.com/) ([source](http://github.com/paolodona/paolodona.com))
 * [Brandon Mathis](http://brandonmathis.com/) ([source](http://github.com/imathis/design-enthusiast/)) using [Octopress blogging framework](http://github.com/imathis/octopress) - Personal blog on interactive design and my work portfolio.
 * [80KV](http://80kv.com/) ([source](http://github.com/crossblaim/80kv-jekyll/tree/master)) - Personal blog of Claudio Perez Gamayo, english and spanish.
 * [ZE3kr](http://www.ze3kr.com) ([source](https://github.com/ZE3kr/ZE3kr.github.io/tree/master)) - A blog to generate iTunes compatible Feed to make podcast. Edit form default Jekyll theme. 简体中文
