@@ -12,7 +12,6 @@ It's interesting to see what designs and features others have come up with. Link
 * [Rails Developer London](http://www.jackkinsella.ie/) ([source](https://github.com/jackkinsella/Personal-Site-of-Jack-Kinsella)) - Heroku ready and search engine optimised portfolio site and blog of Jack Kinsella.
 * [Tagaholic](http://tagaholic.me/) ([source](http://github.com/cldwalker/cldwalker.github.com)) - Machine tags and js are used to organize posts and calculate related posts.
 * [favrik.com](http://favrik.com/) ([source](http://github.com/favrik/favrik.com/))
-* [Mark Reid](http://mark.reid.name/) ([source](http://github.com/mreid/mark.reid.name/tree)) - Jekyll used as CMS for personal site and running two blogs: [Inductio Ex Machina](http://mark.reid.name/iem/) (machine learning research) and [Structure & Process](http://mark.reid.name/sap/) (programming).
 * [Cyborg Institute](http://www.cyborginstitute.com/) ([source](http://cyborginstitute.net/git/?p=cyborginstitute.com.git;a=summary)) - Uses Jekyll to power the whole site (save the wiki). Uses the same version of the code as tychoish, above. 
 * [Buildr](http://buildr.apache.org/) ([source](https://github.com/assaf/buildr/tree/master/doc)) - Generate the site with Jekyll, and use PrinceXML to [generate PDF out of it](http://blog.labnotes.org/2009/03/14/buildr-how-we-generate-the-documentation-web-site-and-pdf/).
 * [Anil Wadghule](http://www.anilwadghule.com/) ([source](http://github.com/anildigital/anildigital.github.com/))
