@@ -15,7 +15,7 @@ It's interesting to see what designs and features others have come up with. Link
 * [Cyborg Institute](http://www.cyborginstitute.com/) ([source](http://cyborginstitute.net/git/?p=cyborginstitute.com.git;a=summary)) - Uses Jekyll to power the whole site (save the wiki). Uses the same version of the code as tychoish, above. 
 * [Buildr](http://buildr.apache.org/) ([source](https://github.com/assaf/buildr/tree/master/doc)) - Generate the site with Jekyll, and use PrinceXML to [generate PDF out of it](http://blog.labnotes.org/2009/03/14/buildr-how-we-generate-the-documentation-web-site-and-pdf/).
 * [Anil Wadghule](http://www.anilwadghule.com/) ([source](http://github.com/anildigital/anildigital.github.com/))
-* [Winfirm's blog](http://www.winfirm.cn/) ([source](https://github.com/winfirm/winfirm.github.com)) -Personal blog by Jekyll, Mobile Valid.(Chinese,中文)
+* [Winfirm's Personal blog](http://www.winfirm.cn/) ([source](https://github.com/panxw/panxw.github.com)) -Personal blog by Jekyll, Mobile Valid.(Chinese,中文)
 * [Elijah Miller / jqr](http://jqr.github.com/) ([source](http://github.com/jqr/jqr.github.com))
 * [PseudoWeb.Net](http://pseudoweb.net/) ([source](http://github.com/icco/pseudoweb))
 * [Tate Johnson](http://tatey.com/) ([source](http://github.com/tatey/tatey.com/))
