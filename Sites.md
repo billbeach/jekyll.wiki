@@ -703,3 +703,4 @@ Powered by [Jekyll](http://jekyllrb.com/). Theme Modified From [JekyllPure](http
 * [Benoit Frigon](http://www.bfrigon.com) ([Source](https://github.com/bfrigon/bfrigon.github.io)) - Electronic, VOIP telephony with Asterisk and programming.
 * [Umanga Bista](http://bistaumanga.com.np) ([Source](https://github.com/bistaumanga/bistaumanga.github.com/tree/src)) - Personal website and blog about machine learning, stastical analysis and big data, [bootstrap](http://getbootstrap.com/) based custom theme...
 * [Sergey Bronnikov](http://blog.bronevichok.ru) ([Source](https://github.com/ligurio/ligurio.github.io)) - Personal blog about productivity and software testing
+* [»Feeling Responsive« Theme for Jekyll](http://phlow.github.io/feeling-responsive/) ([Source](https://github.com/Phlow/feeling-responsive)) - A responsive theme based on [Foundation](http://foundation.zurb.com/)
