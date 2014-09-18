@@ -693,7 +693,7 @@ Personal website using So Simple Theme.
 * [Debashis Barman](http://www.debashisbarman.in) ([source](https://github.com/debashisbarman/debashisbarman.github.io)) Personal website and blog with a clean and minimal content focused layout, built on [Jekyll](http://jekyllrb.com) and hosted on [GitHub Pages](http://pages.github.com).
 * [Code This Way](http://codethisway.com) Personal portfolio, blog and website using Jekyll collections hosted on GitHub Pages. [Source Available](https://github.com/notrab/notrab.github.io)
 * [TweetPressFr](http://tweetpressfr.github.io/blog) Personal blog, WordPress and now Jekyll's stuffs. Built on [Jekyll](http://jekyllrb.com) and hosted on [GitHub Pages](http://pages.github.com).
-* [Pexcn Blog](http://pexcn.tk) ([Source](https://github.com/pexcn/Jekyll-Light)(Chinese,中文))
+* [Pexcn Blog](http://pexcn.tk) [[Source](https://github.com/pexcn/Jekyll-Light)](Chinese, 中文)
 * [minhaj.io](http://minhaj.io) - Powered by Jekyll using the Minimal Mistakes theme hosted on github
 * [bitwiser.in](http://bitwiser.in) ([Source](https://github.com/brijeshb42/brijeshb42.github.io))- Powered by Jekyll using a custom self made theme([Bitwiser](https://github.com/brijeshb42/bitwiser)). Built on [Jekyll](http://jekyllrb.com) and hosted on [GitHub Pages](http://pages.github.com).
 * [scotte.github.io](https://scotte.github.io) ([Source](https://github.com/scotte/scotte.github.io)) my personal site and blog, built with my [Jekyll Clean theme](https://github.com/scotte/jekyll-clean) and hosted on GitHub Pages.
