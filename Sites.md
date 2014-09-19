@@ -2,7 +2,6 @@ It’s interesting to see what designs and features others have come up with. Li
 
 *New entries go at the end, and sites without sources will be removed.*
 
-* [Willog Timeline](http://now.willin.wang/) ([source](http://github.com/willin/now)) – Using AJAX and Geolocation. Mobile Valid (Chinese, 中文).
 * [Tom Preston-Werner](http://tom.preston-werner.com/) ([source](http://github.com/mojombo/mojombo.github.io))
 * [GitHub Rebase](http://rebase.github.com/) ([source](http://github.com/rebase/rebase.github.com))
 * [überduper](http://danhixon.github.com/) ([source](http://github.com/danhixon/danhixon.github.com))
@@ -698,3 +697,4 @@ Personal website using So Simple Theme.
 * [Sergey Bronnikov](http://blog.bronevichok.ru) ([source](https://github.com/ligurio/ligurio.github.io)) – Personal blog about productivity and software testing
 * [»Feeling Responsive« Theme for Jekyll](http://phlow.github.io/feeling-responsive/) ([source](https://github.com/Phlow/feeling-responsive)) – A responsive theme based on [Foundation](http://foundation.zurb.com/)
 * [Brick](http://brick.im) ([source](https://github.com/alfredxing/brick)) - A free & open source webfont service focusing on render quality.
+* [Willog Timeline](http://now.willin.wang/) ([source](http://github.com/willin/now)) – Using AJAX and Geolocation. Mobile Valid (Chinese, 中文).
