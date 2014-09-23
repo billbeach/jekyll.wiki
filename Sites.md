@@ -430,7 +430,7 @@ iPhone, Android devices and laptop.
 * [TangJiujun’s Techblog](http://blog.tangjiujun.com) ([source](https://github.com/tangjiujun/tangjiujun.github.io)) – TangJiujun’s Techblog
 * [Manav Dhiman](http://manavdhiman.com) ([source](https://github.com/manavdhiman/manavdhiman.github.com)) – Sticks & Stones, Manav Dhiman’s Portfolio and Blog.
 * [Colton Fent](http://colto.github.com) ([sauce](https://github.com/colto/colto.github.com)) – Colto’s Blog
-* [Pratik Agrawal](http://www.pratikagrawal.in/) ([source](https://github.com/pratik98/pratik98.github.com)) – Personal website and blog (with modified theme)
+* [Pratik Agrawal](http://pratik98.github.com/) ([source](https://github.com/pratik98/pratik98.github.com)) – Personal website and blog (with modified theme)
 * [Kshitij Aranke](http://xaranke.github.io/) ([source](https://github.com/xaranke/xaranke.github.io)) – Personal blog, modified from the So Simple theme
 * [Marc Anguera Insa](http://marcanguera.net/) ([source](https://github.com/markets/markets.github.io)) – Personal site and blog
 * [So Simple Theme](http://mmistakes.github.io/so-simple-theme/) ([source](https://github.com/mmistakes/so-simple-theme)) – A simple and clean responsive Jekyll theme for words and photos.
