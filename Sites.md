@@ -700,3 +700,4 @@ Personal website using So Simple Theme.
 * [iSC Inc. and Government](http://iscinc.github.io/government) ([source](https://github.com/iSCInc/government)) – Gather, curate, and feature stories of public servants and civic hackers using iSC Inc. as part of their open government innovations. Coming soon on new domain adress: http://government.inc.isc. (English)
 * [there4.co](http://there4.co) ([source](https://github.com/jamming/jamming.github.io)) - Juanjo Aguililla's personal Blog and open source projects (English).
 * [A bit of p1st4ch0](https://p1st4ch0.github.io/) ([source](https://github.com/p1st4ch0/p1st4ch0.github.io)) - Personal Blog about GNU/Linux stuff (English/Italian).
+* [elementary OS tips & tricks](https://timbog80.github.io/) ([source](https://github.com/timbog80/timbog80.github.io)) - Personal Blog about elementary OS tips & tricks (English).
