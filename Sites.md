@@ -702,4 +702,5 @@ Personal website using So Simple Theme.
 * [there4.co](http://there4.co) ([source](https://github.com/jamming/jamming.github.io)) - Juanjo Aguililla's personal Blog and open source projects (English).
 * [A bit of p1st4ch0](https://p1st4ch0.github.io/) ([source](https://github.com/p1st4ch0/p1st4ch0.github.io)) - Personal Blog about GNU/Linux stuff (English/Italian).
 * [elementary OS tips & tricks](https://timbog80.github.io/) ([source](https://github.com/timbog80/timbog80.github.io)) - Personal Blog about elementary OS tips & tricks (English).
-* [Simko.io][http://simko.io/] - Websites, writing, design, and code by Jonathan Simcoe. ([source](https://github.com/jdsimcoe/jdsimcoe.github.io))
+* [Simko.io](http://simko.io/)- Websites, writing, design, and code by Jonathan Simcoe. ([source](https://github.com/jdsimcoe/jdsimcoe.github.io))
+* [Church Deploy](http://churchdeploy.com/)- Websites, technology, and design for churches. ([source](https://github.com/churchdeploy/churchdeploy.github.io))
