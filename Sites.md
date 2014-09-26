@@ -129,6 +129,7 @@ It’s interesting to see what designs and features others have come up with. Li
 * [Gonzalo Rodríguez](http://nerian.es) ([source](https://github.com/Nerian/nerian.github.com)) – Freelance Ruby Developer.
 * [Exolucere](http://exolucere.ca/) ([source](https://github.com/robru/robru.github.com)) – Robert Park’s photography portfolio.
 * [redbluemagenta](http://redbluemagenta.com/) ([source](https://github.com/cparedes/redbluemagenta-new)) – Christian Paredes’s system administration blog.
+* [Blog for Programmers, Cloud Server](http://blog.shahariaazam.com) - A sophisticated personal blog page related to Programming, Cloud Server, Linux platform and various development environment.
 * [yelyah](http://yelyah.com/) ([source](https://github.com/hayley/yelyah.com)) – singer/songwriter posting new music everyday.
 * [Vern’s Blog](http://du1abadd.org/) ([source](https://github.com/s5unty/du1abadd.org)) – Based on Alip’s [fork](https://github.com/alip/alip.github.com).
 * [c00kiemon5ter’s masterplan](http://c00kiemon5ter.github.com/) ([source](https://github.com/c00kiemon5ter/c00kiemon5ter.github.com)) – The life of a cookie.
