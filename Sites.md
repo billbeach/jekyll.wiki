@@ -705,4 +705,4 @@ Personal website using So Simple Theme.
 * [Simko.io](http://simko.io/) ([source](https://github.com/jdsimcoe/jdsimcoe.github.io)) - Websites, writing, design, and code by Jonathan Simcoe.
 * [Church Deploy](http://churchdeploy.com/) ([source](https://github.com/churchdeploy/churchdeploy.github.io)) - Websites, technology, and design for churches. 
 * [scottmeisburger.com](http://scottmeisburger.com/) ([source](https://github.com/protonpopsicle/protonpopsicle.github.io)) - Personal website and blog of Scott Meisburger. 
-* [sevko.io](http://sevko.io/) ([source](https://github.com/sevko/sevko.github.io) - Severyn Kozak's personal site and blog.
+* [sevko.io](http://sevko.io/) ([source](https://github.com/sevko/sevko.github.io)) - Severyn Kozak's personal site and blog.
