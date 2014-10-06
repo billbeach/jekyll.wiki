@@ -706,3 +706,4 @@ Personal website using So Simple Theme.
 * [Church Deploy](http://churchdeploy.com/) ([source](https://github.com/churchdeploy/churchdeploy.github.io)) - Websites, technology, and design for churches. 
 * [scottmeisburger.com](http://scottmeisburger.com/) ([source](https://github.com/protonpopsicle/protonpopsicle.github.io)) - Personal website and blog of Scott Meisburger. 
 * [sevko.io](http://sevko.io/) ([source](https://github.com/sevko/sevko.github.io)) - Severyn Kozak's personal site and blog.
+* [sampedley.com](http://sampedley.com/) ([source](https://github.com/SamPedley/samJekyll)) - Personal Site and random front-end blog posts.
