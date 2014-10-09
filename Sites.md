@@ -703,7 +703,8 @@ Personal website using So Simple Theme.
 * [A bit of p1st4ch0](https://p1st4ch0.github.io/) ([source](https://github.com/p1st4ch0/p1st4ch0.github.io)) - Personal Blog about GNU/Linux stuff (English/Italian).
 * [elementary OS tips & tricks](https://timbog80.github.io/) ([source](https://github.com/timbog80/timbog80.github.io)) - Personal Blog about elementary OS tips & tricks (English).
 * [Simko.io](http://simko.io/) ([source](https://github.com/jdsimcoe/jdsimcoe.github.io)) - Websites, writing, design, and code by Jonathan Simcoe.
-* [Church Deploy](http://churchdeploy.com/) ([source](https://github.com/churchdeploy/churchdeploy.github.io)) - Websites, technology, and design for churches. 
+* [Church Deploy](http://churchdeploy.com/) ([source](https://github.com/churchdeploy/churchdeploy.github.io)) - Websites, technology, and design for churches by Jonathan Simcoe. 
 * [scottmeisburger.com](http://scottmeisburger.com/) ([source](https://github.com/protonpopsicle/protonpopsicle.github.io)) - Personal website and blog of Scott Meisburger. 
 * [sevko.io](http://sevko.io/) ([source](https://github.com/sevko/sevko.github.io)) - Severyn Kozak's personal site and blog.
 * [sampedley.com](http://sampedley.com/) ([source](https://github.com/SamPedley/samJekyll)) - Personal Site and random front-end blog posts.
+* [Determine](http://dtr.mn/) ([source](https://github.com/dtrmn/dtrmn.github.io)) - A blog centered on helping people determine to know Christ crucified in all avenues of life. 
