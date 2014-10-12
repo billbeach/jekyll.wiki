@@ -707,4 +707,5 @@ Personal website using So Simple Theme.
 * [scottmeisburger.com](http://scottmeisburger.com/) ([source](https://github.com/protonpopsicle/protonpopsicle.github.io)) - Personal website and blog of Scott Meisburger. 
 * [sevko.io](http://sevko.io/) ([source](https://github.com/sevko/sevko.github.io)) - Severyn Kozak's personal site and blog.
 * [sampedley.com](http://sampedley.com/) ([source](https://github.com/SamPedley/samJekyll)) - Personal Site and random front-end blog posts.
-* [Determine](http://dtr.mn/) ([source](https://github.com/dtrmn/dtrmn.github.io)) - A blog centered on helping people determine to know Christ crucified in all avenues of life. 
+* [Determine](http://dtr.mn/) ([source](https://github.com/dtrmn/dtrmn.github.io)) - A blog centered on helping people determine to know Christ crucified in all avenues of life.
+* [Fábio Santos](http://www.fabiosantos.pt) ([source](https://github.com/ffsantos92/mywebsite)) - Fábio's personal website.
