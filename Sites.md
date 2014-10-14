@@ -562,7 +562,7 @@ Personal website using So Simple Theme.
 * [Jerome Martinez](http://jromeem.github.io/) ([source](https://github.com/jromeem/jromeem.github.com)) – Personal blog + other works
 * [libfeihu](http://feihu.me) ([source](https://github.com/biluncloud/biluncloud.github.io)) – Personal technique website (Chinese, 中文).
 * [Arek Stryjski](http://stryjski.net/) ([source](https://github.com/arekstryjski/arekstryjski.github.io)) – Personal website about sailing (Polish).
-* [smaxtraedition]( http://smaxed.com) ([source]( https://github.com/smaxtastic/smaxtastic.github.io)) – Personal blog on almost everything leaning slightly towards music, travelling and geeky stuff
+* [stephanmax.is](http://stephanmax.is) ([source](https://github.com/smaxtastic/stephanmax.is)) - Stephan Max' blog, portfolio and digital playground (was [smaxtraedition]( http://smaxed.com)).
 * [OMEGA Theme by hmfaysal](http://hmfaysal.github.io/hmfaysal-omega-theme/) ([source](https://github.com/hmfaysal/hmfaysal-omega-theme)) – HMFAYSAL OMEGA is a minimalist, beautiful, responsive theme for Jekyll by Engineer Hossain Mohd Faysal designed for writers who want their content to take front and center.
 * [RubensDEV Things I learned](http://rubensdev.com) ([source](https://github.com/rubensdev/rubensdev.github.io)) – A blog about a developer and his stories about programming and conclusions about life.
 * [Corey Watts]( http://corwatts.com) ([source](https://github.com/CorWatts/website)) – Personal website/blog/resume
@@ -709,4 +709,3 @@ Personal website using So Simple Theme.
 * [sampedley.com](http://sampedley.com/) ([source](https://github.com/SamPedley/samJekyll)) - Personal Site and random front-end blog posts.
 * [Determine](http://dtr.mn/) ([source](https://github.com/dtrmn/dtrmn.github.io)) - A blog centered on helping people determine to know Christ crucified in all avenues of life.
 * [Fábio Santos](http://www.fabiosantos.pt) ([source](https://github.com/ffsantos92/mywebsite)) - Fábio's personal website.
-* [stephanmax.is](http://stephanmax.is) ([source](https://github.com/smaxtastic/stephanmax.is)) - Stephan Max' blog, portfolio and digital playground.
