@@ -711,3 +711,4 @@ Personal website using So Simple Theme.
 * [Fábio Santos](http://www.fabiosantos.pt) ([source](https://github.com/ffsantos92/mywebsite)) - Fábio's personal website.
 * [Icecast.org](http://icecast.org) ([source](http://git.xiph.org/?p=icecast-website.git)) - Official Icecast Streaming Media Server Project Website
 * [ChemBio Hub](https://chembiohub.ox.ac.uk) ([source](https://github.com/thesgc/chembiohub-site)) - ChemBio Hub at University of Oxford
+* [Jeric Bryle Dy](http://www.jericdy.com/) ([source](https://github.com/jericbryledy/jericbryledy.github.io)) - My personal site.
