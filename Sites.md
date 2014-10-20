@@ -712,4 +712,4 @@ Personal website using So Simple Theme.
 * [Icecast.org](http://icecast.org) ([source](http://git.xiph.org/?p=icecast-website.git)) - Official Icecast Streaming Media Server Project Website
 * [ChemBio Hub](https://chembiohub.ox.ac.uk) ([source](https://github.com/thesgc/chembiohub-site)) - ChemBio Hub at University of Oxford
 * [Jeric Bryle Dy](http://www.jericdy.com/) ([source](https://github.com/jericbryledy/jericbryledy.github.io)) - My personal site.
-* [leoditommaso.io](http://leoditommaso.io) ([source](https://github.com/leoditommaso/leoditommaso.io)) - Leandro Di Tommaso personal website about technology, servers, networking, development and other stuff.
+* [leoditommaso.io](http://leoditommaso.io) ([source](https://github.com/leoditommaso/leoditommaso.io)) - Leandro Di Tommaso's personal website about technology, servers, networking, development and other stuff.
