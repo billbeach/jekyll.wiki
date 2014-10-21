@@ -716,3 +716,4 @@ Personal website using So Simple Theme.
 * [blog.kissdata.com](http://blog.kissdata.com/) ([source](https://github.com/vincentzhwg/vincentzhwg.github.io)) - kissdata, based on bootstrap.
 * [徐景亮的个人网站](https://daodaoliang.github.io/) ([source](https://github.com/daodaoliang/daodaoliang.github.io)) - 中文,模板采用http://pexcn.tk.
 * [Bradonomics](http://bradonomics.com/) ([source](https://github.com/bradonomics/bradonomics.github.io)) - Brad West's personal blog.
+* [luolinjia](http://ideex.name) ([source](https://github.com/luolinjia/luolinjia.github.com)) - Karl luo's personal site.
