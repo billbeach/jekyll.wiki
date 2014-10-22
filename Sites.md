@@ -1,7 +1,6 @@
 It’s interesting to see what designs and features others have come up with. Link to Jekyll-powered blogs and other sites here. Enter your site with a link to the source of the blog, or it will be removed. This page is about learning from the source of others’ blogs.
 
 *New entries go at the end, and sites without sources will be removed.*
-* [▦ 一隅](http://happlex.github.io/) ([source](https://github.com/happlex/happlex.github.io)) – (Chinese, 中文)
 * [Tom Preston-Werner](http://tom.preston-werner.com/) ([source](http://github.com/mojombo/mojombo.github.io))
 * [GitHub Rebase](http://rebase.github.com/) ([source](http://github.com/rebase/rebase.github.com))
 * [überduper](http://danhixon.github.com/) ([source](http://github.com/danhixon/danhixon.github.com))
@@ -717,3 +716,4 @@ Personal website using So Simple Theme.
 * [徐景亮的个人网站](https://daodaoliang.github.io/) ([source](https://github.com/daodaoliang/daodaoliang.github.io)) - 中文,模板采用http://pexcn.tk.
 * [Bradonomics](http://bradonomics.com/) ([source](https://github.com/bradonomics/bradonomics.github.io)) - Brad West's personal blog.
 * [luolinjia](http://ideex.name) ([source](https://github.com/luolinjia/luolinjia.github.com)) - Karl luo's personal site.
+* [▦ 一隅](http://happlex.github.io/) ([source](https://github.com/happlex/happlex.github.io)) – (Chinese, 中文)
