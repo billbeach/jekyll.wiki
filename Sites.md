@@ -717,3 +717,4 @@ Personal website using So Simple Theme.
 * [Bradonomics](http://bradonomics.com/) ([source](https://github.com/bradonomics/bradonomics.github.io)) - Brad West's personal blog.
 * [luolinjia](http://ideex.name) ([source](https://github.com/luolinjia/luolinjia.github.com)) - Karl luo's personal site.
 * [▦ 一隅](http://happlex.github.io/) ([source](https://github.com/happlex/happlex.github.io)) – (Chinese, 中文)
+* [Alper Unal](http://www.alperunal.com) ([source](https://github.com/jspduke/scribble)) - Alper Unal's personal site.
