@@ -47,3 +47,4 @@ It's interesting to see what designs and features others have come up with. Link
 * Green Tea - ([source](http://richbray.me/frap/))
 * Vanilla Bean Creme - ([source](http://richbray.me/frap/))
 * Scribble - ([source](https://github.com/muan/scribble))
+* Harmony - ([source](https://github.com/gayanvirajith/harmony))
