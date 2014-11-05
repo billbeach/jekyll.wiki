@@ -720,3 +720,4 @@ Personal website using So Simple Theme.
 * [Alper Unal](http://www.alperunal.com) ([source](https://github.com/jspduke/scribble)) - Alper Unal's personal site.
 * [BankSimple](http://www.simple.com) ([source](https://www.simple.com/blog/behind-the-scenes-of-our-site-refresh)) - late 2010 revision of Simple's website.
 * [haisum.github.io](http://haisum.github.io) ([source](https://github.com/haisum/haisum.github.io)) - Haisum Bhatti's personal blog.
+* [Gayan Virajith](http://gayan.me) ([source](https://github.com/gayanvirajith)) - Gayan Virajith's personal site and the blog.
