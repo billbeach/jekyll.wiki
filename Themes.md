@@ -48,3 +48,4 @@ It's interesting to see what designs and features others have come up with. Link
 * Vanilla Bean Creme - ([source](http://richbray.me/frap/))
 * Scribble - ([source](https://github.com/muan/scribble))
 * Harmony - ([source](https://github.com/gayanvirajith/harmony))
+* Solid - ([source](https://github.com/st4ple/solid-jekyll))
