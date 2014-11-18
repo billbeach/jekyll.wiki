@@ -713,7 +713,6 @@ Personal website using So Simple Theme.
 * [Jeric Bryle Dy](http://www.jericdy.com/) ([source](https://github.com/jericbryledy/jericbryledy.github.io)) - My personal site.
 * [leoditommaso.io](http://leoditommaso.io) ([source](https://github.com/leoditommaso/leoditommaso.io)) - Leandro Di Tommaso's personal website about technology, servers, networking, development and other stuff.
 * [blog.kissdata.com](http://blog.kissdata.com/) ([source](https://github.com/vincentzhwg/vincentzhwg.github.io)) - kissdata, based on bootstrap.
-* [徐景亮的个人网站](https://daodaoliang.github.io/) ([source](https://github.com/daodaoliang/daodaoliang.github.io)) - 中文,模板采用http://pexcn.tk.
 * [Bradonomics](http://bradonomics.com/) ([source](https://github.com/bradonomics/bradonomics.github.io)) - Brad West's personal blog.
 * [luolinjia](http://ideex.name) ([source](https://github.com/luolinjia/luolinjia.github.com)) - Karl luo's personal site.
 * [▦ 一隅](http://happlex.github.io/) ([source](https://github.com/happlex/happlex.github.io)) – (Chinese, 中文)
