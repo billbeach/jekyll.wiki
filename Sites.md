@@ -723,3 +723,4 @@ Personal website using So Simple Theme.
 * [Mehdi Sadeghi](http://mehdix.ir) ([source](https://github.com/mehdisadeghi/mehdix.ir)) - Persian website on software - وبسایت فارسی من
 * [Panos Galatis](http://pgalat.is) ([source](https://github.com/pgalatis/pgalatis.github.io)) - Panos Galatis personal website and blog.
 * [Comtu](http://comtu.github.io) ([source](https://github.com/comtu)) - comtu personal website and blog.个人博客.(Chinese, 中文)
+* [DeemBear](http://deembear.github.io) ([source](https://github.com/deembear/deembear.github.io)) - DeemBear personal website and blog.个人博客.(Chinese, 中文)
