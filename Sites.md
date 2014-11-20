@@ -724,3 +724,4 @@ Personal website using So Simple Theme.
 * [Panos Galatis](http://pgalat.is) ([source](https://github.com/pgalatis/pgalatis.github.io)) - Panos Galatis personal website and blog.
 * [Comtu](http://comtu.github.io) ([source](https://github.com/comtu)) - comtu personal website and blog.个人博客.(Chinese, 中文)
 * [DeemBear](http://deembear.github.io) ([source](https://github.com/deembear/deembear.github.io)) - DeemBear personal website and blog.个人博客.(Chinese, 中文)
+* [Why & How](http://wanglongqi.github.io) ([source](https://github.com/wanglongqi/wanglongqi.github.io)) - Personal site based on [Hyde](http://hyde.getpoole.com/) template. (Primary language: Chinese, 中文)
