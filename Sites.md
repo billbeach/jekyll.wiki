@@ -725,4 +725,4 @@ Personal website using So Simple Theme.
 * [Comtu](http://comtu.github.io) ([source](https://github.com/comtu)) - comtu personal website and blog.个人博客.(Chinese, 中文)
 * [DeemBear](http://deembear.github.io) ([source](https://github.com/deembear/deembear.github.io)) - DeemBear personal website and blog.个人博客.(Chinese, 中文)
 * [Why & How](http://wanglongqi.github.io) ([source](https://github.com/wanglongqi/wanglongqi.github.io)) - Personal site based on [Hyde](http://hyde.getpoole.com/) template. (Primary language: Chinese, 中文)
-* [Alexandr Bizikov](http://bizikov.ru)([source](https://github.com/bizikov/bizikov.ru)) - 
+* [Alexandr Bizikov](http://bizikov.ru)([source](https://github.com/bizikov/bizikov.ru)) 
