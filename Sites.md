@@ -727,3 +727,4 @@ Personal website using So Simple Theme.
 * [Why & How](http://wanglongqi.github.io) ([source](https://github.com/wanglongqi/wanglongqi.github.io)) - Personal site based on [Hyde](http://hyde.getpoole.com/) template. (Primary language: Chinese, 中文)
 * [Alexandr Bizikov](http://bizikov.ru) ([source](https://github.com/bizikov/bizikov.ru)) 
 * [Eric Hansander](http://erichansander.com/) ([source](https://github.com/ehdr/jekyll-erichansander.com))
+* [Ciudadano Inteligente](http://ciudadanointeligente.org/) ([source](https://github.com/ciudadanointeligente/ciudadanoi))
