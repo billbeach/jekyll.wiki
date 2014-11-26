@@ -728,4 +728,4 @@ Personal website using So Simple Theme.
 * [Alexandr Bizikov](http://bizikov.ru) ([source](https://github.com/bizikov/bizikov.ru)) 
 * [Eric Hansander](http://erichansander.com/) ([source](https://github.com/ehdr/jekyll-erichansander.com))
 * [Ciudadano Inteligente](http://ciudadanointeligente.org/) ([source](https://github.com/ciudadanointeligente/ciudadanoi))
- * [Starbreaker by Matthew Graybosch](http://www.starbreakerseries.com) ([source](https://github.com/demifiend/jekyll-starbreaker)) - Promotional site using Hyde, created by the author
+* [Starbreaker by Matthew Graybosch](http://www.starbreakerseries.com) ([source](https://github.com/demifiend/jekyll-starbreaker)) - Promotional site using Hyde, created by the author
