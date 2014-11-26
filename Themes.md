@@ -49,3 +49,4 @@ It's interesting to see what designs and features others have come up with. Link
 * Scribble - ([source](https://github.com/muan/scribble))
 * Harmony - ([source](https://github.com/gayanvirajith/harmony))
 * Solid - ([source](https://github.com/st4ple/solid-jekyll))
+* Skinny Bones -([source](https://github.com/mmistakes/skinny-bones-jekyll))
