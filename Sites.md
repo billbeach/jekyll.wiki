@@ -731,4 +731,4 @@ Personal website using So Simple Theme.
 * [Starbreaker by Matthew Graybosch](http://www.starbreakerseries.com) ([source](https://github.com/demifiend/jekyll-starbreaker)) - Promotional site using Hyde, created by the author
 * [Project Zeppelin](http://gdg-x.github.io/zeppelin/) ([source](https://github.com/gdg-x/zeppelin)) - GDG DevFest 2014 site template
 * [Daniel Peukert](http://www.danielpeukert.cz/) ([source](https://github.com/dapil/dapil.github.io)) - Personal website & blog with a custom theme
-* [Tobias Abarbanell](http://abarbanell.github.io/) ([source](https://github.com/abarbanell/abarbanell.github.io)) - Blog about Software development with a custom [theme](https://github.com/abarbanell/theme-tobias)
+* [Tobias Abarbanell](http://abarbanell.github.io/) ([source](https://github.com/abarbanell/abarbanell.github.io)) - Blog about Software development with a custom [theme](https://github.com/abarbanell/theme-tobias) using SASS
