@@ -721,7 +721,7 @@ Personal website using So Simple Theme.
 * [haisum.github.io](http://haisum.github.io) ([source](https://github.com/haisum/haisum.github.io)) - Haisum Bhatti's personal blog.
 * [Gayan Virajith](http://gayan.me) ([source](https://github.com/gayanvirajith)) - Gayan Virajith's personal site and the blog.
 * [Mehdi Sadeghi](http://mehdix.ir) ([source](https://github.com/mehdisadeghi/mehdix.ir)) - Persian website on software - وبسایت فارسی من
-* [Panos Galatis](http://pgalat.is) ([source](https://github.com/pgalatis/pgalatis.github.io)) - Panos Galatis personal website and blog.
+* [Panos Galatis](http://panosgalatis.info) ([source](https://github.com/pgalatis/pgalatis.github.io)) - Panos Galatis personal website and blog. On logic, reason, design and code. Design based on SVBTLE with an emphasis on content and readability.
 * [Comtu](http://comtu.github.io) ([source](https://github.com/comtu)) - comtu personal website and blog.个人博客.(Chinese, 中文)
 * [DeemBear](http://deembear.github.io) ([source](https://github.com/deembear/deembear.github.io)) - DeemBear personal website and blog.个人博客.(Chinese, 中文)
 * [Why & How](http://wanglongqi.github.io) ([source](https://github.com/wanglongqi/wanglongqi.github.io)) - Personal site based on [Hyde](http://hyde.getpoole.com/) template. (Primary language: Chinese, 中文)
