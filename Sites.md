@@ -732,3 +732,4 @@ Personal website using So Simple Theme.
 * [Project Zeppelin](http://gdg-x.github.io/zeppelin/) ([source](https://github.com/gdg-x/zeppelin)) - GDG DevFest 2014 site template
 * [Daniel Peukert](http://www.danielpeukert.cz/) ([source](https://github.com/dapil/dapil.github.io)) - Personal website & blog with a custom theme
 * [Tobias Abarbanell](http://abarbanell.github.io/) ([source](https://github.com/abarbanell/abarbanell.github.io)) - Blog about Software development with a custom [theme](https://github.com/abarbanell/theme-tobias) using SASS
+* [macaroon.london by Louise Swift](http://macaroon.london) - our company site with a work-in-progress project proposal + project reporting system for our clients using [Firebase](https://www.firebase.com/) ([source](https://github.com/louiseswift/macaroon.io))
