@@ -537,7 +537,6 @@ Personal website using So Simple Theme.
 * [The Evil-Genius](http://www.theevilgenius.tk/) ([source](https://github.com/hmfaysal/Jekyll-HMFAYSAL-Theme)) – Personal Blog of Hossain Mohd. Faysal, a Ph.D. candidate at University of Pennsylvania.
 * [The Development](http://thedevelopment.co) ([source](http://github.com/jeffxmn/thedevelopment)) – A website that showcases other people’s websites in interview form.
 * [Martin Thoma](martinthoma.github.io) ([source](https://github.com/MartinThoma/MartinThoma.github.io)) – Personal Blog (Code, the Web and Cyberculture)
-* [Jordan Thornquest](http://jordanthornquest.com) ([source](https://github.com/jordanthornquest/jordanthornquest.com)) – Personal Website & Portfolio. Built with [Bootstrap 3](http://getbootstrap.com).
 * [Cloud Commander](http://cloudcmd.io) ([source](http://github.com/coderaiser/cloudcmd-io) )- cloud file manager with console and editor.
 * [Cloud Commander blog](http://blog.cloudcmd.io/) ([source](http://github.com/cloudcmd/cloudcmd.github.io)) – blog about cloud file manager with console and editor.
 * [iOS Cowboy](http://ioscowboy.com/) ([source](https://github.com/iOSCowboy/iOSCowboy.github.io)) – personal blog on iOS programming by Hector Zarate
