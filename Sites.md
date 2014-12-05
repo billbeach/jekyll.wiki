@@ -734,4 +734,4 @@ Personal website using So Simple Theme.
 * [macaroon.london by Louise Swift](http://macaroon.london) - our company site with a work-in-progress project proposal + project reporting system for our clients using [Firebase](https://www.firebase.com/) ([source](https://github.com/louiseswift/macaroon.io))
 * [Măng cụt - Thiền và công việc lập trình](http://www.mangcut.vn/) ([source](https://github.com/thith/thith.github.io)) - Góc nhìn của Trương Hồng Thi về công nghệ và con người (Vietnamese, some posts in English)
 * [Kishor.Bhat](http://kbhat95.github.io/) ([source](https://github.com/kbhat95/kbhat95.github.io)) - Personal blog about my coding adventures, uses [Poole](https://github.com/poole/poole).
-* [Minhaj](http://minhaj.io) Developer's Diary.
+* [Minhaj](http://minhaj.io)([Source](https://github.com/minhajkk/blog)) Developer's Diary.
