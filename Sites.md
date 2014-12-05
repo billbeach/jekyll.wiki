@@ -735,3 +735,4 @@ Personal website using So Simple Theme.
 * [Măng cụt - Thiền và công việc lập trình](http://www.mangcut.vn/) ([source](https://github.com/thith/thith.github.io)) - Góc nhìn của Trương Hồng Thi về công nghệ và con người (Vietnamese, some posts in English)
 * [Kishor.Bhat](http://kbhat95.github.io/) ([source](https://github.com/kbhat95/kbhat95.github.io)) - Personal blog about my coding adventures, uses [Poole](https://github.com/poole/poole).
 * [Minhaj](http://minhaj.io)([Source](https://github.com/minhajkk/blog)) Developer's Diary.
+* [Pratibha Dutta](http://pratibhadutta.us/) ([source](http://github.com/ishankapoor/pratibhadutta))
