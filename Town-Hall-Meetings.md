@@ -1,10 +1,17 @@
+# Meeting 2
+
+*When:* (Planned) around January 2-4, 2014
+
+
+# Meeting 1
+
 *When:* 6-DEC-2014, 5-6am GMT
 
 *Link:* https://www.youtube.com/watch?v=vZbvHsY1Oa8
 
 *Follow up:* https://plus.google.com/hangouts/_/gxvznl346arhi4ju6ip3qrpbfma?hl=en
 
-*Discussion About*
+**Discussion About**
 
 * Jekyll 3 features
 * The 'Jekyll Advantage' (over Nanoc, Octopress etc)
