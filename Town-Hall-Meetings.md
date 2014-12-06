@@ -2,6 +2,8 @@
 
 *Link:* https://www.youtube.com/watch?v=vZbvHsY1Oa8
 
+*Follow up:* https://plus.google.com/hangouts/_/gxvznl346arhi4ju6ip3qrpbfma?hl=en
+
 *Discussion About*
 
 * Jekyll 3 features
