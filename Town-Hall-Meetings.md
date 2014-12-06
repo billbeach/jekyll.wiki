@@ -9,6 +9,8 @@
 
 *Link:* https://www.youtube.com/watch?v=vZbvHsY1Oa8
 
+*Follow-up post by @parkr:* https://byparker.com/blog/2014/jekyll-3-the-road-ahead/
+
 **Discussion About**
 
 * Jekyll 3 features (for the average computer user rather than for the hacker community, hook-based plugin architecture, speed improvements)
