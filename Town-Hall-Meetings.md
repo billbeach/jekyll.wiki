@@ -1,0 +1,11 @@
+*When:* 6-DEC-2014, 5-6am GMT
+
+*Link:* https://www.youtube.com/watch?v=vZbvHsY1Oa8
+
+*Discussion About*
+
+* Jekyll 3 features
+* The 'Jekyll Advantage' (over Nanoc, Octopress etc)
+* Multi-threading
+* Next town hall meeting (Jan 2-4?)
+* Hangouts session for other community interaction
