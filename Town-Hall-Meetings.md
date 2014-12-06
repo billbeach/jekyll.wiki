@@ -11,7 +11,7 @@
 
 **Discussion About**
 
-* Jekyll 3 features
+* Jekyll 3 features (for the average computer user rather than for the hacker community, hook-based plugin architecture, speed improvements)
 * Jekyll's Resources page
 * Creating use-case scenarios and examples for complex Jekyll features
 * The 'Jekyll Advantage' (over Nanoc, Octopress etc)
