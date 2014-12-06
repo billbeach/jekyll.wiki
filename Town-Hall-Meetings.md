@@ -12,6 +12,8 @@
 **Discussion About**
 
 * Jekyll 3 features
+* Jekyll's Resources page
+* Creating use-case scenarios and examples for complex Jekyll features
 * The 'Jekyll Advantage' (over Nanoc, Octopress etc)
 * Multi-threading
 * Next town hall meeting (Jan 2-4?)
