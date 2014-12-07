@@ -736,4 +736,4 @@ Personal website using So Simple Theme.
 * [Kishor.Bhat](http://kbhat95.github.io/) ([source](https://github.com/kbhat95/kbhat95.github.io)) - Personal blog about my coding adventures, uses [Poole](https://github.com/poole/poole).
 * [Minhaj](http://minhaj.io)([Source](https://github.com/minhajkk/blog)) Developer's Diary.
 * [Pratibha Dutta](http://pratibhadutta.us/) ([source](http://github.com/ishankapoor/pratibhadutta))
-* [Monika Ratan](http://monikaratan.in/)([Source](https://github.com/monikaratan/monikaratan.github.io)) Portfolio page of Monika Ratan - Graphic Designer, Game Developer, Blogger.
+* [Monika Ratan](http://monikaratan.in/) ([source](https://github.com/monikaratan/monikaratan.github.io)) -  Portfolio page of Monika Ratan - Graphic Designer, Game Developer, Blogger.
