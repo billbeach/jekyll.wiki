@@ -1,6 +1,6 @@
 # Meeting 2
 
-*When:* (Planned) around January 2-4, 2014
+*When:* (Planned) around January 2-4, 2015
 
 
 # Meeting 1
