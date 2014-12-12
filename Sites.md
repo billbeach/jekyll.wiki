@@ -738,4 +738,4 @@ Personal website using So Simple Theme.
 * [Pratibha Dutta](http://pratibhadutta.us/) ([source](http://github.com/ishankapoor/pratibhadutta))
 * [Monika Ratan](http://monikaratan.in/) ([source](https://github.com/monikaratan/monikaratan.github.io)) -  Portfolio page of Monika Ratan - Graphic Designer, Game Developer, Blogger.
 * [Webstoemp](http://www.webstoemp.com) ([source](https://github.com/jeromecoupe/jeromecoupe.github.io)) -  Blog and portfolio of Jérôme Coupé - Web designer, front-end developer and teacher.
-* [Od Samego Rana](http://odsamegorana.3manaties.com) ([source](https://github.com/antonio-valdez-arce/odsamegorana)) -  Personal blog - Antonio Valdez Arce - Web developer.
+* [Od Samego Rana](http://odsamegorana.3manaties.com "Antonio Valdez Arce") ([source](https://github.com/antonio-valdez-arce/odsamegorana)) -  Personal blog - Antonio Valdez Arce - Web developer.
