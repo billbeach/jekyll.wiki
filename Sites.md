@@ -169,7 +169,7 @@ It’s interesting to see what designs and features others have come up with. Li
 * [Nick Knowlson](http://nickknowlson.com/) ([source](https://github.com/nickknw/nickknowlson.com)) – Personal website with blog and project pages.
 * [TechTinkering](http://techtinkering.com/) ([source](https://github.com/lawrencewoodman/techtinkering.com)) – A Blog About Retro Computers, Programming, Open Source and General Technical Tinkering.
 * [Greg Osuri](http://gregosuri.com/) ([source](https://github.com/gosuri/gosuri.github.com))
-* [Alistair MacLeod](http://mm0hai.net/) ([source](https://github.com/anm/anm.github.com)) – Programming, amateur radio, life. A minimal layout with disqus and sharing buttons.
+* [River MacLeod](http://mm0hai.net/) ([source](https://github.com/anm/anm.github.com)) – Programming, amateur radio, life. A minimal layout, part blog.
 * [Jenner Hanni](http://jennerhanni.net/) ([source](https://github.com/wicker/wicker.github.com)) – Project portfolio, travel photo gallery, and journal.
 * [jnrbsn.com](http://jnrbsn.com/) ([source](https://github.com/jnrbsn/jnrbsn.com)) – Personal website and blog of Jonathan Robson. (Newly redesigned! Several plugins... and other fun stuff.)
 * [Princeton Roaring 20](http://www.princetonroaring20.com/) ([source](https://github.com/dskang/princetonroaring20.com)) – Website of Roaring 20, a co-ed a cappella group at Princeton University. Built using compass and sass.
