@@ -50,3 +50,4 @@ It's interesting to see what designs and features others have come up with. Link
 * Harmony - ([source](https://github.com/gayanvirajith/harmony))
 * Solid - ([source](https://github.com/st4ple/solid-jekyll))
 * Skinny Bones - ([source](https://github.com/mmistakes/skinny-bones-jekyll))
+* Slim Pickens - ([source](https://github.com/chrisanthropic/slim-pickins-jekyll-theme))
