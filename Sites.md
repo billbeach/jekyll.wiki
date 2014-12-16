@@ -741,3 +741,4 @@ Personal website using So Simple Theme.
 * [Od Samego Rana](http://odsamegorana.3manaties.com "Antonio Valdez Arce") ([source](https://github.com/antonio-valdez-arce/odsamegorana)) -  Personal blog - Antonio Valdez Arce - Web developer.
 * [Bro Kaizen](http://bro-kaizen.github.io) ([source](https://github.com/bro-kaizen/bro-kaizen.github.io/tree/source)) - A blog about the growth mindset for young men. Now running on Octopress. 
 * [Dustin Kocher] (http://dustinkocher.com) ([source](https://github.com/dtkocher/dtkocher.github.io)) - Personal blog and website portfolio.
+* [Glossboss] (http://glossboss.de) ([source](https://github.com/mieth/Glossboss.de)) - Car Detailing/Valeting Blog from Germany
