@@ -747,3 +747,4 @@ Personal website using So Simple Theme.
 * [ibrother](http://blog.ibrother.me) ([source](https://github.com/ibrother/jekyll-omega-theme)) – Personal blog,个人博客 (Chinese, 中文)
 * [Stefan Imhoff](http://stefanimhoff.de/) ([source](https://github.com/kogakure/stefanimhoff.de-jekyll)) – Personal website and blog (running Jekyll + Gulp.js)
 * [Premkumar Masilamani](http://blog.smileprem.com/) ([source](https://github.com/prem82/prem82.github.io)) – Personal blog for Prem using Modified Poole Theme
+* [Plato Frugal](http://platofrugal.com) ([source](https://github.com/platofrugal/blog)) - A food blog for modest and clean fitness recipes
