@@ -750,4 +750,4 @@ Personal website using So Simple Theme.
 * [Plato Frugal](http://platofrugal.com) ([source](https://github.com/platofrugal/blog)) - A food blog for modest and clean fitness recipes
 * [Andras Kindler](http://andraskindler.com) ([source](https://github.com/andraskindler/andraskindler.github.io)) - A development blog focusing on Android
 * [Douglas Eichelberger](http://dduugg.github.io/) ([source](https://github.com/dduugg/dduugg.github.io)) – A software engineer's blog
-* [SourceQuarter](http://www.sourcequarter.com/) ([source](https://github.com/lucachaco/sourcequarter-lander)) – Freelance software developer blog
+* [SourceQuarter](http://www.sourcequarter.com/) ([source](https://github.com/lucachaco/sourcequarter-lander)) – Freelance software developer blog.
