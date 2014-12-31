@@ -751,3 +751,4 @@ Personal website using So Simple Theme.
 * [Andras Kindler](http://andraskindler.com) ([source](https://github.com/andraskindler/andraskindler.github.io)) - A development blog focusing on Android
 * [Douglas Eichelberger](http://dduugg.github.io/) ([source](https://github.com/dduugg/dduugg.github.io)) – A software engineer's blog
 * [SourceQuarter](http://www.sourcequarter.com/) ([source](https://github.com/lucachaco/sourcequarter-lander)) – Freelance software developer blog.
+* [JanWalter.org](https://www.janwalter.org/) ([source](https://github.com/wahn/jan_walter_org)) - Lots of rendering related blog posts
