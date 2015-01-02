@@ -267,7 +267,7 @@ iPhone, Android devices and laptop.
 * [Roland Yonaba](http://yonaba.github.com/) ([source](https://github.com/Yonaba/yonaba.github.com)) – Development and Personal website
 * [Alex Holmes](http://grepalex.com) ([source](https://github.com/alexholmes/blog))
 * [Zumba Engineering](http://engineering.zumba.com) ([source](https://github.com/zumba/zumba.github.com)) – Department site/blog about technology
-* [Leandro Facchinetti](http://leafac.com) ([source](https://github.com/leafac/leafac.github.com)) – Personal site and blog
+* [Leandro Facchinetti](https://www.leafac.com) ([source](https://github.com/leafac/www.leafac.com)) – Personal site
 * [Prose.io](http://prose.io) ([source](https://github.com/prose/prose)) – A content editor service for GitHub. ([Introductory blog post](http://developmentseed.org/blog/2012/june/25/prose-a-content-editor-for-github/))
 * [Felipe Cabargas (juanpintoduran on rails)](http://blog.cabargas.com/) ([source](http://github.com/felipecabargas/felipecabargas.github.com))
 * [eli lien blog](http://elilien.com) ([source](https://github.com/elilien/elilien.github.com)) – A blog belong to Eli Lien. Talks about my coding life, also something about Design and Art.
