@@ -754,3 +754,4 @@ Personal website using So Simple Theme.
 * [JanWalter.org](https://www.janwalter.org/) ([source](https://github.com/wahn/jan_walter_org)) - Lots of rendering related blog posts
 * [Hack Your Design!](http://blog.toshimaru.net/) ([source](https://github.com/toshimaru/blog.toshimaru.net)) - Personal tech blog. (Japanese)
 * [Provence Linux User Group](http://plugfr.org/) ([source](https://github.com/plug/plugfr.org)) - French Linux User Group, around Marseilles
+* [Arturo Herrero] (http://arturoherrero.com/) ([source](https://github.com/arturoherrero/arturoherrero.com)) - Personal portfolio and blog.
