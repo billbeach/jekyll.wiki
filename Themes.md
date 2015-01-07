@@ -52,3 +52,4 @@ It's interesting to see what designs and features others have come up with. Link
 * Skinny Bones - ([source](https://github.com/mmistakes/skinny-bones-jekyll))
 * Slim Pickins - ([source](https://github.com/chrisanthropic/slim-pickins-jekyll-theme))
 * Comical - ([source](https://github.com/chrisanthropic/comical-jekyll-theme))
+* Type Theme - ([source](https://github.com/rohanchandra/type-theme))
