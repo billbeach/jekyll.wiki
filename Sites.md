@@ -756,3 +756,4 @@ Personal website using So Simple Theme.
 * [Provence Linux User Group](http://plugfr.org/) ([source](https://github.com/plug/plugfr.org)) - French Linux User Group, around Marseilles
 * [Arturo Herrero] (http://arturoherrero.com/) ([source](https://github.com/arturoherrero/arturoherrero.com)) - Personal portfolio and blog.
 * [Codestar Framework] (http://codestarframework.com/) ([source](https://github.com/Codestar/codestar-framework/tree/gh-pages)) - A Lightweight WordPress Theme Options Framework
+* [require 'mind'](http://requiremind.com) ([source](https://github.com/requiremind/requiremind.github.io)) - A blog about tips’n’tricks you can learn to live better and love your dev life!
