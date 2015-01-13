@@ -745,7 +745,7 @@ Personal website using So Simple Theme.
 * [Sara Iris Garcia] (http://montjoile.github.io/) ([source](https://github.com/montjoile/montjoile.github.io)) - Personal blog and portfolio
 * [org-trello] (http://org-trello.github.io/) ([source](https://github.com/org-trello/org-trello.github.io)) - org-trello's documentation
 * [ibrother](http://blog.ibrother.me) ([source](https://github.com/ibrother/jekyll-omega-theme)) – Personal blog,个人博客 (Chinese, 中文)
-* [ivanhoinacki.com](http://ivanhoinacki.com) ([source](https://github.com/ivanhoinacki/ivanhoinacki.com)) - My personal website!
+* [ivanhoinacki.com](http://ivanhoinacki.com) ([source](https://github.com/ivanhoinacki/ivanhoinacki.com)) - My personal website where I talk about Web Engineer like HTML5, CSS3 and JavaScript. 
 * [Stefan Imhoff](http://stefanimhoff.de/) ([source](https://github.com/kogakure/stefanimhoff.de-jekyll)) – Personal website and blog (running Jekyll + Gulp.js)
 * [Premkumar Masilamani](http://blog.smileprem.com/) ([source](https://github.com/prem82/prem82.github.io)) – Personal blog for Prem using Modified Poole Theme
 * [Plato Frugal](http://platofrugal.com) ([source](https://github.com/platofrugal/blog)) - A food blog for modest and clean fitness recipes
