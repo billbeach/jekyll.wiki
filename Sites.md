@@ -760,3 +760,4 @@ Personal website using So Simple Theme.
 * [require 'mind'](http://requiremind.com) ([source](https://github.com/requiremind/requiremind.github.io)) - A blog about tips’n’tricks you can learn to live better and love your dev life!
 * [Robert Brame](http://rwbrame.com/) ([source](https://github.com/rwbrame/rwbrame.github.io)) - research and teaching site
 * [Mahabub I.](http://mahabubislam.me) ([source](https://github.com/prio101/tera.git)) -Blog site
+* [DRNR](http://drnr.co) ([source](https://github.com/felixdorner/felixdorner.github.io)) - portfolio and blog site
