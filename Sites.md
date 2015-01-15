@@ -15,6 +15,7 @@ It’s interesting to see what designs and features others have come up with. Li
 * [Buildr](http://buildr.apache.org/) ([source](https://github.com/assaf/buildr/tree/master/doc)) – Generate the site with Jekyll, and use PrinceXML to [generate PDF out of it](http://blog.labnotes.org/2009/03/14/buildr-how-we-generate-the-documentation-web-site-and-pdf/).
 * [Anil Wadghule](http://www.anilwadghule.com/) ([source](http://github.com/anildigital/anildigital.github.com/))
 * [Panxw's blog](http://www.panxw.com/) ([source](https://github.com/panxw/panxw.github.com)) – By Jekyll & GitPages, mobile valid(Chinese, 中文).
+* [9leg](http://www.9leg.com) ([source](https://github.com/zJiaJun/zJiaJun.github.io)) - Java Blog (chinese,中文).
 * [Elijah Miller / jqr](http://jqr.github.com/) ([source](http://github.com/jqr/jqr.github.com))
 * [PseudoWeb.Net](http://pseudoweb.net/) ([source](http://github.com/icco/pseudoweb))
 * [Tate Johnson](http://tatey.com/) ([source](http://github.com/tatey/tatey.com/))
@@ -761,4 +762,3 @@ Personal website using So Simple Theme.
 * [Robert Brame](http://rwbrame.com/) ([source](https://github.com/rwbrame/rwbrame.github.io)) - research and teaching site
 * [Mahabub I.](http://mahabubislam.me) ([source](https://github.com/prio101/tera.git)) -Blog site
 * [DRNR](http://drnr.co) ([source](https://github.com/felixdorner/felixdorner.github.io)) - portfolio and blog site
-* [9leg](http://www.9leg.com) ([source](https://github.com/zJiaJun/zJiaJun.github.io)) - Java Blog (chinese,中文)
