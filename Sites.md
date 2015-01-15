@@ -761,3 +761,4 @@ Personal website using So Simple Theme.
 * [Robert Brame](http://rwbrame.com/) ([source](https://github.com/rwbrame/rwbrame.github.io)) - research and teaching site
 * [Mahabub I.](http://mahabubislam.me) ([source](https://github.com/prio101/tera.git)) -Blog site
 * [DRNR](http://drnr.co) ([source](https://github.com/felixdorner/felixdorner.github.io)) - portfolio and blog site
+* [9leg](http://www.9leg.com) ([source](https://github.com/zJiaJun/zJiaJun.github.io)) - Java Blog (chinese,中文)
