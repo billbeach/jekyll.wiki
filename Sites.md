@@ -139,7 +139,6 @@ It’s interesting to see what designs and features others have come up with. Li
 * [scheibo.com](http://scheibo.com/) ([source](https://github.com/scheibo/scheibo.github.com)) and [kirkscheibelhut.com](http://kirkscheibelhut.com) – Both blogs inspired heavily by [jeffkreeftmeijer.com](http://jeffkreeftmeijer.com/).
 * [Rioki’s Corner](http://www.rioki.org/) ([source](https://github.com/rioki/www.rioki.org)) – Sean [Rioki[ Farrell’s personal website and blog.
 * [A Day Without Chocolate](http://blog.hardikr.com/) ([source](https://github.com/hardikr/hardikr.github.com)) – Personal Blog.
-* [atomicules.co.uk](http://atomicules.co.uk/) ([source](https://github.com/atomicules/atomicules.github.com)) – Personal Blog, with Tumblr-inspired post types and archive page. Uses default Jekyll on Github Pages.
 * [Stefano Verna](http://stefanoverna.com/) ([source](https://github.com/stefanoverna/stefanoverna.com)) – Personal blog.
 * [Philippe Mongeau](http://phmongeau.github.com/) ([source](https://github.com/phmongeau/phmongeau.github.com)) – Personal Blog and portfolio.
 * [Patrick Mulder](http://thinkingonthinking.com/) ([source](https://github.com/mulderp/mulderp.github.com))
