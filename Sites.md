@@ -765,25 +765,19 @@ Personal website using So Simple Theme.
 * [Simarpreet Singh] (http://simar7.github.io) ([source](https://github.com/simar7/simar7.github.io)) - Personal blog of a university engineering major.
 * [MIU Web Faculty Rima Gerhard] (http://rimaaii.github.io/blog/) ([source](https://github.com/rimaaii/blog/)) - Miami International University of Art & Design Web Design Faculty
 * [Dalia Frazier] (http://liafrazier.github.io) ([source](http://liafrazier.github.io)) - MIU Web Design Student
-* [Graphic Designer Ricky Delgado] (http://rickydelgado.github.io/blog/) ([source](http://rickydelgado.github.io//blog/)) - Miami International University of Art & Design Web Design Student
+* [Graphic Designer Ricky Delgado] (http://rickydelgado.github.io/blog/) ([source](http://rickydelgado.github.io/blog/)) - Miami International University of Art & Design Web Design Student
 * [Ernesto del Frade] (http://ernerock.github.io) ([source](https://ernerock.github.io)) - Small blog for writing for interactive media class
 * [Priscilla Pi](http://priscillapi.github.io) ([source](https://github.com/priscillapi/priscillapi.github.io)) - Web Design Student at Miami International University of Art & Design
 * [MIU Graphic Design Student Valeria Becerra](http://valesbc.github.io/) ([source](https://github.com/valesbc/)) -Miami International University of Art & Design Student
-* [Stephan Gittens] (stephan0992.github.io ) Graphic Designer
+* [Stephan Gittens] (http://stephan0992.github.io ) Graphic Designer
 * [Carlos Cardozo] (http://carlou5.github.io/jekyll/) ([source](http://carlou5.github.io/jekyll/)) - MIU Web Design Student
 * [Julissa Roa](http://julsr.github.io) - Web Developer & Fashion Stylist - Creative Tech Blog
 * [Andrés Chacin](http://andresevix.github.io/) ([source](https://github.com/Andresevix)) - MIU Graphic Design Student
-
 * [Nestor Cabrera MIU Web Design Student](http://nestor783.github.io/) ([source](https://github.com/nestor783)) - MIU Web Design Student
-
 * [Fabiana Gautier Cuenca] (http://fagautiercuenca.github.io) ([source](https:fagautiercuenca.github.io)) - MIU Graphic Design Student
 * [Katherine Sanchez] (http://katie12.github.io/) ([source]()) - MIU Web Design Student
 * [Lana Pant](http://lanapant.github.io/)([source](https://github.com/lanapant/lanapant.github.io))- MIU
-
 * [Graphic Designer Juan Nunez Fernandez](http://peruvian0311.github.io)([source](http//peruvian0311.github.io))-Miami International University of Art & Web Design Student
-
 * [Kenny Gonzalez Web Designer]( http://kennygonzalez10.github.io/) ([source]( https://github.com/kennygonzalez10/kennygonzalez10.github.io)) – MIU Web Designer
-
 * [Anthony Santacruz](http://tonywwjd1.github.io/) ([source](9http://tonywwjd1.github.io/)) - MIU Web Designer
-
 * [Jose Ferrer] (http://joseAi.github.io) ([source](https:joseAi.github.io)) - MIU Graphic Design Student
