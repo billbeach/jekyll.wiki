@@ -786,4 +786,4 @@ Personal website using So Simple Theme.
 
 * [Anthony Santacruz](http://tonywwjd1.github.io/) ([source](9http://tonywwjd1.github.io/)) - MIU Web Designer
 
-* [Jose Ferrer] (http://joseAi.github.github.io) ([source](https:joseAi.github.io)) - MIU Graphic Design Student
+* [Jose Ferrer] (http://joseAi.github.io) ([source](https:joseAi.github.io)) - MIU Graphic Design Student
