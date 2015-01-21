@@ -778,3 +778,4 @@ Personal website using So Simple Theme.
 
 *[Lana Pant](http://lanapant.github.io/)([source](https://github.com/lanapant/lanapant.github.io))- MIU
 *[Graphic Designer Juan Nunez Fernandez](http://peruvian0311.github.io/blog/)([source](http://peruvian0311.github.io///blog/))- Miami International University of Art & Web Design Student
+* [Anthony Santacruz] (http://tonywwjd1.github.io/) ([source](http://tonywwjd1.github.io/)) - MIU Web Design Student
