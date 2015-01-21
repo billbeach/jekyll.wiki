@@ -768,7 +768,7 @@ Personal website using So Simple Theme.
 * [Graphic Designer Ricky Delgado] (http://rickydelgado.github.io/blog/) ([source](http://rickydelgado.github.io//blog/)) - Miami International University of Art & Design Web Design Student
 * [Ernesto del Frade] (http://ernerock.github.io) ([source](https://ernerock.github.io)) - Small blog for writing for interactive media class
 * [Priscilla Pi](http://priscillapi.github.io) ([source](https://github.com/priscillapi/priscillapi.github.io)) - Web Design Student at Miami International University of Art & Design
-* [MIU Graphic Design Student Valeria Becerra](http://valesbc.github.io/) ([source](https://github.com/valesbc/)) -Miami International University of Art & Design 
+* [MIU Graphic Design Student Valeria Becerra](http://valesbc.github.io/) ([source](https://github.com/valesbc/)) -Miami International University of Art & Design Student
 * [Stephan Gittens] (stephan0992.github.io ) Graphic Designer
 * [Carlos Cardozo] (http://carlou5.github.io/jekyll/) ([source](http://carlou5.github.io/jekyll/)) - MIU Web Design Student
 * [Julissa Roa](http://julsr.github.io) - Web Developer & Fashion Stylist - Creative Tech Blog
