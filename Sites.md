@@ -769,3 +769,4 @@ Personal website using So Simple Theme.
 * [Ernesto del Frade] (http://ernerock.github.io) ([source](https://ernerock.github.io)) - Small blog for writing for interactive media class
 *[MIU Graphic Design Student Valeria Becerra](http://valesbc.github.io/) ([source](https://github.com/valesbc/)) -Miami International University of Art & Design 
 * [Anthony Santacruz] (http://tonywwjd1.github.io/) ([source](http://tonywwjd1.github.io/) - MIU Web Design Student
+* [Joel Hermida] (http://jhermida.github.io) ([source](http://jhermida.github.io)) - MIU Web Design Student
