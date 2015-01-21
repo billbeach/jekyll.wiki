@@ -772,3 +772,4 @@ Personal website using So Simple Theme.
 * [Stephan Gittens] (stephan0992.github.io ) 
 * [Carlos Cardozo] (http://carlou5.github.io/jekyll/) ([source](http://carlou5.github.io/jekyll/)) - MIU Web Design Student
 * [Julissa Roa](http://julsr.github.io) - Web Developer & Fashion Stylist - Creative Tech Blog
+* [Andrés Chacin](http://andresevix.github.io/) ([source](https://github.com/Andresevix)) - MIU Graphic Design Student
