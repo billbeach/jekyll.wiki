@@ -764,4 +764,4 @@ Personal website using So Simple Theme.
 * [Simarpreet Singh] (http://simar7.github.io) ([source](https://github.com/simar7/simar7.github.io)) - Personal blog of a university engineering major.
 * [MIU Web Faculty Rima Gerhard] (http://rimaaii.github.io/blog/) ([source](https://github.com/rimaaii/blog/)) - Miami International University of Art & Design Web Design Faculty
 * [Dalia Frazier] (http://liafrazier.github.io) ([source](http://liafrazier.github.io)) - MIU Web Design Student
-* [Graphic Designer Ricky Delgado] (http://rickydelgado.github.io/blog/) ([source](http://rickydelgado.github.io//blog/)) - Miami International University of Art & Design Web Design Student
+* [Graphic Designer Ricky Delgado] (http://rickydelgado.github.io/blog/) ([source](http://rickydelgado.github.io/)) - Miami International University of Art & Design Web Design Student
