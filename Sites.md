@@ -774,3 +774,4 @@ Personal website using So Simple Theme.
 * [Julissa Roa](http://julsr.github.io) - Web Developer & Fashion Stylist - Creative Tech Blog
 * [Andrés Chacin](http://andresevix.github.io/) ([source](https://github.com/Andresevix)) - MIU Graphic Design Student
 *[MIU Web Design Student Nestor Cabrera](http://nestor783.github.io/) ([source](https://github.com/nestor783)) - MIU Web Design Student
+* [Fabiana Gautier Cuenca] (http://fagautiercuenca.github.io) ([sourse](https:fagautiercuenca.github.io)) - MIU Graphic Design Student
