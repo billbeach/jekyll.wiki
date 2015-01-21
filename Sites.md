@@ -777,7 +777,7 @@ Personal website using So Simple Theme.
 * [Nestor Cabrera MIU Web Design Student](http://nestor783.github.io/) ([source](https://github.com/nestor783)) - MIU Web Design Student
 
 * [Fabiana Gautier Cuenca] (http://fagautiercuenca.github.io) ([source](https:fagautiercuenca.github.io)) - MIU Graphic Design Student
-
+* [Katherine Sanchez] (http://katie12.github.io/jekyll/) ([source]()) - MIU Web Design Student
 * [Lana Pant](http://lanapant.github.io/)([source](https://github.com/lanapant/lanapant.github.io))- MIU
 
 * [Graphic Designer Juan Nunez Fernandez](http://peruvian0311.github.io)([source](http//peruvian0311.github.io))-Miami International University of Art & Web Design Student
