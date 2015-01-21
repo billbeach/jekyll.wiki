@@ -784,4 +784,4 @@ Personal website using So Simple Theme.
 
 * [Kenny Gonzalez Web Designer]( http://kennygonzalez10.github.io/) ([source]( https://github.com/kennygonzalez10/kennygonzalez10.github.io)) – MIU Web Designer
 
-* [Anthony Santacruz](http://tonywwjd1.github.io/) ([source]9http://tonywwjd1.github.io/)) - MIU Web Designer
+* [Anthony Santacruz](http://tonywwjd1.github.io/) ([source](9http://tonywwjd1.github.io/)) - MIU Web Designer
