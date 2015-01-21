@@ -783,3 +783,5 @@ Personal website using So Simple Theme.
 * [Graphic Designer Juan Nunez Fernandez](http://peruvian0311.github.io)([source](http//peruvian0311.github.io))-Miami International University of Art & Web Design Student
 
 * [Kenny Gonzalez Web Designer]( http://kennygonzalez10.github.io/) ([source]( https://github.com/kennygonzalez10/kennygonzalez10.github.io)) – MIU Web Designer
+
+* [Anthony Santacruz](http://tonywwjd1.github.io/) ([source]9http://tonywwjd1.github.io/)) - MIU Web Designer
