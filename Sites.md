@@ -762,3 +762,4 @@ Personal website using So Simple Theme.
 * [Mahabub I.](http://mahabubislam.me) ([source](https://github.com/prio101/tera.git)) -Blog site
 * [DRNR](http://drnr.co) ([source](https://github.com/felixdorner/felixdorner.github.io)) - portfolio and blog site
 * [Simarpreet Singh] (http://simar7.github.io) ([source](https://github.com/simar7/simar7.github.io)) - Personal blog of a university engineering major.
+* [MIU Web Faculty Rima Gerhard] (http://rimaaii.github.io/blog/) ([source](https://github.com/rimaaii/blog/)) - Miami International University of Art & Design Web Design Faculty
