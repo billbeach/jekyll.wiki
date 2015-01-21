@@ -768,4 +768,4 @@ Personal website using So Simple Theme.
 * [Graphic Designer Ricky Delgado] (http://rickydelgado.github.io/blog/) ([source](http://rickydelgado.github.io//blog/)) - Miami International University of Art & Design Web Design Student
 * [Ernesto del Frade] (http://ernerock.github.io) ([source](https://ernerock.github.io)) - Small blog for writing for interactive media class
 *[MIU Graphic Design Student Valeria Becerra](http://valesbc.github.io/) ([source](https://github.com/valesbc/)) -Miami International University of Art & Design 
-*[Andrés Chacin](http://andresevix.github.io/) ([source](https://github.com/Andresevix)) - MIU Graphic Design Student
+* [Anthony Santacruz] (http://tonywwjd1.github.io/) ([source](http://tonywwjd1.github.io/) - MIU Web Design Student
