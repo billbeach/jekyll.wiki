@@ -770,3 +770,4 @@ Personal website using So Simple Theme.
 *[MIU Graphic Design Student Valeria Becerra](http://valesbc.github.io/) ([source](https://github.com/valesbc/)) -Miami International University of Art & Design 
 * [Anthony Santacruz] (http://tonywwjd1.github.io/) ([source](http://tonywwjd1.github.io/) - MIU Web Design Student
 * [Joel Hermida] (http://jhermida.github.io) ([source](http://jhermida.github.io)) - MIU Web Design Student
+* [Andrés Chacin](http://andresevix.github.io/) ([source](https://github.com/Andresevix)) - MIU Graphic Design Student
