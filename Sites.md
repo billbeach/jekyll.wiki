@@ -564,6 +564,7 @@ Personal website using So Simple Theme.
 * [stephanmax.is](http://stephanmax.is) ([source](https://github.com/smaxtastic/stephanmax.is)) - Stephan Max' blog, portfolio and digital playground (was [smaxtraedition]( http://smaxed.com)).
 * [OMEGA Theme by hmfaysal](http://hmfaysal.github.io/hmfaysal-omega-theme/) ([source](https://github.com/hmfaysal/hmfaysal-omega-theme)) – HMFAYSAL OMEGA is a minimalist, beautiful, responsive theme for Jekyll by Engineer Hossain Mohd Faysal designed for writers who want their content to take front and center.
 * [RubensDEV Things I learned](http://rubensdev.com) ([source](https://github.com/rubensdev/rubensdev.github.io)) – A blog about a developer and his stories about programming and conclusions about life.
+*[Julissa Roa](http://julsr.github.io) - Web Developer & Fashion Stylist - Creative Tech Blog
 * [Corey Watts]( http://corwatts.com) ([source](https://github.com/CorWatts/website)) – Personal website/blog/resume
 * [Nii Adjetey Sowah]( http://nadjetey.github.io/) ([source](https://github.com/nadjetey/nadjetey.github.io)) – Personal Blog (Shotgun theme)
 * [Evgeniy Alekseev](http://arcan1s.github.io/) ([source](https://github.com/arcan1s/arcan1s.github.io/))
@@ -766,4 +767,3 @@ Personal website using So Simple Theme.
 * [Dalia Frazier] (http://liafrazier.github.io) ([source](http://liafrazier.github.io)) - MIU Web Design Student
 * [Graphic Designer Ricky Delgado] (http://rickydelgado.github.io/blog/) ([source](http://rickydelgado.github.io//blog/)) - Miami International University of Art & Design Web Design Student
 * [Ernesto del Frade] (http://ernerock.github.io) ([source](https://ernerock.github.io)) - Small blog for writing for interactive media class
-* [Priscilla Pi](http://priscillapi.github.io) ([source](https://github.com/priscillapi/priscillapi.github.io)) - Web Design Student at Miami International University of Art & Design
