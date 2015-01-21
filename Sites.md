@@ -23,6 +23,7 @@ It’s interesting to see what designs and features others have come up with. Li
 * [Uberobert](http://www.uberobert.com) ([source](https://github.com/rbirnie/uberobert.com)) – My blog, using twitter bootstrap.
 * [ChenJun(Zhu8)’s Web](http://chenjun.com) ([source](https://github.com/zhu8/zhu8.github.io)) – Zhu8’s Website, using bootstrap & Themed with minimal with Mobile vision (中文用户可参考，已优化中文使用).
 * [Crantastic Blog](http://blog.crantastic.org/) ([source](http://github.com/hadley/crantastic/tree/gh-pages))
+* [Ewerton Nascimento](http://ewertonorg.github.io/)([source](http://ewertonorg.github.io/))
 * [Tom Ward](http://tomafro.net/) ([source](http://github.com/tomafro/tomafro.net)) – Fully featured blog using a Rakefile to generate index pages (of tags, years and months), custom tags to help display posts, and capistrano to publish.
 * [koraktor](http://koraktor.github.com/) ([source](http://github.com/koraktor/koraktor.github.com))
 * [Cory Ondrejka](http://cory.github.com/) ([source](http://github.com/cory/cory.github.com/tree/master)) – My regularly updated personal blog, talks, open source projects, etc...
