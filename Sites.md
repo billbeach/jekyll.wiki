@@ -781,3 +781,4 @@ Personal website using So Simple Theme.
 * [Kenny Gonzalez Web Designer]( http://kennygonzalez10.github.io/) ([source]( https://github.com/kennygonzalez10/kennygonzalez10.github.io)) – MIU Web Designer
 * [Anthony Santacruz](http://tonywwjd1.github.io/) ([source](9http://tonywwjd1.github.io/)) - MIU Web Designer
 * [Jose Ferrer] (http://joseAi.github.io) ([source](https:joseAi.github.io)) - MIU Graphic Design Student
+* [Install Jekyll] (http://jekyll.vjinn.com/) ([source](https://github.com/vjinn/jekyll)) - Jekyll Tip!, 지킬 팁 (korean, 한글)
