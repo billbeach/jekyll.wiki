@@ -1,1 +1,0 @@
-Katie Sanchez [source](https://github.com/katie12/katie12.github.io/blob/my-page/_posts/2015-21-1-some-updates.md)Miami International University
