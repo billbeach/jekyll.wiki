@@ -780,5 +780,6 @@ Personal website using So Simple Theme.
 * [Graphic Designer Juan Nunez Fernandez](http://peruvian0311.github.io)([source](http//peruvian0311.github.io))-Miami International University of Art & Web Design Student
 * [Kenny Gonzalez Web Designer]( http://kennygonzalez10.github.io/) ([source]( https://github.com/kennygonzalez10/kennygonzalez10.github.io)) – MIU Web Designer
 * [Anthony Santacruz](http://tonywwjd1.github.io/) ([source](9http://tonywwjd1.github.io/)) - MIU Web Designer
-* [Jose Ferrer] (http://joseAi.github.io) ([source](https:joseAi.github.io)) - MIU Graphic Design Student
+* [Jose Ferrer] (http://joseAi.github.io) ([source](https://joseAi.github.io)) - MIU Graphic Design Student
 * [Install Jekyll] (http://jekyll.vjinn.com/) ([source](https://github.com/vjinn/jekyll)) - Jekyll Tip!, 지킬 팁 (korean, 한글)
+* [Xceptance] (https://www.xceptance.com/) ([source](https://github.com/Xceptance/Xceptance-Website-OpenSource)) - Company website, two languages, .htaccess-based language detection and tuning
