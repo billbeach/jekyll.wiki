@@ -54,3 +54,4 @@ It's interesting to see what designs and features others have come up with. Link
 * Type Theme - ([source](https://github.com/rohanchandra/type-theme), [demo](https://rohanchandra.github.io/type-theme/))
 * Gaya - ([source](https://github.com/gayanvirajith/gaya), [demo](http://gayan.me/gaya/))
 * Pelican like - ([source](https://github.com/ibrother/jekyll-pelican-theme), [demo](http://blog.ibrother.me/jekyll-pelican-theme/))
+* Contrast - ([source](https://github.com/niklasbuschmann/contrast), [demo](http://niklabs.cf/contrast))
