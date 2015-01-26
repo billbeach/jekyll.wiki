@@ -783,3 +783,4 @@ Personal website using So Simple Theme.
 * [Jose Ferrer] (http://joseAi.github.io) ([source](https://joseAi.github.io)) - MIU Graphic Design Student
 * [Install Jekyll] (http://jekyll.vjinn.com/) ([source](https://github.com/vjinn/jekyll)) - Jekyll Tip!, 지킬 팁 (korean, 한글)
 * [Xceptance] (https://www.xceptance.com/) ([source](https://github.com/Xceptance/Xceptance-Website-OpenSource)) - Company website, two languages, .htaccess-based language detection and tuning
+* [cindy's/ismoker's Blog](http://cindyfn.com) ([source](https://github.com/icindy/icindy.github.io)) – cindy/ismoker's blog,个人博客 (Chinese, 中文,支持英文)
