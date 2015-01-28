@@ -784,3 +784,4 @@ Personal website using So Simple Theme.
 * [Install Jekyll] (http://jekyllis.com/) ([source](https://github.com/vjinn/vjinn.github.io)) - Jekyll Tip!, 지킬 팁 (korean, 한글)
 * [Xceptance] (https://www.xceptance.com/) ([source](https://github.com/Xceptance/Xceptance-Website-OpenSource)) - Company website, two languages, .htaccess-based language detection and tuning
 * [cindy's/ismoker's Blog](http://cindyfn.com) ([source](https://github.com/icindy/icindy.github.io)) – cindy/ismoker's blog,个人博客 (Chinese, 中文,支持英文)
+*[Herodney Emile](http://hero02.github.io/) ([source](http://hero02.github.io/)) - MIU Web Designer 
