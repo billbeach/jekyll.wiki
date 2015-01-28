@@ -786,3 +786,4 @@ Personal website using So Simple Theme.
 * [cindy's/ismoker's Blog](http://cindyfn.com) ([source](https://github.com/icindy/icindy.github.io)) – cindy/ismoker's blog,个人博客 (Chinese, 中文,支持英文)
 *[Herodney Emile](http://hero02.github.io/) ([source](http://hero02.github.io/)) - MIU Web Designer 
 * [Bernardo Pacheco](http://bernardopacheco.net) ([source](https://github.com/bernardopacheco/bernardopacheco.github.io)) - Personal blog of Bernardo Pacheco
+* [Mark Tareshawty](http://marktareshawty.com) ([source](https://github.com/tarebyte/tarebyte.github.io)) - Personal blog and social media links
