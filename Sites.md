@@ -788,3 +788,4 @@ Personal website using So Simple Theme.
 *[Herodney Emile](http://hero02.github.io/) ([source](http://hero02.github.io/)) - MIU Web Designer 
 * [Bernardo Pacheco](http://bernardopacheco.net) ([source](https://github.com/bernardopacheco/bernardopacheco.github.io)) - Personal blog of Bernardo Pacheco
 * [Mark Tareshawty](http://marktareshawty.com) ([source](https://github.com/tarebyte/tarebyte.github.io)) - Personal blog and social media links
+* [Aleksandar Todorović](http://r3bl.github.io/) ([source](https://github.com/r3bl/r3bl.github.io)) Personal blog about open source, cyber security and artificial intelligence
