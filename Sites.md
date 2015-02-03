@@ -790,3 +790,4 @@ Personal website using So Simple Theme.
 * [Aleksandar Todorović](http://r3bl.github.io/) ([source](https://github.com/r3bl/r3bl.github.io)) Personal blog about open source, cyber security and artificial intelligence
 * [Almace Scaffolding](http://sparanoid.com/lab/amsf/) ([source](https://github.com/sparanoid/almace-scaffolding)) - A super-fast Jekyll framework. Supports live reloading (BrowserSync), LESS, HTML minification, inlined stylesheets and more.
 * [牧童恩戴米恩](http://ssdr.github.io) ([source](http://github.com/ssdr/ssdr.github.io))
+* [داده‌های گم‌شده](http://mahmoudmy.github.io) ([source](http://github.com/mahmoudmy/mahmoudmy.github.io)) - وبلاگ فارسی با موضوع آمار و R و چیزهای دیگر
