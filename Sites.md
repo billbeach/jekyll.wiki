@@ -791,3 +791,4 @@ Personal website using So Simple Theme.
 * [Almace Scaffolding](http://sparanoid.com/lab/amsf/) ([source](https://github.com/sparanoid/almace-scaffolding)) - A super-fast Jekyll framework. Supports live reloading (BrowserSync), LESS, HTML minification, inlined stylesheets and more.
 * [牧童恩戴米恩](http://ssdr.github.io) ([source](http://github.com/ssdr/ssdr.github.io))
 * [داده‌های گم‌شده](http://mahmoudmy.github.io) ([source](http://github.com/mahmoudmy/mahmoudmy.github.io)) - وبلاگ فارسی با موضوع آمار و آر و چیزهای دیگر
+* [datos.gob.mx](http://datos.gob.mx/) ([source](https://github.com/mxabierto/dgm)) - Mexico's Open Data Portal
