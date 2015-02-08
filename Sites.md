@@ -792,3 +792,4 @@ Personal website using So Simple Theme.
 * [牧童恩戴米恩](http://ssdr.github.io) ([source](http://github.com/ssdr/ssdr.github.io))
 * [داده‌های گم‌شده](http://mahmoudmy.github.io) ([source](http://github.com/mahmoudmy/mahmoudmy.github.io)) - وبلاگ فارسی با موضوع آمار و آر و چیزهای دیگر
 * [datos.gob.mx](http://datos.gob.mx/) ([source](https://github.com/mxabierto/dgm)) - Mexico's Open Data Portal
+* [Milan Aryal](http://milanaryal.com/) ([source](//github.com/MilanAryal/milanaryal.github.io)) - Livin' on the edge of web standards.
