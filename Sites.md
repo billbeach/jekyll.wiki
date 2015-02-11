@@ -794,3 +794,4 @@ Personal website using So Simple Theme.
 * [datos.gob.mx](http://datos.gob.mx/) ([source](https://github.com/mxabierto/dgm)) - Mexico's Open Data Portal
 * [Milan Aryal](http://milanaryal.com/) ([source](//github.com/MilanAryal/milanaryal.github.io)) - Livin' on the edge of web standards.
 * [Julian Villella](http://jvillella.com) ([source](https://github.com/JVillella/jvillella.github.io)) - iOS and Android Software Developer Portfolio
+* [Raghu Nayyar](http://raghunayyar.com) ([source](https://github.com/beingminimal/beingminimal.github.io)) - User Interface designer and developer portfolio
