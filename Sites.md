@@ -795,3 +795,4 @@ Personal website using So Simple Theme.
 * [Milan Aryal](http://milanaryal.com/) ([source](//github.com/MilanAryal/milanaryal.github.io)) - Livin' on the edge of web standards.
 * [Julian Villella](http://jvillella.com) ([source](https://github.com/JVillella/jvillella.github.io)) - iOS and Android Software Developer Portfolio
 * [Raghu Nayyar](http://raghunayyar.com) ([source](https://github.com/beingminimal/beingminimal.github.io)) - User Interface designer and developer portfolio
+* [Kevin Law](http://kevinlaw.info) ([source](https://github.com/thatarchguy/KevinLawDotInfo)) - Personal site and blog about security research and open source.
