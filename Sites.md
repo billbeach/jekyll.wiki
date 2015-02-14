@@ -797,3 +797,4 @@ Personal website using So Simple Theme.
 * [Raghu Nayyar](http://raghunayyar.com) ([source](https://github.com/beingminimal/beingminimal.github.io)) - User Interface designer and developer portfolio
 * [Kevin Law](http://kevinlaw.info) ([source](https://github.com/thatarchguy/KevinLawDotInfo)) - Personal site and blog about security research and open source.
 * [wahnsite.org](https://www.wahnsite.org/) ([source](https://github.com/wahn/wahnsite_org)) - Photos taken by Jan Douglas Bert Walter while traveling (or working abroad).
+* [Joway.W](http://joway.wang) ([source](https://github.com/Joway/joway.github.io)) - Chinese blog about computer and literature .
