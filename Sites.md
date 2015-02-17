@@ -798,3 +798,4 @@ Personal website using So Simple Theme.
 * [Kevin Law](http://kevinlaw.info) ([source](https://github.com/thatarchguy/KevinLawDotInfo)) - Personal site and blog about security research and open source.
 * [wahnsite.org](https://www.wahnsite.org/) ([source](https://github.com/wahn/wahnsite_org)) - Photos taken by Jan Douglas Bert Walter while traveling (or working abroad).
 * [Joway.W](http://joway.wang) ([source](https://github.com/Joway/joway.github.io)) - Chinese blog about computer and literature . 个人博客，中文.
+* [Subasish Das](http://subasish.github.io) ([source](https://github.com/subasish/subasish.github.io)) - Blog on traffic safety, and data science.
