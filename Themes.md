@@ -57,3 +57,4 @@ It's interesting to see what designs and features others have come up with. Link
 * Contrast - ([source](https://github.com/niklasbuschmann/contrast), [demo](http://niklabs.cf/contrast))
 * Jekyll Bootstrap 3.x Theme (uses Bootstrap Sass/SCSS sources) - ([source](https://github.com/feedreader/jekyll-bootstrap-theme), [demo](http://feedreader.github.io/jekyll-bootstrap-theme/))
 * Clean Blog - ([source](https://github.com/IronSummitMedia/startbootstrap-clean-blog-jekyll), [demo](http://ironsummitmedia.github.io/startbootstrap-clean-blog-jekyll/))
+* Long Haul - ([source](https://github.com/brianmaierjr/long-haul), [demo](http://brianmaierjr.com/long-haul/))
