@@ -800,3 +800,5 @@ Personal website using So Simple Theme.
 * [Joway.W](http://joway.wang) ([source](https://github.com/Joway/joway.github.io)) - Chinese blog about computer and literature . 个人博客，中文.
 * [Subasish Das](http://subasish.github.io) ([source](https://github.com/subasish/subasish.github.io)) - Blog on traffic safety, and data science.
 * [oonlab](http://oonlab.com) ([source](https://github.com/ariestiyansyah/naringu)) - Lab of ariestiyansyah
+* [adamWadeHarris.com](http://www.adamwadeharris.com) ([source](https://github.com/aharris88/aharris88.github.io))- Developer blog
+* [Lifestone Church](http://www.lifestonechurch.net) ([source](https://github.com/Mountainview-WebDesign/lifestonechurch/tree/gh-pages))- Church website
