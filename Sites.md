@@ -804,3 +804,4 @@ Personal website using So Simple Theme.
 * [Lifestone Church](http://www.lifestonechurch.net) ([source](https://github.com/Mountainview-WebDesign/lifestonechurch/tree/gh-pages))- Church website
 * [Check my Website](https://checkmy.ws) - Monitoring websites service
 * [ Wooster](https://wooster.checkmy.ws) - French blog about websites monitoring, availability and performance
+* [Panela de Pau](http://paneladepau.com.br) ([source](https://github.com/PaneladePau/paneladepau-jekyll-blog)) - Brazilian food blog
