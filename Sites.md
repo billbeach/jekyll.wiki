@@ -802,3 +802,5 @@ Personal website using So Simple Theme.
 * [oonlab](http://oonlab.com) ([source](https://github.com/ariestiyansyah/naringu)) - Lab of ariestiyansyah
 * [adamWadeHarris.com](http://www.adamwadeharris.com) ([source](https://github.com/aharris88/aharris88.github.io))- Developer blog
 * [Lifestone Church](http://www.lifestonechurch.net) ([source](https://github.com/Mountainview-WebDesign/lifestonechurch/tree/gh-pages))- Church website
+* [Check my Website](https://checkmy.ws) - Monitoring websites service
+* [ Wooster](https://wooster.checkmy.ws) - French blog about websites monitoring, availability and performance
