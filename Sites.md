@@ -806,3 +806,4 @@ Personal website using So Simple Theme.
 * [ Wooster](https://wooster.checkmy.ws) - French blog about websites monitoring, availability and performance
 * [Panela de Pau](http://paneladepau.com.br) ([source](https://github.com/PaneladePau/paneladepau-jekyll-blog)) - Brazilian food blog
 * [Running Code](http://www.runningcode.net) ([source](https://github.com/mmertsock/mmertsock.github.io)) - Blog about programming and running
+* [Yous](http://yous.be) ([source](https://github.com/yous/yous.github.io))
