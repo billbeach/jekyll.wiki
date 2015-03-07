@@ -809,3 +809,4 @@ Personal website using So Simple Theme.
 * [Yous](http://yous.be) ([source](https://github.com/yous/yous.github.io))
 * [Elizar Pepino](http://elizarpepino.com) ([source](https://github.com/elizarpepino/elizarpepino.github.io)) - Dev and Design Blog.
 * [Blank Waves](http://www.blankwaves.com) ([source](https://github.com/tonyynot/tonyynot.github.io)) - A curated blog with resources, articles and opinions by Anthony Ramella
+* [Danyal Zia](http://danyalzia.com) ([source](https://github.com/danyalzia/danyalzia.github.io)) - Danyal Zia's thoughts on software development, personal development, blogging and entrepreneurship.
