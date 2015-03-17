@@ -735,7 +735,7 @@ Personal website using So Simple Theme.
 * [Tobias Abarbanell](http://abarbanell.github.io/) ([source](https://github.com/abarbanell/abarbanell.github.io)) - Blog about Software development with a custom [theme](https://github.com/abarbanell/theme-tobias) using SASS
 * [macaroon.london by Louise Swift](http://macaroon.london) - our company site with a work-in-progress project proposal + project reporting system for our clients using [Firebase](https://www.firebase.com/) ([source](https://github.com/louiseswift/macaroon.io))
 * [Măng cụt - Thiền và công việc lập trình](http://www.mangcut.vn/) ([source](https://github.com/thith/thith.github.io)) - Góc nhìn của Trương Hồng Thi về công nghệ và con người (Vietnamese, some posts in English)
-* [Kishor.Bhat](http://kbhat95.github.io/) ([source](https://github.com/kbhat95/kbhat95.github.io)) - Personal blog about my coding adventures, uses [Poole](https://github.com/poole/poole).
+* [Kishor.Bhat](http://kbhat95.github.io/) ([source](https://github.com/kbhat95/kbhat95.github.io)) - Personal blog about my coding adventures. Uses [Minimal Mistakes](http://mmistakes.github.io/minimal-mistakes/).
 * [Minhaj](http://minhaj.io)([Source](https://github.com/minhajkk/blog)) Developer's Diary.
 * [Pratibha Dutta](http://pratibhadutta.us/) ([source](http://github.com/ishankapoor/pratibhadutta))
 * [Monika Ratan](http://monikaratan.in/) ([source](https://github.com/monikaratan/monikaratan.github.io)) -  Portfolio page of Monika Ratan - Graphic Designer, Game Developer, Blogger.
