@@ -715,7 +715,7 @@ Personal website using So Simple Theme.
 * [leoditommaso.io](http://leoditommaso.io) ([source](https://github.com/leoditommaso/leoditommaso.io)) - Leandro Di Tommaso's personal website about technology, servers, networking, development and other stuff.
 * [blog.kissdata.com](http://blog.kissdata.com/) ([source](https://github.com/vincentzhwg/vincentzhwg.github.io)) - kissdata, based on bootstrap.
 * [Bradonomics](http://bradonomics.com/) ([source](https://github.com/bradonomics/bradonomics.github.io)) - Brad West's personal blog.
-* [luolinjia](http://ideex.name) ([source](https://github.com/luolinjia/luolinjia.github.com)) - Karl luo's personal site.
+* [luolinjia](http://luolinjia.com) ([source](https://github.com/luolinjia/luolinjia.github.com)) - Karl luo's personal site.
 * [▦ 一隅](http://happlex.github.io/) ([source](https://github.com/happlex/happlex.github.io)) – (Chinese, 中文)
 * [Alper Unal](http://www.alperunal.com) ([source](https://github.com/jspduke/scribble)) - Alper Unal's personal site.
 * [BankSimple](http://www.simple.com) ([source](https://www.simple.com/blog/behind-the-scenes-of-our-site-refresh)) - late 2010 revision of Simple's website.
