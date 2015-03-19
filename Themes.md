@@ -1,7 +1,6 @@
 It's interesting to see what designs and features others have come up with. Link to Jekyll Themes.
 
 *New themes go at the end.*
-* drk-log - ([source](https://github.com/anandubajith/drk-log), [demo](http://anandu.net/drk-log/))
 * Pixyll - ([source](https://github.com/johnotander/pixyll), [demo](http://pixyll.com/))
 * Jekyll Metro - ([source](https://github.com/olakara/JekyllMetro), [demo](http://blog-olakara.rhcloud.com/))
 * Midnight - ([source](https://github.com/mattgraham/Midnight), [demo](http://madebygraham.com/midnight/))
