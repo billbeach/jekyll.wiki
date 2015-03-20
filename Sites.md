@@ -811,3 +811,4 @@ Personal website using So Simple Theme.
 * [Blank Waves](http://www.blankwaves.com) ([source](https://github.com/tonyynot/tonyynot.github.io)) - A curated blog with resources, articles and opinions by Anthony Ramella
 * [Danyal Zia](http://danyalzia.com) ([source](https://github.com/danyalzia/danyalzia.github.io)) - Danyal Zia's thoughts on software development, personal development, blogging and entrepreneurship.
 * [Hybrid SyntaX](http://hybridsyntax.com) ([source](https://github.com/Hybrid-SyntaX/hybrid-syntax.github.io)) - Abbas Allahyari's blog on programming (English, فارسی)
+* [Fernando Miguel Hahne](http://fernandomhahne.github.io/) ([source](https://github.com/fernandomhahne/fernandomhahne.github.io)) - My personal blog
