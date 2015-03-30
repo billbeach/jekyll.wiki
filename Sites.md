@@ -815,3 +815,5 @@ Personal website using So Simple Theme.
 * [clburlison.com](https://clburlison.com/) ([source](https://github.com/clburlison/clburlison.github.io)) - Personal blog
 * [Argo Liivanurm](http://arghh.github.io/) ([source](https://github.com/Arghh/arghh.github.io)) - Personal Blog
 * [18f.gsa.gov](https://18f.gsa.gov) - US Government agency website
+* [Bookfellas](http://bookfellas.org) - A service allowing you to build a local network of people who like reading – in order to get to know each other and lend/borrow books.
+* [Czytelnicy w okolicy](http://czytelnicywokolicy.pl) - Polish version of [Bookfellas.org](http://bookfellas.org)
