@@ -58,4 +58,4 @@ It's interesting to see what designs and features others have come up with. Link
 * Clean Blog - ([source](https://github.com/IronSummitMedia/startbootstrap-clean-blog-jekyll), [demo](http://ironsummitmedia.github.io/startbootstrap-clean-blog-jekyll/))
 * Long Haul - ([source](https://github.com/brianmaierjr/long-haul), [demo](http://brianmaierjr.com/long-haul/))
 * Naringu - ([source](https://github.com/ariestiyansyah/naringu), [demo](http://naringu.oonlab.com))
-* The Code Folio - ([source][https://github.com/tokkonopapa/jekyll-experiment], [demo](http://tokkonopapa.bitbucket.org/))
+* The Code Folio - ([source](https://github.com/tokkonopapa/jekyll-experiment), [demo](http://tokkonopapa.bitbucket.org/))
