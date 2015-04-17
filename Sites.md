@@ -820,3 +820,4 @@ Personal website using So Simple Theme.
 * [onesize.labs64.com](http://onesize.labs64.com) ([source](https://github.com/Labs64/onesize)) - Clothing Size Charts & Measurement Guide
 * [aktech's Blog](http://blog.iamit.in) ([source](https://github.com/aktech/aktech.github.io)) - Programmer | Open Source Developer | Learner
 * [Carlos Malavé Blog](http://hellfish2.github.io) ([source](https://github.com/hellfish2/hellfish2.github.io)) - Web + UX/UI + Frontend + Android Developer
+* [Greg Blake](http://www.gregblake.net/) ([source](https://github.com/gregblake/gregblake.github.io)) – My personal website about ruby on rails and other web development topics.
