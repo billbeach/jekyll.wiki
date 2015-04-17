@@ -821,4 +821,4 @@ Personal website using So Simple Theme.
 * [aktech's Blog](http://blog.iamit.in) ([source](https://github.com/aktech/aktech.github.io)) - Programmer | Open Source Developer | Learner
 * [Carlos Malavé Blog](http://hellfish2.github.io) ([source](https://github.com/hellfish2/hellfish2.github.io)) - Web + UX/UI + Frontend + Android Developer
 * [Greg Blake](http://www.gregblake.net/) ([source](https://github.com/gregblake/gregblake.github.io)) – My personal website about ruby on rails and other web development topics.
-* [Areidz.me](areidz.github.io) ([source](https://github.com/Areidz/areidz.github.io)) – My tech and hacking blog using [Clean Blog](http://startbootstrap.com/template-overviews/clean-blog/) template.
+* [Areidz.me](http://areidz.github.io) ([source](https://github.com/Areidz/areidz.github.io)) – My tech and hacking blog using [Clean Blog](http://startbootstrap.com/template-overviews/clean-blog/) template.
