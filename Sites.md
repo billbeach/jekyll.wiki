@@ -824,4 +824,5 @@ Personal website using So Simple Theme.
 * [Areidz.me](http://areidz.github.io) ([source](https://github.com/Areidz/areidz.github.io)) – My tech and hacking blog using [Clean Blog](http://startbootstrap.com/template-overviews/clean-blog/) template.
 * [littlecheesecake.me](http://littlecheesecake.me)([source](https://github.com/yulu/yulu.github.io)) - My personal blog - Android, Image and More
 * [Yi-Xin Liu](http://ngpy.org)([source](https://github.com/liuyxpp/liuyxpp.github.io)) - My personal homepage, blog, and academic profile.
-* [Oslo Sessions](http://oslosessions.com/)([source](https://github.com/oslosessions/oslosessions.github.io)) - Professional live music recordings for Norway's finest bands and artists
+* [Oslo Sessions](http://oslosessions.com/)([source](https://github.com/oslosessions/oslosessions.github.io)) - Professional live music recordings for Norway's finest bands and artists.
+* [Skyost's Blog](http://blog.skyost.eu)([source](https://github.com/Skyost/skyost.github.io)) - A developer's blog.
