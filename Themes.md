@@ -59,3 +59,4 @@ It's interesting to see what designs and features others have come up with. Link
 * Long Haul - ([source](https://github.com/brianmaierjr/long-haul), [demo](http://brianmaierjr.com/long-haul/))
 * Naringu - ([source](https://github.com/ariestiyansyah/naringu), [demo](http://naringu.oonlab.com))
 * The Code Folio - ([source](https://github.com/tokkonopapa/jekyll-experiment), [demo](http://tokkonopapa.bitbucket.org/))
+* Carte Noire - ([source](https://github.com/jacobtomlinson/carte-noire), [demo](http://carte-noire.jacobtomlinson.co.uk/))
