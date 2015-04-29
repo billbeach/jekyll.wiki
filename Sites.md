@@ -827,3 +827,4 @@ Personal website using So Simple Theme.
 * [Oslo Sessions](http://oslosessions.com/)([source](https://github.com/oslosessions/oslosessions.github.io)) - Professional live music recordings for Norway's finest bands and artists.
 * [Skyost's Blog](http://blog.skyost.eu)([source](https://github.com/Skyost/skyost.github.io)) - A developer's blog.
 * [Growing with the Web](http://www.growingwiththeweb.com/) ([source](https://github.com/Tyriar/tyriar.github.io)) - Developer's personal site
+* [Robert Keizer](http://robert.keizer.ca/) ([source](https://github.com/robertkeizer/robert.keizer.ca)) - Personal Site.
