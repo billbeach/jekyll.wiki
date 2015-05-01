@@ -828,4 +828,3 @@ Personal website using So Simple Theme.
 * [Skyost's Blog](http://blog.skyost.eu)([source](https://github.com/Skyost/skyost.github.io)) - A developer's blog.
 * [Growing with the Web](http://www.growingwiththeweb.com/) ([source](https://github.com/Tyriar/tyriar.github.io)) - Developer's personal site
 * [Robert Keizer](http://robert.keizer.ca/) ([source](https://github.com/robertkeizer/robert.keizer.ca)) - Personal Site.
-*[TenForward](http://blog.bauri.ga/) ([source](https://github.com/baurigae/baurigae.github.io)) - A blog-shaped effort of a non-tech user to learn Git, static websites, and a whole lot more
