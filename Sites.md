@@ -829,4 +829,4 @@ Personal website using So Simple Theme.
 * [Growing with the Web](http://www.growingwiththeweb.com/) ([source](https://github.com/Tyriar/tyriar.github.io)) - Developer's personal site
 * [Robert Keizer](http://robert.keizer.ca/) ([source](https://github.com/robertkeizer/robert.keizer.ca)) - Personal Site.
 + [s2t2.info](https://s2t2.info/) ([source](https://github.com/s2t2/s2t2.github.io/))
-* [Robert Brame](http://rbrame.github.io) ([source](https://github.com/rbrame/rbrame.github.io))
+* [Robert Brame](http://rbrame.github.io) ([source](https://github.com/rbrame/rbrame.github.io)) - my website
