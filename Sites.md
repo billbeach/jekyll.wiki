@@ -832,4 +832,4 @@ Personal website using So Simple Theme.
 * [Robert Brame](http://rbrame.github.io) ([source](https://github.com/rbrame/rbrame.github.io)) - my website
 * [Timble](http://www.timble.net) ([source](https://github.com/timble/www.timble.net)) - Agency website + blog
 * [Nooku](http://www.nooku.org) ([source](https://github.com/nooku/www.nooku.org)) - Open Source PHP Framework website + blog
-* [Open Police](http://www.openpolice.be) ([source](https://github.com/belgianpolice/www.openpolice.be)) - Webiste + Blog about developing and iterating the Belgian Police Web Platform
+* [Open Police](http://www.openpolice.be) ([source](https://github.com/belgianpolice/www.openpolice.be)) - Website + blog about developing and iterating the Belgian Police Web Platform
