@@ -833,3 +833,4 @@ Personal website using So Simple Theme.
 * [Timble](http://www.timble.net) ([source](https://github.com/timble/www.timble.net)) - Agency website + blog
 * [Nooku](http://www.nooku.org) ([source](https://github.com/nooku/www.nooku.org)) - Open Source PHP Framework website + blog
 * [Open Police](http://www.openpolice.be) ([source](https://github.com/belgianpolice/www.openpolice.be)) - Website + blog about developing and iterating the Belgian Police Web Platform
+* [Bodhinyana Group](http://www.bodhinyanagroup.org.uk) ([source](https://github.com/bodhinyana-group/bodhinyana-group.github.io)) - A Buddhist meditation group meeting at Amaravati Buddhist Monastery near Hemel Hempstead, UK
