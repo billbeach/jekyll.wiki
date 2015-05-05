@@ -82,7 +82,7 @@ It’s interesting to see what designs and features others have come up with. Li
 * [Coding in the Rain](http://ascarter.net/) ([source](http://github.com/ascarter/ascarter.github.com/)) – personal blog of @ascarter.
 * [Al3xandr3](http://al3xandr3.github.com/) ([source](http://github.com/al3xandr3/al3xandr3.github.com))
 * [Seattle Xcoders](http://seattlexcoders.org/) ([source](http://github.com/xcoders/xcoders.github.com)) – Seattle Xcoders Mac developer group web site.
-* [Utilise.ca](http://utilise.ca/) ([source](http://github.com/remiprev/utilise.ca)) – A french-canadian version of [_The Setup_](http://usesthis.com/.
+* [Utilise.ca](http://utilise.ca/) ([source](http://github.com/remiprev/utilise.ca)) – A french-canadian version of [_The Setup_](http://usesthis.com/).
 * [Dan Loewenherz](http://dlo.github.com/) ([source](http://github.com/dlo/dlo.github.com)) – Personal blog of @dwlz, influenced by [mojombo.github.com](http://mojombo.github.com/).
 * [Tony Landis](http://tonylandis.com/) ([source](http://github.com/tony-landis/tony-landis.github.com)) – Personal blog of @tony_landis based on [mojombo.github.com](http://mojombo.github.com/) for now.
 * [Michael Monteleone](http://michaelmonteleone.net/) ([source](http://github.com/mmonteleone/michaelmonteleone.net)) – Personal site of Michael Monteleone, standing on all kinds of shoulders of jekyll giants.
