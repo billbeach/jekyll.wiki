@@ -841,3 +841,4 @@ Personal website using So Simple Theme.
 * [RTXI](http://rtxi.org) ([source](https://github.com/rtxi/rtxi.github.io)) - Website for RTXI, an open-source system for hard real-time, closed-loop control applications for electrophysiology. 
 * [Społeczna Gra Zespołowa](http://spolecznagrazespolowa.pl) ([source](https://github.com/kooperatywa/spoleczna-gra-zespolowa)) - A website for a sociology/economy conference.
 * [studiorgb.uk](http://studiorgb.uk/) ([source](https://github.com/studiorgb/studiorgb.github.io)) - Personal blog of polish front-end developer
+* [history.newtheatre.org.uk](http://history.newtheatre.org.uk/) ([source](https://github.com/newtheatre/history-project/)) - Historical archive project for Nottingham's student theatre, heavy use of collections.
