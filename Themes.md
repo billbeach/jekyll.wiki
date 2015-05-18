@@ -60,3 +60,4 @@ It's interesting to see what designs and features others have come up with. Link
 * Naringu - ([source](https://github.com/ariestiyansyah/naringu), [demo](http://naringu.oonlab.com))
 * The Code Folio - ([source](https://github.com/tokkonopapa/jekyll-experiment), [demo](http://tokkonopapa.bitbucket.org/))
 * Carte Noire - ([source](https://github.com/jacobtomlinson/carte-noire), [demo](http://carte-noire.jacobtomlinson.co.uk/))
+* Viva - ([source](https://github.com/syaning/vida), [demo](http://syaningv.com/vida/))
