@@ -211,7 +211,6 @@ iPhone, Android devices and laptop.
 * [Dmytro Yashkir](http://dyashkir.com) ([source](https://github.com/dyashkir/dyashkir.github.com)) – Personal blog on programming and other topics.
 * [Court Ewing](http://epixa.com/) ([source](https://github.com/epixa/epixa.com-source)) – Personal blog.
 * [Useful Paradigm](http://usefulparadigm.com/) ([source](https://github.com/usefulparadigm/usefulparadigm.github.com)) – Web 2.0 based SW service & solutions (Korea).
-* [Adolfo Villafiorita](http://www.ict4g.net/adolfo) ([source](https://bitbucket.org/adolfov/newhome/)) – Personal homepage, based on Twitter Bootstrap, (a bit of) jQuery, and some Liquid programming to find posts with a given tag and generate a bibliography.
 * [Jekyll Bootstrap](https://github.com/nhoss2/jekyll-bootstrap) ([source](https://github.com/nhoss2/jekyll-bootstrap)) – A super simple theme to get started with jekyll. Made with twitter bootstrap.
 * [Ali Raza’s personal Blog](http://www.aliirz.com/) ([source](https://github.com/aliirz/aliirz.com))
 * [Recology](http://schamberlain.github.com/) ([source](https://github.com/SChamberlain/schamberlain.github.com)) A blog about using the R language in science.
