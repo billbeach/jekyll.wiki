@@ -305,7 +305,7 @@ iPhone, Android devices and laptop.
 * [Madhur@Web:~# :(){ :|: & };](http://madhur.github.com/) ([source](https://github.com/madhur/madhur.github.com)) – Personal / technology / coding blog by Madhur.
 * [Trường TX](http://tommytxtruong.github.com/) ([source](https://github.com/tommytxtruong/tommytxtruong.github.com)) – Personal blog
 * [Ronan Berder](http://teddy.fr/) ([source](http://github.com/hunvreus/hunvreus.github.com))
-* [Salvatore Gentile](http://gnt.uni.me/) ([source](https://github.com/SalvoGentile/salvogentile.github.io)) – Personal blog
+* [Salvatore Gentile](http://salgnt.github.io) ([source](https://github.com/SalGnt/salgnt.github.io)) – Personal blog.
 * [WeedyGarden](http://weedygarden.net/) ([source](https://github.com/erunyon/erunyon.github.com)) – Blogging about web development by Erik Runyon
 * [Blind Alley Graffiti](http://darylyeo.com) ([source](https://github.com/jianxioy/jianxioy.github.com)) – Daryl Yeo’s personal blog
 * [Fanfare Fantastique](http://fanfarefantastique.com/) ([source](https://github.com/ricardmo/ricardmo.github.com)) – Marc-Olivier Ricard’s personal blog
