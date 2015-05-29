@@ -845,3 +845,4 @@ Personal website using So Simple Theme.
 * [B3Lab](http://b3lab.it/blog) ([source](https://github.com/Juleship/B3Lab-Blog)) - A blog about digital products and design. Powered by Jekyll.
 * [Abhishek Dey Das](http://abhis.ws/) ([source](https://github.com/adeydas/adeydas.github.io)) - Personal blog on technology and algorithm design. Powered by Jekyll.
 * [Camille Diez](http://diezcami.github.io/blog) ([source](http://github.com/diezcami/blog)) - Personal tech blog on Software Development, General Programming and *nix
+* [Edward Zhu](http://edwardzhu.me/) ([source](http://github.com/zhued/zhued.github.io)) - Edward Zhu's personal site and blog
