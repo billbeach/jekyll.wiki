@@ -21,7 +21,6 @@ It's interesting to see what designs and features others have come up with. Link
 * Incorporated - ([source](http://incorporated.sendtoinc.com/), [demo](http://incorporated.sendtoinc.com/))
 * Wangana - ([source](https://github.com/nadjetey/wangana), [demo](http://nadjetey.github.io/))
 * brume - ([source](https://github.com/aigarsdz/brume), [demo](http://dzerviniks.com/))
-* Hikari - ([source](https://github.com/m3xm/hikari-for-Jekyll), [demo](http://m3xm.github.io/hikari-for-Jekyll/))
 * Thinny - ([source](https://github.com/camporez/Thinny), [demo](http://camporez.com/))
 * Solo (Single Page Only) - ([source](http://chibicode.github.io/solo/))
 * hushaw - ([source](https://github.com/hushaw/hushaw.github.com))
