@@ -221,7 +221,7 @@ iPhone, Android devices and laptop.
 * [Jiang Le](http://jiangle.name/) ([source](https://github.com/naokij/naokij.github.com)) – Personal blog (Chinese，中文).
 * [Vladislav Bykov (vladislavbyk)](http://vladislavbyk.github.com/) ([source](http://github.com/vladislavbyk/vladislavbyk.github.com)) – Personal Blog (Russian).
 * [Sahat.me (Sahat Yalkabov)](http://sahat.me/) ([source](http://sahat.me)) – Personal Site and Blog.
-* [elf+js](http://elfjs.com/) ([source](http://github.com/elfjs/elfjs.github.com)) – [elf+js](http://github.com/elfjs/) JavaScript库项目主页，博客 (Chinese, 中文)
+* [elf+js](http://elf.js.org/) ([source](http://github.com/elfjs/elfjs.github.com)) – [elf+js](http://github.com/elfjs/) JavaScript库项目主页，博客 (Chinese, 中文)
 * [TJ VanToll](http://tjvantoll.com/) ([source](http://github.com/tjvantoll/tjvantoll.github.com)) – Personal Site and Blog.
 * [NoFeed ~ No Music for the Masses](http://nofeed.org/) ([source](https://github.com/ngw/ngw.github.com)) – Personal Blog hosted on Github.
 * [Matthew Scharley](http://matt.scharley.me/) ([source](http://github.com/mscharley/mscharley.github.com)) – Personal blog of a web developer hosted as GitHub.
