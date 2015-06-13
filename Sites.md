@@ -785,7 +785,7 @@ Personal website using So Simple Theme.
 * [Herodney Emile](http://hero02.github.io/) ([source](http://hero02.github.io/)) - MIU Web Designer 
 * [Bernardo Pacheco](http://bernardopacheco.net) ([source](https://github.com/bernardopacheco/bernardopacheco.github.io)) - Personal blog of Bernardo Pacheco
 * [Mark Tareshawty](http://marktareshawty.com) ([source](https://github.com/tarebyte/tarebyte.github.io)) - Personal blog and social media links
-* [Aleksandar Todorović](http://r3bl.github.io/) ([source](https://github.com/r3bl/r3bl.github.io)) Personal blog about open source, cyber security and artificial intelligence
+* [Aleksandar Todorović](http://r3bl.github.io/) ([source](https://github.com/r3bl/r3bl.github.io)) - Personal blog about open source, cyber security and artificial intelligence
 * [Almace Scaffolding](http://sparanoid.com/lab/amsf/) ([source](https://github.com/sparanoid/almace-scaffolding)) - A super-fast Jekyll framework. Supports live reloading (BrowserSync), LESS, HTML minification, inlined stylesheets and more.
 * [牧童恩戴米恩](http://ssdr.github.io) ([source](http://github.com/ssdr/ssdr.github.io))
 * [داده‌های گم‌شده](http://mahmoudmy.github.io) ([source](http://github.com/mahmoudmy/mahmoudmy.github.io)) - وبلاگ فارسی با موضوع آمار و آر و چیزهای دیگر
@@ -850,4 +850,3 @@ Personal website using So Simple Theme.
 * [Walutisme](http://walutisme.com) ([source](https://github.com/walutisme/walutisme.github.io)) - Just a simple personal blog
 * [Nick Clarkson](http://clarkson.io)([source](https://github.com/netotaku/netotaku.github.io)) - UK Based Technical Director, CV and Blog
 * [MasterR.org](http://masterr.org)([source](https://github.com/gmlang/masterr)) - A community where you can receive high quality training materials on data science and the R programming language for FREE.
-* [Aleksandar Todorović - Personal Blog](https://r3bl.github.io)([source](https://github.com/r3bl/r3bl.github.io)) - I'm a hacker who loves to share his stories with the world. This is my blog.
