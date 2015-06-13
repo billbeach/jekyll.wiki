@@ -850,3 +850,4 @@ Personal website using So Simple Theme.
 * [Walutisme](http://walutisme.com) ([source](https://github.com/walutisme/walutisme.github.io)) - Just a simple personal blog
 * [Nick Clarkson](http://clarkson.io)([source](https://github.com/netotaku/netotaku.github.io)) - UK Based Technical Director, CV and Blog
 * [MasterR.org](http://masterr.org)([source](https://github.com/gmlang/masterr)) - A community where you can receive high quality training materials on data science and the R programming language for FREE.
+* [Aleksandar Todorović - Personal Blog](https://r3bl.github.io)([source](https://github.com/r3bl/r3bl.github.io)) - I'm a hacker who loves to share his stories with the world. This is my blog.
