@@ -851,3 +851,4 @@ Personal website using So Simple Theme.
 * [Nick Clarkson](http://clarkson.io)([source](https://github.com/netotaku/netotaku.github.io)) - UK Based Technical Director, CV and Blog
 * [MasterR.org](http://masterr.org)([source](https://github.com/gmlang/masterr)) - A community where you can receive high quality training materials on data science and the R programming language for FREE.
 * [f6k](http://f6k.github.io) ([source](https://github.com/f6k/f6k.github.io)) - Personal blog in french on topics related to my studies and own interests.
+* [Agis Anastasopoulos](http://agis.io) ([source](https://github.com/agis-/agis.io)) - Personal blog, mostly about computers.
