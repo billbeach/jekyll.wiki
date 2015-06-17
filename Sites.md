@@ -854,4 +854,4 @@ Personal website using So Simple Theme.
 * [Agis Anastasopoulos](http://agis.io) ([source](https://github.com/agis-/agis.io)) - Personal blog, mostly about computers.
 * [Bogdan Rădulescu](http://bogdan.nimblex.net/) ([source](https://github.com/bogdanr/bogdanr.github.io))
 * [code.dblock.org](http://code.dblock.org/) and [art.dblock.org](http://art.dblock.org/) - Art + Science
-* [Dong Liang](http://ddbullfrog.com/) and ([Source(https://github.com/ddbullfrog/iCard-Resume)) - Personal Resume
+* [Dong Liang](http://ddbullfrog.com/) and ([Source](https://github.com/ddbullfrog/iCard-Resume)) - Personal Resume
