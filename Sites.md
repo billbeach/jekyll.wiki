@@ -858,4 +858,4 @@ Personal website using So Simple Theme.
 * [HyG](http://gaohaoyang.github.io/)([source](https://github.com/Gaohaoyang/gaohaoyang.github.io)) - Cool Concise High-end Blog. Designed by gaohaoyang.
 * [Nithin Bekal](http://nithinbekal.com) ([source](https://github.com/nithinbekal/nithinbekal.github.io/))
 * [webdevphoenix](http://webdevphoenix.com) ([source](https://github.com/bradwestfall/webdevphoenix)) -  A Jekyll-generated list of web developers and companies that hire the latter in Phoenix, Arizona.
-* [CHRISVOGT.me](http://www.chrisvogt.me) ([source](http://www.chrisvogt.me)) - A web developer's blog built using Jekyll. Fork to use as a template for your own blog.
+* [CHRISVOGT.me](http://www.chrisvogt.me) ([source](https://github.com/chrisvogt/chrisvogt.me)) - A web developer's blog built using Jekyll. Fork to use as a template for your own blog.
