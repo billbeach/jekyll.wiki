@@ -855,3 +855,4 @@ Personal website using So Simple Theme.
 * [Bogdan Rădulescu](http://bogdan.nimblex.net/) ([source](https://github.com/bogdanr/bogdanr.github.io))
 * [code.dblock.org](http://code.dblock.org/) and [art.dblock.org](http://art.dblock.org/) - Art + Science
 * [Dong Liang](http://ddbullfrog.com/) and ([Source](https://github.com/ddbullfrog/iCard-Resume)) - Personal Resume
+* [HyG](http://gaohaoyang.github.io/)([source](https://github.com/Gaohaoyang/gaohaoyang.github.io)) - Cool Concise High-end Blog.
