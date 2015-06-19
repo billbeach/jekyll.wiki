@@ -825,7 +825,6 @@ Personal website using So Simple Theme.
 * [Yi-Xin Liu](http://ngpy.org)([source](https://github.com/liuyxpp/liuyxpp.github.io)) - My personal homepage, blog, and academic profile.
 * [Oslo Sessions](http://oslosessions.com/)([source](https://github.com/oslosessions/oslosessions.github.io)) - Professional live music recordings for Norway's finest bands and artists.
 * [Skyost's Blog](http://blog.skyost.eu)([source](https://github.com/Skyost/skyost.github.io)) - A developer's blog.
-* [Growing with the Web](http://www.growingwiththeweb.com/) ([source](https://github.com/Tyriar/tyriar.github.io)) - Developer's personal site
 * [Robert Keizer](http://robert.keizer.ca/) ([source](https://github.com/robertkeizer/robert.keizer.ca)) - Personal Site.
 + [s2t2.info](https://s2t2.info/) ([source](https://github.com/s2t2/s2t2.github.io/))
 * [Timble](http://www.timble.net) ([source](https://github.com/timble/www.timble.net)) - Agency website + blog
