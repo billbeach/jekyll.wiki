@@ -6,6 +6,7 @@ It’s interesting to see what designs and features others have come up with. Li
 * [überduper](http://danhixon.github.com/) ([source](http://github.com/danhixon/danhixon.github.com))
 * [The Pug Automatic](http://henrik.nyh.se/) ([source](http://github.com/henrik/henrik.nyh.se/) / [Jekyll fork](http://github.com/henrik/jekyll)) – Custom fork with Haml, Sass etc. Single page for tags with per-tag anchors. Single page archive by year/month.
 * [Paperplanes](http://www.paperplanes.de/) ([source](http://github.com/roidrage/paperplanes/) / [Jekyll fork](http://github.com/roidrage/jekyll/))
+* [Personal blog](http://vrepin.org) ([source](https://github.com/vitalyrepin/vrepinblog) - DISQUS integration, Facebook OpenGraph settings, txt2tags plugin in action; based on [Lanyon theme](http://lanyon.getpoole.com/) from the [pool project](https://github.com/poole/poole) 
 * [Development Seed](http://developmentseed.org/) ([source](http://developmentseed.org/blog/2011/09/09/jekyll-github-pages/))
 * [My Thoughts Are Yours](http://mythoughtsareyours.yolk.cc/) ([source](http://github.com/yyolk/mythoughtsareyours)) – My Thoughts Are Yours – a project by [YOLK](http://yolk.cc/).
 * [Rails Developer London](http://www.jackkinsella.ie/) ([source](https://github.com/jackkinsella/Personal-Site-of-Jack-Kinsella)) – Heroku ready and search engine optimised portfolio site and blog of Jack Kinsella.
