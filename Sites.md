@@ -860,4 +860,4 @@ Personal website using So Simple Theme.
 * [webdevphoenix](http://webdevphoenix.com) ([source](https://github.com/bradwestfall/webdevphoenix)) -  A Jekyll-generated list of web developers and companies that hire the latter in Phoenix, Arizona.
 * [CHRISVOGT.me](http://www.chrisvogt.me) ([source](https://github.com/chrisvogt/chrisvogt.me)) - A web developer's blog built using Jekyll. Fork to use as a template for your own blog.
 * [kyber.kits.ee](http://kyber.kits.ee/en/) ([source](https://github.com/gynter/gynter.github.io))
-* [Joseph Rex](http://josephrex.me/)([source](https://github.com/bl4ckdu5t/bl4ckdu5t.github.io)) - A blog with a custom minimalist design
+* [Joseph Rex](http://josephrex.me/) ([source](https://github.com/bl4ckdu5t/bl4ckdu5t.github.io)) - A blog with a custom minimalist design
