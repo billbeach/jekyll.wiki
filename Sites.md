@@ -861,3 +861,4 @@ Personal website using So Simple Theme.
 * [CHRISVOGT.me](http://www.chrisvogt.me) ([source](https://github.com/chrisvogt/chrisvogt.me)) - A web developer's blog built using Jekyll. Fork to use as a template for your own blog.
 * [kyber.kits.ee](http://kyber.kits.ee/en/) ([source](https://github.com/gynter/gynter.github.io))
 * [Joseph Rex](http://josephrex.me/) ([source](https://github.com/bl4ckdu5t/bl4ckdu5t.github.io)) - A blog with a custom minimalist design
+* [ExchangeMyCoins.com blog](https://www.exchangemycoins.com/blog/) ([source](https://github.com/jacobworsoe/exchangemycoins-jekyll-blog)) - A Jekyll-powered blog with a Grunt-powered workflow.
