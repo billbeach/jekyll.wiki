@@ -6,7 +6,7 @@ It's interesting to see what designs and features others have come up with. Link
 * Midnight - ([source](https://github.com/mattgraham/Midnight), [demo](http://madebygraham.com/midnight/))
 * Leap Day - ([source](https://github.com/mattgraham/Leap-Day), [demo](http://mattgraham.github.com/leapday))
 * Freelancer - ([source](https://github.com/jeromelachaud/freelancer-theme), [demo](http://ironsummitmedia.github.io/startbootstrap-freelancer/))
-* HMFAYSAL Notepad Theme - ([source](http://alum.mit.edu/www/hmfaysal))
+* HMFAYSAL Notepad Theme - ([source](http://alum.mit.edu/www/hmfaysal), [demo](http://www.hossainmohdfaysal.com/Notepad/))
 * Bitwiser - ([source](http://bitwiser.in/bitwiser/), [demo](http://bitwiser.in/bitwiser/demo.html))
 * White Paper - ([source](https://github.com/vinitkumar/white-paper), [demo](http://vinitkumar.me/white-paper/))
 * GridGallery - ([source](https://github.com/nadjetey/GridGallery), [demo](http://nadjetey.github.io/GridGallery/))
