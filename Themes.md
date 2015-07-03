@@ -62,3 +62,4 @@ It's interesting to see what designs and features others have come up with. Link
 * Vida - ([source](https://github.com/syaning/vida), [demo](http://syaningv.com/vida/))
 * Polar Bear - ([source](https://github.com/diezcami/polar-bear-theme), [demo](http://diezcami.github.io/polar-bear-theme))
 * sudo-jekyll - ([source](https://github.com/oneohthree/sudo-jekyll), [demo](http://sudo.cubava.cu/))
+* Mangan Obj - ([source](https://github.com/manganbiner/mangan-obj), [demo](http://dikiaap.github.io))
