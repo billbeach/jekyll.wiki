@@ -63,3 +63,4 @@ It's interesting to see what designs and features others have come up with. Link
 * Polar Bear - ([source](https://github.com/diezcami/polar-bear-theme), [demo](http://diezcami.github.io/polar-bear-theme))
 * sudo-jekyll - ([source](https://github.com/oneohthree/sudo-jekyll), [demo](http://sudo.cubava.cu/))
 * Mangan Obj - ([source](https://github.com/manganbiner/mangan-obj), [demo](http://dikiaap.github.io))
+* { Personal } - ([source](https://github.com/PanosSakkos/personal-jekyll-theme), [demo](http://panossakkos.github.io))
