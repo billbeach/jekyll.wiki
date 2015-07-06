@@ -867,4 +867,4 @@ Personal website using So Simple Theme.
 * [Matt McCormick](http://mbmccormick.com) ([source](https://github.com/mbmccormick/mbmccormick.github.io))
 * [Brom Diki Andriansyah A P](https://dikiaap.github.io) ([source](https://github.com/dikiaap/dikiaap.github.io)) - Brom brom code brom!!
 * [Sebie.net](http://sebie.net) ([source](https://github.com/sebie/sebie.net)) - A personal website / belonging to sebie; a webdev, gamer and hacker.
-* [{Personal }](http://panossakkos.github.io) ([source](https://github.com/PanosSakkos/personal-jekyll-theme)) - A truly personal website and blog. Fork of Timeline (which is a Mashup of Agency and Grayscale).
+* [{ Personal }](http://panossakkos.github.io) ([source](https://github.com/PanosSakkos/personal-jekyll-theme)) - A truly personal website and blog. Fork of Timeline (which is a Mashup of Agency and Grayscale).
