@@ -866,4 +866,4 @@ Personal website using So Simple Theme.
 * [FileHelpers Project](http://www.filehelpers.net/) ([source](https://github.com/MarcosMeli/FileHelpers/tree/gh-pages)) - FileHelpers Project Home Page
 * [Matt McCormick](http://mbmccormick.com) ([source](https://github.com/mbmccormick/mbmccormick.github.io))
 * [Brom Diki Andriansyah A P](https://dikiaap.github.io) ([source](https://github.com/dikiaap/dikiaap.github.io)) - Brom brom code brom!!
-* [Sebie.net](http://sebie.net) [(source)](https://github.com/sebie/sebie.net) - A website belonging to a webdev, gamer, hacker - sebie.
+* [Sebie.net](http://sebie.net) ([source](https://github.com/sebie/sebie.net)) - A personal website / belonging to sebie; a webdev, gamer and hacker.
