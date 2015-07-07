@@ -868,5 +868,5 @@ Personal website using So Simple Theme.
 * [Brom Diki Andriansyah A P](https://dikiaap.github.io) ([source](https://github.com/dikiaap/dikiaap.github.io)) - Brom brom code brom!!
 * [Sebie.net](http://sebie.net) ([source](https://github.com/sebie/sebie.net)) - A personal website / belonging to sebie; a webdev, gamer and hacker.
 * [{ Personal }](http://panossakkos.github.io) ([source](https://github.com/PanosSakkos/personal-jekyll-theme)) - A truly personal website and blog. Fork of Timeline (which is a mashup of Agency and Grayscale).
-* [Beegit's Blog](http://blog.beegit.com) - A Jekyll powered blog about Markdown best practices, content strategy  and content marketing.
-* [Beegit's Help Documentation](http://help.beegit.com) - A Jekyll powered help site for [Beegit's Markdown collaboration platform](https://beegit.com) where you can find tips and tutorials on using the platform.
+* [Beegit's Blog](http://blog.beegit.com) ([source](https://github.com/beegit/beegit.github.io)) - A Jekyll powered blog about Markdown best practices, content strategy  and content marketing.
+* [Beegit's Help Documentation](http://help.beegit.com) ([source](https://github.com/beegit/help.beegit.com)) - A Jekyll powered help site for [Beegit's Markdown collaboration platform](https://beegit.com) where you can find tips and tutorials on using the platform.
