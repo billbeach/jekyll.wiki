@@ -818,7 +818,7 @@ Personal website using So Simple Theme.
 * [Czytelnicy w okolicy](http://czytelnicywokolicy.pl) - Polish version of [Bookfellas](http://bookfellas.org)
 * [Hexagenic.net](http://hexagenic.net) ([source](https://github.com/hexagenic/hexagenic.github.io)) - Personal blog
 * [onesize.labs64.com](http://onesize.labs64.com) ([source](https://github.com/Labs64/onesize)) - Clothing Size Charts & Measurement Guide
-* [aktech's Blog](http://blog.iamit.in) ([source](https://github.com/aktech/aktech.github.io)) - Programmer | Open Source Developer | Learner
+* [aktech's Blog](http://iamit.in) ([source](https://github.com/aktech/aktech.github.io)) - Programmer | Open Source Developer | Learner
 * [Carlos Malavé Blog](http://hellfish2.github.io) ([source](https://github.com/hellfish2/hellfish2.github.io)) - Web + UX/UI + Frontend + Android Developer
 * [Greg Blake](http://www.gregblake.net/) ([source](https://github.com/gregblake/gregblake.github.io)) – My personal website about ruby on rails and other web development topics.
 * [Areidz.me](http://areidz.github.io) ([source](https://github.com/Areidz/areidz.github.io)) – My tech and hacking blog using [Clean Blog](http://startbootstrap.com/template-overviews/clean-blog/) template.
