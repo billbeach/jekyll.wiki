@@ -873,3 +873,4 @@ Personal website using So Simple Theme.
 * [Ivangold.net](http://ivangold.net/) ([source](https://github.com/Aurif3x/aurif3x.github.io)) - A front-end developer's personal site.
 * [ulf.codes](http://ulf.codes) ([source](https://github.com/ulfschneider/ulfschneider.github.io)) Personal site for Ulf Schneider. Developer and Agile Coach.
 * [0a.io](http://0a.io) ([source](https://github.com/0a-/0a-.github.io)) Arch Here.
+* [常阳时光(SYN)](http://syn.cyhour.com/) ([source](https://github.com/nieccyyy/cyhour)) Personal blog.(Simplified Chinese, 简体中文)
