@@ -875,3 +875,4 @@ Personal website using So Simple Theme.
 * [0a.io](http://0a.io) ([source](https://github.com/0a-/0a-.github.io)) Arch Here.
 * [常阳时光(SYN)](http://syn.cyhour.com/) ([source](https://github.com/nieccyyy/cyhour)) Personal blog.(Simplified Chinese, 简体中文)
 * [Sartaj Singh](http://sartajsingh.me) ([source](https://github.com/leosartaj/leosartaj.github.io)) - Open Source Developer.
+* [Martin Wedvich](http://martin.wedvi.ch) ([source](https://github.com/wedvich/martin.wedvi.ch)) - My personal journey as a full-stack web developer
