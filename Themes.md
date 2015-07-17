@@ -14,7 +14,7 @@ Note: You can find even more themes at the [Dr. Jekyll's Themes](http://drjekyll
 * White Paper - ([source](https://github.com/vinitkumar/white-paper), [demo](http://vinitkumar.me/white-paper/))
 * GridGallery - ([source](https://github.com/nadjetey/GridGallery), [demo](http://nadjetey.github.io/GridGallery/))
 * Typewriter - ([source](https://github.com/alixedi/typewriter), [demo](http://alixedi.github.io/typewriter))
-* block-log - ([source](https://github.com/anandubajith/block-log), [demo](http://anandu.net/block-log/))
+* block-log - ([source](https://github.com/anandubajith/block-log), [demo](https://anandu.net/demo/block-log))
 * Otter Pop - ([source](https://github.com/tybenz/otter-pop), [demo](http://tybenz.com/otter-pop))
 * Squared - ([source](https://github.com/anandubajith/squared), [demo](http://anandu.net/squared/))
 * Noita - ([source](https://github.com/penibelst/jekyll-noita), [demo](http://noita.penibelst.de/))
