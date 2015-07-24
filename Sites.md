@@ -879,3 +879,4 @@ Personal website using So Simple Theme.
 * [ITIN.UA - Lawyer Social Platform](http://itin.com.ua/)([source](https://github.com/itinua/itinua.github.io)) Maybe the most interesting social platform for lawyers in Ukraine
 * [Paul Robert Lloyd](https://paulrobertlloyd.com) ([source](https://github.com/paulrobertlloyd/paulrobertlloyd.com)) - My personal website and portfolio.
 * [Péter Maróti](http://www.marotipeter.com/) ([source](https://github.com/JarJarMP/PersonalSite)) - Personal site and portfolio.
+* [Berkan Dirim](http://dirim.co) ([source](https://github.com/berkandirim/berkandirim.github.io)) - Personal site
