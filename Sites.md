@@ -880,3 +880,4 @@ Personal website using So Simple Theme.
 * [Paul Robert Lloyd](https://paulrobertlloyd.com) ([source](https://github.com/paulrobertlloyd/paulrobertlloyd.com)) - My personal website and portfolio.
 * [Péter Maróti](http://www.marotipeter.com/) ([source](https://github.com/JarJarMP/PersonalSite)) - Personal site and portfolio.
 * [Berkan Dirim](http://dirim.co) ([source](https://github.com/berkandirim/berkandirim.github.io)) - Personal site
+* [Mixed Media Studios](http://www.mixedmediastudios.org/) ([source](https://github.com/mixedmediastudios/mixedmediastudios.github.io)) - Official website for Mixed Media Studios
