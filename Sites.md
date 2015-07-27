@@ -881,3 +881,4 @@ Personal website using So Simple Theme.
 * [Péter Maróti](http://www.marotipeter.com/) ([source](https://github.com/JarJarMP/PersonalSite)) - Personal site and portfolio.
 * [Berkan Dirim](http://dirim.co) ([source](https://github.com/berkandirim/berkandirim.github.io)) - Personal site
 * [Mixed Media Studios](http://www.mixedmediastudios.org/) ([source](https://github.com/mixedmediastudios/mixedmediastudios.github.io)) - Official website for Mixed Media Studios
+* [Section.io](https://www.section.io/) ([source](https://github.com/section-io/docs)) - Section.io Site
