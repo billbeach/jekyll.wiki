@@ -67,3 +67,4 @@ Note: You can find even more themes at the [Dr. Jekyll's Themes](http://drjekyll
 * sudo-jekyll - ([source](https://github.com/oneohthree/sudo-jekyll), [demo](http://sudo.cubava.cu/))
 * Mangan Obj - ([source](https://github.com/manganbiner/mangan-obj), [demo](http://dikiaap.github.io))
 * { Personal } - ([source](https://github.com/PanosSakkos/personal-jekyll-theme), [demo](http://panossakkos.github.io))
+* ey - ([source](https://github.com/ibrother/jekyll-theme-ey), [demo](http://blog.ibrother.me/jekyll-theme-ey/))
