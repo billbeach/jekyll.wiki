@@ -888,3 +888,4 @@ Personal website using So Simple Theme.
 * [idiaz.roncero](http://idiazroncero.com)([source](https://github.com/idiazroncero/idiazroncero.source)) - Personal blog on web development, politics and journalism
 * [Ayush Goel](http://ayushgoel.github.io)([Source](https://github.com/ayushgoel/ayushgoel.github.io)) - Personal blog on iOS development, ruby, python and almost everything I come across.
 * [WiseCash SaaS Knowledge Base](https://www.wisecashhq.com/help/what-is-wisecash) ([source](https://github.com/wisecash/wisecash-support), [article "Lessons Learned Building a Git-Based KB for my SaaS Product"](https://www.wisecashhq.com/blog/lessons-learned-creating-a-git-based-knowledge-base-for-my-saas-product)).
+* [Juan on Software](http://juanonsoftware.github.io)([Source](https://github.com/juanonsoftware/juanonsoftware.github.io)) - Personal blog on software development processes / techniques / news
