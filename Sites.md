@@ -886,3 +886,4 @@ Personal website using So Simple Theme.
 * [searchpcc](http://searchp.cc/) ([source](https://github.com/searchpcc/searchpcc.github.com)) - searchpcc一个正在老去的90后程序员
 * [Leo](http://leo.github.io) ([source](https://github.com/leo/leo.github.io)) - A teenagers view on web development and intuitive UI design.
 * [idiaz.roncero](http://idiazroncero.com)([source](https://github.com/idiazroncero/idiazroncero.source)) - Personal blog on web development, politics and journalism
+* [Ayush Goel](http://ayushgoel.github.io)([Source](https://github.com/ayushgoel/ayushgoel.github.io)) - Personal blog on iOS development, ruby, python and almost everything I come across.
