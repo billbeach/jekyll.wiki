@@ -68,4 +68,3 @@ Note: You can find even more themes at the [Dr. Jekyll's Themes](http://drjekyll
 * Mangan Obj - ([source](https://github.com/manganbiner/mangan-obj), [demo](http://dikiaap.github.io))
 * { Personal } - ([source](https://github.com/PanosSakkos/personal-jekyll-theme), [demo](http://panossakkos.github.io))
 * ey - ([source](https://github.com/ibrother/jekyll-theme-ey), [demo](http://blog.ibrother.me/jekyll-theme-ey/))
-* Dusk - ([source](https://github.com/rcrmn/jekyll-dusk-blog), [demo](http://rcrmn.github.io/jekyll-dusk-blog/))
