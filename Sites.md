@@ -817,7 +817,7 @@ Personal website using So Simple Theme.
 * [Bookfellas](http://bookfellas.org) - A service allowing you to build a local network of people who like reading – in order to get to know each other and lend/borrow books.
 * [Czytelnicy w okolicy](http://czytelnicywokolicy.pl) - Polish version of [Bookfellas](http://bookfellas.org)
 * [Hexagenic.net](http://hexagenic.net) ([source](https://github.com/hexagenic/hexagenic.github.io)) - Personal blog
-* [onesize.labs64.com](http://onesize.labs64.com) ([source](https://github.com/Labs64/onesize)) - Clothing Size Charts & Measurement Guide
+* [onesize.guide](http://onesize.guide) ([source](https://github.com/Onesize/onesize)) - Clothing Size Charts & Measurement Guide
 * [aktech's Blog](http://iamit.in) ([source](https://github.com/aktech/aktech.github.io)) - Programmer | Open Source Developer | Learner
 * [Carlos Malavé Blog](http://hellfish2.github.io) ([source](https://github.com/hellfish2/hellfish2.github.io)) - Web + UX/UI + Frontend + Android Developer
 * [Greg Blake](http://www.gregblake.net/) ([source](https://github.com/gregblake/gregblake.github.io)) – My personal website about ruby on rails and other web development topics.
