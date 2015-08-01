@@ -1,1 +1,0 @@
-![shiyangshi](http://www.hacke2.cn/images/shiyanshi.jpg)
