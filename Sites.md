@@ -570,7 +570,7 @@ Personal website using So Simple Theme.
 * [Evgeniy Alekseev](http://arcan1s.github.io/) ([source](https://github.com/arcan1s/arcan1s.github.io/))
 * [Tony Pitale](http://tpitale.com) ([source](https://github.com/tpitale/tpitale.github.com/))
 * [Maps for Antenna Mate](http://maps.antennamate.com) ([source](https://github.com/tatey/maps.antennamate.com/)) – Jekyll + AngularJS
-* [Ahad (Addy) Bokhari](http://lsla.net/) ([source](https://github.com/ahadb/ahadb.github.io))
+* [Ahad Bokhari](http://ahadb.com) ([source](https://github.com/ahadb/ahadb.github.io))
 * [azalea says]( http://azaleasays.com) ([source](https://github.com/azalea/azalea.github.io)) – Personal blog about bioinformatics (A mixture of Chinese and English)
 * [hushaw](http://hushaw.github.io/) ([source](https://github.com/hushaw/hushaw.github.io)) – Just another chinese minimal jekyll theme.
 * [bret.io](http://bret.io) ([source](https://github.com/bcomnes/bcomnes.github.io)) – A jekyll blog done up in safe mode. Features Pagination, DRY post/page templates, Tags, Post index, sitemap.xml, pubsubhubub (PuSH) atom feeds.
