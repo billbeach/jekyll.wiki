@@ -1,1 +1,3 @@
-Please refer to the configuration page on jekyllrb.com: http://jekyllrb.com/docs/configuration/
+baseurl: /jasonyao_demo
+/jekyll_demo
+　　　　|--　_config.yml
