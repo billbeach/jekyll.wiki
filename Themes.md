@@ -69,3 +69,4 @@ Note: You can find even more themes at the [Dr. Jekyll's Themes](http://drjekyll
 * { Personal } - ([source](https://github.com/PanosSakkos/personal-jekyll-theme), [demo](http://panossakkos.github.io))
 * ey - ([source](https://github.com/ibrother/jekyll-theme-ey), [demo](http://blog.ibrother.me/jekyll-theme-ey/))
 * Mickey - ([source](https://github.com/vincentchan/mickey), [demo](http://vincentchan.github.io/mickey/))
+* mdl-jekyll - ([source](https://github.com/getaclue/mdl-jekyll), [demo](https://getaclue.github.io/mdl-jekyll/))
