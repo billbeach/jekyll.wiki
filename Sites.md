@@ -891,3 +891,4 @@ Personal website using So Simple Theme.
 * [Juan on Software](http://juanonsoftware.github.io) ([Source](https://github.com/juanonsoftware/juanonsoftware.github.io)) - Personal blog on software development processes / techniques / news
 * [netlicensing.io](http://netlicensing.io) ([source](https://github.com/Labs64/netlicensing.io)) - Labs64 NetLicensing - Innovative License Management Solution
 * [Shannon Babincsak](http://codeinpink.github.io/) ([source](https://github.com/codeinpink/codeinpink.github.io)) - Personal site, portfolio, and blog.
+* [Christopher Randall Wells](http://christopher-randall-wells.divshot.io/) ([source](https://github.com/ExcaliburZero/christopher-randall-wells.divshot.io)) – Personal website and blog on programming and technology.
