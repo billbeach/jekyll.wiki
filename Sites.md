@@ -892,3 +892,4 @@ Personal website using So Simple Theme.
 * [netlicensing.io](http://netlicensing.io) ([source](https://github.com/Labs64/netlicensing.io)) - Labs64 NetLicensing - Innovative License Management Solution
 * [Shannon Babincsak](http://codeinpink.github.io/) ([source](https://github.com/codeinpink/codeinpink.github.io)) - Personal site, portfolio, and blog.
 * [Christopher Randall Wells](http://christopher-randall-wells.divshot.io/) ([source](https://github.com/ExcaliburZero/christopher-randall-wells.divshot.io)) – Personal website and blog on programming and technology.
+* [Rainpress Blog](http://blog.rainpress.me) ([source](https://github.com/SakyaStelios/rainpress-blog)) – Personal blog about book novels and tecnology.
