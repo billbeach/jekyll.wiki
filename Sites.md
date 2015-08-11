@@ -893,3 +893,4 @@ Personal website using So Simple Theme.
 * [Shannon Babincsak](http://codeinpink.github.io/) ([source](https://github.com/codeinpink/codeinpink.github.io)) - Personal site, portfolio, and blog.
 * [Christopher Randall Wells](http://christopher-randall-wells.divshot.io/) ([source](https://github.com/ExcaliburZero/christopher-randall-wells.divshot.io)) – Personal website and blog on programming and technology.
 * [Rainpress Blog](http://blog.rainpress.me) ([source](https://github.com/SakyaStelios/rainpress-blog)) – Personal blog about book novels and tecnology.
+* [quannt](http://quannt.me) ([source](https://github.com/quannt/quannt.github.io)) – Personal blog of a web developer.
