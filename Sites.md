@@ -894,3 +894,4 @@ Personal website using So Simple Theme.
 * [Christopher Randall Wells](http://christopher-randall-wells.divshot.io/) ([source](https://github.com/ExcaliburZero/christopher-randall-wells.divshot.io)) – Personal website and blog on programming and technology.
 * [Rainpress Blog](http://blog.rainpress.me) ([source](https://github.com/SakyaStelios/rainpress-blog)) – Personal blog about book novels and tecnology.
 * [quannt](http://quannt.me) ([source](https://github.com/quannt/quannt.github.io)) – Personal blog of a web developer.
+* [Historisches Fechten Leipzig](http://historisches-fechten-leipzig.github.io/) ([source](https://github.com/historisches-fechten-leipzig/historisches-fechten-leipzig.github.io)) - small website/blog of a local [HEMA](https://en.wikipedia.org/wiki/Historical_European_martial_arts) group (German)
