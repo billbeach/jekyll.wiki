@@ -895,3 +895,4 @@ Personal website using So Simple Theme.
 * [Rainpress Blog](http://blog.rainpress.me) ([source](https://github.com/SakyaStelios/rainpress-blog)) – Personal blog about book novels and tecnology.
 * [quannt](http://quannt.me) ([source](https://github.com/quannt/quannt.github.io)) – Personal blog of a web developer.
 * [Historisches Fechten Leipzig](http://historisches-fechten-leipzig.github.io/) ([source](https://github.com/historisches-fechten-leipzig/historisches-fechten-leipzig.github.io)) - small website/blog of a local [HEMA](https://en.wikipedia.org/wiki/Historical_European_martial_arts) group (German)
+* [Shock & Awe](http://shockandawe.me/) ([source](https://github.com/mabasic/mabasic.github.io)) - Mario Bašić's blog about this and that.
