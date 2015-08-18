@@ -898,3 +898,4 @@ Personal website using So Simple Theme.
 * [Shock & Awe](http://shockandawe.me/) ([source](https://github.com/mabasic/mabasic.github.io)) - Mario Bašić's blog about this and that.
 * [Qing's Blog](http://1990q828j.github.io)([source](https://github.com/1990q828j/1990q828j.github.io)) - Personal pithy theme blog.
 * [Posts](http://posts.minhazulhaque.com/)([source](https://github.com/minhazul-haque/posts.minhazulhaque.com)) - Personal blog by Minhaz, built using Jekyll with Sidebar and Pagination
+* [vim cheat sheet](http://vim.rtorr.com/) ([source](https://github.com/rtorr/vim-cheat-sheet))
