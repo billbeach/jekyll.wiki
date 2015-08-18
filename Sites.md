@@ -899,3 +899,4 @@ Personal website using So Simple Theme.
 * [Qing's Blog](http://1990q828j.github.io)([source](https://github.com/1990q828j/1990q828j.github.io)) - Personal pithy theme blog.
 * [Posts](http://posts.minhazulhaque.com/)([source](https://github.com/minhazul-haque/posts.minhazulhaque.com)) - Personal blog by Minhaz, built using Jekyll with Sidebar and Pagination
 * [vim cheat sheet](http://vim.rtorr.com/) ([source](https://github.com/rtorr/vim-cheat-sheet))
+* [Peter Y. Chuang - Novelist](https://novelist.xyz) ([source](https://github.com/peterychuang/peterychuang.github.io)) - The website of Peter Y. Chuang, novelist.
