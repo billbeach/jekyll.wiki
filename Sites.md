@@ -901,4 +901,4 @@ Personal website using So Simple Theme.
 * [vim cheat sheet](http://vim.rtorr.com/) ([source](https://github.com/rtorr/vim-cheat-sheet))
 * [Peter Y. Chuang - Novelist](https://novelist.xyz) ([source](https://github.com/peterychuang/peterychuang.github.io)) - The website of Peter Y. Chuang, novelist.
 * [Kotive](http://www.kotive.com) Official website of Kotive. Make-tasks-flow.
-* [Allan Chang](http://clchangnet.github.io/)([Source](https://github.com/clchangnet/clchangnet.github.io)) - Learning to be a web application developer blog notes
+* [Allan Chang](http://clchangnet.github.io/) ([Source](https://github.com/clchangnet/clchangnet.github.io)) - Learning to be a web application developer blog notes
