@@ -902,3 +902,4 @@ Personal website using So Simple Theme.
 * [Peter Y. Chuang - Novelist](https://novelist.xyz) ([source](https://github.com/peterychuang/peterychuang.github.io)) - The website of Peter Y. Chuang, novelist.
 * [Kotive](http://www.kotive.com) Official website of Kotive. Make-tasks-flow.
 * [Allan Chang](http://clchangnet.github.io/) ([Source](https://github.com/clchangnet/clchangnet.github.io)) - Learning to be a web application developer blog notes
+* [Okan Vurdu](http://okanvurdu.com/) ([Go to the source](https://github.com/okanvurdu/okanvurdu.github.io)) - Personal blog and development notes
