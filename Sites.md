@@ -623,7 +623,7 @@ It’s interesting to see what designs and features others have come up with. Li
 * [xdsd.org](http://www.xdsd.org) ([source](https://github.com/teamed/xdsd)) – eXtremely Distributed Software Development, articles
 * [IndieFire Creative](http://www.indiefirecreative.com/) ([source](https://github.com/indiefirecreative/indiefire)) – Creative Startup Website, Built with Grunt and SASS
 * [anandu.info](http://anandu.info/) ([source](https://github.com/anandubajith/anandubajith.github.io)) – Personal blog of Anandu B Ajith.
-* [sylvain.durand.tf](http://sylvain.durand.tf/) ([source](https://github.com/sylvaindurand/sylvain.durand.tf)) – Personal website, fully multilingual, with a minimalist design and code. Some articles about Jekyll.
+* [sylvaindurand.org](https://sylvaindurand.org/) ([source](https://github.com/sylvaindurand/sylvaindurand.org)) – Personal website, fully multilingual, with a minimalist design and code. Some articles about Jekyll.
 * [Jeremias Menichelli](http://jeremenichelli.github.io) ([source](https://github.com/jeremenichelli/jeremenichelli.github.io)) – Personal website and blog about front end development.
 * [Ghink](http://ghink.cc/) ([source](https://github.com/celso/ghink)) – Ghink is a Github Pages, plus Jekyll, plus [InK](http://ink.sapo.pt/) boilerplate. An easy way to start a beautiful, responsive, self-hosted, blog or website.
 * [Squared Theme](http://anandu.info/squared/) ([source](https://github.com/anandubajith/squared)) – Squared Theme is a minimalistic yet beautiful Jekyll theme.
