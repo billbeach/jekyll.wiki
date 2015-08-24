@@ -903,3 +903,4 @@ Personal website using So Simple Theme.
 * [Kotive](http://www.kotive.com) Official website of Kotive. Make-tasks-flow.
 * [Allan Chang](http://clchangnet.github.io/) ([Source](https://github.com/clchangnet/clchangnet.github.io)) - Learning to be a web application developer blog notes
 * [Okan Vurdu](http://okanvurdu.com/) ([Go to the source](https://github.com/okanvurdu/okanvurdu.github.io)) - Personal blog and development notes
+* [Sloth's Lab](http://www.slothslab.com/) ([Source](https://github.com/asomarribasd/asomarribasd.github.io)) - Blog and notes about Software Architecture and Development, Programming and Integration
