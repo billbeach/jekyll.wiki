@@ -1,12 +1,13 @@
 It’s interesting to see what designs and features others have come up with. Link to Jekyll-powered blogs and other sites here. Enter your site with a link to the source of the blog, or it will be removed. This page is about learning from the source of others’ blogs.
 
 *New entries go at the end, and sites without sources will be removed.*
+
 * [Tom Preston-Werner](http://tom.preston-werner.com/) ([source](http://github.com/mojombo/mojombo.github.io))
 * [GitHub Rebase](http://rebase.github.com/) ([source](http://github.com/rebase/rebase.github.com))
 * [überduper](http://danhixon.github.com/) ([source](http://github.com/danhixon/danhixon.github.com))
 * [The Pug Automatic](http://henrik.nyh.se/) ([source](http://github.com/henrik/henrik.nyh.se/) / [Jekyll fork](http://github.com/henrik/jekyll)) – Custom fork with Haml, Sass etc. Single page for tags with per-tag anchors. Single page archive by year/month.
 * [Paperplanes](http://www.paperplanes.de/) ([source](http://github.com/roidrage/paperplanes/) / [Jekyll fork](http://github.com/roidrage/jekyll/))
-* [Personal blog](http://vrepin.org) ([source](https://github.com/vitalyrepin/vrepinblog)) - DISQUS integration, Facebook OpenGraph settings, txt2tags plugin in action, extensive tagging, google sitemap; based on [Lanyon theme](http://lanyon.getpoole.com/) from the [pool project](https://github.com/poole/poole) 
+* [Personal blog](http://vrepin.org) ([source](https://github.com/vitalyrepin/vrepinblog)) - DISQUS integration, Facebook OpenGraph settings, txt2tags plugin in action, extensive tagging, google sitemap; based on [Lanyon theme](http://lanyon.getpoole.com/) from the [pool project](https://github.com/poole/poole)
 * [Development Seed](http://developmentseed.org/) ([source](http://developmentseed.org/blog/2011/09/09/jekyll-github-pages/))
 * [My Thoughts Are Yours](http://mythoughtsareyours.yolk.cc/) ([source](http://github.com/yyolk/mythoughtsareyours)) – My Thoughts Are Yours – a project by [YOLK](http://yolk.cc/).
 * [Rails Developer London](http://www.jackkinsella.ie/) ([source](https://github.com/jackkinsella/Personal-Site-of-Jack-Kinsella)) – Heroku ready and search engine optimised portfolio site and blog of Jack Kinsella.
@@ -131,7 +132,6 @@ It’s interesting to see what designs and features others have come up with. Li
 * [Gonzalo Rodríguez](http://nerian.es) ([source](https://github.com/Nerian/nerian.github.com)) – Freelance Ruby Developer.
 * [Exolucere](http://exolucere.ca/) ([source](https://github.com/robru/robru.github.com)) – Robert Park’s photography portfolio.
 * [redbluemagenta](http://redbluemagenta.com/) ([source](https://github.com/cparedes/redbluemagenta-new)) – Christian Paredes’s system administration blog.
-* [Blog for Programmers, Cloud Server](http://blog.shahariaazam.com) - A sophisticated personal blog page related to Programming, Cloud Server, Linux platform and various development environment.
 * [yelyah](http://yelyah.com/) ([source](https://github.com/hayley/yelyah.com)) – singer/songwriter posting new music everyday.
 * [Vern’s Blog](http://du1abadd.org/) ([source](https://github.com/s5unty/du1abadd.org)) – Based on Alip’s [fork](https://github.com/alip/alip.github.com).
 * [c00kiemon5ter’s masterplan](http://c00kiemon5ter.github.com/) ([source](https://github.com/c00kiemon5ter/c00kiemon5ter.github.com)) – The life of a cookie.
@@ -195,8 +195,7 @@ It’s interesting to see what designs and features others have come up with. Li
 * [James Moss](http://jamesmoss.co.uk) ([source](https://github.com/jamesmoss/jamesmoss.github.com)) – Personal blog.
 * [Stéphane R. Richard](http://www.zanshine.com/) ([source](https://zanshine@github.com/zanshine/zanshine-jekyll-website)) – French CG Artist, Musician and Programmer.
 * [OpenideaL](http://www.openidealapp.com/) ([source](https://github.com/linnovate/openidealapp/tree/gh-pages)) – Landing page of OpenideaL – an open source idea management system, powered on Drupal 7.
-* [abhidsm](http://abhidsm.github.com/) ([source](https://github.com/abhidsm/abhidsm.github.com)) – Personal Blog.
-iPhone, Android devices and laptop.
+* [abhidsm](http://abhidsm.github.com/) ([source](https://github.com/abhidsm/abhidsm.github.com)) – Personal Blog. iPhone, Android devices and laptop.
 * [Minimalist theme](http://stephan83.github.com/) ([source](https://github.com/stephan83/stephan83.github.com) / [instructions](http://stephan83.github.com/12-07-2011/use-this-theme-on-github.html))
 * [Alexcp.com](http://alexcp.com/) ([source](https://github.com/alexcp/alexcp-blog)) – Personal Blog.
 * Flatterline ([source](https://github.com/flatterline/flatterline.com)) – A [Ruby on Rails development company](http://flatterline.com/) website and blog. Includes a few custom [Jekyll plugins](https://github.com/flatterline/jekyll-plugins) written specifically for company websites (e.g., project portfolio, team page, etc.).
@@ -430,7 +429,7 @@ iPhone, Android devices and laptop.
 * [pengx17’s blog](http://pengx17.me/) ([source](https://github.com/pengx17/pengx17.github.io)) – pengx17的个人博客
 * [TangJiujun’s Techblog](http://blog.tangjiujun.com) ([source](https://github.com/tangjiujun/tangjiujun.github.io)) – TangJiujun’s Techblog
 * [Manav Dhiman](http://manavdhiman.com) ([source](https://github.com/manavdhiman/manavdhiman.github.com)) – Sticks & Stones, Manav Dhiman’s Portfolio and Blog.
-* [Colton Fent](http://colto.github.com) ([sauce](https://github.com/colto/colto.github.com)) – Colto’s Blog
+* [Colton Fent](http://colto.github.com) ([source](https://github.com/colto/colto.github.com)) – Colto’s Blog
 * [Pratik Agrawal](http://pratik98.github.com/) ([source](https://github.com/pratik98/pratik98.github.com)) – Personal website and blog (with modified theme)
 * [Kshitij Aranke](http://xaranke.github.io/) ([source](https://github.com/xaranke/xaranke.github.io)) – Personal blog, modified from the So Simple theme
 * [Marc Anguera Insa](http://marcanguera.net/) ([source](https://github.com/markets/markets.github.io)) – Personal site and blog
@@ -438,8 +437,7 @@ iPhone, Android devices and laptop.
 * [Chris Yin](http://chrisyin.com/) ([source](https://github.com/ChrisEYin/chriseyin)) – Chris Yin’s Personal Site and Blog. Startup, life, and self improvement.
 * [Jacob Bednarz](http://jacobbednarz.com/blog) ([source](https://github.com/jacobbednarz/blog)) – Jacob Bednarz’s personal blog on all things Ruby and PHP related.
 * [Juan Lasheras](http://blog.juanl.org/) ([source](http://github.com/jlas/jlas.github.io))
-* [Robpol86’s Website](http://robpol86.com/) ([source](https://github.com/Robpol86/robpol86.github.io)) -
-Personal website using So Simple Theme.
+* [Robpol86’s Website](http://robpol86.com/) ([source](https://github.com/Robpol86/robpol86.github.io)) - Personal website using So Simple Theme.
 * [Rajjan’s Blog](http://rajjan.com/) ([source](https://github.com/rajjan/rajjan.github.com)) – A personal blog using Jekyll Bootstrap, windows metro theme by BootMetro and live tiles by MetroJS.
 * [Ronalds Vilcins](http://ronv.github.com/) ([source](https://github.com/ronv/ronv.github.com)) – Blog.
 * [Home of Liam Z.](http://liamz.co/) ([source](https://github.com/liamzebedee/liamz.co))
@@ -483,7 +481,6 @@ Personal website using So Simple Theme.
 * [Gets.co](http://gets.co) ([source](https://github.com/feir/feir.github.io)) – Thoughts during the new startup. (Chinese, 中文)
 * [Chris Down](http://chrisdown.name) ([source](https://github.com/cdown/chrisdown.name)) – Personal website
 * [HPSTR](http://mmistakes.github.io/hpstr-jekyll-theme) ([source](https://github.com/mmistakes/hpstr-jekyll-theme)) – A Jekyll theme with modern design sensibilities, responsive layouts, support for large feature images, Disqus commenting, Pygments and Coderay syntax highlighting styles, Grunt build script, sample 404 page, and more.
-* [Hardik Pandya](http://hardik.co) – Personal website (with clean minimalist theme)
 * [StrathSEDS](http://www.strathseds.org) ([source](https://github.com/strathseds/strathseds.org)) – Students for the Exploration and Development of Space at the University of Strathclyde
 * [I’m Troy](http://troy.im) ([source](https://github.com/troyswanson/troyswanson.github.io)) – The personal website/blog of Troy Swanson
 * [Tamas Nagy](http://tamasnagy.me) ([source](https://github.com/tamaslnagy/tamaslnagy.github.io)) – Tamas Nagy’s personal blog on science, technology, open-source, and minimalism.
@@ -494,7 +491,7 @@ Personal website using So Simple Theme.
 * [dotbootstrap](http://dotbootstrap.x2q.net/) ([source](https://github.com/x2q/dotbootstrap)) – Simple Jekyll blog served using unicorn
 * [Frank Fusion](http://fusion.dominicwatson.co.uk/) ([source](https://github.com/DominicWatson/frankfusion)) – Web development blog using Jekyll, self designed.
 * [Elomar’s Random Thoughts](http://blog.elomarns.com/) ([source](http://github.com/elomarns/blog.elomarns.com/)) – The place where I post any thought that I care enough to type it.
-* [赵金泉的个人网站](http://zjq.in/) ([source](http://github.com/alairs/alairs.github.com/)) – aquan`s Personal Site
+* [赵金泉的个人网站](http://zjq.in/) ([source](http://github.com/alairs/alairs.github.com/)) – aquan's Personal Site
 * [Hacktoolkit](http://hacktoolkit.com) ([source](https://github.com/hacktoolkit/hacktoolkit/tree/gh-pages)) – Hacktoolkit, a new open source project for hackathon enthusiasts and programming hobbyists.
 * [Zhan Zhuang Chi Kung | A Arte do Cultivo da Quietude](http://devagar.org) ([source](https://github.com/devagar/chikung/tree/gh-pages)) – Creating Chi Kung training habits in a consistent and regular way – in Portuguese.
 * [unitedshapes.com](http://unitedshapes.com) ([source](https://github.com/Aptary/unitedshapes)) – A blog about how to make shapes using SVG and javascript
@@ -504,7 +501,6 @@ Personal website using So Simple Theme.
 * [Ashwin kumar](http://ashwinkumar.me/) ([source](https://github.com/ashwin-kumar/ashwinkumar.me)) – Personal website.
 * [Kai ‘kaidez’ Gittens](http://kaidez.com/) ([source](https://github.com/kaidez/kaidez.com/)) – Tutorials &amp; articles about web development from Kai Gittens, a web developer at Revlon.
 * [The Bike Pit!](http://bikepitdenver.com/) ([source](https://github.com/bikepit/bikepit)) – Website for a free, volunteer-run community bicycle shop in Denver, CO
-* [Dungeon World in Italiano](http://dungeonworld.it/) – Website for the free (as in beer ans as in speech) translation of the game Dungeon World.
 * [Ibrahim Muhammad](http://ibrahimmuhammad.com) ([source](https://github.com/whistler/whistler.github.com)) – Personal blog and portfolio
 * [Mango Information Systems](http://mango-is.com/blog) ([source](https://github.com/Mango-information-systems/mango-is-blog)) – Company blog about analytics and data visualizations
 * [Jonathan Gross](http://www.unm.edu/~jagross/) ([source](https://github.com/jarthurgross/website)) – Physics graduate student website with blog and information about courses taught.
@@ -564,9 +560,9 @@ Personal website using So Simple Theme.
 * [stephanmax.is](http://stephanmax.is) ([source](https://github.com/smaxtastic/stephanmax.is)) - Stephan Max' blog, portfolio and digital playground (was [smaxtraedition]( http://smaxed.com)).
 * [OMEGA Theme by hmfaysal](http://hmfaysal.github.io/hmfaysal-omega-theme/) ([source](https://github.com/hmfaysal/hmfaysal-omega-theme)) – HMFAYSAL OMEGA is a minimalist, beautiful, responsive theme for Jekyll by Engineer Hossain Mohd Faysal designed for writers who want their content to take front and center.
 * [RubensDEV Things I learned](http://rubensdev.com) ([source](https://github.com/rubensdev/rubensdev.github.io)) – A blog about a developer and his stories about programming and conclusions about life.
-*[Julissa Roa](http://julsr.github.io) - Web Developer & Fashion Stylist - Creative Tech Blog
-* [Corey Watts]( http://corwatts.com) ([source](https://github.com/CorWatts/website)) – Personal website/blog/resume
-* [Nii Adjetey Sowah]( http://nadjetey.github.io/) ([source](https://github.com/nadjetey/nadjetey.github.io)) – Personal Blog (Shotgun theme)
+* [Julissa Roa](http://julsr.github.io) ([source](https://github.com/JulsR/julsr.github.io)) - Web Developer & Fashion Stylist - Creative Tech Blog
+* [Corey Watts](http://corwatts.com) ([source](https://github.com/CorWatts/website)) – Personal website/blog/resume
+* [Nii Adjetey Sowah](http://nadjetey.github.io/) ([source](https://github.com/nadjetey/nadjetey.github.io)) – Personal Blog (Shotgun theme)
 * [Evgeniy Alekseev](http://arcan1s.github.io/) ([source](https://github.com/arcan1s/arcan1s.github.io/))
 * [Tony Pitale](http://tpitale.com) ([source](https://github.com/tpitale/tpitale.github.com/))
 * [Maps for Antenna Mate](http://maps.antennamate.com) ([source](https://github.com/tatey/maps.antennamate.com/)) – Jekyll + AngularJS
@@ -598,15 +594,12 @@ Personal website using So Simple Theme.
 * [Public House](http://thepublichouse.net) ([source](https://github.com/thepru/publichouse)) – A Comic Strip by Rodney Pruitt (@thepru)
 * [Robins Patel](http://robinspatel.com) ([source](https://github.com/arnp/personal-site)) – The personal site of Robins Patel
 * [Stefan Glase](http://www.stefanglase.de) ([source](https://github.com/codescape/codescape.github.com)) – The personal blog of Stefan Glase
-* [RedTeamDesign](http://www.red-team-design.com) ([source]
-(https://github.com/catalinred/catalinred.github.com)) – Front-end development stuff and more
-* [Tuan Anh Tran](http://tuananh.org) ([source]
-(https://github.com/poole/lanyon)) – The personal blog of Tuan Anh Tran – using Lanyon theme by Mark Otto.
+* [RedTeamDesign](http://www.red-team-design.com) ([source](https://github.com/catalinred/catalinred.github.com)) – Front-end development stuff and more
+* [Tuan Anh Tran](http://tuananh.org) ([source](https://github.com/poole/lanyon)) – The personal blog of Tuan Anh Tran – using Lanyon theme by Mark Otto.
 * [Thiago Perrotta](http://thiagowfx.github.io/) ([source](https://github.com/thiagowfx/thiagowfx.github.io)) – Personal Website.
 * [Monique Jagroe](http://www.anothersight.com.au) ([source](https://github.com/Mo-Nicky/anothersight.com.au)) – My first ever built and designed website on vegan things
 * [Merryclean theme by Gilles Bertaux](http://gillesbertaux.github.io/Merryclean) – ([Source](http://github.com/gillesbertaux/merryclean)) – Clean, responsive blogging theme for Jekyll.
 * [Blog de Miguel Casal](http://miguelcasal.es) ([source](https://github.com/miquecg/miquecg.github.io)) – Simple blog focused on content and designed to be pleasant to read on any device.
-* [Science VS, Romance](http://jasonlv.cn)-Jason Lyu personal blog.
 * [DEADTYPE](http://deadtype.ca) ([source](https://github.com/deadtype/deadtype.github.io)) – Visual and interactive design studio. Template makes extensive use of categories to create focused news, project, archive and site ‘cover’ pages.
 * [Kp Labs](http://kp25.github.io) ([source](https://github.com/kp25/kp25.github.com) ) – Prasanth Karri personal blog
 * [Face of Time](http://fuqcool.me) ([source](https://github.com/fuqcool/fuqcool.github.io)) – Qiang Fu’s personal blog about front-end hacking and life.
@@ -627,7 +620,7 @@ Personal website using So Simple Theme.
 * [ForADesigner](http://foradesigner.com/) ([source](https://github.com/tjacobdesign/tjacobdesign.github.io)) – Blog about making code more designer friendly
 * [minddust.com](http://www.minddust.com/) ([source](https://github.com/minddust/minddust.github.io)) – Stephan Groß’s personal blog and portfolio website.
 * [yegor256.com](http://www.yegor256.com) ([source](https://github.com/yegor256/blog)) – Yegor Bugayenko’s personal blog about software ‘quality and quantity’
-* [xdsd.org](http://www.xdsd.org) ([sources](https://github.com/teamed/xdsd)) – eXtremely Distributed Software Development, articles
+* [xdsd.org](http://www.xdsd.org) ([source](https://github.com/teamed/xdsd)) – eXtremely Distributed Software Development, articles
 * [IndieFire Creative](http://www.indiefirecreative.com/) ([source](https://github.com/indiefirecreative/indiefire)) – Creative Startup Website, Built with Grunt and SASS
 * [anandu.info](http://anandu.info/) ([source](https://github.com/anandubajith/anandubajith.github.io)) – Personal blog of Anandu B Ajith.
 * [sylvain.durand.tf](http://sylvain.durand.tf/) ([source](https://github.com/sylvaindurand/sylvain.durand.tf)) – Personal website, fully multilingual, with a minimalist design and code. Some articles about Jekyll.
@@ -639,7 +632,6 @@ Personal website using So Simple Theme.
 * [Masteruby](http://masteruby.github.io) ([source](https://github.com/masteruby/masteruby.github.io)) – Personal Blog with Tutorials and Learning Resources for Ruby
 * [Codice Insicuro](https://codiceinsicuro.it) ([source](https://github.com/thesp0nge/codiceinsicuro.github.io)) – A technical blog talking about application security, written in Italian.
 * [Eric Lagegren](http://www.ericlagergren.com) ([source](https://github.com/EricLagerg/EricLagerg.github.io) & [template](https://github.com/EricLagerg/mytemplate)) – Personal website, blog, portfolio, etc.
-* [Femme Food](http://www.femmefood.com/) – Food Blog with delicious recipes – focus on lactose-free, gluten-free and sugar-free cooking
 * [ShellDone](http://shelldone.com) ([source](https://github.com/shelldonegao/blog)) – Personal Blog(Chinese,中文)
 * [靠谱-ing](http://www.mazhuang.org) ([source](https://github.com/mzlogin/mzlogin.github.io)) – Personal Website, about coding and life.(in Chinese)
 * [Block-log](http://anandu.info/block-log) ([source](https://github.com/anandubajith/block-log)) – a responsive Jekyll theme focused on minimalism for personal blogs.
@@ -702,8 +694,8 @@ Personal website using So Simple Theme.
 * [A bit of p1st4ch0](https://p1st4ch0.github.io/) ([source](https://github.com/p1st4ch0/p1st4ch0.github.io)) - Personal Blog about GNU/Linux stuff (English/Italian).
 * [elementary OS tips & tricks](https://timbog80.github.io/) ([source](https://github.com/timbog80/timbog80.github.io)) - Personal Blog about elementary OS tips & tricks (English).
 * [Simko.io](http://simko.io/) ([source](https://github.com/jdsimcoe/jdsimcoe.github.io)) - Websites, writing, design, and code by Jonathan Simcoe.
-* [Church Deploy](http://churchdeploy.com/) ([source](https://github.com/churchdeploy/churchdeploy.github.io)) - Websites, technology, and design for churches by Jonathan Simcoe. 
-* [scottmeisburger.com](http://scottmeisburger.com/) ([source](https://github.com/protonpopsicle/protonpopsicle.github.io)) - Personal website and blog of Scott Meisburger. 
+* [Church Deploy](http://churchdeploy.com/) ([source](https://github.com/churchdeploy/churchdeploy.github.io)) - Websites, technology, and design for churches by Jonathan Simcoe.
+* [scottmeisburger.com](http://scottmeisburger.com/) ([source](https://github.com/protonpopsicle/protonpopsicle.github.io)) - Personal website and blog of Scott Meisburger.
 * [sevko.io](http://sevko.io/) ([source](https://github.com/sevko/sevko.github.io)) - Severyn Kozak's personal site and blog.
 * [sampedley.com](http://sampedley.com/) ([source](https://github.com/SamPedley/samJekyll)) - Personal Site and random front-end blog posts.
 * [Determine](http://dtr.mn/) ([source](https://github.com/dtrmn/dtrmn.github.io)) - A blog centered on helping people determine to know Christ crucified in all avenues of life.
@@ -725,7 +717,7 @@ Personal website using So Simple Theme.
 * [Comtu](http://comtu.github.io) ([source](https://github.com/comtu)) - comtu personal website and blog.个人博客.(Chinese, 中文)
 * [DeemBear](http://deembear.github.io) ([source](https://github.com/deembear/deembear.github.io)) - DeemBear personal website and blog.个人博客.(Chinese, 中文)
 * [Why & How](http://wanglongqi.github.io) ([source](https://github.com/wanglongqi/wanglongqi.github.io)) - Personal site based on [Hyde](http://hyde.getpoole.com/) template. (Primary language: Chinese, 中文)
-* [Alexandr Bizikov](http://bizikov.ru) ([source](https://github.com/bizikov/bizikov.ru)) 
+* [Alexandr Bizikov](http://bizikov.ru) ([source](https://github.com/bizikov/bizikov.ru))
 * [Eric Hansander](http://erichansander.com/) ([source](https://github.com/ehdr/jekyll-erichansander.com))
 * [Ciudadano Inteligente](http://ciudadanointeligente.org/) ([source](https://github.com/ciudadanointeligente/ciudadanoi))
 * [Starbreaker by Matthew Graybosch](http://www.starbreakerseries.com) ([source](https://github.com/demifiend/jekyll-starbreaker)) - Promotional site using Hyde, created by the author
@@ -740,13 +732,13 @@ Personal website using So Simple Theme.
 * [Monika Ratan](http://monikaratan.in/) ([source](https://github.com/monikaratan/monikaratan.github.io)) -  Portfolio page of Monika Ratan - Graphic Designer, Game Developer, Blogger.
 * [Webstoemp](http://www.webstoemp.com) ([source](https://github.com/jeromecoupe/jeromecoupe.github.io)) -  Blog and portfolio of Jérôme Coupé - Web designer, front-end developer and teacher.
 * [Od Samego Rana](http://odsamegorana.3manaties.com "Antonio Valdez Arce") ([source](https://github.com/antonio-valdez-arce/odsamegorana)) -  Personal blog - Antonio Valdez Arce - Web developer.
-* [Bro Kaizen](http://bro-kaizen.github.io) ([source](https://github.com/bro-kaizen/bro-kaizen.github.io/tree/source)) - A blog about the growth mindset for young men. Now running on Octopress. 
+* [Bro Kaizen](http://bro-kaizen.github.io) ([source](https://github.com/bro-kaizen/bro-kaizen.github.io/tree/source)) - A blog about the growth mindset for young men. Now running on Octopress.
 * [Dustin Kocher] (http://dustinkocher.com) ([source](https://github.com/dtkocher/dtkocher.github.io)) - Personal blog and website portfolio.
 * [Glossboss] (http://glossboss.de) ([source](https://github.com/mieth/Glossboss.de)) - Car Detailing/Valeting Blog from Germany
 * [Sara Iris Garcia] (http://montjoile.github.io/) ([source](https://github.com/montjoile/montjoile.github.io)) - Personal blog and portfolio
 * [org-trello] (http://org-trello.github.io/) ([source](https://github.com/org-trello/org-trello.github.io)) - org-trello's documentation
 * [ibrother](http://blog.ibrother.me) ([source](https://github.com/ibrother/jekyll-omega-theme)) – Personal blog,个人博客 (Chinese, 中文)
-* [Ivan A. Hoinacki](http://ivanhoinacki.com) ([source](https://github.com/ivanhoinacki/ivanhoinacki.com)) - Brazilian Front-end Engineer, developing website using HTML5, CSS3 and JavaScript. 
+* [Ivan A. Hoinacki](http://ivanhoinacki.com) ([source](https://github.com/ivanhoinacki/ivanhoinacki.com)) - Brazilian Front-end Engineer, developing website using HTML5, CSS3 and JavaScript.
 * [Stefan Imhoff](http://stefanimhoff.de/) ([source](https://github.com/kogakure/stefanimhoff.de-jekyll)) – Personal website and blog (running Jekyll + Gulp.js)
 * [Premkumar Masilamani](http://blog.smileprem.com/) ([source](https://github.com/prem82/prem82.github.io)) – Personal blog for Prem using Modified Poole Theme
 * [Plato Frugal](http://platofrugal.com) ([source](https://github.com/platofrugal/blog)) - A food blog for modest and clean fitness recipes
@@ -768,9 +760,8 @@ Personal website using So Simple Theme.
 * [Ernesto del Frade] (http://ernerock.github.io) ([source](https://ernerock.github.io)) - Small blog for writing for interactive media class
 * [Priscilla Pi](http://priscillapi.github.io) ([source](https://github.com/priscillapi/priscillapi.github.io)) - Web Design Student at Miami International University of Art & Design
 * [MIU Graphic Design Student Valeria Becerra](http://valesbc.github.io/) ([source](https://github.com/valesbc/)) -Miami International University of Art & Design Student
-* [Stephan Gittens] (http://stephan0992.github.io ) Graphic Designer
-* [Carlos Cardozo] (http://carlou5.github.io/jekyll/) ([source](http://carlou5.github.io/jekyll/)) - MIU Web Design Student
-* [Julissa Roa](http://julsr.github.io) - Web Developer & Fashion Stylist - Creative Tech Blog
+* [Stephan Gittens](http://stephan0992.github.io) ([source](https://github.com/stephan0992/stephan0992.github.io)) Graphic Designer
+* [Carlos Cardozo](http://carlou5.github.io/jekyll/) ([source](http://carlou5.github.io/jekyll/)) - MIU Web Design Student
 * [Andrés Chacin](http://andresevix.github.io/) ([source](https://github.com/Andresevix)) - MIU Graphic Design Student
 * [Nestor Cabrera MIU Web Design Student](http://nestor783.github.io/) ([source](https://github.com/nestor783)) - MIU Web Design Student
 * [Fabiana Gautier Cuenca] (http://fagautiercuenca.github.io) ([source](https:fagautiercuenca.github.io)) - MIU Graphic Design Student
@@ -783,7 +774,7 @@ Personal website using So Simple Theme.
 * [Install Jekyll] (http://jekyllis.com/) ([source](https://github.com/vjinn/vjinn.github.io)) - Jekyll Tip!, 지킬 팁 (korean, 한글)
 * [Xceptance] (https://www.xceptance.com/) ([source](https://github.com/Xceptance/Xceptance-Website-OpenSource)) - Company website, two languages, .htaccess-based language detection and tuning
 * [cindy's/ismoker's Blog](http://cindyfn.com) ([source](https://github.com/icindy/icindy.github.io)) – cindy/ismoker's blog,个人博客 (Chinese, 中文,支持英文)
-* [Herodney Emile](http://hero02.github.io/) ([source](http://hero02.github.io/)) - MIU Web Designer 
+* [Herodney Emile](http://hero02.github.io/) ([source](http://hero02.github.io/)) - MIU Web Designer
 * [Bernardo Pacheco](http://bernardopacheco.net) ([source](https://github.com/bernardopacheco/bernardopacheco.github.io)) - Personal blog of Bernardo Pacheco
 * [Mark Tareshawty](http://marktareshawty.com) ([source](https://github.com/tarebyte/tarebyte.github.io)) - Personal blog and social media links
 * [Aleksandar Todorović](http://r3bl.github.io/) ([source](https://github.com/r3bl/r3bl.github.io)) - Personal blog about open source, cyber security and artificial intelligence
@@ -801,8 +792,6 @@ Personal website using So Simple Theme.
 * [oonlab](http://oonlab.com) ([source](https://github.com/ariestiyansyah/naringu)) - Lab of ariestiyansyah
 * [adamWadeHarris.com](http://www.adamwadeharris.com) ([source](https://github.com/aharris88/aharris88.github.io))- Developer blog
 * [Lifestone Church](http://www.lifestonechurch.net) ([source](https://github.com/Mountainview-WebDesign/lifestonechurch/tree/gh-pages))- Church website
-* [Check my Website](https://checkmy.ws) - Monitoring websites service
-* [ Wooster](https://wooster.checkmy.ws) - French blog about websites monitoring, availability and performance
 * [Panela de Pau](http://paneladepau.com.br) ([source](https://github.com/PaneladePau/paneladepau-jekyll-blog)) - Brazilian food blog
 * [Running Code](http://www.runningcode.net) ([source](https://github.com/mmertsock/mmertsock.github.io)) - Blog about programming and running
 * [Yous](http://yous.be) ([source](https://github.com/yous/yous.github.io))
@@ -814,8 +803,6 @@ Personal website using So Simple Theme.
 * [clburlison.com](https://clburlison.com/) ([source](https://github.com/clburlison/clburlison.github.io)) - Personal blog
 * [Argo Liivanurm](http://arghh.github.io/) ([source](https://github.com/Arghh/arghh.github.io)) - Personal Blog
 * [18f.gsa.gov](https://18f.gsa.gov)  ([source](https://github.com/18F/18f.gsa.gov)) - US Government agency website
-* [Bookfellas](http://bookfellas.org) - A service allowing you to build a local network of people who like reading – in order to get to know each other and lend/borrow books.
-* [Czytelnicy w okolicy](http://czytelnicywokolicy.pl) - Polish version of [Bookfellas](http://bookfellas.org)
 * [Hexagenic.net](http://hexagenic.net) ([source](https://github.com/hexagenic/hexagenic.github.io)) - Personal blog
 * [onesize.guide](http://onesize.guide) ([source](https://github.com/Onesize/onesize)) - Clothing Size Charts & Measurement Guide
 * [aktech's Blog](http://iamit.in) ([source](https://github.com/aktech/aktech.github.io)) - Programmer | Open Source Developer | Learner
@@ -836,7 +823,7 @@ Personal website using So Simple Theme.
 * [Velocity Labs](http://velocitylabs.io/) ([source](https://github.com/velocity-labs/velocitylabs.io)) - Website and blog of a web development company specializing in Ruby on Rails and JavaScript applications.
 * [Adriano Rosa](http://adrianorosa.com) ([source](https://github.com/adrianorsouza/adrianorosa.com)) - Personal website & blog. Looks like a Wordpress but was built with jekyll.
 * [Mikey Beck](http://mikeybeck.com) ([source](https://github.com/mikeybeck/mikeybeck.github.io)) - Personal website.
-* [RTXI](http://rtxi.org) ([source](https://github.com/rtxi/rtxi.github.io)) - Website for RTXI, an open-source system for hard real-time, closed-loop control applications for electrophysiology. 
+* [RTXI](http://rtxi.org) ([source](https://github.com/rtxi/rtxi.github.io)) - Website for RTXI, an open-source system for hard real-time, closed-loop control applications for electrophysiology.
 * [Społeczna Gra Zespołowa](http://spolecznagrazespolowa.pl) ([source](https://github.com/kooperatywa/spoleczna-gra-zespolowa)) - A website for a sociology/economy conference.
 * [studiorgb.uk](http://studiorgb.uk/) ([source](https://github.com/studiorgb/studiorgb.github.io)) - Personal blog of polish front-end developer
 * [history.newtheatre.org.uk](http://history.newtheatre.org.uk/) ([source](https://github.com/newtheatre/history-project/)) - Historical archive project for Nottingham's student theatre, heavy use of collections.
@@ -844,7 +831,7 @@ Personal website using So Simple Theme.
 * [Friends Of Cake](http://friendsofcake.com/) ([source](https://github.com/FriendsOfCake/FriendsOfCake.github.io)) - A group of dedicated individuals working together to promote good standards in the CakePHP community and foster a team of friendly, supportive developers. Powered by Jekyll.
 * [B3Lab](http://b3lab.it/blog) ([source](https://github.com/Juleship/B3Lab-Blog)) - A blog about digital products and design. Powered by Jekyll.
 * [Abhishek Dey Das](http://abhis.ws/) ([source](https://github.com/adeydas/adeydas.github.io)) - Personal blog on technology and algorithm design. Powered by Jekyll.
-* [Camille Diez](http://diezcami.github.io/blog) ([source](http://github.com/diezcami/blog)) - Personal tech blog on Software Development, General Programming and *nix
+* [Camille Diez](http://diezcami.github.io/blog) ([source](http://github.com/diezcami/blog)) - Personal tech blog on Software Development, General Programming and `*nix`
 * [Edward Zhu](http://edwardzhu.me/) ([source](http://github.com/zhued/zhued.github.io)) - Edward Zhu's personal site and blog
 * [Monkey Weekend](http://monkeyweekend.com/) ([source](https://github.com/kiewic/kiewic.github.io)) - Personal blog about programming.
 * [Walutisme](http://walutisme.com) ([source](https://github.com/walutisme/walutisme.github.io)) - Just a simple personal blog
@@ -853,7 +840,6 @@ Personal website using So Simple Theme.
 * [f6k](http://f6k.github.io) ([source](https://github.com/f6k/f6k.github.io)) - Personal blog in french on topics related to my studies and own interests.
 * [Agis Anastasopoulos](http://agis.io) ([source](https://github.com/agis-/agis.io)) - Personal blog, mostly about computers.
 * [Bogdan Rădulescu](http://bogdan.nimblex.net/) ([source](https://github.com/bogdanr/bogdanr.github.io))
-* [code.dblock.org](http://code.dblock.org/) and [art.dblock.org](http://art.dblock.org/) - Art + Science
 * [Dong Liang](http://ddbullfrog.com/) and ([Source](https://github.com/ddbullfrog/iCard-Resume)) - Personal Resume
 * [HyG](http://gaohaoyang.github.io/) ([source](https://github.com/Gaohaoyang/gaohaoyang.github.io)) - Cool Concise High-end Blog. Designed by gaohaoyang.
 * [Nithin Bekal](http://nithinbekal.com) ([source](https://github.com/nithinbekal/nithinbekal.github.io/))
@@ -900,7 +886,6 @@ Personal website using So Simple Theme.
 * [Posts](http://posts.minhazulhaque.com/)([source](https://github.com/minhazul-haque/posts.minhazulhaque.com)) - Personal blog by Minhaz, built using Jekyll with Sidebar and Pagination
 * [vim cheat sheet](http://vim.rtorr.com/) ([source](https://github.com/rtorr/vim-cheat-sheet))
 * [Peter Y. Chuang - Novelist](https://novelist.xyz) ([source](https://github.com/peterychuang/peterychuang.github.io)) - The website of Peter Y. Chuang, novelist.
-* [Kotive](http://www.kotive.com) Official website of Kotive. Make-tasks-flow.
 * [Allan Chang](http://clchangnet.github.io/) ([Source](https://github.com/clchangnet/clchangnet.github.io)) - Learning to be a web application developer blog notes
 * [Okan Vurdu](http://okanvurdu.com/) ([Go to the source](https://github.com/okanvurdu/okanvurdu.github.io)) - Personal blog and development notes
 * [Sloth's Lab](http://www.slothslab.com/) ([Source](https://github.com/asomarribasd/asomarribasd.github.io)) - Blog and notes about Software Architecture and Development, Programming and Integration
