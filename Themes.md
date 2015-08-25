@@ -56,7 +56,7 @@ Note: You can find even more themes at the [Dr. Jekyll's Themes](http://drjekyll
 * Gaya - ([source](https://github.com/gayanvirajith/gaya), [demo](http://gayan.me/gaya/))
 * Pelican like - ([source](https://github.com/ibrother/jekyll-pelican-theme), [demo](http://staticblog.github.io/jekyll-pelican-theme/))
 * Contrast - ([source](https://github.com/niklasbuschmann/contrast), [demo](http://niklasbuschmann.github.io/contrast/))
-* Jekyll Bootstrap 3.x Theme (uses Bootstrap Sass/SCSS sources) - ([source](https://github.com/feedreader/jekyll-bootstrap-theme), [demo](http://feedreader.github.io/jekyll-bootstrap-theme/))
+* Jekyll Bootstrap 3.x Theme (uses Bootstrap Sass/SCSS sources) - ([source](https://github.com/feedreader/jekyll-bootstrap-theme), [demo](http://drjekyllthemes.github.io/jekyll-bootstrap-theme/))
 * Clean Blog - ([source](https://github.com/IronSummitMedia/startbootstrap-clean-blog-jekyll), [demo](http://ironsummitmedia.github.io/startbootstrap-clean-blog-jekyll/))
 * Long Haul - ([source](https://github.com/brianmaierjr/long-haul), [demo](http://brianmaierjr.com/long-haul/))
 * Naringu - ([source](https://github.com/ariestiyansyah/naringu), [demo](http://naringu.oonlab.com))
