@@ -70,3 +70,4 @@ Note: You can find even more themes at the [Dr. Jekyll's Themes](http://drjekyll
 * ey - ([source](https://github.com/ibrother/jekyll-theme-ey), [demo](http://blog.ibrother.me/jekyll-theme-ey/))
 * Mickey - ([source](https://github.com/vincentchan/mickey), [demo](http://vincentchan.github.io/mickey/))
 * mdl-jekyll - ([source](https://github.com/getaclue/mdl-jekyll), [demo](https://getaclue.github.io/mdl-jekyll/))
+* CodeInventory - ([source](https://github.com/codeinventory/codeinventory.github.io), [demo](http://www.codeinventory.com/))
