@@ -885,7 +885,7 @@ It’s interesting to see what designs and features others have come up with. Li
 * [Qing's Blog](http://1990q828j.github.io)([source](https://github.com/1990q828j/1990q828j.github.io)) - Personal pithy theme blog.
 * [Posts](http://posts.minhazulhaque.com/)([source](https://github.com/minhazul-haque/posts.minhazulhaque.com)) - Personal blog by Minhaz, built using Jekyll with Sidebar and Pagination
 * [vim cheat sheet](http://vim.rtorr.com/) ([source](https://github.com/rtorr/vim-cheat-sheet))
-* [Peter Y. Chuang - Novelist](http://novelist.xyz) ([source](https://github.com/peterychuang/peterychuang.github.io)) - The website of Peter Y. Chuang, novelist.
+* [Peter Y. Chuang - Novelist](https://novelist.xyz) ([source](https://github.com/peterychuang/peterychuang.github.io)) - The website of Peter Y. Chuang, novelist.
 * [Allan Chang](http://clchangnet.github.io/) ([Source](https://github.com/clchangnet/clchangnet.github.io)) - Learning to be a web application developer blog notes
 * [Okan Vurdu](http://okanvurdu.com/) ([Go to the source](https://github.com/okanvurdu/okanvurdu.github.io)) - Personal blog and development notes
 * [Sloth's Lab](http://www.slothslab.com/) ([Source](https://github.com/asomarribasd/asomarribasd.github.io)) - Blog and notes about Software Architecture and Development, Programming and Integration
