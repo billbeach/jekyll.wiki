@@ -14,6 +14,7 @@ It’s interesting to see what designs and features others have come up with. Li
 * [Tagaholic](http://tagaholic.me/) ([source](http://github.com/cldwalker/cldwalker.github.com)) – Machine tags and js are used to organize posts and calculate related posts.
 * [favrik.com](http://favrik.com/) ([source](http://github.com/favrik/favrik.com/))
 * [Cyborg Institute](http://www.cyborginstitute.com/) ([source](http://cyborginstitute.net/git/?p=cyborginstitute.com.git;a=summary)) – Uses Jekyll to power the whole site (save the wiki). Uses the same version of the code as tychoish, above.
+* [MacMillan Films](http://www.macmillanfilms.com/) ([source](https://github.com/macmillanfilms/macmillanfilms.github.io)) – Simple conversion of modified WordPress theme. Displays basic static eCommerce.
 * [Buildr](http://buildr.apache.org/) ([source](https://github.com/assaf/buildr/tree/master/doc)) – Generate the site with Jekyll, and use PrinceXML to [generate PDF out of it](http://blog.labnotes.org/2009/03/14/buildr-how-we-generate-the-documentation-web-site-and-pdf/).
 * [Anil Wadghule](http://www.anilwadghule.com/) ([source](http://github.com/anildigital/anildigital.github.com/))
 * [Panxw's blog](http://www.panxw.com/) ([source](https://github.com/panxw/panxw.github.com)) – By Jekyll & GitPages, mobile valid(Chinese, 中文).
