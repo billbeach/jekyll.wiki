@@ -305,7 +305,7 @@ It’s interesting to see what designs and features others have come up with. Li
 * [Piotr Sarnacki](http://piotrsarnacki.com/) ([source](http://github.com/drogus/drogus.github.com)) – Blog of Piotr Sarnacki
 * [Madhur@Web:~# :(){ :|: & };](http://madhur.github.com/) ([source](https://github.com/madhur/madhur.github.com)) – Personal / technology / coding blog by Madhur.
 * [Trường TX](http://tommytxtruong.github.com/) ([source](https://github.com/tommytxtruong/tommytxtruong.github.com)) – Personal blog
-* [Ronan Berder](http://teddy.fr/) ([source](http://github.com/hunvreus/hunvreus.github.com))
+* [Ronan Berder](http://teddy.fr/) ([source](http://github.com/hunvreus/hunvreus.github.com)) – Personal blog
 * [Salvatore Gentile](http://salgnt.github.io) ([source](https://github.com/SalGnt/salgnt.github.io)) – Personal blog.
 * [WeedyGarden](http://weedygarden.net/) ([source](https://github.com/erunyon/erunyon.github.com)) – Blogging about web development by Erik Runyon
 * [Blind Alley Graffiti](http://darylyeo.com) ([source](https://github.com/jianxioy/jianxioy.github.com)) – Daryl Yeo’s personal blog
