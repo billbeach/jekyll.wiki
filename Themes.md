@@ -71,3 +71,4 @@ Note: You can find even more themes at the [Dr. Jekyll's Themes](http://drjekyll
 * Mickey - ([source](https://github.com/vincentchan/mickey), [demo](http://vincentchan.github.io/mickey/))
 * mdl-jekyll - ([source](https://github.com/getaclue/mdl-jekyll), [demo](https://getaclue.github.io/mdl-jekyll/))
 * CodeInventory - ([source](https://github.com/codeinventory/codeinventory.github.io), [demo](http://www.codeinventory.com/))
+* Leonids - ([source](https://github.com/renyuanz/leonids), [demo](http://renyuanz.github.io/leonids/))
