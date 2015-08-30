@@ -893,4 +893,4 @@ It’s interesting to see what designs and features others have come up with. Li
 * [Tyler Cubell](http://www.tylercubell.com/) ([Source](https://github.com/tylercubell/tylercubell.github.io)) - Personal blog about web development.
 * [RWD Kent State](http://www.rwdkent.com/) ([Source](https://github.com/KentStateWeb/rwd/tree/gh-pages)) - Class website for Responsive Web Design at Kent State
 * [Christopher Hallahan](http://www.chrishallahan.com/) ([Source](https://github.com/challahan/portfolio/tree/gh-pages)) - Personal portfolio and blog for a web and user experience designer  
-* [Mohanad Salah](http:..moh117.github.io/) ([Source](http://github.com/moh117/moh117.github.io)) - Personal web developer _Blog / Portfolio_ fully custom theme .
+* [Mohanad Salah](http://moh117.github.io/) ([Source](http://github.com/moh117/moh117.github.io)) - Personal web developer _Blog / Portfolio_ fully custom theme .
