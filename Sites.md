@@ -896,3 +896,4 @@ It’s interesting to see what designs and features others have come up with. Li
 * [Mohanad Salah](http://moh117.github.io/) ([Source](http://github.com/moh117/moh117.github.io)) - Personal web developer _Blog / Portfolio_ fully custom theme .
 * [Flying Birds Gallery](http://flyingbirdsgallery.github.io/) ([Source](https://github.com/flyingbirdsgallery/flyingbirdsgallery.github.io)) - The portfolio of original art work by the American artist Marcy Schwartz.
 * Jekyll and Material Design Lite ([Source](https://github.com/getmarkus/jekyll-material-design-lite)) - An experiment combining Jekyll and MDL. Implementations of the various layouts in MDL.
+* [Peter Zieske](http://peterzieske.com/) ([Source](https://github.com/pdz8/pdz8.github.io)) - Personal blog on topics related to computer science and technology.
