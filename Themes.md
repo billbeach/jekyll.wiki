@@ -65,7 +65,7 @@ Note: You can find even more themes at the [Dr. Jekyll's Themes](http://drjekyll
 * Vida - ([source](https://github.com/syaning/vida), [demo](http://syaningv.com/vida/))
 * Polar Bear - ([source](https://github.com/diezcami/polar-bear-theme), [demo](http://diezcami.github.io/polar-bear-theme))
 * sudo-jekyll - ([source](https://github.com/oneohthree/sudo-jekyll), [demo](http://sudo.cubava.cu/))
-* Mangan Obj - ([source](https://github.com/manganbiner/mangan-obj), [demo](http://dikiaap.github.io))
+* Mangan [ ] Obj - ([source](https://github.com/manganbiner/mangan-obj), [demo](http://dikiaap.github.io))
 * { Personal } - ([source](https://github.com/PanosSakkos/personal-jekyll-theme), [demo](http://panossakkos.github.io))
 * ey - ([source](https://github.com/ibrother/jekyll-theme-ey), [demo](http://blog.ibrother.me/jekyll-theme-ey/))
 * Mickey - ([source](https://github.com/vincentchan/mickey), [demo](http://vincentchan.github.io/mickey/))
