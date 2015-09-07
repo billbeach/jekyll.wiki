@@ -2,8 +2,6 @@ It's interesting to see what designs and features others have come up with. Link
 
 *New themes go at the end.*
 
-Note: You can find even more themes at [Dr. Jekyll's](http://drjekyllthemes.github.io) or the [Jekyll Research Center](http://jekyllrc.github.io/jekyllthemes) - yet more (welcome) static site theme directory listings. 
-
 * Pixyll - ([source](https://github.com/johnotander/pixyll), [demo](http://pixyll.com/))
 * Jekyll Metro - ([source](https://github.com/olakara/JekyllMetro), [demo](http://blog-olakara.rhcloud.com/))
 * Midnight - ([source](https://github.com/mattgraham/Midnight), [demo](http://madebygraham.com/midnight/))
