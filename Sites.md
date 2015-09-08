@@ -897,3 +897,4 @@ It’s interesting to see what designs and features others have come up with. Li
 * [Flying Birds Gallery](http://flyingbirdsgallery.github.io/) ([Source](https://github.com/flyingbirdsgallery/flyingbirdsgallery.github.io)) - The portfolio of original art work by the American artist Marcy Schwartz.
 * Jekyll and Material Design Lite ([Source](https://github.com/getmarkus/jekyll-material-design-lite)) - An experiment combining Jekyll and MDL. Implementations of the various layouts in MDL.
 * [Peter Zieske](http://peterzieske.com/) ([source](https://github.com/pdz8/pdz8.github.io)) - Personal blog on topics related to computer science and technology.
+* [Gerald Pereira](http://blog.geraldpereira.com/) ([source](https://github.com/geraldpereira/blog-template)) - Personal blog about web development and performance testing.
