@@ -899,3 +899,4 @@ It’s interesting to see what designs and features others have come up with. Li
 * [Peter Zieske](http://peterzieske.com/) ([source](https://github.com/pdz8/pdz8.github.io)) - Personal blog on topics related to computer science and technology.
 * [Gerald Pereira](http://blog.geraldpereira.com/) ([source](https://github.com/geraldpereira/blog-template)) - Personal blog about web development and performance testing.
 * [Alex Pate](https://alexpate.uk) ([source](https://github.com/alexpate/alexpate.uk)) - Personal portfolio and journal of a UK based developer
+* [Verne in Github](http://einverne.github.io) ([Source](https://github.com/einverne/einverne.github.io)) - Personal blog about development notes with search function and random quote. (中文)
