@@ -72,3 +72,4 @@ It's interesting to see what designs and features others have come up with. Link
 * Micronaut's So Simple - ([source](https://github.com/TheMicronaut/TheMicronaut.github.io), [demo](http://themicronaut.github.io/))
 * The Plain - ([source](https://github.com/heiswayi/the-plain), [demo](http://heiswayi.github.io/the-plain/))
 * Daktilo - ([source](https://github.com/kronik3r/daktilo), [demo](http://hitchhiker.ma/daktilo/))
+* Stylish Portfolio - ([source](https://github.com/volny/stylish-portfolio-jekyll), [demo](https://volny.github.io/stylish-portfolio-jekyll/))
