@@ -901,3 +901,4 @@ It’s interesting to see what designs and features others have come up with. Li
 * [Alex Pate](https://alexpate.uk) ([source](https://github.com/alexpate/alexpate.uk)) - Personal portfolio and journal of a UK based developer
 * [Verne in Github](http://einverne.github.io) ([Source](https://github.com/einverne/einverne.github.io)) - Personal blog about development notes with search function and random quote. (中文)
 * [PHP Reboot magazine](http://phpreboot.github.io/) ([Source](https://github.com/phpreboot/phpreboot.github.io)) - PHP Reboot community magazine to collect good blogs/articles/tutorials in PHP community.
+* [Theo Winter](https://theowinter.ch) ([source](https://github.com/aerobless/theowinter.ch)) - Personal blog of a swiss computer science student who's also passionate about photography.
