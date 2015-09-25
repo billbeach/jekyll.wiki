@@ -904,3 +904,5 @@ It’s interesting to see what designs and features others have come up with. Li
 * [Theo Winter](https://theowinter.ch) ([source](https://github.com/aerobless/theowinter.ch)) - Personal blog of a swiss computer science student who's also passionate about photography.
 * [Ng Wei Leen](http://weileen.me) ([source](https://github.com/plen/plen.github.io)) - Personal blog of a Malaysian entrepreneur living in Singapore.
 * [Frank's Site](http://flinhong.github.io) ([source](https://github.com/flinhong/flinhong.github.io/tree/share)) - Personal blog of a Chinese student studying in Hong Kong. (English | 中文)
+* [Rajath Kumar's Site](http://www.rajathkumar.com)([source](https://github.com/rajathkumarmp/rajath)) - Personal Blog
+* [RoboComp's Official Site](http://robocomp.github.io/website/)([source](https://github.com/robocomp/website/tree/gh-pages)) - Official Site
