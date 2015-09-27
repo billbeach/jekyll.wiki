@@ -136,7 +136,6 @@ It’s interesting to see what designs and features others have come up with. Li
 * [yelyah](http://yelyah.com/) ([source](https://github.com/hayley/yelyah.com)) – singer/songwriter posting new music everyday.
 * [Vern’s Blog](http://du1abadd.org/) ([source](https://github.com/s5unty/du1abadd.org)) – Based on Alip’s [fork](https://github.com/alip/alip.github.com).
 * [c00kiemon5ter’s masterplan](http://c00kiemon5ter.github.com/) ([source](https://github.com/c00kiemon5ter/c00kiemon5ter.github.com)) – The life of a cookie.
-* [Aaron Beckerman](http://www.aaronbeckerman.com/) ([source](https://github.com/ab9/www.aaronbeckerman.com)) – Personal site and blog.
 * [Miloš Hadžić](http://miloshadzic.com/) ([source](http://github.com/miloshadzic/miloshadzic.github.com)) – Blog and personal site.
 * [Georges Auberger](http://auberger.com/) ([source](https://github.com/georges/auberger.com)) – Blog and personal site.
 * [scheibo.com](http://scheibo.com/) ([source](https://github.com/scheibo/scheibo.github.com)) and [kirkscheibelhut.com](http://kirkscheibelhut.com) – Both blogs inspired heavily by [jeffkreeftmeijer.com](http://jeffkreeftmeijer.com/).
