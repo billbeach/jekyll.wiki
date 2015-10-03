@@ -906,3 +906,4 @@ It’s interesting to see what designs and features others have come up with. Li
 * [Rajath Kumar's Site](http://www.rajathkumar.com) ([source](https://github.com/rajathkumarmp/rajath)) - Personal Blog
 * [RoboComp's Official Site](http://robocomp.github.io/website/) ([source](https://github.com/robocomp/website/tree/gh-pages)) - Official Site
 * [Chris Said](http://chris-said.io) ([source](https://github.com/csaid/csaid.github.io)) - Personal blog about tech, stats, and science.
+* [Polyglot](http://untra.github.io/polyglot) ([source](https://github.com/untra/polyglot)) - Jekyll i18n and multi-language support plugin
