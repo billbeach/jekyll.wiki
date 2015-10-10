@@ -2,7 +2,6 @@ It’s interesting to see what designs and features others have come up with. Li
 
 *New entries go at the end, and sites without sources will be removed.*
 
-* [Seki's note](http://sekika.github.io/) ([source](https://github.com/sekika/sekika.github.io)) - In Japanese. Tags per page are shown with links to pages with the tag. No plugin is used because it is hosted on Github Pages.
 * [Tom Preston-Werner](http://tom.preston-werner.com/) ([source](http://github.com/mojombo/mojombo.github.io))
 * [GitHub Rebase](http://rebase.github.com/) ([source](http://github.com/rebase/rebase.github.com))
 * [überduper](http://danhixon.github.com/) ([source](http://github.com/danhixon/danhixon.github.com))
@@ -908,3 +907,4 @@ It’s interesting to see what designs and features others have come up with. Li
 * [RoboComp's Official Site](http://robocomp.github.io/website/) ([source](https://github.com/robocomp/website/tree/gh-pages)) - Official Site
 * [Chris Said](http://chris-said.io) ([source](https://github.com/csaid/csaid.github.io)) - Personal blog about tech, stats, and science.
 * [Polyglot](http://untra.github.io/polyglot) ([source](https://github.com/untra/polyglot)) - Jekyll i18n and multi-language support plugin
+* [Seki's note](http://sekika.github.io/) ([source](https://github.com/sekika/sekika.github.io)) - In Japanese. Tags per page are shown with links to pages with the tag. No plugin is used because it is hosted on Github Pages.
