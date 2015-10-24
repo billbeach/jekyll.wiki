@@ -913,3 +913,4 @@ It’s interesting to see what designs and features others have come up with. Li
 * [UX Academy](http://uxacademy.in.th/) ([source](https://github.com/uxacademy/uxacademy.github.io)) - Official Site for User Experience Workshop in Thailand
 * [Richard Kraaijenhagen](http://riichard.com/) ([source](https://github.com/riichard/riichard)) - Personal blog about ergonomics, front/backend development and statistics.
 * [Farley Reynolds](http://farleykreynolds.github.io/jekyll-ekyll)([source](http://farleykreynolds.github.io/jekyll-ekyll)) - Personal blog about learning to use Jekyll.  The site will evolve as I learn.  I'll post about what I learned and how I implemented it!
+* [rapkin](http://rapkin.com.ua/)([source](https://github.com/rapkin/rapkin.github.io/)) - Little blog about my little projects.
