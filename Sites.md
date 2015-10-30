@@ -915,3 +915,4 @@ It’s interesting to see what designs and features others have come up with. Li
 * [Farley Reynolds](http://farleykreynolds.github.io/jekyll-ekyll)([source](http://farleykreynolds.github.io/jekyll-ekyll)) - Personal blog about learning to use Jekyll.  The site will evolve as I learn.  I'll post about what I learned and how I implemented it!
 * [rapkin](http://rapkin.com.ua/) ([source](https://github.com/rapkin/rapkin.github.io/)) - Little blog about my little projects.
 * [Joe Buhlig](http://joebuhlig.com) ([source](https://github.com/joebuhlig/joebuhlig_com)) - Personal blog and podcast about productivity and life.
+* [{ Personal }](http://panossakkos.github.io/personal-jekyll-theme/) ([source](https://github.com/PanosSakkos/personal-jekyll-theme)) - Your personal blog and your point of reference website.
