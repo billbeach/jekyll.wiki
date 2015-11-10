@@ -1,7 +1,14 @@
+# Meeting 3
+
+*When:* Streamed live on Feb 22, 2015
+
+*Link:* https://www.youtube.com/watch?v=sRCXRkUVAag
+
 # Meeting 2
 
-*When:* (Planned) around January 2-4, 2015
+*When:* Streamed live on Jan 23, 2015
 
+*Link:* https://www.youtube.com/watch?v=dbHlYkCDQaQ
 
 # Meeting 1
 
