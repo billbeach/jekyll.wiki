@@ -78,3 +78,4 @@ It's interesting to see what designs and features others have come up with. Link
 * Hyde - ([source](https://github.com/poole/hyde), [demo](http://hyde.getpoole.com/))
 * Lanyon - ([source](https://github.com/poole/lanyon), [demo](http://lanyon.getpoole.com/))
 * jekyll-lambda - ([source](https://github.com/lauris/jekyll-lambda), [demo](http://lauris.github.io/))
+* slim - ([source](https://github.com/syaning/slim), [demo](http://syaningv.com/slim/))
