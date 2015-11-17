@@ -921,4 +921,4 @@ It’s interesting to see what designs and features others have come up with. Li
 * [Sub85](http://sub85.com) ([source](https://github.com/matthewfedak/sub85blog)) - software development blog and hire page for British Software Developer Matthew Fedak
 * [Nonprofit Website Template](https://smartergiving.github.io/free-nonprofit-starter-website/) ([source](https://github.com/smartergiving/free-nonprofit-starter-website)) - Github Pages template to help grassroots nonprofits get online quickly
 * [USC's Center for Applied Network Analysis (CANA)](http://cana.usc.edu) ([source](https://github.com/USCCANA/USCCANA.github.io))
-* [GGio](http://ggio.com.br) - Website about psychology and personal blog of Gregório Miranda, from Brazil.
+* [GGio](http://ggio.com.br) ([source](https://github.com/ggio/ggio.github.io)) - Website about psychology and personal blog of Gregório Miranda, from Brazil.
