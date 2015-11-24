@@ -923,3 +923,4 @@ It’s interesting to see what designs and features others have come up with. Li
 * [USC's Center for Applied Network Analysis (CANA)](http://cana.usc.edu) ([source](https://github.com/USCCANA/USCCANA.github.io))
 * [GGio](http://ggio.com.br) ([source](https://github.com/ggio/ggio.github.io)) - Website about psychology and personal blog of Gregório Miranda, from Brazil.
 * [Awesome SSHConfig](http://awesome.sshconfig.io/) ([source](https://github.com/sshconfigio/awesome_sshconfig)) - A curated list of awesome SSHConfig hacks, work in progress
+* [Justin Harringa](http://harringa.com) ([source](https://github.com/justinharringa/harringa.com)) - Justin Harringa's site which could involve software development, travel, or other topics.
