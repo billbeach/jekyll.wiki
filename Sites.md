@@ -902,7 +902,7 @@ It’s interesting to see what designs and features others have come up with. Li
 * [PHP Reboot magazine](http://phpreboot.github.io/) ([Source](https://github.com/phpreboot/phpreboot.github.io)) - PHP Reboot community magazine to collect good blogs/articles/tutorials in PHP community.
 * [Theo Winter](https://theowinter.ch) ([source](https://github.com/aerobless/theowinter.ch)) - Personal blog of a swiss computer science student who's also passionate about photography.
 * [Ng Wei Leen](http://weileen.me) ([source](https://github.com/plen/plen.github.io)) - Personal blog of a Malaysian entrepreneur living in Singapore.
-* [Frank's Site](http://flinhong.github.io) ([source](https://github.com/flinhong/flinhong.github.io/tree/share)) - Personal blog of a Chinese student studying in Hong Kong. (English | 中文)
+* [Frank's Site](http://flinhong.github.io) ([source](https://github.com/flinhong/flinhong.github.io.git)) - Personal blog of a Chinese student studying in Hong Kong. I've updated the blog template, the older one can be found [here](https://gitcafe.com/linhong/linhong.git). (English | 中文)
 * [Rajath Kumar's Site](http://www.rajathkumar.com) ([source](https://github.com/rajathkumarmp/rajath)) - Personal Blog
 * [RoboComp's Official Site](http://robocomp.github.io/website/) ([source](https://github.com/robocomp/website/tree/gh-pages)) - Official Site
 * [Chris Said](http://chris-said.io) ([source](https://github.com/csaid/csaid.github.io)) - Personal blog about tech, stats, and science.
