@@ -62,7 +62,6 @@ It's interesting to see what designs and features others have come up with. Link
 * Vida - ([source](https://github.com/syaning/vida), [demo](http://syaning.com/vida/))
 * Polar Bear - ([source](https://github.com/diezcami/polar-bear-theme), [demo](http://diezcami.github.io/polar-bear-theme))
 * sudo-jekyll - ([source](https://github.com/oneohthree/sudo-jekyll), [demo](http://sudo.cubava.cu/))
-* Mangan [ ] Obj for GEEK - ([source](https://github.com/dikiaap/mangan-obj), [demo](http://dikiaap.github.io))
 * { Personal } - ([source](https://github.com/PanosSakkos/personal-jekyll-theme), [demo](http://panossakkos.github.io/personal-jekyll-theme/))
 * ey - ([source](https://github.com/ibrother/jekyll-theme-ey), [demo](http://blog.ibrother.me/jekyll-theme-ey/))
 * Mickey - ([source](https://github.com/vincentchan/mickey), [demo](http://vincentchan.github.io/mickey/))
@@ -79,3 +78,4 @@ It's interesting to see what designs and features others have come up with. Link
 * Lanyon - ([source](https://github.com/poole/lanyon), [demo](http://lanyon.getpoole.com/))
 * jekyll-lambda - ([source](https://github.com/lauris/jekyll-lambda), [demo](http://lauris.github.io/))
 * slim - ([source](https://github.com/syaning/slim), [demo](http://syaning.com/slim/))
+* Mangan [ ] Obj for GEEK - ([source](https://github.com/dikiaap/mangan-obj), [demo](http://dikiaap.github.io))
