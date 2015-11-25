@@ -925,3 +925,4 @@ It’s interesting to see what designs and features others have come up with. Li
 * [Justin Harringa](http://harringa.com) ([source](https://github.com/justinharringa/harringa.com)) - Justin Harringa's site which could involve software development, travel, or other topics.
 * [Magazine du Webdesign](http://www.magazineduwebdesign.com/) ([source](https://github.com/MagazineduWebdesign/MagazineduWebdesign.github.io)) – Just the best of the interfaces.
 * [enilu's blog](http://enilu.github.io/) ([source](https://github.com/enilu/enilu.github.io)) –(Chinese, 中文).
+* [scienceofsoul.net](http://scienceofsoul.net)([source](https://github.com/scienceofsoul/scienceofsoul.github.io)) - A blog - testing many hypothesis using/on body and mind.
