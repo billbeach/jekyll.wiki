@@ -915,7 +915,6 @@ It’s interesting to see what designs and features others have come up with. Li
 * [rapkin](http://rapkin.com.ua/) ([source](https://github.com/rapkin/rapkin.github.io/)) - Little blog about my little projects.
 * [Joe Buhlig](http://joebuhlig.com) ([source](https://github.com/joebuhlig/joebuhlig_com)) - Personal blog and podcast about productivity and life.
 * [{ Personal }](http://panossakkos.github.io/personal-jekyll-theme/) ([source](https://github.com/PanosSakkos/personal-jekyll-theme)) - Your personal blog and your point of reference website.
-* [MADness](http://madforjekyll.github.io) ([source](https://github.com/madforjekyll/madforjekyll.github.io)) - Personal blog with landing-page, a slider-gallery page and a separate section for writing.
 * [Hassan Zaaferani](http://zaaferani.ir) ([source](https://github.com/zaaferani67/zaaferani67.github.io)) - Persian website on software - وبسایت فارسی من
 * [Sub85](http://sub85.com) ([source](https://github.com/matthewfedak/sub85blog)) - software development blog and hire page for British Software Developer Matthew Fedak
 * [Nonprofit Website Template](https://smartergiving.github.io/free-nonprofit-starter-website/) ([source](https://github.com/smartergiving/free-nonprofit-starter-website)) - Github Pages template to help grassroots nonprofits get online quickly
