@@ -926,3 +926,4 @@ It’s interesting to see what designs and features others have come up with. Li
 * [enilu's blog](http://enilu.github.io/) ([source](https://github.com/enilu/enilu.github.io)) –(Chinese, 中文).
 * [scienceofsoul.net](http://scienceofsoul.net) ([source](https://github.com/scienceofsoul/scienceofsoul.github.io)) - A blog - testing hypotheses using/on body and mind.
 * [opengl-tutorial.org/](http://www.opengl-tutorial.org/) ([source](https://github.com/opengl-tutorials/ogl/tree/gh-pages)) - Website - Free tutorials for modern Opengl (3.3 and later) in C/C++.
+* [Alex Carpenter](http://alexcarpenter.me/) ([source](https://github.com/alexcarpenter/alexcarpenter.github.io))
