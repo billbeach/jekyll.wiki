@@ -929,3 +929,5 @@ It’s interesting to see what designs and features others have come up with. Li
 * [Alex Carpenter](http://alexcarpenter.me/) ([source](https://github.com/alexcarpenter/alexcarpenter.github.io))
 * [Leopolis Research & Design](http://leopolisrd.pl/) ([source](https://github.com/kooperatywa/leopolis))
 * [Fedora Developer Portal](https://developer.fedoraproject.org/) ([source](https://github.com/developer-portal/website))
+* [Matthew Graybosch (author's website/personal blog)](http://matthewgraybosch.com) ([source](https://github.com/demifiend/matthewgraybosch))
+* [Buy Some Books, Dammit](http://buysomebooksdammit.com) ([source](https://github.com/demifiend/buysomebooksdammit))
