@@ -933,4 +933,4 @@ It’s interesting to see what designs and features others have come up with. Li
 * [Buy Some Books, Dammit](http://buysomebooksdammit.com) ([source](https://github.com/demifiend/buysomebooksdammit))
 * [30 Days of Web Dev: Liz Krane's April 2015 challenge](http://learningnerd.com/30DaysOfWebDev) ([source](https://github.com/LearningNerd/30DaysOfWebDev))
 * [StatisGen](http://lomiglavnek.github.io)([source](https://github.com/LomigLavnek/StatisGen)) Statistics about static site generators. Fully automated by scripts
-* [Ruwhan's Blog](http://ruwhan.github.io)([source](https://github.com/ruwhan/ruwhan.github.io)) Web development technical blog, and tutorials.
+* [Ruwhan's Blog](http://ruwhan.github.io) ([source](https://github.com/ruwhan/ruwhan.github.io)) Web development technical blog, and tutorials.
