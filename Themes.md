@@ -78,7 +78,7 @@ It's interesting to see what designs and features others have come up with. Link
 * Lanyon - ([source](https://github.com/poole/lanyon), [demo](http://lanyon.getpoole.com/))
 * jekyll-lambda - ([source](https://github.com/lauris/jekyll-lambda), [demo](http://lauris.github.io/))
 * slim - ([source](https://github.com/syaning/slim), [demo](http://syaning.com/slim/))
-* Mangan [ ] Obj for GEEK - ([source](https://github.com/dikiaap/mangan-obj), [demo](http://dikiaap.github.io))
 * MAD4Jekyll - ([source](https://github.com/madforjekyll/madforjekyll.github.io), [demo](http://madforjekyll.github.io/))
 * Jekyll-Read - ([source](https://github.com/brijeshb42/Jekyll-Read), [demo](http://bitwiser.in/Jekyll-Read/))
 * Daryl - ([source](https://github.com/andrewcodes/daryl), [demo](http://daryl.andrewlee.name/))
+* MANGAN [ ] OBJ for GEEK - ([source](https://github.com/dikiaap/mangan-obj), [demo](http://dikiaap.github.io))
