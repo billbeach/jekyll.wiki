@@ -82,4 +82,4 @@ It's interesting to see what designs and features others have come up with. Link
 * Jekyll-Read - ([source](https://github.com/brijeshb42/Jekyll-Read), [demo](http://bitwiser.in/Jekyll-Read/))
 * Daryl - ([source](https://github.com/andrewcodes/daryl), [demo](http://daryl.andrewlee.name/))
 * MANGAN [ ] OBJ for GEEK - ([source](https://github.com/dikiaap/mangan-obj), [demo](http://dikiaap.github.io))
-* Documentation theme for Jekyll ([source](https://github.com/tomjohnson1492/documentation-theme-jekyll), [demo](http://idratherbewriting.com/documentation-theme-jekyll/mydoc/home.html)
+* Documentation theme for Jekyll ([source](https://github.com/tomjohnson1492/documentation-theme-jekyll), [demo](http://idratherbewriting.com/documentation-theme-jekyll/mydoc/home.html))
