@@ -935,3 +935,4 @@ It’s interesting to see what designs and features others have come up with. Li
 * [StatisGen](http://lomiglavnek.github.io)([source](https://github.com/LomigLavnek/StatisGen)) Statistics about static site generators. Fully automated by scripts
 * [Ruwhan's Blog](http://ruwhan.github.io) ([source](https://github.com/ruwhan/ruwhan.github.io)) Web development technical blog, and tutorials.
 * [Loi's Studio](http://loiwu.github.io) ([source](https://github.com/loiwu/loiwu.github.io)) A personal blog, including the articles about iOS programming
+* [J Mikka Luster](http://jml.is) ([source](https://github.com/jluster/jml.is)) Personal blog, used to chronicle long distance hikes.
