@@ -936,3 +936,4 @@ It’s interesting to see what designs and features others have come up with. Li
 * [Ruwhan's Blog](http://ruwhan.github.io) ([source](https://github.com/ruwhan/ruwhan.github.io)) Web development technical blog, and tutorials.
 * [Loi's Studio](http://loiwu.github.io) ([source](https://github.com/loiwu/loiwu.github.io)) A personal blog, including the articles about iOS programming
 * [J Mikka Luster](http://jml.is) ([source](https://github.com/jluster/jml.is)) Personal blog, used to chronicle long distance hikes.
+* [*Simplicity* – Free Jekyll Theme](http://phlow.github.io/simplicity/) ([source](https://github.com/Phlow/simplicity)) A Jekyll Theme for Minimalists focused on essentials avoiding unnecessary clutter.
