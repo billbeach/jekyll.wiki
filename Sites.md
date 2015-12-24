@@ -2,7 +2,6 @@ It’s interesting to see what designs and features others have come up with. Li
 
 *New entries go at the end, and sites without sources will be removed.*
 * [Tom Preston-Werner](http://tom.preston-werner.com/) ([source](http://github.com/mojombo/mojombo.github.io))
-* [GitHub Rebase](http://rebase.github.com/) ([source](http://github.com/rebase/rebase.github.com))
 * [überduper](http://danhixon.github.com/) ([source](http://github.com/danhixon/danhixon.github.com))
 * [The Pug Automatic](http://henrik.nyh.se/) ([source](http://github.com/henrik/henrik.nyh.se/) / [Jekyll fork](http://github.com/henrik/jekyll)) – Custom fork with Haml, Sass etc. Single page for tags with per-tag anchors. Single page archive by year/month.
 * [Paperplanes](http://www.paperplanes.de/) ([source](http://github.com/roidrage/paperplanes/) / [Jekyll fork](http://github.com/roidrage/jekyll/))
