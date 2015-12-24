@@ -35,7 +35,6 @@ It’s interesting to see what designs and features others have come up with. Li
 * [George Ornbo](http://shapeshed.github.com/) ([source](http://github.com/shapeshed/shapeshed.github.com/)) – An experimental site for George Ornbo’s open source code using HTML5, CSS3 and JSON. Integrates with Lighthouse for ticketing.
 * [Ali Polatel](http://alip.github.com/) ([source](http://github.com/alip/alip.github.com/tree/master))
 * [Under the hat, a weblog written by 10to1](http://blog.10to1.be) ([source](http://github.com/10to1/10to1.github.com))
-* [Dmitry Belitsky](http://belitsky.info/) ([source](http://github.com/dab/belitsky.info/tree/master)) – Worked on Jekyll with Compass.
 * [Michael Dwan](http://michaeldwan.com/) ([source](http://github.com/michaeldwan/michaeldwan.github.com)) – Personal site and blog of Michael Dwan.
 * [AppDen](http://appden.com/) ([source](http://github.com/appden/appden.github.com))
 * [Kaspar Schiess](http://blog.absurd.li/) ([source](http://github.com/kschiess/blog.absurd.li)) – Very minimal theme, using a haml/sass enabled fork.
