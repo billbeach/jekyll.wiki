@@ -935,3 +935,4 @@ It’s interesting to see what designs and features others have come up with. Li
 * [*Simplicity* – Free Jekyll Theme](http://phlow.github.io/simplicity/) ([source](https://github.com/Phlow/simplicity)) A Jekyll Theme for Minimalists focused on essentials avoiding unnecessary clutter.
 * [jordifierro's blog](http://jordifierro.com) ([source](https://github.com/jordifierro/jordifierro.github.io)) - Personal blog about algorithmics, software and projects development.
 * [Valerio Pierbattista's Portfolio Website](http://valeriopierbattista.com) ([source](https://github.com/vlrprbttst/valeriopierbattista.com-2016)) - Personal website portfolio and blog
+* [Samantha North's tech + journalism blog](http://sjnorth.github.io) ([source](https://github.com/sjnorth/sjnorth.github.io )) - Journalist moving into programming, via Jekyll  
