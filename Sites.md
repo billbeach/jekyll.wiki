@@ -196,7 +196,7 @@ It’s interesting to see what designs and features others have come up with. Li
 * [Alexcp.com](http://alexcp.com/) ([source](https://github.com/alexcp/alexcp-blog)) – Personal Blog.
 * Flatterline ([source](https://github.com/flatterline/flatterline.com)) – A [Ruby on Rails development company](http://flatterline.com/) website and blog. Includes a few custom [Jekyll plugins](https://github.com/flatterline/jekyll-plugins) written specifically for company websites (e.g., project portfolio, team page, etc.).
 * [似水流年blog](http://codewu.com) ([source](https://github.com/cinowu/cinowu.github.io)) – Personal Blog (Chinese blog, 中文博客)
-* [ImPua’s blog](http://impua.github.io) ([source](https://github.com/pua/pua.github.com)) – Geeks get laid (Chiness blog, 中文博客)
+* [ImPua’s blog](http://pua.github.io) ([source](https://github.com/pua/pua.github.com)) – Geeks get laid (Chiness blog, 中文博客)
 * [Ganz-Sicher.Net](http://ganz-sicher.net/blog/) ([source](https://github.com/pylight/gsn)) – Personal Blog (German) about Linux and OpenSource.
 * [夜深blog](http://blog.lenage.com/) ([source](https://github.com/lenage/lenage.github.com)) – Personal Blog (Chinese) about archLinux and Ruby.
 * [setImpl](http://lhzhang.com/) ([source](https://github.com/waynezhang/blog/tree/gh-pages)) – Personal Blog.
