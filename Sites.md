@@ -236,7 +236,6 @@ It’s interesting to see what designs and features others have come up with. Li
 * [Mijndert Stuij](http://mijndertstuij.nl) ([source](https://github.com/mijndert/mijndertstuij.nl)) – Personal blog featuring various articles for sysadmins and people alike.
 * [Mort | Looking Glass](http://www.soimort.org/) ([source](https://github.com/soimort/soimort.github.com)) – Personal website and blog.
 * [Giant Robot Battle](http://giantrobotbattle.com/) ([source](https://github.com/jwwest/jwwest.github.com)) – Articles about bootstrapping startup companies.
-* [Particle Pattern](http://www.particlepattern.com/) ([source](http://github.com/rnkn/rnkn.github.com)) – Film production company portfolio site.
 * [jekylog](http://fingaholic.github.com/) ([source](https://github.com/FiNGAHOLiC/fingaholic.github.com)) – My personal blog powered by jekyll.
 * [Roland Warmerdam](http://rolandwarmerdam.co.nz) ([source](https://github.com/Rowno/rolandwarmerdam.co.nz)) – Personal website and blog.
 * [Thatch Arce aka 希夷先生](http://blankego.github.com/) ([source](https://github.com/blankego/blankego.github.com)) – An all-inclusive personal site, programming and hobbies, blog and aggregation of useful resources. （汝安知魚之樂，我知之濠上也）
