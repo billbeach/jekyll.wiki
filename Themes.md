@@ -14,7 +14,6 @@ It's interesting to see what designs and features others have come up with. Link
 * Typewriter - ([source](https://github.com/alixedi/typewriter), [demo](http://alixedi.github.io/typewriter))
 * block-log - ([source](https://github.com/anandubajith/block-log), [demo](https://anandu.net/demo/block-log))
 * Otter Pop - ([source](https://github.com/tybenz/otter-pop), [demo](http://tybenz.com/otter-pop))
-* Squared - ([source](https://github.com/anandubajith/squared), [demo](http://anandu.net/squared/))
 * Noita - ([source](https://github.com/penibelst/jekyll-noita), [demo](http://noita.penibelst.de/))
 * Simpleyyt - ([source](https://github.com/Simpleyyt/simpleyyt.github.io))
 * architect - ([source](https://github.com/jasonlong/architect-theme))
