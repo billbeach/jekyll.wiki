@@ -441,7 +441,6 @@ It’s interesting to see what designs and features others have come up with. Li
 * [Tao Zhang](http://ztpala.com/) ([source](https://github.com/pala/pala.github.com)) – A personal blog written in Chinese.（中文）
 * [Seb Spain](http://sebspain.co.uk/) ([source](http://github.com/sebspain/sebspain.github.io)) – personal website with various tweaks and kludges on the standard jekyll layouts
 * [a boy](http://www.a-boy.tk/blog) ([source](http://github.com/a-boy/blog)) – personal blog on programming, poem, original music, math...
-* [Chad Kruse](http://www.chadkruse.com) ([source](https://github.com/chadokruse/chadokruse.github.com)) – A personal site template for visually showcasing projects, jobs, portfolio, etc
 * [Babble By Vernacchia](http://babble.byvernacchia.com/) ([source](https://github.com/vernak2539/babble.byvernacchia)) – A small personal blog that I moved to after getting fed up with Wordpress. Tech ramblings. Uses Twitter Bootstrap
 * [Sahil Diwan](http://sahildiwan.github.io/) ([source](https://github.com/sahildiwan/sahildiwan.github.com)) – Personal blog of Sahil Diwan.
 * [Vincent Barr](http://vincentbarr.github.io/) ([source](https://github.com/vincentbarr/vincentbarr.github.com)) – Vincent Barr’s personal website.
@@ -937,3 +936,4 @@ It’s interesting to see what designs and features others have come up with. Li
 * [Valerio Pierbattista's Portfolio Website](http://valeriopierbattista.com) ([source](https://github.com/vlrprbttst/valeriopierbattista.com-2016)) - Personal website portfolio and blog
 * [Samantha North's tech + journalism blog](http://sjnorth.github.io) ([source](https://github.com/sjnorth/sjnorth.github.io )) - Journalist moving into programming, via Jekyll  
 * [Fernando Moreira](http://nandomoreira.me/) ([source](https://github.com/nandomoreirame/nandomoreirame.github.io)) - Brazilian Front-end Developer, developing website using HTML5, CSS3 and JS.
+* [Chad Kruse](http://www.chadkruse.com) ([source](https://github.com/chadokruse/chadokruse.github.com)) – A data-driven, card-UI-based portfolio site using Isotope.js. Bonus resume template based on JSON Resume spec.
