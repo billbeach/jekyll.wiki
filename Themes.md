@@ -85,3 +85,4 @@ It's interesting to see what designs and features others have come up with. Link
 * Mailbox - ([source](https://github.com/JekyllWriter/blog), [demo](http://blog.jekyllwriter.com/))
 * Jekyll Clean Dark - ([source](https://github.com/streetturtle/jekyll-clean-dark), [demo](http://pavelmakhov.com/jekyll-clean-dark/))
 * jekyll-bootstrap-blog - ([source](https://github.com/waylau/jekyll-bootstrap-blog), [demo](http://www.waylau.com/))
+* Jekyll Material Design - ([source](https://github.com/christoga/bloh), [demo](http://christoga.github.io/blog))
