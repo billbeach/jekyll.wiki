@@ -938,3 +938,4 @@ It’s interesting to see what designs and features others have come up with. Li
 * [Fernando Moreira](http://nandomoreira.me/) ([source](https://github.com/nandomoreirame/nandomoreirame.github.io)) - Brazilian Front-end Developer, developing website using HTML5, CSS3 and JS.
 * [Chad Kruse](http://www.chadkruse.com) ([source](https://github.com/chadokruse/chadokruse.github.com)) – A data-driven, card-UI-based portfolio site using Isotope.js. Bonus resume template based on JSON Resume spec.
 * [Justin Cheung](http://muffinlightning.github.io) ([source](https://github.com/muffinlightning/muffinlightning.github.io)) – A personal blog written by a computer science student. Includes programming commentary, interesting side projects, and game modding.
+* [Way Lau's Personal Site](http://www.waylau.com/) ([source](https://github.com/waylau/jekyll-bootstrap-blog)) - A theme for Jekyll to build a personal blog.
