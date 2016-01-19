@@ -939,3 +939,4 @@ It’s interesting to see what designs and features others have come up with. Li
 * [Chad Kruse](http://www.chadkruse.com) ([source](https://github.com/chadokruse/chadokruse.github.com)) – A data-driven, card-UI-based portfolio site using Isotope.js. Bonus resume template based on JSON Resume spec.
 * [Justin Cheung](http://muffinlightning.github.io) ([source](https://github.com/muffinlightning/muffinlightning.github.io)) – A personal blog written by a computer science student. Includes programming commentary, interesting side projects, and game modding.
 * [Way Lau's Personal Site](http://www.waylau.com/) ([source](https://github.com/waylau/jekyll-bootstrap-blog)) - A theme for Jekyll to build a personal blog, based on Bootstrap 3, Font Awesome and jQuery.中文博客模版
+* [The Hornery](https://fusion809.github.io) ([source](https://github.com/fusion809/fusion809.github.io)) &mdash; a personal site for Brenton Horne (fusion809) covering mostly Linux-related topics. 
