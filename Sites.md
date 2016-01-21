@@ -942,3 +942,4 @@ It’s interesting to see what designs and features others have come up with. Li
 * [The Hornery](https://fusion809.github.io) ([source](https://github.com/fusion809/fusion809.github.io)) &mdash; a personal site for Brenton Horne (fusion809) covering mostly Linux-related topics. 
 * [intercooler.js](http://intercoolerjs.org/) ([source](https://github.com/LeadDyno/intercooler-js/tree/master/www)) - A declarative AJAX framework
 * [akademi.help](http://akademi.help/) ([source](https://github.com/akademihelp/site)) - Bulutfon, Lab2023 and Netinternet developers blog.
+* [manikrathee.com](http://manikrathee.com/) ([source](https://github.com/manikrathee/manikrathee.com/)) - Personal portfolio, resources and blog.
