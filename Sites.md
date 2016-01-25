@@ -943,4 +943,3 @@ It’s interesting to see what designs and features others have come up with. Li
 * [intercooler.js](http://intercoolerjs.org/) ([source](https://github.com/LeadDyno/intercooler-js/tree/master/www)) - A declarative AJAX framework
 * [akademi.help](http://akademi.help/) ([source](https://github.com/akademihelp/site)) - Bulutfon, Lab2023 and Netinternet developers blog.
 * [manikrathee.com](http://manikrathee.com/) ([source](https://github.com/manikrathee/manikrathee.com/)) - Personal portfolio, resources and blog.
-* [iphone event app](http://www.ieventapp.com/features/connecting-people-app.html) This website is providing such an authentic news to the event managers. 
