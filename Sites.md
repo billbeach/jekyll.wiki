@@ -881,7 +881,7 @@ It’s interesting to see what designs and features others have come up with. Li
 * [vim cheat sheet](http://vim.rtorr.com/) ([source](https://github.com/rtorr/vim-cheat-sheet))
 * [Peter Y. Chuang - Novelist](http://novelist.xyz) ([source](https://github.com/peterychuang/peterychuang.github.io)) - The website of Peter Y. Chuang, novelist.
 * [Allan Chang](http://clchangnet.github.io/) ([Source](https://github.com/clchangnet/clchangnet.github.io)) - Learning to be a web application developer blog notes
-* [Okan Vurdu](http://okanvurdu.com/) ([Go to the source](https://github.com/okanvurdu/okanvurdu.github.io)) - Personal blog and development notes
+* [Okan Vurdu](http://okanvurdu.net/) ([Source](https://github.com/okanvurdu/okanvurdu.github.io)) - Personal blog and development notes
 * [Sloth's Lab](http://www.slothslab.com/) ([Source](https://github.com/asomarribasd/asomarribasd.github.io)) - Blog and notes about Software Architecture and Development, Programming and Integration
 * [Tyler Cubell](http://www.tylercubell.com/) ([Source](https://github.com/tylercubell/tylercubell.github.io)) - Personal blog about web development.
 * [RWD Kent State](http://www.rwdkent.com/) ([Source](https://github.com/KentStateWeb/rwd/tree/gh-pages)) - Class website for Responsive Web Design at Kent State
