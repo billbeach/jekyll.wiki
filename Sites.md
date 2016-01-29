@@ -944,3 +944,6 @@ It’s interesting to see what designs and features others have come up with. Li
 * [akademi.help](http://akademi.help/) ([source](https://github.com/akademihelp/site)) - Bulutfon, Lab2023 and Netinternet developers blog.
 * [manikrathee.com](http://manikrathee.com/) ([source](https://github.com/manikrathee/manikrathee.com/)) - Personal portfolio, resources and blog.
 * [einundleipzig.de](http://einundleipzig.de/) ([source](https://github.com/einundleipzig/einundleipzig)) - A blog about the urban development of Leipzig
+* [30dienu.lt](http://30dienu.lt/) ([source](https://github.com/dainiuxt/30dienu)) - Personal blog about personal challenges and personality growth. In Lithuanian.
+* [ritmas.eu](http://ritmas.eu/) ([source](https://github.com/dainiuxt/ritmas)) - Website of running community. In Lithuanian.
+* [anita.lt](http://anita.lt/) ([source](https://github.com/dainiuxt/anita)) - E-commerce site with ecwid cart solution. In Lithuanian.
