@@ -947,3 +947,4 @@ It’s interesting to see what designs and features others have come up with. Li
 * [30dienu.lt](http://30dienu.lt/) ([source](https://github.com/dainiuxt/30dienu)) - Personal blog about personal challenges and personality growth. In Lithuanian.
 * [ritmas.eu](http://ritmas.eu/) ([source](https://github.com/dainiuxt/ritmas)) - Website of running community. In Lithuanian.
 * [anita.lt](http://anita.lt/) ([source](https://github.com/dainiuxt/anita)) - E-commerce site with ecwid cart solution. In Lithuanian.
+* [Erwartungskonforme Webseiten](http://www.informatik.uni-oldenburg.de/~iug15/ew/) ([source](https://gitlab.uni-oldenburg.de/erwartungskonforme-webseiten/website)) - German project website about the accessibility of websites
