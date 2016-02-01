@@ -950,3 +950,4 @@ It’s interesting to see what designs and features others have come up with. Li
 * [Erwartungskonforme Webseiten](http://www.informatik.uni-oldenburg.de/~iug15/ew/) ([source](https://gitlab.uni-oldenburg.de/erwartungskonforme-webseiten/website)) - German project website about the accessibility of websites
 * [pasoev.github.io](http://pasoev.github.io/) ([source](https://github.com/pasoev/pasoev.github.io)) - A blog on functional programming
 * [SCALABLE](http://jorgeatgu.com/blog/) ([source](https://github.com/jorgeatgu/Boira)) - A blog about SVG · CSS3 · HTML(SPANISH)
+* [Hello, World_](http://magnier.io/) ([source](https://github.com/qsypoq/qsypoq.github.io)) - Personal blog about many tech topics
