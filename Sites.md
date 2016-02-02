@@ -951,3 +951,4 @@ It’s interesting to see what designs and features others have come up with. Li
 * [pasoev.github.io](http://pasoev.github.io/) ([source](https://github.com/pasoev/pasoev.github.io)) - A blog on functional programming
 * [SCALABLE](http://jorgeatgu.com/blog/) ([source](https://github.com/jorgeatgu/Boira)) - A blog about SVG · CSS3 · HTML(SPANISH)
 * [Hello, World_](http://magnier.io/) ([source](https://github.com/qsypoq/qsypoq.github.io)) - Personal blog about many tech topics
+* [leftymitt](https://leftymitt.com) ([source](https://github.com/leftymitt/leftymitt.github.io) - just some site. (uses [uikit](http://getuikit.com))
