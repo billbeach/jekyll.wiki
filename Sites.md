@@ -102,7 +102,7 @@ It’s interesting to see what designs and features others have come up with. Li
 * [zerothabhishek](http://zerothabhishek.github.com/) ([source](http://github.com/zerothabhishek/zerothabhishek.github.com))
 * [Monkey Snatch Banana](http://www.monkeysnatchbanana.com/) ([source](http://github.com/SeanTAllen/MonkeySnatchBanana.com)) – Personal blog that integrates compass via rake.
 * [Matthias Endler](http://www.matthias-endler.de/) ([source](http://github.com/mre/mre.github.com)) – Blog created by purple unicorns with lots of open source love.
-* [Jason West](http://jlwestsr.com/) ([source](http://github.com/jlwestsr/jlwestsr.github.com)) – A technical blog by Jason L. West, Sr. that uses Jekyll-Bootstrap for it’s layout.
+* [Jason West](http://jlwestsr.com/) ([source](http://github.com/jlwestsr/jlwestsr.github.io)) – A technical blog by Jason L. West, Sr.
 * [Hacker News Resources](http://hnresources.com/) ([source](http://github.com/yatsyk/HNResources/tree/gh-pages)) – Directory of resources related to Hacker News.
 * [Ryan McGeary](http://ryan.mcgeary.org/) ([source](https://github.com/rmm5t/ryan.mcgeary.org)) – Personal site and programming blog.
 * [The prometheus Image Archive](http://prometheus-bildarchiv.de) ([source](https://github.com/prometheus-ev/promhp))
