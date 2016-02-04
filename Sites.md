@@ -953,3 +953,4 @@ It’s interesting to see what designs and features others have come up with. Li
 * [Hello, World_](http://magnier.io/) ([source](https://github.com/qsypoq/qsypoq.github.io)) - Personal blog about many tech topics
 * [leftymitt](https://leftymitt.com) ([source](https://github.com/leftymitt/leftymitt.github.io)) - just some site. (uses [uikit](http://getuikit.com))
 * [Smart About College](http://www.smartaboutcollege.org) ([source](https://github.com/mhesac/www.smartaboutcollege.org)) - Helps Montanans with FAFSA completion, scholarship searches and apps, foster care resources, money management and more.
+* [Personal Development](http://jonathanpike.net) ([source](https://github.com/jonathanpike/jonathanpike.github.io)) - Personal blog about becoming a better developer.
