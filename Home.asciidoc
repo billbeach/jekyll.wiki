@@ -5,4 +5,3 @@ Welcome to the jekyll wiki!!
 * https://github.com/jekyll/jekyll/wiki/sites[Sites]
 * https://github.com/jekyll/jekyll/wiki/Town-Hall-Meetings[Town Hall Meetings]
 * https://github.com/jekyll/jekyll/wiki/Themes[Themes]
-* https://github.com/kirillweb[Cool Ruby Guy]
