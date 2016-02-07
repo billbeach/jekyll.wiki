@@ -954,3 +954,4 @@ It’s interesting to see what designs and features others have come up with. Li
 * [leftymitt](https://leftymitt.com) ([source](https://github.com/leftymitt/leftymitt.github.io)) - just some site. (uses [uikit](http://getuikit.com))
 * [Smart About College](http://www.smartaboutcollege.org) ([source](https://github.com/mhesac/www.smartaboutcollege.org)) - Helps Montanans with FAFSA completion, scholarship searches and apps, foster care resources, money management and more.
 * [Personal Development](http://jonathanpike.net) ([source](https://github.com/jonathanpike/jonathanpike.github.io)) - Personal blog about becoming a better developer.
+* [Oliver Pattison](https://olivermak.es) ([source](https://github.com/opattison/olivermakes)) – Archive of writing, photography and projects.
