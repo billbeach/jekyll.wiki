@@ -80,7 +80,7 @@ It's interesting to see what designs and features others have come up with. Link
 * MAD4Jekyll - ([source](https://github.com/madforjekyll/madforjekyll.github.io), [demo](http://madforjekyll.github.io/))
 * Jekyll-Read - ([source](https://github.com/brijeshb42/Jekyll-Read), [demo](http://bitwiser.in/Jekyll-Read/))
 * Daryl - ([source](https://github.com/andrewcodes/daryl), [demo](http://daryl.andrewlee.name/))
-* MANGAN [ ] OBJ for GEEK - ([source](https://github.com/dikiaap/mangan-obj), [demo](http://dikiaap.github.io))
+* Mangan - ([source](https://github.com/dikiaap/mangan), [demo](http://dikiaap.github.io))
 * Documentation theme for Jekyll - ([source](https://github.com/tomjohnson1492/documentation-theme-jekyll), [demo](http://idratherbewriting.com/documentation-theme-jekyll/mydoc/home.html))
 * Mailbox - ([source](https://github.com/JekyllWriter/blog), [demo](http://blog.jekyllwriter.com/))
 * Jekyll Clean Dark - ([source](https://github.com/streetturtle/jekyll-clean-dark), [demo](http://pavelmakhov.com/jekyll-clean-dark/))
