@@ -956,3 +956,4 @@ It’s interesting to see what designs and features others have come up with. Li
 * [Personal Development](http://jonathanpike.net) ([source](https://github.com/jonathanpike/jonathanpike.github.io)) - Personal blog about becoming a better developer.
 * [Oliver Pattison](https://olivermak.es) ([source](https://github.com/opattison/olivermakes)) – Archive of writing, photography and projects.
 * [Orange](https://talentedunicorn.github.io/orange) - A free jekyll theme for personal portfolio and blog 
+* [Notes](https://notes.jordandanielewski.com) ([source](https://github.com/jordandanielewski/notes)) - Personal notes on development, in french
