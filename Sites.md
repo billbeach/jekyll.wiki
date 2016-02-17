@@ -957,3 +957,4 @@ It’s interesting to see what designs and features others have come up with. Li
 * [Oliver Pattison](https://olivermak.es) ([source](https://github.com/opattison/olivermakes)) – Archive of writing, photography and projects.
 * [Orange](https://talentedunicorn.github.io/orange) - A free jekyll theme for personal portfolio and blog 
 * [Notes](https://notes.jordandanielewski.com) ([source](https://github.com/jordandanielewski/notes)) - Personal notes on development, in french
+* [error code 0x12F](https://blog.kianooshnaghavi.com) ([source](https://github.com/theskn/theskn.github.io)) - Personal notes on game dev and music, in persian
