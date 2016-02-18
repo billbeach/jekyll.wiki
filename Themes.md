@@ -68,7 +68,7 @@ It's interesting to see what designs and features others have come up with. Link
 * Leonids - ([source](https://github.com/renyuanz/leonids), [demo](http://renyuanz.github.io/leonids/))
 * Micronaut's So Simple - ([source](https://github.com/TheMicronaut/TheMicronaut.github.io), [demo](http://themicronaut.github.io/))
 * The Plain - ([source](https://github.com/heiswayi/the-plain), [demo](http://heiswayi.github.io/the-plain/))
-* Daktilo - ([source](https://github.com/kronik3r/daktilo), [demo](http://hitchhiker.ma/daktilo/))
+* Daktilo - ([source](https://github.com/kronik3r/daktilo), [demo](http://daktilo.github.io/))
 * Stylish Portfolio - ([source](https://github.com/volny/stylish-portfolio-jekyll), [demo](https://volny.github.io/stylish-portfolio-jekyll/))
 * Yellowblue - ([source](https://github.com/chalatz/yellowblue), [demo](http://demo-yb.yellowblue.eu/))
 * Relic - ([source](https://github.com/BellicoseDev/Relic), [demo](https://bellicosedev.github.io/RelicPreview/))
