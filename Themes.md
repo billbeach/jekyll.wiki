@@ -33,7 +33,7 @@ It's interesting to see what designs and features others have come up with. Link
 * Exemplar - ([source](https://github.com/tybenz/exemplar), [demo](http://tybenz.com/exemplar/))
 * Dbyll - ([source](https://github.com/dbtek/dbyll), [demo](http://dbtek.github.io/dbyll/))
 * HPSTR - ([source](https://github.com/mmistakes/hpstr-jekyll-theme), [demo](https://mmistakes.github.io/hpstr-jekyll-theme/))
-* Lagom - ([source](https://github.com/swanson/lagom))
+* Lagom - ([source](https://github.com/swanson/lagom), [demo](http://lagom.mdswanson.com/))
 * Balzac - ([source](https://github.com/coletownsend/balzac-for-jekyll), [demo](http://jekyll.gtat.me/about/))
 * Minimal Mistakes - ([source](https://github.com/mmistakes/minimal-mistakes), [demo](https://mmistakes.github.io/minimal-mistakes/))
 * So Simple - ([source](https://github.com/mmistakes/so-simple-theme), [demo](https://mmistakes.github.io/so-simple-theme/))
