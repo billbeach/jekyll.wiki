@@ -18,7 +18,7 @@ It's interesting to see what designs and features others have come up with. Link
 * Simpleyyt - ([source](https://github.com/Simpleyyt/simpleyyt.github.io), [demo](http://simpleyyt.github.io/jekyll-jacman/))
 * architect - ([source](https://github.com/jasonlong/architect-theme))
 * Gereksiz - ([source](https://github.com/berkoz/gereksiz))
-* Incorporated - ([source](http://incorporated.sendtoinc.com/), [demo](http://incorporated.sendtoinc.com/))
+* Incorporated - ([source](https://github.com/kippt/jekyll-incorporated/), [demo](http://incorporated.sendtoinc.com/))
 * Wangana - ([source](https://github.com/nadjetey/wangana), [demo](http://nadjetey.github.io/))
 * brume - ([source](https://github.com/aigarsdz/brume), [demo](http://dzerviniks.com/))
 * Thinny - ([source](https://github.com/camporez/Thinny), [demo](http://camporez.com/))
