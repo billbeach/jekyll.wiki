@@ -52,7 +52,7 @@ It's interesting to see what designs and features others have come up with. Link
 * Gaya - ([source](https://github.com/gayanvirajith/gaya), [demo](http://gayan.me/gaya/))
 * Pelican like - ([source](https://github.com/ibrother/jekyll-pelican-theme), [demo](http://staticblog.github.io/jekyll-pelican-theme/))
 * Contrast - ([source](https://github.com/niklasbuschmann/contrast), [demo](http://niklasbuschmann.github.io/contrast/))
-* Clean Blog - ([source](https://github.com/IronSummitMedia/startbootstrap-clean-blog-jekyll), [demo](http://ironsummitmedia.github.io/startbootstrap-clean-blog-jekyll/))
+* Clean Blog - ([source](https://github.com/IronSummitMedia/startbootstrap-clean-blog-jekyll), [demo](http://blackrockdigital.github.io/startbootstrap-clean-blog-jekyll/))
 * Long Haul - ([source](https://github.com/brianmaierjr/long-haul), [demo](http://brianmaierjr.com/long-haul/))
 * Naringu - ([source](https://github.com/ariestiyansyah/naringu), [demo](http://naringu.oonlab.com))
 * The Code Folio - ([source](https://github.com/tokkonopapa/jekyll-experiment), [demo](http://tokkonopapa.bitbucket.org/))
