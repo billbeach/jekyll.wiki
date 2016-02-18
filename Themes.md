@@ -8,7 +8,7 @@ It's interesting to see what designs and features others have come up with. Link
 * Leap Day - ([source](https://github.com/mattgraham/Leap-Day), [demo](http://mattgraham.github.com/leapday))
 * Freelancer - ([source](https://github.com/jeromelachaud/freelancer-theme), [demo](http://jeromelachaud.github.io/freelancer-theme/))
 * HMFAYSAL Notepad Theme - ([source](https://github.com/hmfaysal/Notepad), [demo](http://www.hossainmohdfaysal.com/Notepad/))
-* Bitwiser - ([source](http://bitwiser.in/bitwiser/), [demo](http://bitwiser.in/bitwiser/demo.html))
+* Bitwiser - ([source](https://github.com/brijeshb42/bitwiser), [demo](http://bitwiser.in/bitwiser/demo.html))
 * White Paper - ([source](https://github.com/vinitkumar/white-paper), [demo](http://vinitkumar.me/white-paper/))
 * GridGallery - ([source](https://github.com/nadjetey/GridGallery), [demo](http://nadjetey.github.io/GridGallery/))
 * Typewriter - ([source](https://github.com/alixedi/typewriter), [demo](http://alixedi.github.io/typewriter))
