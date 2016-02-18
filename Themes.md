@@ -15,7 +15,7 @@ It's interesting to see what designs and features others have come up with. Link
 * block-log - ([source](https://github.com/anandubajith/block-log))
 * Otter Pop - ([source](https://github.com/tybenz/otter-pop), [demo](http://tybenz.com/otter-pop))
 * Noita - ([source](https://github.com/penibelst/jekyll-noita), [demo](http://noita.penibelst.de/))
-* Simpleyyt - ([source](https://github.com/Simpleyyt/simpleyyt.github.io))
+* Simpleyyt - ([source](https://github.com/Simpleyyt/simpleyyt.github.io), [demo](http://simpleyyt.github.io/jekyll-jacman/))
 * architect - ([source](https://github.com/jasonlong/architect-theme))
 * Gereksiz - ([source](https://github.com/berkoz/gereksiz))
 * Incorporated - ([source](http://incorporated.sendtoinc.com/), [demo](http://incorporated.sendtoinc.com/))
