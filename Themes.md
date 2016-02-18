@@ -12,7 +12,7 @@ It's interesting to see what designs and features others have come up with. Link
 * White Paper - ([source](https://github.com/vinitkumar/white-paper), [demo](http://vinitkumar.me/white-paper/))
 * GridGallery - ([source](https://github.com/nadjetey/GridGallery), [demo](http://nadjetey.github.io/GridGallery/))
 * Typewriter - ([source](https://github.com/alixedi/typewriter), [demo](http://alixedi.github.io/typewriter))
-* block-log - ([source](https://github.com/anandubajith/block-log), [demo](https://anandu.net/demo/block-log))
+* block-log - ([source](https://github.com/anandubajith/block-log))
 * Otter Pop - ([source](https://github.com/tybenz/otter-pop), [demo](http://tybenz.com/otter-pop))
 * Noita - ([source](https://github.com/penibelst/jekyll-noita), [demo](http://noita.penibelst.de/))
 * Simpleyyt - ([source](https://github.com/Simpleyyt/simpleyyt.github.io))
