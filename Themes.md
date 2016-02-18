@@ -22,7 +22,7 @@ It's interesting to see what designs and features others have come up with. Link
 * Wangana - ([source](https://github.com/nadjetey/wangana), [demo](http://nadjetey.github.io/))
 * brume - ([source](https://github.com/aigarsdz/brume))
 * Thinny - ([source](https://github.com/camporez/Thinny), [demo](http://camporez.github.io/))
-* Solo (Single Page Only) - ([source](http://chibicode.github.io/solo/))
+* Solo (Single Page Only) - ([source](https://github.com/chibicode/solo), [demo](http://chibicode.github.io/solo/))
 * hushaw - ([source](https://github.com/hushaw/hushaw.github.com))
 * redcup - ([source](https://github.com/nadjetey/redcup), [demo](http://nadjetey.github.io/redcup/))
 * HMFAYSAL OMEGA THEME - ([source](http://alum.mit.edu/www/hmfaysal))
