@@ -6,7 +6,7 @@ It's interesting to see what designs and features others have come up with. Link
 * Jekyll Metro - ([source](https://github.com/olakara/JekyllMetro), [demo](http://blog-olakara.rhcloud.com/))
 * Midnight - ([source](https://github.com/mattgraham/Midnight), [demo](http://madebygraham.com/midnight/))
 * Leap Day - ([source](https://github.com/mattgraham/Leap-Day), [demo](http://mattgraham.github.com/leapday))
-* Freelancer - ([source](https://github.com/jeromelachaud/freelancer-theme), [demo](http://jeromelachaud.github.io/freelancer-theme/)
+* Freelancer - ([source](https://github.com/jeromelachaud/freelancer-theme), [demo](http://jeromelachaud.github.io/freelancer-theme/))
 * HMFAYSAL Notepad Theme - ([source](https://github.com/hmfaysal/Notepad), [demo](http://www.hossainmohdfaysal.com/Notepad/))
 * Bitwiser - ([source](http://bitwiser.in/bitwiser/), [demo](http://bitwiser.in/bitwiser/demo.html))
 * White Paper - ([source](https://github.com/vinitkumar/white-paper), [demo](http://vinitkumar.me/white-paper/))
