@@ -87,3 +87,4 @@ It's interesting to see what designs and features others have come up with. Link
 * Jekyll Material Design - ([source](https://github.com/christoga/blog)), ([demo](http://christoga.github.io/blog))
 * Evento - ([source](https://github.com/boyney123/evento), [demo](http://www.evento.davidboyne.co.uk))
 * Crossing - ([source](https://github.com/barepants/crossing-jekyll), [demo](https://barepants.github.io/crossing-jekyll/))
+* The Fairytale Theme - ([source](https://github.com/espresso-math/espresso-math.github.io), [demo](http://espresso-math.github.io))
