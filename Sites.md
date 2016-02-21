@@ -188,6 +188,7 @@ It’s interesting to see what designs and features others have come up with. Li
 * [David Lynch](http://davidlynch.org/) ([source](http://github.com/kemayo/davidlynch.org)) – Blog and website for David Lynch. Meddles with pagination, tags, and related posts. Includes a complete port of the WordPress toolbox theme, if anyone wants to reuse their styles with it.
 * [Carl Groner](http://carlgroner.me/) ([source](https://github.com/cgroner/cgroner.github.com)) – Personal Site.
 * [Robert Boloc](http://robertboloc.github.com/) ([source](https://github.com/robertboloc/robertboloc.github.com)) – Blog & Playground.
+* [Andrey Glauzer](http://andreyglauzer.com.br/) ([source](http://github.com/andreyglauzer/andreyglauzer.github.io))
 * [James Moss](http://jamesmoss.co.uk) ([source](https://github.com/jamesmoss/jamesmoss.github.com)) – Personal blog.
 * [Stéphane R. Richard](http://www.zanshine.com/) ([source](https://zanshine@github.com/zanshine/zanshine-jekyll-website)) – French CG Artist, Musician and Programmer.
 * [OpenideaL](http://www.openidealapp.com/) ([source](https://github.com/linnovate/openidealapp/tree/gh-pages)) – Landing page of OpenideaL – an open source idea management system, powered on Drupal 7.
