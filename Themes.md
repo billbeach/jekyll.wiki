@@ -89,3 +89,4 @@ It's interesting to see what designs and features others have come up with. Link
 * Crossing - ([source](https://github.com/barepants/crossing-jekyll), [demo](https://barepants.github.io/crossing-jekyll/))
 * The Fairytale Theme - ([source](https://github.com/espresso-math/espresso-math.github.io), [demo](http://espresso-math.github.io))
 * Strata - ([source](https://github.com/DavidForster/strata-jekyll), [demo](http://davidforster.com/strata-jekyll/))
+* Phantom - ([source](https://github.com/jamigibbs/phantom), [demo](http://jamigibbs.com/))
