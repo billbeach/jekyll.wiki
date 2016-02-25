@@ -639,7 +639,7 @@ It’s interesting to see what designs and features others have come up with. Li
 * [TMCharly](http://tmcharly.github.io/) ([source](https://github.com/tmcharly/tmcharly.github.io)) – Personal’s blog of TMCharly with foundation.
 * [9in9 Blog](http://fauzieuy.github.io/) ([source](https://github.com/fauzieuy/fauzieuy.github.com)) – Personal Blog
 * [Jon Todd’s Tech Blog](http://dev.jontodd.com) ([source](https://github.com/jontodd/jontodd.github.io)) – A technical blog with code and architecture topics
-* [Harttleland](http://harttle.github.io)([source](https://github.com/harttle/harttle.github.io)) – Personal technical blogs, China.
+* [Harttleland](http://harttle.com)([source](https://github.com/harttle/harttle.github.io)) – Personal technical blog dedicated to front-end development, China.
 * [E-accent](http://www.e-accent.com) ([source](https://github.com/e-accent/e-accent.github.io)) – Company web site of E-accent, a web development firm in the Netherlands and China
 * [$ touch 'Maciej A. Czyzewski'](http://maciejczyzewski.github.io/) ([source](https://github.com/MaciejCzyzewski/MaciejCzyzewski.github.io)) – Developer, hacker, and design enthusiast.
 * [Frank Lucht](http://digigoodz.github.io) ([source](https://github.com/Digigoodz/digigoodz.github.io)) – (German) Personal Blog about PHP, Unit Testing and Software Engineering
