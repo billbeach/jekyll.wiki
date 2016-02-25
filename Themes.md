@@ -90,4 +90,4 @@ It's interesting to see what designs and features others have come up with. Link
 * The Fairytale Theme - ([source](https://github.com/espresso-math/espresso-math.github.io), [demo](http://espresso-math.github.io))
 * Strata - ([source](https://github.com/DavidForster/strata-jekyll), [demo](http://davidforster.com/strata-jekyll/))
 * Phantom - ([source](https://github.com/jamigibbs/phantom), [demo](http://jamigibbs.com/))
-* Pixyllated - ([source](https://github.com/jdwallace12.github.io/pixyllated/), [demo](http://jdwallace12.github.io/pixyllated/))
+* Pixyllated - ([source](https://github.com/jdwallace12/pixyllated), [demo](http://jdwallace12.github.io/pixyllated/))
