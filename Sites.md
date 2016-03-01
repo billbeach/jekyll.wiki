@@ -963,3 +963,4 @@ It’s interesting to see what designs and features others have come up with. Li
 * [Paspagon](http://paspagon.com) ([source](https://github.com/Paspagon/paspagon.github.io)) – a payment processor.
 * [Maxime Kjaer](https://kjaermaxi.me/) ([source](https://github.com/MaximeKjaer/kjaermaxi.me)) &mdash; Personal site and blog
 * [Trantor Liu](http://trantor.tw) ([source](https://github.com/trantorLiu/trantorliu.github.io)) - Personal site, blog, collection of poems. In Chinese and English. 個人網站、部落格、詩集
+* [Greg Virtucio](http://gvirtuc.io/) ([source](https://github.com/kronik3r/daktilo)) &mdash; Personal site and blog, based on Kronik3r's Daktilo theme.
