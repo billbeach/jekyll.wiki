@@ -789,7 +789,7 @@ It’s interesting to see what designs and features others have come up with. Li
 * [Lifestone Church](http://www.lifestonechurch.net) ([source](https://github.com/Mountainview-WebDesign/lifestonechurch/tree/gh-pages))- Church website
 * [Panela de Pau](http://paneladepau.com.br) ([source](https://github.com/PaneladePau/paneladepau-jekyll-blog)) - Brazilian food blog
 * [Running Code](http://www.runningcode.net) ([source](https://github.com/mmertsock/mmertsock.github.io)) - Blog about programming and running
-* [Yous](http://yous.be) ([source](https://github.com/yous/yous.github.io))
+* [Yous](https://yous.be) ([source](https://github.com/yous/yous.github.io)) — Blog for hackers by @yous
 * [Elizar Pepino](http://elizarpepino.com) ([source](https://github.com/elizarpepino/elizarpepino.github.io)) - Dev and Design Blog.
 * [Blank Waves](http://www.blankwaves.com) ([source](https://github.com/tonyynot/tonyynot.github.io)) - A curated blog with resources, articles and opinions by Anthony Ramella
 * [Danyal Zia](http://danyalzia.com) ([source](https://github.com/danyalzia/danyalzia.github.io)) - Danyal Zia's thoughts on software development, personal development, blogging and entrepreneurship.
