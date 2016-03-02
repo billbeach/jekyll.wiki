@@ -965,3 +965,4 @@ It’s interesting to see what designs and features others have come up with. Li
 * [Greg Virtucio](http://gvirtuc.io/) ([source](https://github.com/kronik3r/daktilo)) &mdash; Personal site and blog, based on Kronik3r's Daktilo theme.
 * [Mingdong's Blog](https://mdluo.github.io/) ([source](https://github.com/mdluo/mdluo.github.io)) – This is a personal blog of Mingdong on Github Pages. (Chinese, 中文).
 * [Mark Berger](http://maberger.com/) ([source](https://github.com/mark-berger/mark-berger.github.io)) &mdash; Personal site, blog, and resume
+* [Jacob Berchem](http://jacobberchem.com/) ([source](https://github.com/jakeberkuwmad/jakeberkuwmad.github.io)) &mdash; Personal design portfolio
