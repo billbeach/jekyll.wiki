@@ -91,3 +91,4 @@ It's interesting to see what designs and features others have come up with. Link
 * Strata - ([source](https://github.com/DavidForster/strata-jekyll), [demo](http://davidforster.com/strata-jekyll/))
 * Phantom - ([source](https://github.com/jamigibbs/phantom), [demo](http://jamigibbs.com/))
 * Pixyllated - ([source](https://github.com/jdwallace12/pixyllated), [demo](http://jdwallace12.github.io/pixyllated/))
+* Indigo - ([source](https://github.com/sergiokopplin/indigo), [demo](http://koppl.in/indigo/))
