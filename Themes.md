@@ -92,4 +92,4 @@ It's interesting to see what designs and features others have come up with. Link
 * Phantom - ([source](https://github.com/jamigibbs/phantom), [demo](http://jamigibbs.com/))
 * Pixyllated - ([source](https://github.com/jdwallace12/pixyllated), [demo](http://jdwallace12.github.io/pixyllated/))
 * Indigo - ([source](https://github.com/sergiokopplin/indigo), [demo](http://koppl.in/indigo/))
-* Jekyll CV Crafter ([soutce](https://github.com/streetturtle/jekyll-cv-crafter), [demo](http://pavelmakhov.com/jekyll-cv-crafter/))
+* Jekyll CV Crafter ([source](https://github.com/streetturtle/jekyll-cv-crafter), [demo](http://pavelmakhov.com/jekyll-cv-crafter/))
