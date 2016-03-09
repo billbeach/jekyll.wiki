@@ -967,3 +967,4 @@ It’s interesting to see what designs and features others have come up with. Li
 * [Mingdong's Blog](https://mdluo.github.io/) ([source](https://github.com/mdluo/mdluo.github.io)) – This is a personal blog of Mingdong on Github Pages. (Chinese, 中文).
 * [Mark Berger](http://maberger.com/) ([source](https://github.com/mark-berger/mark-berger.github.io)) &mdash; Personal site, blog, and resume
 * [Jacob Berchem](http://jacobberchem.com/) ([source](https://github.com/jakeberkuwmad/jakeberkuwmad.github.io)) &mdash; Personal design portfolio
+* [Koba Khitalishvili](http://www.kobakhit.com/) ([source](https://github.com/KobaKhit/kobakhit.github.io)) - A blog where I write about data science, math, stats, web design and grad school.
