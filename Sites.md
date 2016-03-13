@@ -969,3 +969,4 @@ It’s interesting to see what designs and features others have come up with. Li
 * [Jacob Berchem](http://jacobberchem.com/) ([source](https://github.com/jakeberkuwmad/jakeberkuwmad.github.io)) &mdash; Personal design portfolio
 * [Koba Khitalishvili](http://www.kobakhit.com/) ([source](https://github.com/KobaKhit/kobakhit.github.io)) - A blog where I write about data science, math, stats, web design and grad school.
 * [Daniel Limberger](http://daniellimberger.de/en/) ([source](https://github.com/cgcostume/cgcostume.github.io)) - Portfolio optimized for researchers and those who strive for a minimal, file-based content management.
+* [Robin Stickel](http://robinstickel.com/) ([source](https://github.com/robinstickel/robinstickel.com)) - Personal Website, Blog and Portfolio
