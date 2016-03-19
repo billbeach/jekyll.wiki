@@ -93,3 +93,4 @@ It's interesting to see what designs and features others have come up with. Link
 * Pixyllated - ([source](https://github.com/jdwallace12/pixyllated), [demo](http://jdwallace12.github.io/pixyllated/))
 * Indigo - ([source](https://github.com/sergiokopplin/indigo), [demo](http://koppl.in/indigo/))
 * Jekyll CV Crafter ([source](https://github.com/streetturtle/jekyll-cv-crafter), [demo](http://pavelmakhov.com/jekyll-cv-crafter/))
+* Neo-HPSTR - ([source](https://github.com/aron-bordin/neo-hpstr-jekyll-theme), [demo](http://aronbordin.com/neo-hpstr-jekyll-theme/))
