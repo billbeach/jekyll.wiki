@@ -791,7 +791,7 @@ It’s interesting to see what designs and features others have come up with. Li
 * [Running Code](http://www.runningcode.net) ([source](https://github.com/mmertsock/mmertsock.github.io)) - Blog about programming and running
 * [Yous](https://yous.be) ([source](https://github.com/yous/yous.github.io)) - Blog for hackers by @yous
 * [Elizar Pepino](http://elizarpepino.com) ([source](https://github.com/elizarpepino/elizarpepino.github.io)) - Dev and Design Blog.
-* [Blank Waves](http://www.blankwaves.com) ([source](https://github.com/tonyynot/tonyynot.github.io)) - A curated blog with resources, articles and opinions by Anthony Ramella
+* [Anthony Ramella](http://anthonyramella.com) ([source](https://github.com/tonyynot/tonyynot.github.io)) - A web developer blog with resources, articles and opinions curated by Anthony Ramella
 * [Danyal Zia](http://danyalzia.com) ([source](https://github.com/danyalzia/danyalzia.github.io)) - Danyal Zia's thoughts on software development, personal development, blogging and entrepreneurship.
 * [Hybrid SyntaX](http://hybridsyntax.com) ([source](https://github.com/Hybrid-SyntaX/hybrid-syntax.github.io)) - Abbas Allahyari's blog on programming (English, فارسی)
 * [Fernando Miguel Hahne](http://fernandomhahne.github.io/) ([source](https://github.com/fernandomhahne/fernandomhahne.github.io)) - My personal blog
