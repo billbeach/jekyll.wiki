@@ -94,3 +94,4 @@ It's interesting to see what designs and features others have come up with. Link
 * Indigo - ([source](https://github.com/sergiokopplin/indigo), [demo](http://koppl.in/indigo/))
 * Jekyll CV Crafter ([source](https://github.com/streetturtle/jekyll-cv-crafter), [demo](http://pavelmakhov.com/jekyll-cv-crafter/))
 * Neo-HPSTR - ([source](https://github.com/aron-bordin/neo-hpstr-jekyll-theme), [demo](http://aronbordin.com/neo-hpstr-jekyll-theme/))
+* JekyllOrg - ([source](https://github.com/damianeoloan/JekyllOrg), [demo](https://damianeoloan.github.io/JekyllOrg/))
