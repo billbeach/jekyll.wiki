@@ -970,6 +970,6 @@ It’s interesting to see what designs and features others have come up with. Li
 * [Daniel Limberger](http://daniellimberger.de/en/) ([source](https://github.com/cgcostume/cgcostume.github.io)) - Portfolio optimized for researchers and those who strive for a minimal, file-based content management.
 * [Robin Stickel](http://robinstickel.com/) ([source](https://github.com/robinstickel/robinstickel.com)) - Personal Website, Blog and Portfolio
 * [Nishanth Shanmugham](https://nishanths.github.io) ([source](https://github.com/nishanths/nishanths.github.io)) - Website + writing
-* [Another Peak](http://abrahamdu.github.io/) ([source](https://github.com/abrahamdu/abrahamdu.github.io)) - Yi Du's Personal Site - Blog and Project
+* [Another Peak](http://anotherpeak.org/) ([source](https://github.com/abrahamdu/abrahamdu.github.io)) - Yi Du's Personal Site - Blog and Project
 * [Diney Wankhede](http://www.dineywankhede.com/) ([source](https://github.com/dineyw23/dineyw23.github.io)) - Diney's Personal Website 
 * [Daniel Knöll](http://danielknoell.de/)([source](https://github.com/Danny4927/danny4927.github.io)) - Personal Website and little Tech Blog
