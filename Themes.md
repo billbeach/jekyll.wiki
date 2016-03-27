@@ -96,3 +96,4 @@ It's interesting to see what designs and features others have come up with. Link
 * Neo-HPSTR - ([source](https://github.com/aron-bordin/neo-hpstr-jekyll-theme), [demo](http://aronbordin.com/neo-hpstr-jekyll-theme/))
 * JekyllOrg - ([source](https://github.com/damianeoloan/JekyllOrg), [demo](https://damianeoloan.github.io/JekyllOrg/))
 * Jekyll-Read - ([source](https://github.com/brijeshb42/Jekyll-Read), [demo](http://bitwiser.in))
+* Photorama - ([source](https://github.com/sunbliss/photorama), [demo](http://sunbliss.github.io/photorama/))
