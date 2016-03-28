@@ -846,7 +846,7 @@ It’s interesting to see what designs and features others have come up with. Li
 * [BSidesVienna](http://bsidesvienna.at/) ([source](https://github.com/BSidesVienna/bsidesvienna.github.io)) - Page about the BSidesVienna Security Conference
 * [FileHelpers Project](http://www.filehelpers.net/) ([source](https://github.com/MarcosMeli/FileHelpers/tree/gh-pages)) - FileHelpers Project Home Page
 * [Matt McCormick](http://mbmccormick.com) ([source](https://github.com/mbmccormick/mbmccormick.github.io))
-* [Brom Diki Andriansyah A P](https://dikiaap.github.io) ([source](https://github.com/dikiaap/dikiaap.github.io)) - Brom brom code brom!!
+* [Diki Andriansyah Blog](https://blog.dikiaap.id) ([source](https://github.com/dikiaap/dikiaap.github.io)) - Stay Brom.
 * [Sebie.net](http://sebie.net) ([source](https://github.com/sebie/sebie.net)) - A personal website / belonging to sebie; a webdev, gamer and hacker.
 * [{ Personal }](http://panossakkos.github.io) ([source](https://github.com/PanosSakkos/personal-jekyll-theme)) - A truly personal website and blog. Fork of Timeline (which is a mashup of Agency and Grayscale).
 * [Beegit's Blog](http://blog.beegit.com) ([source](https://github.com/beegit/beegit.github.io)) - A Jekyll powered blog about Markdown best practices, content strategy  and content marketing.
@@ -974,3 +974,4 @@ It’s interesting to see what designs and features others have come up with. Li
 * [Diney Wankhede](http://www.dineywankhede.com/) ([source](https://github.com/dineyw23/dineyw23.github.io)) - Diney's Personal Website 
 * [Daniel Knöll](http://danielknoell.de/)([source](https://github.com/Danny4927/danny4927.github.io)) - Personal Website and little Tech Blog
 * [Tyler McCraw](http://w3bshark.com/) ([source](http://github.com/TylerMcCraw/tylermccraw.github.io)) - Personal Blog on Android Development
+* [Mangan](https://blog.dikiaap.id) ([source](https://github.com/dikiaap/mangan)) - Mangan Theme is simple for GitHub User and Geek.
