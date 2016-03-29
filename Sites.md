@@ -975,4 +975,4 @@ It’s interesting to see what designs and features others have come up with. Li
 * [Daniel Knöll](http://danielknoell.de/)([source](https://github.com/Danny4927/danny4927.github.io)) - Personal Website and little Tech Blog
 * [Tyler McCraw](http://w3bshark.com/) ([source](http://github.com/TylerMcCraw/tylermccraw.github.io)) - Personal Blog on Android Development
 * [Mangan](https://blog.dikiaap.id) ([source](https://github.com/dikiaap/mangan)) - Mangan Theme is simple for GitHub User and Geek.
-* [Ali Haddadkar](http://haddadkar.me) ([source](https://github.com/alihaddadkar/haddadkar.me)) - Ali Haddadkar Personal Blog.
+* [Ali Haddadkar](http://haddadkar.me) ([source](https://github.com/alihaddadkar/haddadkar.me)) - Personal Website and Blog.
