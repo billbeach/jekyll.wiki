@@ -97,3 +97,4 @@ It's interesting to see what designs and features others have come up with. Link
 * JekyllOrg - ([source](https://github.com/damianeoloan/JekyllOrg), [demo](https://damianeoloan.github.io/JekyllOrg/))
 * Jekyll-Read - ([source](https://github.com/brijeshb42/Jekyll-Read), [demo](http://bitwiser.in))
 * Photorama - ([source](https://github.com/sunbliss/photorama), [demo](http://sunbliss.github.io/photorama/))
+* Bitwiser-Material ([source](https://github.com/brijeshb42/bitwiser-material), [demo](http://bitwiser.in/bitwiser-material/))
