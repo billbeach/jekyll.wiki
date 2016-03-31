@@ -99,3 +99,4 @@ It's interesting to see what designs and features others have come up with. Link
 * Photorama - ([source](https://github.com/sunbliss/photorama), [demo](http://sunbliss.github.io/photorama/))
 * Bitwiser-Material ([source](https://github.com/brijeshb42/bitwiser-material), [demo](http://bitwiser.in/bitwiser-material/))
 * Immaculate ([source](https://github.com/siawyoung/immaculate), [demo](https://cdn.ampproject.org/c/siawyoung.com/immaculate/))
+* CleanBlogEnhanced ([source](https://github.com/shikherverma/shikherverma.github.io), [demo](http://shikherverma.com/))
