@@ -7,7 +7,6 @@ It’s interesting to see what designs and features others have come up with. Li
 * [Paperplanes](http://www.paperplanes.de/) ([source](http://github.com/roidrage/paperplanes/) / [Jekyll fork](http://github.com/roidrage/jekyll/))
 * [Personal blog](http://vrepin.org) ([source](https://github.com/vitalyrepin/vrepinblog)) - DISQUS integration, Facebook OpenGraph settings, txt2tags plugin in action, extensive tagging, google sitemap; based on [Lanyon theme](http://lanyon.getpoole.com/) from the [pool project](https://github.com/poole/poole)
 * [Development Seed](http://developmentseed.org/) ([source](http://developmentseed.org/blog/2011/09/09/jekyll-github-pages/))
-* [My Thoughts Are Yours](http://mythoughtsareyours.yolk.cc/) ([source](http://github.com/yyolk/mythoughtsareyours)) – My Thoughts Are Yours – a project by [YOLK](http://yolk.cc/).
 * [Rails Developer London](http://www.jackkinsella.ie/) ([source](https://github.com/jackkinsella/Personal-Site-of-Jack-Kinsella)) – Heroku ready and search engine optimised portfolio site and blog of Jack Kinsella.
 * [Tagaholic](http://tagaholic.me/) ([source](http://github.com/cldwalker/cldwalker.github.com)) – Machine tags and js are used to organize posts and calculate related posts.
 * [favrik.com](http://favrik.com/) ([source](http://github.com/favrik/favrik.com/))
@@ -23,7 +22,7 @@ It’s interesting to see what designs and features others have come up with. Li
 * [zegoggl.es](http://zegoggl.es) ([source](http://github.com/jberkel/zegoggl.es) / [Jekyll fork](http://github.com/jberkel/jekyll/)) – Based on Henrik’s [fork](http://github.com/henrik/jekyll) and [blog](http://henrik.nyh.se/).
 * [Uberobert](http://www.uberobert.com) ([source](https://github.com/rbirnie/uberobert.com)) – My blog, using twitter bootstrap.
 * [ChenJun(Zhu8)’s Web](http://chenjun.com) ([source](https://github.com/zhu8/zhu8.github.io)) – Zhu8’s Website, using bootstrap & Themed with minimal with Mobile vision (中文用户可参考，已优化中文使用).
-* [Ewerton Nascimento](http://ewertonorg.github.io/)([source](http://ewertonorg.github.io/)) My regularly updated personal blog, talks, open source.
+* [Ewerton Nascimento](http://ewertonorg.github.io/)([source](https://github.com/ewertonorg/ewertonorg.github.io)) My regularly updated personal blog, talks, open source.
 * [Tom Ward](http://tomafro.net/) ([source](http://github.com/tomafro/tomafro.net)) – Fully featured blog using a Rakefile to generate index pages (of tags, years and months), custom tags to help display posts, and capistrano to publish.
 * [koraktor](http://koraktor.github.com/) ([source](http://github.com/koraktor/koraktor.github.com))
 * [Cory Ondrejka](http://cory.github.com/) ([source](http://github.com/cory/cory.github.com/tree/master)) – My regularly updated personal blog, talks, open source projects, etc...
