@@ -975,3 +975,4 @@ It’s interesting to see what designs and features others have come up with. Li
 * [Tyler McCraw](http://w3bshark.com/) ([source](http://github.com/TylerMcCraw/tylermccraw.github.io)) - Personal Blog on Android Development
 * [Mangan](https://blog.dikiaap.id) ([source](https://github.com/dikiaap/mangan)) - Mangan Theme is simple for GitHub User and Geek.
 * [Ali Haddadkar](http://haddadkar.me) ([source](https://github.com/alihaddadkar/haddadkar.me)) - Personal Website and Blog.
+* [Bitcoin Manchester](http://www.bitcoinmanchester.org.uk/) ([source](https://github.com/bitcoinmanchester/bitcoinmanchester.github.io)) - Bitcoin / cryptocurrency meetup in Manchester, UK
