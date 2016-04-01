@@ -100,3 +100,4 @@ It's interesting to see what designs and features others have come up with. Link
 * Bitwiser-Material ([source](https://github.com/brijeshb42/bitwiser-material), [demo](http://bitwiser.in/bitwiser-material/))
 * Immaculate ([source](https://github.com/siawyoung/immaculate), [demo](https://cdn.ampproject.org/c/siawyoung.com/immaculate/))
 * CleanBlogEnhanced ([source](https://github.com/shikherverma/shikherverma.github.io), [demo](http://shikherverma.com/))
+* Gravity - Minimal. Text Based. Unopinionated. ([source](https://github.com/hemangsk/Gravity), [demo](http://hemangsk.github.io/Gravity))
