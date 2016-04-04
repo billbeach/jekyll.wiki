@@ -101,3 +101,4 @@ It's interesting to see what designs and features others have come up with. Link
 * Immaculate ([source](https://github.com/siawyoung/immaculate), [demo](https://cdn.ampproject.org/c/siawyoung.com/immaculate/))
 * CleanBlogEnhanced ([source](https://github.com/shikherverma/shikherverma.github.io), [demo](http://shikherverma.com/))
 * Gravity - Minimal. Text Based. Unopinionated. ([source](https://github.com/hemangsk/Gravity), [demo](http://hemangsk.github.io/Gravity))
+* Captain's Log - ([source](https://github.com/mashlo/captains-log/), [demo](http://mashlo.github.io/captains-log/))
