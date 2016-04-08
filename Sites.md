@@ -978,3 +978,4 @@ It’s interesting to see what designs and features others have come up with. Li
 * [Bitcoin Manchester](http://www.bitcoinmanchester.org.uk/) ([source](https://github.com/bitcoinmanchester/bitcoinmanchester.github.io)) - Bitcoin / cryptocurrency meetup in Manchester, UK
 * [Jason Hee](http://jasonhee.com) ([source](https://github.com/jasonheecs/jasonheecs.github.io)) - Personal website and portfolio
 * [liungkejin](https://liungkejin.github.io)([source](https://github.com/liungkejin/liungkejin.github.io)) - 一个非常简单的个人博客
+* [James Kim](http://jamjamlab.co)([source](https://github.com/jamjamlab/jamjamlab.github.io)) - Personal website and portfolio
