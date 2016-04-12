@@ -981,3 +981,4 @@ It’s interesting to see what designs and features others have come up with. Li
 * [James Kim](http://jamjamlab.co)([source](https://github.com/jamjamlab/jamjamlab.github.io)) - Personal website and portfolio
 * [Rabid Canary](http://mttmccb.github.io)([source](http://github.com/mttmccb/mttmccb.github.io)) - Full-Stack Web Development Blog
 * [Lookuga](https://lookuga.com) ([source](https://github.com/lookuga/lookuga.github.io)) - Security & Development Blog
+* [Trendara.com](http://trendara.com/) ([source](https://github.com/rowe-morehouse/trendara-public)) — Marketing automation agency website.
