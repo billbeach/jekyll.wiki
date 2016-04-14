@@ -151,6 +151,7 @@ It’s interesting to see what designs and features others have come up with. Li
 * [Bitfluxx](http://bitfluxx.com/) ([source](https://github.com/fluxx/bitfluxx.com)) – Software engineer blog.
 * [Nathan McGinness](http://njmcgee.com/) ([source](https://github.com/njmcgee/njmcgee.github.com)) – Personal site and portfolio.
 * [/dev/alip](http://alip.github.com/) ([source](https://github.com/alip/alip.github.com)) – Personal weblog of Ali Polatel.
+* [habd.as](http://habd.as/) ([source](https://github.com/jhabdas/habd.as)) ([container](https://hub.docker.com/r/jhabdas/habd.as/)) - [HPSTR Theme](https://mademistakes.com/work/hpstr-jekyll-theme/) with analytics support, deep links, post snippets [and more](https://github.com/jhabdas/habd.as#features).
 * [Happy Hacking](http://dyang.github.com/) ([source](https://github.com/dyang/dyang.github.com)) – Derek Yang’s personal Blog about agile software development, continuous integration and software configuration management.
 * [Peteris Erins](http://peteriserins.com/) ([source](https://github.com/Pet3ris/peteriserins.com)) – Blog & Personal Landing Page.
 * [Dropshado.ws](http://dropshado.ws/) ([source](https://github.com/desandro/dropshado.ws/))
