@@ -151,7 +151,6 @@ It’s interesting to see what designs and features others have come up with. Li
 * [Bitfluxx](http://bitfluxx.com/) ([source](https://github.com/fluxx/bitfluxx.com)) – Software engineer blog.
 * [Nathan McGinness](http://njmcgee.com/) ([source](https://github.com/njmcgee/njmcgee.github.com)) – Personal site and portfolio.
 * [/dev/alip](http://alip.github.com/) ([source](https://github.com/alip/alip.github.com)) – Personal weblog of Ali Polatel.
-* [habd.as](http://habd.as/) ([source](https://github.com/jhabdas/habd.as)) ([container](https://hub.docker.com/r/jhabdas/habd.as/)) - [HPSTR Theme](https://mademistakes.com/work/hpstr-jekyll-theme/) with analytics support, deep links, post snippets [and more](https://github.com/jhabdas/habd.as#features).
 * [Happy Hacking](http://dyang.github.com/) ([source](https://github.com/dyang/dyang.github.com)) – Derek Yang’s personal Blog about agile software development, continuous integration and software configuration management.
 * [Peteris Erins](http://peteriserins.com/) ([source](https://github.com/Pet3ris/peteriserins.com)) – Blog & Personal Landing Page.
 * [Dropshado.ws](http://dropshado.ws/) ([source](https://github.com/desandro/dropshado.ws/))
@@ -476,6 +475,7 @@ It’s interesting to see what designs and features others have come up with. Li
 * [Gets.co](http://gets.co) ([source](https://github.com/feir/feir.github.io)) – Thoughts during the new startup. (Chinese, 中文)
 * [Chris Down](http://chrisdown.name) ([source](https://github.com/cdown/chrisdown.name)) – Personal website
 * [HPSTR](http://mmistakes.github.io/hpstr-jekyll-theme) ([source](https://github.com/mmistakes/hpstr-jekyll-theme)) – A Jekyll theme with modern design sensibilities, responsive layouts, support for large feature images, Disqus commenting, Pygments and Coderay syntax highlighting styles, Grunt build script, sample 404 page, and more.
+  * [habd.as](http://habd.as/) ([source](https://github.com/jhabdas/habd.as)) ([container](https://hub.docker.com/r/jhabdas/habd.as/)) - [HPSTR Theme](https://mademistakes.com/work/hpstr-jekyll-theme/) with analytics support, deep links, post snippets [and more](https://github.com/jhabdas/habd.as#features).
 * [StrathSEDS](http://www.strathseds.org) ([source](https://github.com/strathseds/strathseds.org)) – Students for the Exploration and Development of Space at the University of Strathclyde
 * [I’m Troy](http://troy.im) ([source](https://github.com/troyswanson/troyswanson.github.io)) – The personal website/blog of Troy Swanson
 * [Tamas Nagy](http://tamasnagy.me) ([source](https://github.com/tamaslnagy/tamaslnagy.github.io)) – Tamas Nagy’s personal blog on science, technology, open-source, and minimalism.
