@@ -10,7 +10,6 @@ It's interesting to see what designs and features others have come up with. Link
 * HMFAYSAL Notepad Theme - ([source](https://github.com/hmfaysal/Notepad), [demo](http://www.hossainmohdfaysal.com/Notepad/))
 * Bitwiser - ([source](https://github.com/brijeshb42/bitwiser), [demo](http://bitwiser.in/bitwiser/demo.html))
 * White Paper - ([source](https://github.com/vinitkumar/white-paper), [demo](http://vinitkumar.me/white-paper/))
-* GridGallery - ([source](https://github.com/nadjetey/GridGallery), [demo](http://nadjetey.github.io/GridGallery/))
 * Typewriter - ([source](https://github.com/alixedi/typewriter), [demo](http://alixedi.github.io/typewriter))
 * block-log - ([source](https://github.com/anandubajith/block-log))
 * Otter Pop - ([source](https://github.com/tybenz/otter-pop), [demo](http://tybenz.com/otter-pop))
