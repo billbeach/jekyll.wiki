@@ -86,7 +86,6 @@ It’s interesting to see what designs and features others have come up with. Li
 * [Michael Monteleone](http://michaelmonteleone.net/) ([source](http://github.com/mmonteleone/michaelmonteleone.net)) – Personal site of Michael Monteleone, standing on all kinds of shoulders of jekyll giants.
 * [dhatNyeng blog](http://alinux.web.id) ([source](http://github.com/alinuxwebid/alinuxwebid.github.com)) – Personal blog of @alinuxwebid – based on Ascarter’s [fork](http://github.com/ascarter/ascarter.github.com/).
 * [Mihail Szabolcs](http://szabster.net/) ([source](http://github.com/icebreaker/icebreaker.github.com))
-* [Lake Denman](http://lakedenman.com/) ([source](http://github.com/ldenman/lakedenman.com))
 * [Ben Hoskings](http://benhoskin.gs/) ([source](http://github.com/benhoskings/benhoskin.gs))
 * [John Griffiths](http://red91.com/) ([source](https://github.com/johnantoni/red91.com))
 * [Brighter Planet](http://brighterplanet.com/) – Runs its blog [Safety in Numbers](http://numbers.brighterplanet.com/) ([source](http://github.com/brighterplanet/numbers)) and its static [developer site](http://brighterplanet.github.com/) ([source](http://github.com/brighterplanet/brighterplanet.github.com)) with Jekyll.
