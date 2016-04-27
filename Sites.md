@@ -102,7 +102,6 @@ It’s interesting to see what designs and features others have come up with. Li
 * [Matthias Endler](http://www.matthias-endler.de/) ([source](http://github.com/mre/mre.github.com)) – Blog created by purple unicorns with lots of open source love.
 * [Jason West](http://jlwestsr.com/) ([source](http://github.com/jlwestsr/jlwestsr.github.io)) – A technical blog by Jason L. West, Sr.
 * [Hacker News Resources](http://hnresources.com/) ([source](http://github.com/yatsyk/HNResources/tree/gh-pages)) – Directory of resources related to Hacker News.
-* [Ryan McGeary](http://ryan.mcgeary.org/) ([source](https://github.com/rmm5t/ryan.mcgeary.org)) – Personal site and programming blog.
 * [The prometheus Image Archive](http://prometheus-bildarchiv.de) ([source](https://github.com/prometheus-ev/promhp))
 * [Bjorn Arneson](http://bjornarneson.com/) ([source](https://github.com/bjornarneson/bjornarneson.github.com)) – Personal website
 * [Jason Graham](http://jason.the-graham.com/) ([source](https://github.com/jasongraham/blog)) – Personal blog. Uses the [kramdown](http://kramdown.rubyforge.org/) Markdown interpreter.
