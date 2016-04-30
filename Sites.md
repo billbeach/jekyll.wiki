@@ -983,3 +983,4 @@ It’s interesting to see what designs and features others have come up with. Li
 * [6ty8](https://6ty8.com) ([source](https://github.com/6ty8/6ty8.github.io)) — 6ty8 is a digital agency specialising in WordPress development.
 * [jacobroy.quebec](https://jacobroy.quebec) ([source](https://github.com/lejacobroy/lejacobroy.github.io)) - Photography portfolio and transactional store for prints.
 * [William He](http://williammer.github.io) ([source](https://github.com/Williammer/Williammer.github.io)) - TV/Web app developer William He's concise Personal Website.
+* [CircleCI Docs](https://circleci.com/docs/) ([source](https://github.com/circleci/circleci-docs)) - Documentation for CircleCI, continuous integration platform.
