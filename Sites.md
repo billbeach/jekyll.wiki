@@ -985,4 +985,4 @@ It’s interesting to see what designs and features others have come up with. Li
 * [William He](http://williammer.github.io) ([source](https://github.com/Williammer/Williammer.github.io)) - TV/Web app developer William He's concise Personal Website.
 * [CircleCI Docs](https://circleci.com/docs/) ([source](https://github.com/circleci/circleci-docs)) - Documentation for CircleCI, continuous integration platform.
 * [Vernando Simbolon](https://vernandosimbolon.com) ([source](https://github.com/Vernando05/vernando05.github.io)) - Personal & portfolio website.
-* [Willy Mayo, Venezuelan Luthier & musician](https://willymayo.com.ve) - Personal & instrument catalog website.
+* [Willy Mayo, Venezuelan Luthier & musician](http://willymayo.com.ve) - Personal & instrument catalog website.
