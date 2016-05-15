@@ -888,7 +888,6 @@ It’s interesting to see what designs and features others have come up with. Li
 * Jekyll and Material Design Lite ([Source](https://github.com/getmarkus/jekyll-material-design-lite)) - An experiment combining Jekyll and MDL. Implementations of the various layouts in MDL.
 * [Peter Zieske](http://peterzieske.com/) ([source](https://github.com/pdz8/pdz8.github.io)) - Personal blog on topics related to computer science and technology.
 * [Gerald Pereira](http://blog.geraldpereira.com/) ([source](https://github.com/geraldpereira/blog-template)) - Personal blog about web development and performance testing.
-* [Alex Pate](https://alexpate.uk) ([source](https://github.com/alexpate/alexpate.uk)) - Personal portfolio and journal of a UK based developer
 * [Verne in Github](http://einverne.github.io) ([Source](https://github.com/einverne/einverne.github.io)) - Personal blog about development notes with search function and random quote. (中文)
 * [PHP Reboot magazine](http://phpreboot.github.io/) ([Source](https://github.com/phpreboot/phpreboot.github.io)) - PHP Reboot community magazine to collect good blogs/articles/tutorials in PHP community.
 * [Theo Winter](https://theowinter.ch) ([source](https://github.com/aerobless/theowinter.ch)) - Personal blog of a swiss computer science student who's also passionate about photography.
@@ -986,3 +985,4 @@ It’s interesting to see what designs and features others have come up with. Li
 * [Vernando Simbolon](https://vernandosimbolon.com) ([source](https://github.com/Vernando05/vernando05.github.io)) - Personal & portfolio website.
 * [Willy Mayo, Venezuelan Luthier & musician](http://willymayo.com.ve) - Personal & instrument catalog website.
 * [Procdraw](http://www.procdraw.graphics/) ([source](https://github.com/simonbates/procdraw/tree/master/site)) - Website for a programming project. Some content preparation done using Make: Foundation Sass + Autoprefixer and XML XSLT.
+* [Alex Pate](https://alexpate.uk) ([source](https://github.com/alexpate/alexpate.uk)) - Portfolio and Journal of a London based front-end engineer.
