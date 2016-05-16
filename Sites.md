@@ -312,7 +312,7 @@ It’s interesting to see what designs and features others have come up with. Li
 * [Charmeleon’s Blog](http://charmeleon.github.com/) ([source](https://github.com/charmeleon/charmeleon.github.com)) – Personal blog.
 * [The Escaped](http://descaped.com/) ([source](https://github.com/theescaped/theescaped.github.com)) – A Moroccan English based opinion site focusing on entrepreneurship, politics, and education.
 * [Jacques BH](http://jacques.sh/) ([source](https://github.com/jacquesbh/jacquesbh.github.com)) – The blog of a Magento certified developer (French)
-* [wlair.us.to Blog](http://wlair.us.to/blog/) ([source](https://github.com/woddfellow2/wlblog)) – Personal blog
+* [wlair.us.to](http://wlair.us.to//) ([source](https://github.com/woddfellow2/woddfellow2.github.io)) – Personal blog
 * [Tech Talk](http://timtang.me) ([source](https://github.com/tim-tang/tim-tang.github.com)) – Personal tech blog(Ruby|ROR|Vim|Mac|Linux).
 * [IMZHI BLOG](http://blog.imzhi.me/) ([source](https://github.com/yxzblue/yxzblue.github.io)) – Personal blog.(Simplified Chinese, 简体中文)
 * [CyberCrumbs](http://cybercrumbs.net) ([source](https://github.com/fuzzytern/cybercrumbs.net)) – Personal blog on simplicity and Web development
