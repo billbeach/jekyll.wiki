@@ -986,3 +986,4 @@ It’s interesting to see what designs and features others have come up with. Li
 * [Willy Mayo, Venezuelan Luthier & musician](http://willymayo.com.ve) - Personal & instrument catalog website.
 * [Procdraw](http://www.procdraw.graphics/) ([source](https://github.com/simonbates/procdraw/tree/master/site)) - Website for a programming project. Some content preparation done using Make: Foundation Sass + Autoprefixer and XML XSLT.
 * [Alex Pate](https://alexpate.uk) ([source](https://github.com/alexpate/alexpate.uk)) - Portfolio and Journal of a London based front-end engineer.
+* [Zsolt Udvari](http://uzsolt.hu) ([source](http://git.uzsolt.hu/jekyll-homepage/)) - Personal homepage with multi-level menu system, gallery, downloadable documents, notes, RSS, etc. Without any JavaScript! Only in hungarian!
