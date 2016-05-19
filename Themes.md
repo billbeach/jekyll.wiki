@@ -102,3 +102,4 @@ It's interesting to see what designs and features others have come up with. Link
 * Captain's Log - ([source](https://github.com/mashlo/captains-log/), [demo](http://mashlo.github.io/captains-log/))
 * BlogInn - ([source](http://themeforest.net/item/bloginn-bold-theme-for-jekyll/15504914), [demo](http://bloginn-jekyll.justgoodthemes.com/))
 * Havee - ([source](https://github.com/iHavee/iHavee.github.io), [demo](http://ihavee.github.io/))
+* Yummy - ([source](https://github.com/DONGChuan/Yummy-Jekyll), [demo](http://dongchuan.github.io/))
