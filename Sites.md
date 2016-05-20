@@ -988,3 +988,4 @@ It’s interesting to see what designs and features others have come up with. Li
 * [Alex Pate](https://alexpate.uk) ([source](https://github.com/alexpate/alexpate.uk)) - Portfolio and Journal of a London based front-end engineer.
 * [Zsolt Udvari](http://uzsolt.hu) ([source](http://git.uzsolt.hu/jekyll-homepage/)) - Personal homepage with multi-level menu system, gallery, downloadable documents, notes, RSS, etc. Without any JavaScript! Only in hungarian!
 * [Yaoyu Yang](http://yaoyuyang.com) ([source](https://github.com/sunshineyyy/sunshineyyy.github.io)) - Personal homepage and blog with responsive design and customized template from [Clean Blog theme](https://github.com/BlackrockDigital/startbootstrap-clean-blog-jekyll).
+* [Yasin Yousif](https://engyasin.github.io) ([source](https://github.com/engyasin/engyasin.github.io))
