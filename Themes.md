@@ -105,3 +105,4 @@ It's interesting to see what designs and features others have come up with. Link
 * Yummy - ([source](https://github.com/DONGChuan/Yummy-Jekyll), [demo](http://dongchuan.github.io/))
 * Orange - ([source](https://github.com/talentedunicorn/orange), [demo](http://talentedunicorn.github.io/orange))
 * jekyllBasic - Simple, Minimal, Responsive Jekyll Theme using Twitter Bootstrap ([source](https://github.com/bchetty/jekyllBasic), [demo](https://bchetty.com/jekyllBasic/))
+* jekyllBasicBlog - Simple, Minimal, Responsive Jekyll Blog Theme using Twitter Bootstrap ([source](https://github.com/bchetty/jekyllBasicBlog), [demo](https://bchetty.com/jekyllBasicBlog/))
