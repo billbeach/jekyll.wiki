@@ -465,7 +465,7 @@ It’s interesting to see what designs and features others have come up with. Li
 * [Acai Cart](http://example.acairetail.com) ([source](https://github.com/crowleymarine/acai-jekyll-example)) – Shopping Cart based on Jekyll
 * [Havee](http://havee.me) ([source](https://github.com/Ihavanna/ihavanna.github.io)) – Havee’s Space. (Chinese, 中文)
 * [Sanket Parmar](http://sanketparmar.in) ([source](https://github.com/sanketsparmar/sanketparmar.in)) — Personal blog & portfolio
-* [/sBin](http://slashsbin.com) ([source](https://github.com/slashsBin/slashsBin.github.io)) – Personal website of Mohammad Shokri.
+* [/sBin](http://slashsbin.com) ([source](https://github.com/slashsBin/slashsBin.github.io/tree/LastPoweredByJekyll)) – Personal website of Mohammad Shokri.
 * [Raffi Maurer](http://raffimaurer.com) ([source](https://github.com/raffimaurer/raffimaurer.github.io)) – Personal bio, blog and portfolio
 * [Ankit Kumar](http://ankitkumar.in) ([source](https://github.com/ankit7/ankit7.github.io)) – Marketing and Personal Blog
 * [HealthCare.gov](https://www.healthcare.gov) ([source](https://github.com/CMSgov/healthcare.gov)) – Health Insurance Marketplace, Affordable Care Act
