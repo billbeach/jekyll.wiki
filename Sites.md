@@ -990,3 +990,4 @@ It’s interesting to see what designs and features others have come up with. Li
 * [Yaoyu Yang](http://yaoyuyang.com) ([source](https://github.com/sunshineyyy/sunshineyyy.github.io)) - Personal homepage and blog with responsive design and customized template from [Clean Blog theme](https://github.com/BlackrockDigital/startbootstrap-clean-blog-jekyll).
 * [Yasin Yousif](https://engyasin.github.io) ([source](https://github.com/engyasin/engyasin.github.io))
 * [Robert's Blog](http://www.robertiagar.com) ([source](https://github.com/robertiagar/robertiagar.com)) - Personal blog using the [mediator template](https://github.com/dirkfabisch/mediator)
+* [Jens Willmer](http://jwillmer.de) ([source](https://github.com/jwillmer/jekyllDecent)) - Personal blog
