@@ -2,7 +2,7 @@ It's interesting to see what designs and features others have come up with. Link
 
 *New themes go at the end.*
 
-* Jalpc - ([sourct](https://github.com/Jack614/jalpc_jekyll_theme), [demo](http://www.jack003.com))
+* Jalpc - ([source](https://github.com/Jack614/jalpc_jekyll_theme), [demo](http://www.jack003.com))
 * Pixyll - ([source](https://github.com/johnotander/pixyll), [demo](http://pixyll.com/))
 * Jekyll Metro - ([source](https://github.com/olakara/JekyllMetro), [demo](http://blog-olakara.rhcloud.com/))
 * Midnight - ([source](https://github.com/mattgraham/Midnight), [demo](http://madebygraham.com/midnight/))
