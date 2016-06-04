@@ -992,3 +992,4 @@ It’s interesting to see what designs and features others have come up with. Li
 * [Robert's Blog](http://www.robertiagar.com) ([source](https://github.com/robertiagar/robertiagar.com)) - Personal blog using the [mediator template](https://github.com/dirkfabisch/mediator)
 * [Jens Willmer](http://jwillmer.de) ([source](https://github.com/jwillmer/jekyllDecent)) - Personal blog
 * [LionNet Maciej Lew](http://lion.net.pl) ([source](https://github.com/maciejlew/maciejlew.github.io)) - Personal blog about software development, especially lan management systems for internet service providers
+* [Shekhar Prasad Rajak](http://shekharrajak.github.io/) ([source](https://github.com/Shekharrajak/shekharrajak.github.io)) - Personal blog for GSoC 
