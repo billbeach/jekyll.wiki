@@ -108,3 +108,4 @@ It's interesting to see what designs and features others have come up with. Link
 * jekyllBasic - Simple, Minimal, Responsive Jekyll Theme using Twitter Bootstrap ([source](https://github.com/bchetty/jekyllBasic), [demo](https://bchetty.com/jekyllBasic/))
 * jekyllBasicBlog - Simple, Minimal, Responsive Jekyll Blog Theme using Twitter Bootstrap ([source](https://github.com/bchetty/jekyllBasicBlog), [demo](https://bchetty.com/jekyllBasicBlog/))
 * Beautiful Jekyll - ([source](https://github.com/daattali/beautiful-jekyll), [demo](http://deanattali.com/beautiful-jekyll/))
+* jekyllDecent - Clean, elegant HTML5 blog theme  ([source](https://github.com/jwillmer/jekyllDecent), [demo](http://jwillmer.de))
