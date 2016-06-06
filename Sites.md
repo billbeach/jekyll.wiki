@@ -994,3 +994,4 @@ It’s interesting to see what designs and features others have come up with. Li
 * [LionNet Maciej Lew](http://lion.net.pl) ([source](https://github.com/maciejlew/maciejlew.github.io)) - Personal blog about software development, especially lan management systems for internet service providers
 * [Shekhar Prasad Rajak](http://shekharrajak.github.io/) ([source](https://github.com/Shekharrajak/shekharrajak.github.io)) - Personal blog for GSoC 
 * [Little Fox](https://littlefox.es/) ([source](https://github.com/cupnoodle/blog)) - Personal blog with drawings, foxes and codes.
+* [Electric Book Workflow](http://electricbookworks.github.io/electric-book-workflow/) ([source](https://github.com/electricbookworks/electric-book-workflow)) - Professional book-production toolchain
