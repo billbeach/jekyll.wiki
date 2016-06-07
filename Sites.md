@@ -995,3 +995,4 @@ It’s interesting to see what designs and features others have come up with. Li
 * [Shekhar Prasad Rajak](http://shekharrajak.github.io/) ([source](https://github.com/Shekharrajak/shekharrajak.github.io)) - Personal blog for GSoC 
 * [Little Fox](https://littlefox.es/) ([source](https://github.com/cupnoodle/blog)) - Personal blog with drawings, foxes and codes.
 * [Electric Book Workflow](http://electricbookworks.github.io/electric-book-workflow/) ([source](https://github.com/electricbookworks/electric-book-workflow)) - Professional book-production toolchain
+* [Mig Salazar](http://migsalazar.com) ([source](https://github.com/migsalazar/migsalazar.github.io)) - Debugging stories, coding, hacking and a little sarcasm.
