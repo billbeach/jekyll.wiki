@@ -110,3 +110,4 @@ It's interesting to see what designs and features others have come up with. Link
 * Beautiful Jekyll - ([source](https://github.com/daattali/beautiful-jekyll), [demo](http://deanattali.com/beautiful-jekyll/))
 * jekyllDecent - Clean, elegant HTML5 blog theme  ([source](https://github.com/jwillmer/jekyllDecent), [demo](http://jwillmer.de))
 * Jekyll-Mono - ([source](https://github.com/AkshayAgarwal007/Jekyll-Mono), [demo](http://akshayagarwal007.github.io/Jekyll-Mono/))
+* Ink - A minimalistic theme for Jekyll ([source](http://github.com/thinker3197/ink), [demo](http://thinker3197.github.io/ink))
