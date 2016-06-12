@@ -998,3 +998,4 @@ It’s interesting to see what designs and features others have come up with. Li
 * [Mig Salazar](http://migsalazar.com) ([source](https://github.com/migsalazar/migsalazar.github.io)) - Debugging stories, coding, hacking and a little sarcasm.
 * [Alain Pellaux](http://alain.info) ([source](https://github.com/gallib/gallib.github.io)) - Personal homepage
 * [Nam Pho](https://nampho.me) ([source](https://github.com/nampho2/nampho2.github.io)) - Personal homepage
+* [Marcelo Canina](https://marcanuy.com) ([source](https://github.com/marcanuy/marcanuy.github.io/)) - Personal homepage (Multilanguage jekyll in Github Pages)
